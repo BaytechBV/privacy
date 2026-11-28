@@ -218,3 +218,7 @@ p = open(f"{SLUG}/index.html").read()
 assert p.count("https://policies.google.com/privacy") == 2 * len(P) and p.count("https://firebase.google.com/support/privacy") == len(P)
 assert p.count("<h2>") == 9 * len(P)
 print("ok", SLUG)
+
+# Google Play app names + Baytech B.V. as Play publisher (Play rejection 2026-11-24).
+import play_identity  # noqa: E402
+play_identity.main()
