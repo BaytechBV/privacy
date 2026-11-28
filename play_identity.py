@@ -1,0 +1,315 @@
+# Google Play identity for the privacy pages of the 14 apps put on Google Play in week 48 (Play rejected
+# "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
+# legal entity associated with your Google Play store listing").
+# For every language section of each page this script
+#   - names the app with its Google Play title(s) (from <repo>/android/store/listing.json) next to the iPhone name,
+#   - states that Baytech B.V. publishes it on Google Play and Mustafa Utku Bayık on the App Store,
+#   - adds an "Android (Google Play)" paragraph with the facts of the Android build (branch feat/android, checked
+#     2026-11-28): no google-services.json, so Firebase never starts and nothing is sent; AD_ID removed; Play Billing;
+#     Play In-App Review; permissions from AndroidManifest.xml (notifications, microphone, camera), allowBackup,
+#   - sets the "last updated" date to 2026-11-28.
+# The pages are written by build.py (klein-vaarbewijs-nl), hafta46_pages.py, fodsel_nordic.py or by hand; those
+# generators call main() at the end, and main() is idempotent (pages that already carry data-play are skipped).
+import re
+
+from android_privacy import T as AT, gp
+
+UPDATED = "2026-11-28"
+CONTACT = "utqsall@gmail.com"
+MAIL = f"<a href='mailto:{CONTACT}'>{CONTACT}</a>"
+HEAD = "Android (Google Play)"
+CTRL_OLD = "Mustafa Utku Bayık (BaytechBV)"
+CTRL_NEW = "Mustafa Utku Bayık (App Store) / Baytech B.V. (Google Play)"
+
+# slug: package, Play titles per page language (first = default), iPhone name per language ("*" = all), facts.
+#   backup: android:allowBackup; subs: Play subscription; notif: None / "reminder" / "labour"; extra: app-specific sentences.
+APPS = {
+    "klein-vaarbewijs-nl": dict(pkg="com.baytechbv.kleinvaarbewijs", backup=True, notif="reminder", extra=[],
+        play={"nl": "Vaarbewijs KVB 1 & 2 Oefenen", "en": "Vaarbewijs KVB 1 & 2 Practice", "de": "Vaarbewijs KVB 1 & 2 Trainer"},
+        ios={"*": "Klein Vaarbewijs 1 & 2"}),
+    "ul-theorie-dach": dict(pkg="com.baytechbv.ulklar", backup=True, notif="reminder", extra=[],
+        play={"de": "ULklar – UL Theorie Trainer", "nl": "ULklar – MLA theorie", "en": "ULklar – UL Theory Trainer"},
+        ios={"*": "ULklar"}),
+    "hundetrainer-de": dict(pkg="com.baytechbv.trainerklar", backup=True, notif="reminder", extra=["mic_rec"],
+        play={"de": "Trainerklar – §11 Hundetrainer"}, ios={"*": "Trainerklar"}),
+    "licenca-arma-pt": dict(pkg="com.baytechbv.portepronto", backup=True, notif="reminder", extra=[],
+        play={"pt": "Porte Pronto – licença de arma", "pl": "Patent Klar – egzamin na broń",
+              "es": "Porte Pronto – licencia armas", "en": "Porte Pronto – Firearm Licence"},
+        ios={"*": "Porte Pronto", "pl": "Patent Klar"}),
+    "histamin-nordic": dict(pkg="com.baytechbv.intoleranse", backup=False, subs=True, notif="reminder", extra=["share"],
+        play={"sv": "Tåla – histamin & fruktos", "nb": "Tåle – histamin & fruktose", "da": "Tåle – histamin & fruktose",
+              "fi": "Sieto – histamiini & fruktoosi", "en": "Tåla – histamine & fructose", "de": "Tåla – Histamin & Fructose"},
+        ios={"*": "Tåla", "nb": "Tåle", "da": "Tåle", "fi": "Sieto"}),
+    "reitabzeichen-eu": dict(pkg="com.baytechbv.sattelfest", backup=True, notif="reminder", extra=[],
+        play={"de": "Sattelfest – Reitabzeichen", "nl": "Sattelfest – ruiterbewijs", "sv": "Sattelfest – ryttarmärke",
+              "en": "Sattelfest – Riding Badges"},
+        ios={"*": "Sattelfest"}),
+    "talspegel-nordic": dict(pkg="com.baytechbv.talspegel", backup=True, notif="reminder", extra=["mic_speech"],
+        play={"sv": "Talspegel – svenskt uttal", "da": "Udtalespejl – dansk udtale", "nb": "Uttalespeil – norsk uttale",
+              "nl": "Talspegel – uitspraak oefenen", "de": "Talspegel – Aussprache üben", "en": "Talspegel – say it right"},
+        ios={"*": "Talspegel", "da": "Udtalespejl", "nb": "Uttalespeil"}),
+    "tyoturva-fi": dict(pkg="com.baytechbv.tyoturva", backup=True, notif="reminder", extra=[],
+        play={"fi": "Työturva – TTK ja tulityö", "sv": "Heta arbeten – övningsprov", "en": "Työturva – TTK ja tulityö"},
+        ios={"*": "Työturva"}),
+    "scoreshot-eu": dict(pkg="com.baytechbv.scoreshot", backup=False, notif=None, extra=["camera", "share"],
+        play={"de": "Scoreshot – Scheibenauswertung", "pl": "Scoreshot – wynik z tarczy", "it": "Scoreshot – bersaglio e punti",
+              "fr": "Scoreshot – score de cible", "sv": "Scoreshot – tavla och poäng", "en": "Scoreshot – Target Scoring"},
+        ios={"*": "Scoreshot"}),
+    "glp1-companion-eu": dict(pkg="com.baytechbv.glp1", backup=False, subs=True, notif="reminder",
+        extra=["nohealth", "biometric", "share"],
+        play={"en": "GLP-1 Diary – Injection Log", "nl": "GLP-1 dagboek – afvalprik", "sv": "GLP-1 dagbok – viktspruta",
+              "de": "GLP-1 Tagebuch – Abnehmspritze", "fr": "Journal GLP-1 – injections"},
+        ios={"en": "GLP-1 Diary", "nl": "GLP-1 dagboek", "sv": "GLP-1 dagbok", "de": "GLP-1 Tagebuch", "fr": "Journal GLP-1"}),
+    "vaktplan-nordic": dict(pkg="com.baytechbv.vaktplan", backup=False, subs=True, notif="reminder",
+        extra=["calendar", "share"],
+        play={"en": "Vaktplan – Shifts & Pay", "nb": "Vaktplan – turnus og lønn", "da": "Vagtplan – vagter og løn",
+              "fi": "Vaktplan – työvuorot ja palkka", "sv": "Vaktplan – arbetspass och lön"},
+        ios={"*": "Vaktplan", "en": "Vaktplan – Shifts & Pay", "da": "Vagtplan"}),
+    "targhe-it": dict(pkg="com.baytechbv.targhe", backup=True, notif=None, extra=["share"],
+        play={"it": "Caccia alle Targhe", "en": "Plate Hunt: Road Trip Game", "de": "Kennzeichen-Jagd: Reisespiel",
+              "fr": "Chasse aux plaques en voiture", "pl": "Łowcy tablic: gra w podróży"},
+        ios={"*": "Caccia alle Targhe"}),
+    "fodsel-nordic": dict(pkg="com.baytechbv.fodsel", backup=False, notif="labour", extra=["partner", "share"],
+        play={"nb": "Fødselsklar: Rieteller og rier", "da": "Fødselsklar: Ve-tæller og veer", "fi": "Synnytysvalmis: Supistukset",
+              "en": "Fødselsklar: Contraction Timer"},
+        ios={"*": "Fødselsklar", "fi": "Synnytysvalmis"}),
+}
+
+# Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
+L = {
+    "en": dict(about="App and publisher", also="also listed as",
+        ident="This privacy policy applies to the Android app {play} on Google Play (package {pkg}) and to the iPhone app {ios} on the App Store. On Google Play the app is published by Baytech B.V.; on the App Store it is published by Mustafa Utku Bayık. Contact: {mail}.",
+        intro="The Android version from Google Play contains no analytics or advertising SDK and sends no usage statistics: what you enter stays on your device and nothing is sent to us. The parts of this policy about usage statistics (Google Analytics for Firebase), Apple purchases and Apple ratings apply only to the iPhone version.",
+        nobackup="On Android the app's data is excluded from the phone's backup to your Google account.",
+        share="Exports and texts leave the phone only when you send them yourself through Android's share menu.",
+        nohealth="Apple Health is not available on Android; the Android version does not connect to Health Connect or any other health service.",
+        calendar="When you add a shift to your calendar, your calendar app opens with the shift filled in; the app has no calendar permission and cannot read your calendar.",
+        partner="Partner sharing through iCloud is not available on Android. Updates for your partner are sent only by you, as a message or through Android's share menu. The call buttons open the phone app with the number you entered.",
+        labour="While labour mode is running, the app shows an ongoing notification with the timer; on Android 13 and later it first asks for permission to show notifications."),
+    "nl": dict(about="App en uitgever", also="ook als",
+        ident="Dit privacybeleid geldt voor de Android-app {play} op Google Play (pakket {pkg}) en voor de iPhone-app {ios} in de App Store. Op Google Play wordt de app uitgegeven door Baytech B.V.; in de App Store door Mustafa Utku Bayık. Contact: {mail}.",
+        intro="De Android-versie uit Google Play bevat geen analyse- of advertentie-SDK en verstuurt geen gebruiksstatistieken: wat je invoert, blijft op je apparaat en er wordt niets naar ons gestuurd. De delen van dit beleid over gebruiksstatistieken (Google Analytics for Firebase), aankopen bij Apple en beoordelingen bij Apple gelden alleen voor de iPhone-versie.",
+        nobackup="Op Android worden de gegevens van de app niet opgenomen in de back-up van je telefoon naar je Google-account.",
+        share="Exports en teksten verlaten je telefoon alleen als je ze zelf via het deelmenu van Android verstuurt.",
+        nohealth="Apple Gezondheid bestaat niet op Android; de Android-versie maakt geen verbinding met Health Connect of een andere gezondheidsdienst.",
+        mic_speech="Als je uitspraak oefent, gebruikt de app de microfoon en de spraakherkenning van je telefoon, op het apparaat zelf waar dat kan (vóór Android 12 wordt de spraakherkenning van het systeem gevraagd offline te werken). Het geluid staat alleen in het werkgeheugen en wordt door de app niet bewaard of verstuurd. Zet je de instelling voor spraakherkenning van Google via internet aan (standaard uit), dan kan de spraakdienst van je telefoon het geluid naar Google sturen; het komt nooit bij ons."),
+    "de": dict(about="App und Anbieter", also="auch als",
+        ident="Diese Datenschutzerklärung gilt für die Android-App {play} bei Google Play (Paket {pkg}) und für die iPhone-App {ios} im App Store. Bei Google Play wird die App von Baytech B.V. veröffentlicht, im App Store von Mustafa Utku Bayık. Kontakt: {mail}.",
+        intro="Die Android-Version aus Google Play enthält kein Analyse- oder Werbe-SDK und sendet keine Nutzungsstatistik: Was du eingibst, bleibt auf deinem Gerät, und an uns wird nichts gesendet. Die Teile dieser Erklärung zu Nutzungsstatistik (Google Analytics for Firebase), Käufen über Apple und Bewertungen über Apple gelten nur für die iPhone-Version.",
+        nobackup="Auf Android sind die Daten der App von der Sicherung des Handys in deinem Google-Konto ausgenommen.",
+        share="Exporte und Texte verlassen dein Handy nur, wenn du sie selbst über das Teilen-Menü von Android sendest.",
+        nohealth="Apple Health gibt es auf Android nicht; die Android-Version verbindet sich weder mit Health Connect noch mit einem anderen Gesundheitsdienst.",
+        mic_rec="Nimmst du deine Antwort fürs Fachgespräch zum Anhören auf, nutzt die App das Mikrofon (erst nach deiner Erlaubnis); die Aufnahme bleibt auf deinem Handy, wird nicht gesendet und bei der nächsten Karte gelöscht.",
+        mic_speech="Wenn du Aussprache übst, nutzt die App das Mikrofon und die Spracherkennung deines Handys, wo möglich direkt auf dem Gerät (vor Android 12 wird die Spracherkennung des Systems gebeten, offline zu arbeiten). Der Ton liegt nur im Arbeitsspeicher und wird von der App weder gespeichert noch gesendet. Schaltest du die Einstellung für die Spracherkennung von Google über das Internet ein (standardmäßig aus), kann der Sprachdienst deines Handys den Ton an Google senden; er erreicht uns nie.",
+        camera="Die Kamera wird nur genutzt, während du eine Scheibe auswertest; Fotos, Ergebnisse und Namen bleiben auf deinem Handy und werden nicht an uns gesendet."),
+    "pt": dict(about="App e editor", also="também como",
+        ident="Esta política de privacidade aplica-se à app Android {play} no Google Play (pacote {pkg}) e à app para iPhone {ios} na App Store. No Google Play, a app é publicada pela Baytech B.V.; na App Store, por Mustafa Utku Bayık. Contacto: {mail}.",
+        intro="A versão Android do Google Play não contém nenhum SDK de análise ou de publicidade e não envia estatísticas de utilização: o que introduz fica no seu dispositivo e nada nos é enviado. As partes desta política sobre estatísticas de utilização (Google Analytics for Firebase), compras na Apple e avaliações na Apple aplicam-se apenas à versão para iPhone.",
+        backup="Se a cópia de segurança estiver ativada nas definições do telemóvel, o Android pode incluir os dados da app na sua cópia de segurança na conta Google; essa cópia é gerida pela Google, não por nós.",
+        buy=f"As compras são feitas através do Google Play Billing; não recebemos dados de pagamento. Aplica-se a {gp('política de privacidade da Google')}.",
+        review="As avaliações usam a janela de avaliação na app do Google Play, gerida pela Google.",
+        notif="Os lembretes são notificações locais no seu dispositivo; a partir do Android 13, a app pede primeiro autorização para mostrar notificações."),
+    "es": dict(about="App y editor", also="también como",
+        ident="Esta política de privacidad se aplica a la app de Android {play} en Google Play (paquete {pkg}) y a la app para iPhone {ios} en la App Store. En Google Play, la app la publica Baytech B.V.; en la App Store, Mustafa Utku Bayık. Contacto: {mail}.",
+        intro="La versión de Android de Google Play no contiene ningún SDK de análisis ni de publicidad y no envía estadísticas de uso: lo que introduces se queda en tu dispositivo y no se nos envía nada. Las partes de esta política sobre estadísticas de uso (Google Analytics for Firebase), compras a través de Apple y valoraciones a través de Apple se aplican solo a la versión para iPhone.",
+        backup="Si la copia de seguridad está activada en los ajustes del teléfono, Android puede incluir los datos de la app en tu copia de seguridad de la cuenta de Google; esa copia la gestiona Google, no nosotros.",
+        buy=f"Las compras se realizan a través de Google Play Billing; no recibimos datos de pago. Se aplica la {gp('política de privacidad de Google')}.",
+        review="Las valoraciones usan la ventana de valoración integrada de Google Play, gestionada por Google.",
+        notif="Los recordatorios son notificaciones locales en tu dispositivo; a partir de Android 13, la app pide primero permiso para mostrar notificaciones."),
+    "pl": dict(about="Aplikacja i wydawca", also="także jako",
+        ident="Niniejsza polityka prywatności dotyczy aplikacji na Androida {play} w Google Play (pakiet {pkg}) oraz aplikacji na iPhone'a {ios} w App Store. W Google Play aplikację publikuje Baytech B.V., a w App Store Mustafa Utku Bayık. Kontakt: {mail}.",
+        intro="Wersja na Androida z Google Play nie zawiera żadnego SDK analitycznego ani reklamowego i nie wysyła statystyk użycia: to, co wprowadzasz, zostaje na Twoim urządzeniu i nic nie jest do nas wysyłane. Części tej polityki dotyczące statystyk użycia (Google Analytics for Firebase), zakupów przez Apple i ocen przez Apple dotyczą wyłącznie wersji na iPhone'a.",
+        nobackup="Na Androidzie dane aplikacji nie są dołączane do kopii zapasowej telefonu na Twoim koncie Google.",
+        share="Eksporty i teksty opuszczają telefon tylko wtedy, gdy sam wyślesz je przez menu udostępniania Androida.",
+        camera="Aparat jest używany tylko podczas oceniania tarczy; zdjęcia, wyniki i nazwiska zostają na Twoim telefonie i nie są do nas wysyłane."),
+    "sv": dict(about="App och utgivare", also="även som",
+        ident="Den här integritetspolicyn gäller Androidappen {play} på Google Play (paket {pkg}) och iPhone-appen {ios} i App Store. På Google Play ges appen ut av Baytech B.V. och i App Store av Mustafa Utku Bayık. Kontakt: {mail}.",
+        intro="Androidversionen från Google Play innehåller inget sdk för analys eller annonser och skickar ingen användningsstatistik: det du lägger in stannar på din enhet och inget skickas till oss. Delarna av den här policyn om användningsstatistik (Google Analytics for Firebase), köp via Apple och betyg via Apple gäller bara iPhone-versionen.",
+        nobackup="På Android tas appens data inte med i telefonens säkerhetskopia på ditt Google-konto.",
+        share="Exporter och texter lämnar telefonen bara när du själv skickar dem via Androids delningsmeny.",
+        nohealth="Apple Hälsa finns inte på Android; Androidversionen ansluter inte till Health Connect eller någon annan hälsotjänst.",
+        calendar="När du lägger in ett pass i kalendern öppnas kalenderappen med passet ifyllt; appen har ingen kalenderbehörighet och kan inte läsa din kalender.",
+        mic_speech="När du övar uttal använder appen mikrofonen och telefonens taligenkänning, direkt på enheten där det går (före Android 12 ombeds systemets taligenkänning att arbeta offline). Ljudet finns bara i arbetsminnet och sparas eller skickas inte av appen. Om du slår på inställningen för Googles taligenkänning via internet (avstängd som standard) kan telefonens taltjänst skicka ljudet till Google; det når aldrig oss.",
+        camera="Kameran används bara medan du räknar en tavla; foton, poäng och namn stannar på din telefon och skickas inte till oss."),
+    "nb": dict(about="App og utgiver", also="også som",
+        ident="Denne personvernerklæringen gjelder Android-appen {play} på Google Play (pakke {pkg}) og iPhone-appen {ios} i App Store. På Google Play utgis appen av Baytech B.V., i App Store av Mustafa Utku Bayık. Kontakt: {mail}.",
+        intro="Android-versjonen fra Google Play inneholder ingen SDK for analyse eller reklame og sender ingen bruksstatistikk: det du legger inn, blir på enheten din, og ingenting sendes til oss. Delene av denne erklæringen om bruksstatistikk (Google Analytics for Firebase), kjøp via Apple og vurderinger via Apple gjelder bare iPhone-versjonen.",
+        nobackup="På Android tas appens data ikke med i telefonens sikkerhetskopi på Google-kontoen din.",
+        share="Eksporter og tekster forlater telefonen bare når du selv sender dem via Androids delingsmeny.",
+        calendar="Når du legger en vakt i kalenderen, åpnes kalenderappen med vakten utfylt; appen har ingen kalendertillatelse og kan ikke lese kalenderen din.",
+        partner="Deling med partner via iCloud finnes ikke på Android. Oppdateringer til partneren sendes bare av deg, som melding eller via Androids delingsmeny. Ringeknappene åpner telefonappen med nummeret du har skrevet inn.",
+        labour="Mens fødselsmodus er i gang, viser appen et varsel med tidtakeren; på Android 13 og nyere ber appen først om tillatelse til å vise varsler.",
+        mic_speech="Når du øver uttale, bruker appen mikrofonen og telefonens talegjenkjenning, direkte på enheten der det går (før Android 12 bes systemets talegjenkjenning om å jobbe offline). Lyden finnes bare i arbeidsminnet og blir ikke lagret eller sendt av appen. Slår du på innstillingen for Googles talegjenkjenning via internett (av som standard), kan telefonens taletjeneste sende lyden til Google; den når aldri oss."),
+    "da": dict(about="App og udgiver", also="også som",
+        ident="Denne privatlivspolitik gælder Android-appen {play} på Google Play (pakke {pkg}) og iPhone-appen {ios} i App Store. På Google Play udgives appen af Baytech B.V., i App Store af Mustafa Utku Bayık. Kontakt: {mail}.",
+        intro="Android-versionen fra Google Play indeholder ingen SDK til analyse eller annoncer og sender ingen brugsstatistik: det, du indtaster, bliver på din enhed, og intet sendes til os. De dele af denne politik, der handler om brugsstatistik (Google Analytics for Firebase), køb via Apple og bedømmelser via Apple, gælder kun iPhone-versionen.",
+        nobackup="På Android tages appens data ikke med i telefonens sikkerhedskopi på din Google-konto.",
+        share="Eksporter og tekster forlader kun telefonen, når du selv sender dem via Androids delingsmenu.",
+        calendar="Når du lægger en vagt i kalenderen, åbnes kalenderappen med vagten udfyldt; appen har ingen kalendertilladelse og kan ikke læse din kalender.",
+        partner="Deling med partner via iCloud findes ikke på Android. Opdateringer til din partner sendes kun af dig, som besked eller via Androids delingsmenu. Opkaldsknapperne åbner telefonappen med det nummer, du har indtastet.",
+        labour="Mens fødselstilstanden kører, viser appen en notifikation med tidtageren; på Android 13 og nyere beder appen først om tilladelse til at vise notifikationer.",
+        mic_speech="Når du øver udtale, bruger appen mikrofonen og telefonens talegenkendelse, direkte på enheden hvor det er muligt (før Android 12 bedes systemets talegenkendelse om at arbejde offline). Lyden findes kun i arbejdshukommelsen og bliver ikke gemt eller sendt af appen. Slår du indstillingen for Googles talegenkendelse via internettet til (slået fra som standard), kan telefonens taletjeneste sende lyden til Google; den når aldrig os."),
+    "fi": dict(about="Sovellus ja julkaisija", also="myös nimellä",
+        ident="Tämä tietosuojaseloste koskee Android-sovellusta {play} Google Playssa (paketti {pkg}) ja iPhone-sovellusta {ios} App Storessa. Google Playssa sovelluksen julkaisija on Baytech B.V., App Storessa Mustafa Utku Bayık. Yhteystiedot: {mail}.",
+        intro="Google Playn Android-versio ei sisällä analytiikka- tai mainos-SDK:ta eikä lähetä käyttötilastoja: tallentamasi tiedot pysyvät laitteessasi, eikä meille lähetetä mitään. Tämän selosteen kohdat, jotka koskevat käyttötilastoja (Google Analytics for Firebase), Applen kautta tehtyjä ostoja ja Applen arvioita, koskevat vain iPhone-versiota.",
+        nobackup="Androidilla sovelluksen tietoja ei sisällytetä puhelimen varmuuskopioon Google-tilillesi.",
+        share="Viennit ja tekstit lähtevät puhelimesta vain, kun lähetät ne itse Androidin jakovalikon kautta.",
+        calendar="Kun lisäät vuoron kalenteriin, kalenterisovellus avautuu vuoro valmiiksi täytettynä; sovelluksella ei ole kalenterilupaa eikä se voi lukea kalenteriasi.",
+        partner="Jakaminen kumppanin kanssa iCloudin kautta ei ole Androidilla käytettävissä. Päivitykset kumppanille lähetät vain sinä itse, viestinä tai Androidin jakovalikon kautta. Soittopainikkeet avaavat puhelinsovelluksen syöttämälläsi numerolla.",
+        labour="Kun synnytystila on käynnissä, sovellus näyttää jatkuvan ilmoituksen ajastimesta; Android 13:ssa ja uudemmissa sovellus pyytää ensin luvan näyttää ilmoituksia."),
+    "it": dict(about="App ed editore", also="anche come",
+        ident="La presente informativa si applica all'app Android {play} su Google Play (pacchetto {pkg}) e all'app per iPhone {ios} sull'App Store. Su Google Play l'app è pubblicata da Baytech B.V., sull'App Store da Mustafa Utku Bayık. Contatto: {mail}.",
+        intro="La versione Android da Google Play non contiene SDK di analisi o pubblicità e non invia statistiche d'uso: ciò che inserisci resta sul tuo dispositivo e non ci viene inviato nulla. Le parti di questa informativa su statistiche d'uso (Google Analytics for Firebase), acquisti tramite Apple e valutazioni tramite Apple valgono solo per la versione per iPhone.",
+        nobackup="Su Android i dati dell'app sono esclusi dal backup del telefono sul tuo account Google.",
+        share="Esportazioni e testi lasciano il telefono solo quando li invii tu tramite il menu di condivisione di Android.",
+        camera="La fotocamera viene usata solo mentre valuti un bersaglio; foto, punteggi e nomi restano sul tuo telefono e non ci vengono inviati."),
+    "fr": dict(about="Application et éditeur", also="aussi sous le nom",
+        ident="Cette politique de confidentialité s’applique à l’app Android {play} sur Google Play (package {pkg}) et à l’app iPhone {ios} sur l’App Store. Sur Google Play, l’app est publiée par Baytech B.V. ; sur l’App Store, par Mustafa Utku Bayık. Contact : {mail}.",
+        intro="La version Android de Google Play ne contient aucun SDK d’analyse ni de publicité et n’envoie aucune statistique d’utilisation : ce que vous saisissez reste sur votre appareil et rien ne nous est envoyé. Les parties de cette politique concernant les statistiques d’utilisation (Google Analytics for Firebase), les achats via Apple et les notes via Apple ne s’appliquent qu’à la version iPhone.",
+        nobackup="Sur Android, les données de l’app sont exclues de la sauvegarde du téléphone sur votre compte Google.",
+        share="Les exports et les textes ne quittent le téléphone que si vous les envoyez vous-même via le menu de partage d’Android.",
+        nohealth="Apple Santé n’existe pas sur Android ; la version Android ne se connecte ni à Health Connect ni à aucun autre service de santé.",
+        biometric="Si vous activez le verrouillage de l’app, Android vérifie votre empreinte, votre visage ou le verrouillage de l’écran ; l’app ne reçoit jamais de données biométriques.",
+        camera="L’appareil photo n’est utilisé que pendant l’évaluation d’une cible ; les photos, les scores et les noms restent sur votre téléphone et ne nous sont pas envoyés."),
+}
+
+
+def t(lang, key):
+    v = L[lang].get(key) or AT.get(lang, {}).get(key)
+    if not v:
+        raise KeyError(f"{lang}.{key}")
+    return v
+
+
+def q(s):
+    return f"“{s}”"
+
+
+def play_names(a, lang):
+    own = a["play"].get(lang) or a["play"].get("en") or next(iter(a["play"].values()))
+    others = [x for x in dict.fromkeys(a["play"].values()) if x != own]
+    s = f"<b>{q(own)}</b>"
+    if others:
+        s += f" ({t(lang, 'also')} " + ", ".join(q(x) for x in others) + ")"
+    return own, s
+
+
+def ios_name(a, lang):
+    return a["ios"].get(lang) or a["ios"]["*"]
+
+
+def ident(a, lang):
+    _, play = play_names(a, lang)
+    return t(lang, "ident").format(play=play, pkg=a["pkg"], ios=f"<b>{q(ios_name(a, lang))}</b>", mail=MAIL)
+
+
+def android(a, lang):
+    s = [t(lang, "intro")]
+    s += [t(lang, k) for k in a["extra"] if k != "share"]
+    if "share" in a["extra"]:
+        s.append(t(lang, "share"))
+    s.append(t(lang, "backup") if a["backup"] else t(lang, "nobackup"))
+    s.append(t(lang, "buy") + (" " + t(lang, "subs") if a.get("subs") else ""))
+    s.append(t(lang, "review"))
+    if a["notif"] == "reminder":
+        s.append(t(lang, "notif"))
+    elif a["notif"] == "labour":
+        s.append(t(lang, "labour"))
+    return " ".join(s)
+
+
+MONTH = {"en": "November", "sv": "november", "nb": "november", "da": "november", "de": "November", "nl": "november"}
+DATE_EL = re.compile(r"<p class='mu'>[^<]*</p>|<p><em>[^<]*</em></p>|<p class=\"d\">[^<]*</p>")
+
+
+def new_date(el, lang):
+    el2 = re.sub(r"2026-\d\d-\d\d", UPDATED, el)
+    el2 = re.sub(r"\d{1,2}\.\d{1,2}\.2026", "28.11.2026", el2)
+    el2 = re.sub(r"\d{1,2}(\.?) [A-Za-zäöåæø]+ 2026", lambda m: f"28{m.group(1)} {MONTH[lang]} 2026", el2)
+    assert el2 != el, el
+    return el2
+
+
+def patch_section(slug, a, lang, sec):
+    own, _ = play_names(a, lang)
+    ios = ios_name(a, lang)
+    # h1: the Play title when it does not already contain the iPhone name, with the iPhone name in brackets
+    if ios not in own and ios.split(" – ")[0] not in own:
+        sec = re.sub(r"(<h1>[^<]*)" + re.escape(ios), lambda m: f"{m.group(1)}{own} ({ios})", sec, count=1)
+    d = DATE_EL.search(sec)
+    sec = sec[:d.start()] + new_date(d.group(0), lang) + sec[d.end():]
+    sec = sec.replace(CTRL_OLD, CTRL_NEW)
+    who = re.search(r"<p>[^<]*Mustafa Utku Bayık[^<]*(<a href='mailto:[^']*'>[^<]*</a>\.)?</p>", sec)
+    vakt = 'class="d"' in d.group(0)
+    if vakt:
+        block = f"<p>{ident(a, lang)}</p><p data-play='1'><b>{HEAD}:</b> {android(a, lang)}</p>"
+    else:
+        block = f"<h2 data-play='1'>{HEAD}</h2><p>{android(a, lang)}</p>"
+    if who:  # "Who we are" paragraph (build.py / fodsel / glp1 pages, vaktplan)
+        sec = sec[:who.start()] + (block if vakt else f"<p>{ident(a, lang)}</p>{block}") + sec[who.end():]
+    else:
+        d = DATE_EL.search(sec)
+        sec = sec[:d.end()] + f"<h2>{t(lang, 'about')}</h2><p>{ident(a, lang)}</p>{block}" + sec[d.end():]
+    return sec
+
+
+def patch(slug):
+    a = APPS[slug]
+    path = f"{slug}/index.html"
+    h = open(path, encoding="utf-8").read()
+    if "data-play=" in h:
+        return False
+    parts = re.split(r"(<section id=['\"][a-z]+['\"] lang=['\"][a-z]+['\"]>.*?</section>)", h, flags=re.S)
+    out, langs = [], []
+    for p in parts:
+        m = re.match(r"<section id=['\"]([a-z]+)['\"]", p)
+        if m:
+            langs.append(m.group(1))
+            p = patch_section(slug, a, m.group(1), p)
+        out.append(p)
+    h = "".join(out)
+    # <title>: same rule as the h1, in the first language
+    own, _ = play_names(a, langs[0])
+    ios = ios_name(a, langs[0])
+    if ios not in own and ios.split(" – ")[0] not in own:
+        h = re.sub(r"<title>([^<]*?)" + re.escape(ios), lambda m: f"<title>{m.group(1)}{own} ({ios})", h, count=1)
+    assert CTRL_OLD not in h and "Baytech BV / " not in h, slug
+    assert h.count("data-play=") == len(langs), slug
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(h)
+    return langs
+
+
+# TV Sync for Hue exists only on Google Play (Android TV), published by Baytech B.V.
+TVSYNC = [("Controller: Mustafa Utku Bayık (BaytechBV).", "Controller: Baytech B.V."),
+          ("Verwerkingsverantwoordelijke: Mustafa Utku Bayık (BaytechBV).", "Verwerkingsverantwoordelijke: Baytech B.V."),
+          ("Verantwortlicher: Mustafa Utku Bayık (BaytechBV).", "Verantwortlicher: Baytech B.V."),
+          ("Veri sorumlusu: Mustafa Utku Bayık (BaytechBV).", "Veri sorumlusu: Baytech B.V."),
+          ("Last updated: 22 November 2026", "Last updated: 28 November 2026"),
+          ("Laatst bijgewerkt: 22 november 2026", "Laatst bijgewerkt: 28 november 2026"),
+          ("Zuletzt aktualisiert: 22. November 2026", "Zuletzt aktualisiert: 28. November 2026")]
+
+
+def patch_tvsync():
+    path = "tvsync-hue/index.html"
+    h = open(path, encoding="utf-8").read()
+    if "Bayık" not in h:
+        return False
+    for old, new in TVSYNC:
+        h = h.replace(old, new)
+    h = re.sub(r"22 Kasım 2026", "28 Kasım 2026", h)
+    assert "Bayık" not in h and "22 November" not in h, "tvsync-hue: " + re.findall(r".{80}Bayık.{40}", h)[0]
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(h)
+    return True
+
+
+def main():
+    for slug in APPS:
+        r = patch(slug)
+        print("play_identity", slug, r if r else "already done")
+    print("play_identity tvsync-hue", patch_tvsync() or "already done")
+
+
+if __name__ == "__main__":
+    main()

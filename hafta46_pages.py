@@ -1094,3 +1094,7 @@ for slug, a in APPS.items():
     s = open(f"{slug}/index.html", encoding="utf-8").read()
     assert CONTACT in s and "Apple" in s and "{" not in s.split("<style>")[1].split("</style>")[1], slug
     print("ok", slug, langs)
+
+# Google Play app names + Baytech B.V. as Play publisher for the week-48 Play apps (Play rejection 2026-11-24).
+import play_identity  # noqa: E402
+play_identity.main()
