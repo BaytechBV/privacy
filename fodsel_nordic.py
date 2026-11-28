@@ -159,3 +159,7 @@ for f in (f"{SLUG}/index.html", f"{SLUG}/support/index.html"):
     s = open(f).read()
     assert CONTACT in s and "Apple" in s and s.count("<section") == 4 and "[" not in s.replace("[0]", ""), f
 print("ok", SLUG)
+
+# Google Play app names + Baytech B.V. as Play publisher for the week-48 Play apps (Play rejection 2026-11-24).
+import play_identity  # noqa: E402
+play_identity.main()

@@ -308,3 +308,7 @@ for slug, (name, langs, _) in APPS.items():
                 f"<style>{CSS}h3{{font-size:1em;margin-bottom:0}}</style></head><body><nav>{nav}</nav>{'<hr>'.join(secs)}</body></html>")
     assert CONTACT in open(f"{slug}/support/index.html").read(), slug
 print("support ok")
+
+# Google Play app names + Baytech B.V. as Play publisher for the week-48 Play apps (Play rejection 2026-11-24).
+import play_identity  # noqa: E402
+play_identity.main()
