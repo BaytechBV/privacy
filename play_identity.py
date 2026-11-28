@@ -304,11 +304,147 @@ def patch_tvsync():
     return True
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# The 42 older Play apps (android_privacy.PLAY; pages by build.py, hafta46_pages.py, indfodsretsprove_dk.py,
+# statsborgerprove_no.py or by hand). Their pages already carry the "Android (Google Play)" paragraph from
+# android_privacy.android_html: Firebase Analytics usage statistics on Android for the 35 builds that ship
+# app/google-services.json, "no usage statistics" for the 7 in android_privacy.NOFB (re-checked 2026-11-28 against
+# <repo>/android/app/google-services.json and firebase-analytics in app/build.gradle.kts). They named only Mustafa Utku
+# Bayık, so every language section gets:
+#   - a data-play paragraph naming the exact Google Play title(s) (from <repo>/android/store/listing.json; first the
+#     listing in the page language, then the other listings) and the package, Baytech B.V. as the Google Play
+#     publisher and Mustafa Utku Bayık as the App Store publisher; placed after the section's first paragraph that
+#     names Mustafa Utku Bayık, else right before the Android paragraph,
+#   - "Mustafa Utku Bayık (BaytechBV)" -> CTRL_NEW,
+#   - the 2026-11-22 "last updated" date -> 2026-11-28.
+OLD_PLAY = {
+    "abonnement-nordic": {"sv-SE": "Abonnemang – säg upp enkelt", "no-NO": "Abonnementer – si opp", "da-DK": "Abonnementer – opsig nemt", "fi-FI": "Tilaukset – irtisano helposti", "en-GB": "Abonnement – Subscriptions"},
+    "airfryer-nordic": {"sv-SE": "Krispa – airfryer & recept", "no-NO": "Krispa – airfryer & oppskrift", "da-DK": "Krispa – airfryer & opskrifter", "fi-FI": "Krispa – airfryer & reseptit", "en-GB": "Krispa – air fryer & recipes"},
+    "ajokortti-teoria-fi": {"fi-FI": "Ajokortti teoria – teoriakoe B", "sv-SE": "Körkortsteori Finland", "en-GB": "Ajokortti – Driving Theory B"},
+    "alkohol-servering-eu": {"fi-FI": "Serveringsklar: anniskelupassi", "no-NO": "Serveringsklar – alkoholloven", "sv-SE": "Serveringsklar – alkohollagen", "nl-NL": "Serveringsklar – horeca examen", "en-GB": "Serveringsklar – Alcohol Test"},
+    "anhuker-nordic": {"no-NO": "Anhukerklar – anhuker G11", "da-DK": "Lyftklar – anhuggerkursus", "fi-FI": "Lyftklar – taakankiinnitys", "sv-SE": "Lyftklar – lyftkort teori", "de-DE": "Lyftklar – Anschläger & Kran", "en-US": "Anhukerklar – slinger theory"},
+    "antincendio-it": {"it-IT": "Antincendio Pronto – livello 3", "en-US": "Antincendio Pronto – livello 3"},
+    "ap-traener-dk": {"da-DK": "AP-klar: almen sprogforståelse", "en-US": "AP-klar: Danish AP trainer"},
+    "ausbilderpruefung-at": {"de-DE": "Ausbilderklar Ausbilderprüfung", "en-US": "Ausbilderklar – trainer exam"},
+    "babytegn-nordic": {"no-NO": "Babyhender – babytegn", "fi-FI": "Babyhender – vauvaviittomat", "nl-NL": "Babyhender – babygebaren", "sv-SE": "Babyhender – babytecken", "da-DK": "Tegnbaby – babytegn", "de-DE": "Babyhender – Babyzeichen", "en-GB": "Babyhender: Baby Sign Language"},
+    "bhv-examen-nl": {"nl-NL": "BHV Klaar – BHV examen oefenen", "en-GB": "BHV Klaar – Dutch BHV exam"},
+    "bloeddonor-nl": {"nl-NL": "Bloedmaatje – donorlogboek", "en-GB": "Bloedmaatje – donorlogboek", "sv-SE": "Bloedmaatje – blodgivning", "no-NO": "Bloedmaatje – blodgiver", "da-DK": "Bloedmaatje – bloddonor", "fi-FI": "Bloedmaatje – verenluovutus"},
+    "blutgas-eu": {"fi-FI": "Gasklar – verikaasutulkinta", "nl-NL": "Gasklar – bloedgassen leren", "de-DE": "Blutgasklar – BGA lernen", "no-NO": "Blodgassklar – tolkning", "sv-SE": "Gasklar – blodgastolkning", "da-DK": "Gasklar – blodgasfortolkning", "en-GB": "Gasklar – blood gas practice"},
+    "botekalk-nordic": {"sv-SE": "Böteskoll – fartböter", "no-NO": "Bøtekalk – fartsbot og bøter", "da-DK": "Bøtekalk – fartbøder og bøder", "fi-FI": "Sakkolaskuri – ylinopeussakko", "nl-NL": "Bøtekalk – verkeersboetes", "de-DE": "Bøtekalk – Verkehrsbussen", "en-US": "Bøtekalk – Nordic speed fines"},
+    "dosering-nordic": {"da-DK": "Dosisklar – medicinregning", "fi-FI": "Dosisklar – lääkelaskenta", "no-NO": "Dosisklar – legemiddelregning", "sv-SE": "Dosisklar: läkemedelsberäkning", "nl-NL": "Dosisklar – medisch rekenen", "fr-FR": "Dosisklar – calcul de dose", "en-GB": "Dosisklar – Drug Calculations"},
+    "duelighedsbevis-dk": {"da-DK": "Duelighedsbevis – Teori & Test", "en-GB": "Duelighedsbevis: Boat Licence", "de-DE": "Duelighedsbevis: Bootsschein"},
+    "enummer-nordic": {"sv-SE": "E-nummer – E-koll", "no-NO": "E-nummer – E-koll", "da-DK": "E-numre – E-tjek", "fi-FI": "E-koodit – lisäaineet", "de-DE": "E-Check – Zusatzstoffe", "en-GB": "E-numbers – E-koll"},
+    "fischerpruefung-at": {"de-DE": "Fischerprüfung Österreich", "en-GB": "Fischerprüfung Österreich"},
+    "forarintyg-se": {"sv-SE": "Båtkörkort – Förarintyg 2026", "en-GB": "Båtkörkort – Boat Licence SE"},
+    "golf-greencard-nordic": {"en-GB": "Golf Green Card: Rules Test", "no-NO": "Green Card – golfregler", "sv-SE": "Grönt kort golf – teoriprov", "fi-FI": "Golf Green Card – sääntökoe", "de-DE": "Green Card – Golf Österreich"},
+    "hestegym-eu": {"no-NO": "Hestegym – Øvelser fra bakken", "da-DK": "Hestegym – Øvelser fra jorden", "fi-FI": "Hestegym – hevosen jumppa", "de-DE": "Pferdegym – Bodenarbeit", "nl-NL": "Hestegym – grondwerk", "sv-SE": "Hestegym – markarbete", "en-GB": "Hestegym – Horse Groundwork"},
+    "hygieniapassi-fi": {"fi-FI": "Hygieniapassi Treeni – testi", "sv-SE": "Hygieniapassi – hygienpass", "en-GB": "Hygieniapassi Treeni"},
+    "indfodsretsprove-dk": {"da-DK": "Indfødsretsprøven 2026/2027", "en-GB": "Danish Citizenship Test Prep", "de-DE": "Dänischer Einbürgerungstest", "pl-PL": "Test na obywatelstwo Danii", "tr-TR": "Danimarka Vatandaşlık Testi", "ar": "اختبار الجنسية الدنماركية"},
+    "jagdpruefung-at": {"de-DE": "Jagdprüfung Österreich 2027", "en-GB": "Jagdprüfung Österreich"},
+    "karta-wedkarska-pl": {"pl-PL": "Karta Wędkarska Test", "en-GB": "Karta Wędkarska Test – Atlas"},
+    "korkortsteori-sprak-nordic": {"sv-SE": "Teoriklar – körkortsteori", "no-NO": "Teoriklar – teoriprøven", "da-DK": "Teoriklar – teoriprøven", "fi-FI": "Teoriklar – ajokorttiteoria", "en-GB": "Teoriklar – driving theory"},
+    "lastbil-c-nordic": {"fi-FI": "Rekkaklar – C-luokan teoriakoe", "no-NO": "Lastebilklar – teoriprøve C", "da-DK": "Tungbilklar – teoriprøve C", "sv-SE": "Tungbilklar – C-teori", "en-US": "Rekkaklar – truck theory C"},
+    "lesestart-nordic": {"no-NO": "Lesestart – lær å lese", "da-DK": "Læsestart – lær at læse", "en-GB": "Lesestart – knekk lesekoden"},
+    "medborgarskapsprov-se": {"sv-SE": "Provklar – medborgarskapsprov", "en-GB": "Provklar – Citizenship Test"},
+    "metsastajatutkinto-fi": {"fi-FI": "Metsästäjätutkinto 2026/2027", "sv-SE": "Jägarexamen Finland 2026/2027", "en-GB": "Metsästäjätutkinto/Jägarexamen"},
+    "moped-am-eu": {"da-DK": "AM-Klar – knallertkørekort", "fi-FI": "AM-Klar – mopokortti AM120", "nl-NL": "AM-Klar – bromfiets theorie", "de-DE": "AM-Klar – Mopedausweis", "sv-SE": "AM-Klar – mopedkörkort", "no-NO": "AM-Klar – mopedlappen", "en-US": "AM-Klar – Moped AM theory"},
+    "motorsaege-dach": {"de-DE": "Sägeschein – Motorsägenkurs", "en-GB": "Sägeschein – Kettensägenkurs"},
+    "onskelista-nordic": {"sv-SE": "Önskelista – julklappar", "fi-FI": "Toivelista – lahjalista", "nl-NL": "Verlanglijstje & Lootjes", "da-DK": "Ønskeseddel – julegaver", "no-NO": "Ønskeliste – julegaver", "de-DE": "Wunschzettel & Wichteln", "fr-FR": "Liste de souhaits – Noël", "en-GB": "Wishlist – Gift Lists"},
+    "ovningskorning-nordic": {"sv-SE": "Körbok – övningskörning", "fi-FI": "Opetusajo – ajokortti, ajoloki", "da-DK": "Kørelog – kørekort som 17-årig", "en-GB": "Körbok – practice driving log"},
+    "skismoring-nordic": {"no-NO": "Smørklar – smøreguide langrenn", "sv-SE": "Vallaklar – vallaguide längd", "fi-FI": "Smørklar – suksen voitelu", "en-GB": "Smørklar – XC ski wax guide"},
+    "snoskoter-nordic": {"sv-SE": "Skoterklar – förarbevis skoter", "no-NO": "Skoterklar – klasse S", "fi-FI": "Skoterklar – moottorikelkka", "en-GB": "Skoterklar – snowmobile theory"},
+    "src-vhf-nordic": {"sv-SE": "SRC Klar – VHF-certifikat", "no-NO": "SRC Klar – VHF-sertifikat", "da-DK": "SRC Klar – VHF-certifikat", "fi-FI": "SRC Klar – VHF-todistus", "nl-NL": "SRC Klar – marifoon examen", "de-DE": "SRC Klar – Prüfung, Funkschein", "en-GB": "SRC Klar – VHF Radio Exam"},
+    "statsborgerprove-no": {"no-NO": "Statsborgerprøven 2026/2027", "en-GB": "Norwegian Citizenship Test", "de-DE": "Norwegischer Einbürgerungstest", "pl-PL": "Test na obywatelstwo Norwegii", "ar": "اختبار الجنسية النرويجية 2026"},
+    "taxiprov-eu": {"sv-SE": "Taxiklar – taxikörkort", "nl-NL": "Taxiklar – chauffeurskaart", "da-DK": "Taxiklar – taxikørekort", "no-NO": "Taxiklar – kjøreseddel taxi", "de-DE": "Taxiklar – Taxischein", "en-GB": "Taxiklar – Swedish taxi test"},
+    "trailerklar-nordic": {"fi-FI": "Kärryklar – BE-teoriakoe", "da-DK": "Trailerklar – kørekort B/E", "sv-SE": "Släpklar – BE-teori", "no-NO": "Trailerklar – hengervekt", "en-US": "Trailerklar – BE theory"},
+    "traktor-eu": {"no-NO": "Traktorklar – klasse T", "sv-SE": "Traktorklar – traktorkort", "fi-FI": "Traktorklar – T-kortti", "da-DK": "Traktorklar – traktorkørekort", "de-DE": "Traktorklar – Führerschein F", "en-US": "Traktorklar – tractor licence"},
+    "verkeersexamen-eu": {"nl-NL": "Verkeersheld – verkeersexamen", "da-DK": "Cykelhelt – cyklistprøven", "de-DE": "Radheld – Fahrradprüfung", "pl-PL": "Verkeersheld – karta rowerowa", "en-US": "Verkeersheld – cycling test"},
+    "tirelire": {"fr-FR": "Tirelire – argent de poche", "fr-CA": "Tirelire – argent de poche", "en-GB": "Tirelire – Pocket Money", "fi-FI": "Tirelire – viikkoraha", "da-DK": "Tirelire – lommepenge", "sv-SE": "Tirelire – veckopeng", "no-NO": "Tirelire – lommepenger"},
+}
+
+OLD_IDENT = {
+    "en": "This privacy policy applies to the Android app {play} on Google Play (package {pkg}) and to the iPhone version of the same app on the App Store. On Google Play the app is published by Baytech B.V.; on the App Store it is published by Mustafa Utku Bayık. Contact: {mail}.",
+    "sv": "Den här integritetspolicyn gäller Androidappen {play} på Google Play (paket {pkg}) och iPhone-versionen av samma app i App Store. På Google Play ges appen ut av Baytech B.V. och i App Store av Mustafa Utku Bayık. Kontakt: {mail}.",
+    "nb": "Denne personvernerklæringen gjelder Android-appen {play} på Google Play (pakke {pkg}) og iPhone-versjonen av den samme appen i App Store. På Google Play utgis appen av Baytech B.V., i App Store av Mustafa Utku Bayık. Kontakt: {mail}.",
+    "da": "Denne privatlivspolitik gælder Android-appen {play} på Google Play (pakke {pkg}) og iPhone-versionen af den samme app i App Store. På Google Play udgives appen af Baytech B.V., i App Store af Mustafa Utku Bayık. Kontakt: {mail}.",
+    "fi": "Tämä tietosuojaseloste koskee Android-sovellusta {play} Google Playssa (paketti {pkg}) ja saman sovelluksen iPhone-versiota App Storessa. Google Playssa sovelluksen julkaisija on Baytech B.V., App Storessa Mustafa Utku Bayık. Yhteystiedot: {mail}.",
+    "de": "Diese Datenschutzerklärung gilt für die Android-App {play} bei Google Play (Paket {pkg}) und für die iPhone-Version derselben App im App Store. Bei Google Play wird die App von Baytech B.V. veröffentlicht, im App Store von Mustafa Utku Bayık. Kontakt: {mail}.",
+    "nl": "Dit privacybeleid geldt voor de Android-app {play} op Google Play (pakket {pkg}) en voor de iPhone-versie van dezelfde app in de App Store. Op Google Play wordt de app uitgegeven door Baytech B.V.; in de App Store door Mustafa Utku Bayık. Contact: {mail}.",
+    "fr": "Cette politique de confidentialité s’applique à l’app Android {play} sur Google Play (package {pkg}) et à la version iPhone de la même app sur l’App Store. Sur Google Play, l’app est publiée par Baytech B.V. ; sur l’App Store, par Mustafa Utku Bayık. Contact : {mail}.",
+    "pl": "Niniejsza polityka prywatności dotyczy aplikacji na Androida {play} w Google Play (pakiet {pkg}) oraz wersji tej samej aplikacji na iPhone'a w App Store. W Google Play aplikację publikuje Baytech B.V., a w App Store Mustafa Utku Bayık. Kontakt: {mail}.",
+    "it": "La presente informativa si applica all'app Android {play} su Google Play (pacchetto {pkg}) e alla versione per iPhone della stessa app sull'App Store. Su Google Play l'app è pubblicata da Baytech B.V., sull'App Store da Mustafa Utku Bayık. Contatto: {mail}.",
+    "tr": "Bu gizlilik politikası, Google Play'deki {play} Android uygulaması (paket {pkg}) ve aynı uygulamanın App Store'daki iPhone sürümü için geçerlidir. Uygulamayı Google Play'de Baytech B.V., App Store'da Mustafa Utku Bayık yayımlar. İletişim: {mail}.",
+    "ar": "تنطبق سياسة الخصوصية هذه على تطبيق Android {play} على Google Play (الحزمة <bdi>{pkg}</bdi>) وعلى نسخة iPhone من التطبيق نفسه على App Store. تنشر Baytech B.V. التطبيق على Google Play، وينشره Mustafa Utku Bayık على App Store. للتواصل: {mail}.",
+}
+OLD_ABOUT = {"tr": "Uygulama ve yayıncı", "ar": "التطبيق والناشر"}
+OLD_ALSO = {"tr": "diğer adlarıyla", "ar": "وأيضًا باسم"}
+OLD_DATES = [("2026-11-22", "2026-11-28"), ("22 November 2026", "28 November 2026"), ("22. November 2026", "28. November 2026"),
+             ("22 november 2026", "28 november 2026"), ("22. november 2026", "28. november 2026"), ("22.11.2026", "28.11.2026")]
+# a language unit: <section id lang>…</section>, or on the one-page multilingual pages <h2 id="xx">… up to the next one
+OLD_UNIT = re.compile(r"<section id=['\"][a-z]+['\"] lang=['\"]([a-z]+)['\"][^>]*>.*?</section>"
+                      r"|<h2 id=['\"]([a-z]+)['\"]>.*?(?=<h2 id=|</body>)", re.S)
+OLD_ANDROID = re.compile(r"<h[23]>" + re.escape(HEAD) + r"</h[23]>|<li><strong>" + re.escape(HEAD) + r"\s?:</strong>")
+OLD_WHO = re.compile(r"<p(?: [^>]*)?>(?:(?!</p>).)*Mustafa Utku Bayık(?:(?!</p>).)*</p>", re.S)
+OLD_TOP = re.compile(r"</h1>\s*<p(?: [^>]*)?>(?:<em>)?[^<]*2026[^<]*(?:</em>)?</p>")  # h1 + "last updated" line
+
+
+def old_title(titles, lang):
+    pre = {"nb": "no"}.get(lang, lang)
+    keys = [k for k in titles if k.split("-")[0] == pre]
+    own = titles[keys[0]] if keys else next(iter(titles.values()))
+    others = [x for x in dict.fromkeys(titles.values()) if x != own]
+    s = f"<b>{q(own)}</b>"
+    if others:
+        s += f" ({OLD_ALSO.get(lang) or t(lang, 'also')} " + ", ".join(q(x) for x in others) + ")"
+    return s
+
+
+def old_ident(slug, lang, mail):
+    from android_privacy import PLAY
+    about = OLD_ABOUT.get(lang) or t(lang, "about")
+    body = OLD_IDENT[lang].format(play=old_title(OLD_PLAY[slug], lang), pkg=PLAY[slug], mail=mail)
+    colon = " :" if lang == "fr" else ":"
+    return f"<p data-play='1'><b>{about}{colon}</b> {body}</p>"
+
+
+def patch_old(slug):
+    path = f"{slug}/index.html"
+    h = open(path, encoding="utf-8").read()
+    if "data-play=" in h:
+        return False
+    m = re.search(r"mailto:([^'\"?]+)", h)
+    mail = f"<a href='mailto:{m.group(1)}'>{m.group(1)}</a>" if m else MAIL
+    out, pos, langs = [], 0, []
+    for u in OLD_UNIT.finditer(h):
+        lang = u.group(1) or u.group(2)
+        sec = u.group(0)
+        a = OLD_ANDROID.search(sec)
+        assert a, (slug, lang)
+        w = OLD_WHO.search(sec)
+        d = OLD_TOP.search(sec)
+        at = w.end() if w and w.end() <= a.start() else d.end() if d and d.end() <= a.start() else a.start()
+        sec = sec[:at] + old_ident(slug, lang, mail) + sec[at:]
+        out += [h[pos:u.start()], sec.replace(CTRL_OLD, CTRL_NEW)]
+        pos = u.end()
+        langs.append(lang)
+    h = "".join(out) + h[pos:]
+    for old, new in OLD_DATES:
+        h = h.replace(old, new)
+    assert langs and h.count("data-play=") == len(langs) == len(OLD_ANDROID.findall(h)), (slug, langs)
+    assert CTRL_OLD not in h, slug
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(h)
+    return langs
+
+
 def main():
     for slug in APPS:
         r = patch(slug)
         print("play_identity", slug, r if r else "already done")
     print("play_identity tvsync-hue", patch_tvsync() or "already done")
+    for slug in OLD_PLAY:
+        r = patch_old(slug)
+        print("play_identity", slug, r if r else "already done")
 
 
 if __name__ == "__main__":
