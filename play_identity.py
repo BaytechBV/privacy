@@ -97,6 +97,12 @@ APPS = {
     "cargexa-eu": dict(pkg="com.baytechbv.cargexa", backup=False, notif="reminder", extra=[], review=False,
         play={"pl": "Cargexa – egzamin przewoźnika", "de": "Cargexa – Fachkundeprüfung", "en": "Cargexa – Transport Manager"},
         ios={"*": "Cargexa"}),
+    # added 2026-11-29: feat/android posts a daily drill reminder (POST_NOTIFICATIONS), allowBackup=false, one-time purchase,
+    # no Play In-App Review library (review=False); RECORD_AUDIO for the readback with on-device speech recognition only.
+    "wilcora-eu": dict(pkg="com.baytechbv.wilcora", backup=False, notif="reminder", extra=["mic_readback"], review=False,
+        play={"fr": "Wilcora – radio VFR", "it": "Wilcora – radio VFR", "es": "Wilcora – radio VFR", "pl": "Wilcora – radio VFR",
+              "cs": "Wilcora – rádio VFR", "de": "Wilcora – Flugfunk VFR", "en": "Wilcora – VFR radio"},
+        ios={"*": "Wilcora"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -196,6 +202,26 @@ L = {
         biometric="Si vous activez le verrouillage de l’app, Android vérifie votre empreinte, votre visage ou le verrouillage de l’écran ; l’app ne reçoit jamais de données biométriques.",
         camera="L’appareil photo n’est utilisé que pendant l’évaluation d’une cible ; les photos, les scores et les noms restent sur votre téléphone et ne nous sont pas envoyés."),
 }
+
+# Wilcora (2026-11-29): Czech page section, Spanish "nobackup" and the readback microphone sentence.
+L["cs"] = dict(about="Aplikace a vydavatel", also="také jako",
+    ident="Tyto zásady ochrany osobních údajů platí pro aplikaci pro Android {play} na Google Play (balíček {pkg}) a pro aplikaci pro iPhone {ios} v App Storu. Na Google Play aplikaci vydává Baytech B.V., v App Storu Mustafa Utku Bayık. Kontakt: {mail}.",
+    intro="Verze pro Android z Google Play neobsahuje žádné analytické ani reklamní SDK a neodesílá statistiky používání: co zadáš, zůstává v tvém zařízení a nic se k nám neodesílá. Části těchto zásad o statistikách používání (Google Analytics for Firebase), nákupech přes Apple a hodnoceních přes Apple platí jen pro verzi pro iPhone.",
+    nobackup="Na Androidu jsou data aplikace vyloučena ze zálohy telefonu do tvého účtu Google.",
+    buy=f"Nákupy probíhají přes Google Play Billing; neobdržíme žádné platební údaje. Platí {gp('zásady ochrany soukromí Google')}.",
+    notif="Připomínky jsou místní oznámení ve tvém zařízení; od Androidu 13 aplikace nejdřív požádá o svolení zobrazovat oznámení.")
+L["es"]["nobackup"] = "En Android, los datos de la app quedan excluidos de la copia de seguridad del teléfono en tu cuenta de Google."
+MIC_READBACK = {
+    "en": "During a readback exercise that you start yourself, the app uses the microphone and the phone's on-device speech recognition (Android 12 and later; the network recogniser is never used). The audio stays inside the system recogniser while you speak; the app does not record, store or send it, and the transcript is only used to check the key items. Without on-device recognition (Android 11 and older, or no on-device model for the language) you type the readback instead.",
+    "fr": "Pendant un exercice de collationnement que vous lancez vous-même, l’app utilise le micro et la reconnaissance vocale du téléphone sur l’appareil (Android 12 et plus ; la reconnaissance en ligne n’est jamais utilisée). Le son reste dans le module de reconnaissance du système pendant que vous parlez ; l’app ne l’enregistre pas, ne le conserve pas et ne l’envoie pas, et la transcription sert uniquement à vérifier les éléments clés. Sans reconnaissance sur l’appareil (Android 11 ou antérieur, ou aucun modèle installé pour la langue), vous collationnez par écrit.",
+    "it": "Durante un esercizio di ripetizione che avvii tu, l'app usa il microfono e il riconoscimento vocale del telefono sul dispositivo (Android 12 e successivi; il riconoscimento via rete non viene mai usato). L'audio resta nel riconoscitore di sistema mentre parli; l'app non lo registra, non lo conserva e non lo invia, e la trascrizione serve solo a controllare gli elementi chiave. Senza riconoscimento sul dispositivo (Android 11 o precedenti, oppure nessun modello installato per la lingua) ripeti per iscritto.",
+    "es": "Durante un ejercicio de colación que inicias tú, la app usa el micrófono y el reconocimiento de voz del teléfono en el propio dispositivo (Android 12 y posteriores; nunca se usa el reconocimiento por red). El audio se queda en el reconocedor del sistema mientras hablas; la app no lo graba, no lo guarda ni lo envía, y la transcripción solo sirve para comprobar los elementos clave. Sin reconocimiento en el dispositivo (Android 11 o anterior, o sin modelo instalado para el idioma) colacionas por escrito.",
+    "pl": "Podczas ćwiczenia powtórzenia, które sam uruchamiasz, aplikacja używa mikrofonu i rozpoznawania mowy telefonu bezpośrednio na urządzeniu (Android 12 i nowszy; rozpoznawanie przez sieć nigdy nie jest używane). Dźwięk pozostaje w systemowym module rozpoznawania, gdy mówisz; aplikacja go nie nagrywa, nie zapisuje ani nie wysyła, a transkrypcja służy wyłącznie do sprawdzenia kluczowych elementów. Bez rozpoznawania na urządzeniu (Android 11 i starszy lub brak modelu dla danego języka) powtarzasz pisemnie.",
+    "cs": "Během cvičení zpětného čtení, které sám spustíš, používá aplikace mikrofon a rozpoznávání řeči telefonu přímo v zařízení (Android 12 a novější; rozpoznávání přes síť se nikdy nepoužívá). Zvuk zůstává při mluvení v systémovém rozpoznávání řeči; aplikace ho nenahrává, neukládá ani neodesílá a přepis slouží jen ke kontrole klíčových prvků. Bez rozpoznávání v zařízení (Android 11 a starší nebo chybějící model pro daný jazyk) zpětné čtení napíšeš.",
+    "de": "Während einer Readback-Übung, die du selbst startest, nutzt die App das Mikrofon und die Spracherkennung deines Handys direkt auf dem Gerät (ab Android 12; die Spracherkennung über das Netz wird nie verwendet). Der Ton bleibt beim Sprechen in der Spracherkennung des Systems; die App nimmt ihn nicht auf, speichert ihn nicht und sendet ihn nicht, und das Transkript dient nur dazu, die Schlüsselelemente zu prüfen. Ohne Spracherkennung auf dem Gerät (Android 11 und älter oder kein Modell für die Sprache) gibst du den Readback schriftlich ein.",
+}
+for _lang, _txt in MIC_READBACK.items():
+    L[_lang]["mic_readback"] = _txt
 
 
 def t(lang, key):
