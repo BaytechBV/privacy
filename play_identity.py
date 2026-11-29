@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -79,6 +79,10 @@ APPS = {
               "sv": "Kryssklar – korsordshjälp", "nl": "Kryssklar – puzzelhulp", "de": "Kryssklar – Kreuzworthilfe",
               "en": "Kryssklar – crossword helper"},
         ios={"*": "Kryssklar", "da": "Krydsklar", "fi": "Ristikkoapu"}),
+    "ledigplan-nordic": dict(pkg="com.baytechbv.ledigplan", backup=False, notif="reminder", extra=["share"],
+        play={"sv": "Ledigplan – föräldradagar", "nb": "Ledigplan – foreldrepermisjon", "da": "Ledigplan – barsel og orlov",
+              "fi": "Ledigplan – vanhempainvapaa", "en": "Ledigplan – parental leave"},
+        ios={"*": "Ledigplan"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
