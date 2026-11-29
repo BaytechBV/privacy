@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -125,6 +125,14 @@ APPS = {
     "kuerzel-eu": dict(pkg="com.baytechbv.kuerzel", backup=False, notif="reminder", extra=["tts_kuerzel"], review=False,
         play={"de": "Kürzel – Kurzschrift lernen", "en": "Kürzel – German Shorthand"},
         ios={"*": "Kürzel"}),
+    # added 2026-11-29: feat/android has no permissions of its own (system photo picker for "own sign" photos/videos,
+    # copied into the app's private storage; the phone's own text-to-speech), allowBackup=false, no notifications,
+    # sign passports/schedules as PDF only via the share sheet, one-time purchase, no Play In-App Review (review=False).
+    "tegnstotte-nordic": dict(pkg="com.baytechbv.tegnklar", backup=False, notif=None, extra=["media_tegn", "share"],
+        review=False,
+        play={"nb": "Tegnklar – tegn til tale", "da": "Tegnklar – tegn til tale", "fi": "Viittoklar – tukiviittomat",
+              "sv": "Tegnklar – tecken som stöd", "nl": "Tegnklar – gebaren bij spraak", "en": "Tegnklar – signs with speech"},
+        ios={"*": "Tegnklar", "fi": "Viittoklar"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -287,6 +295,19 @@ for _l, _v in MIC_NOMIRA.items():
 # Kürzel (2026-11-29): dictation through Android text-to-speech, strokes scored on the device.
 L["en"]["tts_kuerzel"] = "Dictation is read aloud by the text-to-speech engine on your phone; the sentences are spoken on the device and nothing is sent to us. Your finger strokes are compared with the model sign on the phone and then discarded; only the score is kept."
 L["de"]["tts_kuerzel"] = "Das Diktat liest die Sprachausgabe deines Handys direkt auf dem Gerät vor; an uns wird dabei nichts gesendet. Deine Striche mit dem Finger werden auf dem Handy mit dem Musterzeichen verglichen und danach verworfen; gespeichert wird nur die Punktzahl."
+
+
+# Tegnklar (2026-11-29): photos/videos for a person's own sign come from the system photo picker and stay on the phone.
+MEDIA_TEGN = {
+    "nb": "Bilder og videoer til personens egne tegn velger du selv med Androids bildevelger; appen trenger ingen tillatelse til bildene dine, kopien lagres bare i appen på telefonen og sendes ikke til oss. Ordene leses opp med telefonens egen talesyntese.",
+    "da": "Billeder og videoer til personens egne tegn vælger du selv med Androids billedvælger; appen behøver ingen tilladelse til dine billeder, kopien gemmes kun i appen på telefonen og sendes ikke til os. Ordene læses op med telefonens egen talesyntese.",
+    "fi": "Henkilön omien viittomien kuvat ja videot valitset itse Androidin kuvavalitsimella; sovellus ei tarvitse lupaa kuviisi, kopio tallennetaan vain sovellukseen puhelimessa eikä sitä lähetetä meille. Sanat luetaan ääneen puhelimen omalla puhesynteesillä.",
+    "sv": "Bilder och videor till personens egna tecken väljer du själv med Androids bildväljare; appen behöver ingen behörighet till dina bilder, kopian sparas bara i appen på telefonen och skickas inte till oss. Orden läses upp med telefonens egen talsyntes.",
+    "nl": "Foto's en video's voor iemands eigen gebaren kies je zelf met de fotokiezer van Android; de app heeft geen toegang tot je foto's nodig, de kopie wordt alleen in de app op je telefoon bewaard en niet naar ons verstuurd. Woorden worden voorgelezen met de eigen spraakfunctie van je telefoon.",
+    "en": "Photos and videos for a person's own signs are chosen by you with Android's photo picker; the app needs no permission for your photos, the copy is kept only inside the app on your phone and is not sent to us. Words are read aloud with the phone's own text-to-speech.",
+}
+for _l, _v in MEDIA_TEGN.items():
+    L[_l]["media_tegn"] = _v
 
 
 def t(lang, key):
