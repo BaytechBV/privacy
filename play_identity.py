@@ -92,6 +92,11 @@ APPS = {
               "fr": "Rustio – Échafaudage façade", "nb": "Rustio – Stillas materialliste", "sv": "Rustio – Byggställning lista",
               "en": "Rustio – Scaffold Parts List"},
         ios={"*": "Rustio"}),
+    # added 2026-11-29: feat/android posts a daily reminder (POST_NOTIFICATIONS), allowBackup=false, one-time purchase,
+    # no Play In-App Review library (review=False).
+    "cargexa-eu": dict(pkg="com.baytechbv.cargexa", backup=False, notif="reminder", extra=[], review=False,
+        play={"pl": "Cargexa – egzamin przewoźnika", "de": "Cargexa – Fachkundeprüfung", "en": "Cargexa – Transport Manager"},
+        ios={"*": "Cargexa"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -229,7 +234,8 @@ def android(a, lang):
         s.append(t(lang, "share"))
     s.append(t(lang, "backup") if a["backup"] else t(lang, "nobackup"))
     s.append(t(lang, "buy") + (" " + t(lang, "subs") if a.get("subs") else ""))
-    s.append(t(lang, "review"))
+    if a.get("review", True):
+        s.append(t(lang, "review"))
     if a["notif"] == "reminder":
         s.append(t(lang, "notif"))
     elif a["notif"] == "labour":
