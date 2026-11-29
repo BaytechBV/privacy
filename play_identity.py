@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -86,6 +86,12 @@ APPS = {
     "folienzeit-dach": dict(pkg="com.baytechbv.folienzeit", backup=True, notif="reminder", extra=[],
         play={"de": "Folienzeit – Friseur Prüfung", "en": "Folienzeit – Hairdresser Exam"},
         ios={"*": "Folienzeit"}),
+    # added 2026-11-29: feat/android has no permissions (no notifications), allowBackup=false, two Play subscriptions.
+    "rustio-eu": dict(pkg="com.baytechbv.rustio", backup=False, subs=True, notif=None, extra=["share"],
+        play={"de": "Rustio – Gerüst Stückliste", "nl": "Rustio – Gevelsteiger lijst", "pl": "Rustio – Lista rusztowania",
+              "fr": "Rustio – Échafaudage façade", "nb": "Rustio – Stillas materialliste", "sv": "Rustio – Byggställning lista",
+              "en": "Rustio – Scaffold Parts List"},
+        ios={"*": "Rustio"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
