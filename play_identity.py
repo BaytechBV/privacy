@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, 2026-11-30) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, 2026-11-30) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -140,6 +140,13 @@ APPS = {
               "sv": "Cavalino – bommar och hinder", "pl": "Cavalino – drągi i skoki", "it": "Cavalino – barriere e salti",
               "en": "Cavalino – Poles & Jumps"},
         ios={"*": "Cavalino"}),
+    # added 2026-11-30: feat/android has RECORD_AUDIO only while measuring (sound analysed in memory on the phone, never
+    # recorded, saved or sent), no notifications, allowBackup=false, PDF report only via the share sheet, one-time
+    # purchase, Play In-App Review (ReviewManager in ui/Root.kt).
+    "ancia-eu": dict(pkg="com.baytechbv.ancia", backup=False, notif=None, extra=["mic_ancia", "share"],
+        play={"it": "Ancia – accordatore musette", "de": "Ancia – Akkordeon stimmen", "fr": "Ancia – accordage accordéon",
+              "pl": "Ancia – strojenie akordeonu", "cs": "Ancia – ladění akordeonu", "en": "Ancia – Accordion Tuner"},
+        ios={"*": "Ancia"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -315,6 +322,19 @@ MEDIA_TEGN = {
 }
 for _l, _v in MEDIA_TEGN.items():
     L[_l]["media_tegn"] = _v
+
+
+# Ancia (2026-11-30): microphone while measuring, sound analysed in memory on the phone.
+MIC_ANCIA = {
+    "it": "L'app usa il microfono solo mentre misuri (dopo il tuo permesso). Il suono viene analizzato nella memoria del telefono per calcolare Hz, cent e battimento; non viene mai registrato, salvato né inviato.",
+    "de": "Die App nutzt das Mikrofon nur, während du misst (nach deiner Erlaubnis). Der Ton wird im Arbeitsspeicher des Handys ausgewertet, um Hz, Cent und Schwebung zu berechnen; er wird nie aufgenommen, gespeichert oder gesendet.",
+    "fr": "L’app n’utilise le micro que pendant que vous mesurez (après votre autorisation). Le son est analysé dans la mémoire du téléphone pour calculer les Hz, les cents et le battement ; il n’est jamais enregistré, conservé ni envoyé.",
+    "pl": "Aplikacja używa mikrofonu tylko podczas pomiaru (po Twojej zgodzie). Dźwięk jest analizowany w pamięci telefonu, aby obliczyć Hz, centy i dudnienie; nigdy nie jest nagrywany, zapisywany ani wysyłany.",
+    "cs": "Aplikace používá mikrofon jen během měření (po tvém svolení). Zvuk se analyzuje v paměti telefonu, aby se spočítaly Hz, centy a zázněje; nikdy se nenahrává, neukládá ani neodesílá.",
+    "en": "The app uses the microphone only while you measure (after you allow it). The sound is analysed in the phone's memory to calculate Hz, cents and beating; it is never recorded, saved or sent.",
+}
+for _l, _v in MIC_ANCIA.items():
+    L[_l]["mic_ancia"] = _v
 
 
 def t(lang, key):
