@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, 2026-11-30) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -133,6 +133,13 @@ APPS = {
         play={"nb": "Tegnklar – tegn til tale", "da": "Tegnklar – tegn til tale", "fi": "Viittoklar – tukiviittomat",
               "sv": "Tegnklar – tecken som stöd", "nl": "Tegnklar – gebaren bij spraak", "en": "Tegnklar – signs with speech"},
         ios={"*": "Tegnklar", "fi": "Viittoklar"}),
+    # added 2026-11-30: feat/android (0c81918) has no permissions of its own (AD_ID removed, no notifications),
+    # allowBackup=false, set-up cards as PDF only via the share sheet, one-time purchase, Play In-App Review (review-ktx).
+    "cavalino-eu": dict(pkg="com.baytechbv.cavalino", backup=False, notif=None, extra=["share"],
+        play={"de": "Cavalino – Stangen & Sprünge", "nl": "Cavalino – balken & sprongen", "fr": "Cavalino – barres et sauts",
+              "sv": "Cavalino – bommar och hinder", "pl": "Cavalino – drągi i skoki", "it": "Cavalino – barriere e salti",
+              "en": "Cavalino – Poles & Jumps"},
+        ios={"*": "Cavalino"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
