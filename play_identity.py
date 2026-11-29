@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -119,6 +119,12 @@ APPS = {
               "sv": "Nomira – öva på ord", "de": "Nomira – Wörter üben", "fr": "Nomira – exercices de mots",
               "en": "Nomira – word practice"},
         ios={"*": "Nomira"}),
+    # added 2026-11-29: feat/android posts a daily study reminder (POST_NOTIFICATIONS), allowBackup=false, one-time
+    # purchase, no Play In-App Review library (review=False), no Firebase; dictation uses Android's text-to-speech on the
+    # device, strokes are scored on the device.
+    "kuerzel-eu": dict(pkg="com.baytechbv.kuerzel", backup=False, notif="reminder", extra=["tts_kuerzel"], review=False,
+        play={"de": "Kürzel – Kurzschrift lernen", "en": "Kürzel – German Shorthand"},
+        ios={"*": "Kürzel"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -277,6 +283,10 @@ MIC_NOMIRA = {
 }
 for _l, _v in MIC_NOMIRA.items():
     L[_l]["mic_nomira"] = _v
+
+# Kürzel (2026-11-29): dictation through Android text-to-speech, strokes scored on the device.
+L["en"]["tts_kuerzel"] = "Dictation is read aloud by the text-to-speech engine on your phone; the sentences are spoken on the device and nothing is sent to us. Your finger strokes are compared with the model sign on the phone and then discarded; only the score is kept."
+L["de"]["tts_kuerzel"] = "Das Diktat liest die Sprachausgabe deines Handys direkt auf dem Gerät vor; an uns wird dabei nichts gesendet. Deine Striche mit dem Finger werden auf dem Handy mit dem Musterzeichen verglichen und danach verworfen; gespeichert wird nur die Punktzahl."
 
 
 def t(lang, key):
