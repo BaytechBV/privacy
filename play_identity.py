@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -103,6 +103,13 @@ APPS = {
         play={"fr": "Wilcora – radio VFR", "it": "Wilcora – radio VFR", "es": "Wilcora – radio VFR", "pl": "Wilcora – radio VFR",
               "cs": "Wilcora – rádio VFR", "de": "Wilcora – Flugfunk VFR", "en": "Wilcora – VFR radio"},
         ios={"*": "Wilcora"}),
+    # added 2026-11-29: feat/android posts a weekly recording reminder (POST_NOTIFICATIONS), allowBackup=false, one-time
+    # purchase, no Play In-App Review library (review=False); RECORD_AUDIO only while recording at the hive, spectrum on the
+    # phone, audio never saved or sent; the apiary file leaves the phone only through the share menu.
+    "apisona-eu": dict(pkg="com.baytechbv.apisona", backup=False, notif="reminder", extra=["mic_hive", "share"], review=False,
+        play={"pl": "Apisona – dźwięk ula", "cs": "Apisona – zvuk úlu", "it": "Apisona – suono dell’arnia",
+              "fr": "Apisona – son de la ruche", "de": "Apisona – Bienenstock hören", "en": "Apisona – Beehive Sound"},
+        ios={"*": "Apisona"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -222,6 +229,19 @@ MIC_READBACK = {
 }
 for _lang, _txt in MIC_READBACK.items():
     L[_lang]["mic_readback"] = _txt
+
+# Apisona (2026-11-29): microphone at the hive, analysed on the phone.
+MIC_HIVE = {
+    "en": "The app uses the microphone only while a recording at the hive that you start yourself is running (after you allow it). The sound spectrum is calculated on your phone; the audio is never saved or sent, only a short numeric summary is kept on the phone.",
+    "pl": "Aplikacja używa mikrofonu tylko podczas nagrania przy ulu, które sam uruchamiasz (po Twojej zgodzie). Widmo dźwięku jest liczone na telefonie; dźwięk nigdy nie jest zapisywany ani wysyłany, na telefonie zostaje tylko krótkie podsumowanie liczbowe.",
+    "cs": "Aplikace používá mikrofon jen během nahrávání u úlu, které sám spustíš (po tvém svolení). Spektrum zvuku se počítá v telefonu; zvuk se nikdy neukládá ani neodesílá, v telefonu zůstává jen krátké číselné shrnutí.",
+    "it": "L'app usa il microfono solo durante una registrazione all'arnia che avvii tu (dopo il tuo permesso). Lo spettro del suono viene calcolato sul telefono; l'audio non viene mai salvato né inviato, sul telefono resta solo un breve riepilogo numerico.",
+    "fr": "L’app n’utilise le micro que pendant un enregistrement à la ruche que vous lancez vous-même (après votre autorisation). Le spectre du son est calculé sur votre téléphone ; le son n’est jamais enregistré ni envoyé, seul un court résumé chiffré reste sur le téléphone.",
+    "de": "Die App nutzt das Mikrofon nur während einer Aufnahme am Bienenstock, die du selbst startest (nach deiner Erlaubnis). Das Klangspektrum wird auf deinem Handy berechnet; der Ton wird nie gespeichert oder gesendet, auf dem Handy bleibt nur eine kurze Zahlenzusammenfassung.",
+}
+for _lang, _txt in MIC_HIVE.items():
+    L[_lang]["mic_hive"] = _txt
+L["cs"]["share"] = "Exporty a texty opouštějí telefon jen tehdy, když je sám pošleš přes nabídku sdílení Androidu."
 
 
 def t(lang, key):
