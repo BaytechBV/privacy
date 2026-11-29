@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, 2026-11-30) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, Stepsize, 2026-11-30) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -147,6 +147,14 @@ APPS = {
         play={"it": "Ancia – accordatore musette", "de": "Ancia – Akkordeon stimmen", "fr": "Ancia – accordage accordéon",
               "pl": "Ancia – strojenie akordeonu", "cs": "Ancia – ladění akordeonu", "en": "Ancia – Accordion Tuner"},
         ios={"*": "Ancia"}),
+    # added 2026-11-30: feat/android (9100f5e) uses CAMERA only while measuring a foot on an A4 sheet (photos processed
+    # on the phone, never saved or sent), posts a 3-month measuring reminder (POST_NOTIFICATIONS), AD_ID removed,
+    # allowBackup=false, measurements leave the phone only via the share sheet, one-time purchase, Play In-App Review
+    # (review-ktx).
+    "stepsize-eu": dict(pkg="com.baytechbv.stepsize", backup=False, notif="reminder", extra=["camera_foot", "share"],
+        play={"de": "Stepsize – Kinderfuß messen", "nl": "Stepsize – kindervoet meten", "pl": "Stepsize – stopa dziecka",
+              "fr": "Stepsize – pied de l’enfant", "en": "Stepsize – Kids' Foot Size"},
+        ios={"*": "Stepsize"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -335,6 +343,18 @@ MIC_ANCIA = {
 }
 for _l, _v in MIC_ANCIA.items():
     L[_l]["mic_ancia"] = _v
+# Stepsize (2026-11-30): camera used only while measuring, photos processed on the phone and never saved or sent.
+CAMERA_FOOT = {
+    "de": "Die Kamera wird nur genutzt, während du einen Fuß auf dem Blatt misst (erst nach deiner Erlaubnis). Das Foto wird direkt auf dem Handy ausgewertet und danach verworfen; Fotos werden nie gespeichert oder gesendet, auf dem Handy bleiben nur die Maße in Millimetern.",
+    "nl": "De camera wordt alleen gebruikt terwijl je een voet op het blad meet (pas na je toestemming). De foto wordt op je telefoon zelf verwerkt en daarna weggegooid; foto's worden nooit bewaard of verstuurd, alleen de maten in millimeters blijven op je telefoon.",
+    "pl": "Aparat jest używany tylko podczas mierzenia stopy na kartce (dopiero po Twojej zgodzie). Zdjęcie jest analizowane bezpośrednio na telefonie, a potem odrzucane; zdjęcia nigdy nie są zapisywane ani wysyłane, na telefonie zostają tylko wymiary w milimetrach.",
+    "fr": "L’appareil photo n’est utilisé que pendant la mesure d’un pied sur la feuille (après votre autorisation). La photo est analysée directement sur le téléphone puis supprimée ; les photos ne sont jamais enregistrées ni envoyées, seules les mesures en millimètres restent sur le téléphone.",
+    "en": "The camera is used only while you measure a foot on the sheet (after you allow it). The photo is analysed on your phone and then discarded; photos are never saved or sent, only the measurements in millimetres stay on the phone.",
+}
+for _l, _v in CAMERA_FOOT.items():
+    L[_l]["camera_foot"] = _v
+L["pl"].setdefault("share", "Eksporty i teksty opuszczają telefon tylko wtedy, gdy sam je wyślesz przez menu udostępniania Androida.")
+L["fr"].setdefault("share", "Les exports et les textes ne quittent le téléphone que si vous les envoyez vous-même via le menu de partage d’Android.")
 
 
 def t(lang, key):
