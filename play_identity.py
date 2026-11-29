@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, 2026-11-29) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, 2026-11-29) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -110,6 +110,15 @@ APPS = {
         play={"pl": "Apisona – dźwięk ula", "cs": "Apisona – zvuk úlu", "it": "Apisona – suono dell’arnia",
               "fr": "Apisona – son de la ruche", "de": "Apisona – Bienenstock hören", "en": "Apisona – Beehive Sound"},
         ios={"*": "Apisona"}),
+    # added 2026-11-29: feat/android has RECORD_AUDIO for on-device word recognition only (Android 12+
+    # createOnDeviceSpeechRecognizer, else self-check), allowBackup=false, no notifications, weekly PDF report via the
+    # share sheet, one-time purchase, Play In-App Review.
+    "nomira-eu": dict(pkg="com.baytechbv.nomira", backup=False, notif=None, extra=["mic_nomira", "share"],
+        play={"nl": "Nomira – woorden oefenen", "pl": "Nomira – ćwiczenie słów", "pt": "Nomira – treino de palavras",
+              "cs": "Nomira – cvičení slov", "es": "Nomira – practicar palabras", "it": "Nomira – esercizi di parole",
+              "sv": "Nomira – öva på ord", "de": "Nomira – Wörter üben", "fr": "Nomira – exercices de mots",
+              "en": "Nomira – word practice"},
+        ios={"*": "Nomira"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -242,6 +251,32 @@ MIC_HIVE = {
 for _lang, _txt in MIC_HIVE.items():
     L[_lang]["mic_hive"] = _txt
 L["cs"]["share"] = "Exporty a texty opouštějí telefon jen tehdy, když je sám pošleš přes nabídku sdílení Androidu."
+
+
+# Nomira (2026-11-29): Czech share/review and the sentences for on-device word recognition and the PDF report.
+L["cs"].setdefault("share", "Exporty a texty opustí telefon jen tehdy, když je sám odešleš přes nabídku sdílení Androidu.")
+L["cs"].setdefault("review", "Hodnocení používá dialog pro hodnocení v aplikaci od Google Play, který spravuje Google.")
+for _l, _nb, _sh in [
+    ("pt", "No Android, os dados da app não são incluídos na cópia de segurança do telemóvel na sua conta Google.",
+     "Exportações e textos só saem do telemóvel quando os envia através do menu de partilha do Android."),
+    ("es", "En Android, los datos de la app no se incluyen en la copia de seguridad del teléfono en tu cuenta de Google.",
+     "Las exportaciones y los textos solo salen del teléfono cuando tú los envías mediante el menú de compartir de Android.")]:
+    L[_l].setdefault("nobackup", _nb)
+    L[_l].setdefault("share", _sh)
+MIC_NOMIRA = {
+    "en": "While a practice picture is shown, the app uses the microphone and Android's on-device speech recognition (Android 12 and later) to hear the word; the audio is processed only on your phone and is not recorded, stored or sent. Without on-device recognition or microphone permission, you mark yourself whether the word was right.",
+    "nl": "Terwijl een oefenplaatje te zien is, gebruikt de app de microfoon en de spraakherkenning van Android op het apparaat zelf (Android 12 en hoger) om het woord te horen; het geluid wordt alleen op je telefoon verwerkt en niet opgenomen, bewaard of verstuurd. Zonder herkenning op het apparaat of zonder toestemming voor de microfoon geef je zelf aan of het woord goed was.",
+    "pl": "Gdy widać obrazek do ćwiczenia, aplikacja używa mikrofonu i rozpoznawania mowy Androida na urządzeniu (Android 12 i nowszy), aby usłyszeć słowo; dźwięk jest przetwarzany tylko na Twoim telefonie i nie jest nagrywany, zapisywany ani wysyłany. Bez rozpoznawania na urządzeniu lub bez zgody na mikrofon sam zaznaczasz, czy słowo było poprawne.",
+    "pt": "Enquanto uma imagem de treino é mostrada, a app usa o microfone e o reconhecimento de voz do Android no próprio dispositivo (Android 12 ou posterior) para ouvir a palavra; o som é processado apenas no seu telemóvel e não é gravado, guardado nem enviado. Sem reconhecimento no dispositivo ou sem autorização do microfone, é você que indica se a palavra estava certa.",
+    "cs": "Když je zobrazen obrázek k procvičení, aplikace používá mikrofon a rozpoznávání řeči Androidu přímo v zařízení (Android 12 a novější), aby slovo slyšela; zvuk se zpracovává jen ve tvém telefonu a nenahrává se, neukládá ani neodesílá. Bez rozpoznávání v zařízení nebo bez povolení mikrofonu sám označíš, zda bylo slovo správně.",
+    "es": "Mientras se muestra una imagen de práctica, la app usa el micrófono y el reconocimiento de voz de Android en el propio dispositivo (Android 12 o posterior) para oír la palabra; el sonido se procesa solo en tu teléfono y no se graba, guarda ni envía. Sin reconocimiento en el dispositivo o sin permiso de micrófono, indicas tú si la palabra era correcta.",
+    "it": "Mentre è mostrata un'immagine di esercizio, l'app usa il microfono e il riconoscimento vocale di Android sul dispositivo (Android 12 e successivi) per sentire la parola; l'audio è elaborato solo sul tuo telefono e non viene registrato, salvato né inviato. Senza riconoscimento sul dispositivo o senza permesso per il microfono, segni tu se la parola era giusta.",
+    "sv": "Medan en övningsbild visas använder appen mikrofonen och Androids taligenkänning direkt på enheten (Android 12 och senare) för att höra ordet; ljudet behandlas bara på din telefon och spelas inte in, sparas inte och skickas inte. Utan igenkänning på enheten eller utan mikrofontillstånd markerar du själv om ordet var rätt.",
+    "de": "Während ein Übungsbild angezeigt wird, nutzt die App das Mikrofon und die Spracherkennung von Android direkt auf dem Gerät (ab Android 12), um das Wort zu hören; der Ton wird nur auf deinem Handy verarbeitet und weder aufgenommen noch gespeichert oder gesendet. Ohne Erkennung auf dem Gerät oder ohne Mikrofonerlaubnis gibst du selbst an, ob das Wort richtig war.",
+    "fr": "Pendant qu’une image d’exercice est affichée, l’app utilise le micro et la reconnaissance vocale d’Android directement sur l’appareil (Android 12 et versions ultérieures) pour entendre le mot ; le son est traité uniquement sur votre téléphone et n’est ni enregistré, ni conservé, ni envoyé. Sans reconnaissance sur l’appareil ou sans autorisation du micro, vous indiquez vous-même si le mot était juste.",
+}
+for _l, _v in MIC_NOMIRA.items():
+    L[_l]["mic_nomira"] = _v
 
 
 def t(lang, key):
