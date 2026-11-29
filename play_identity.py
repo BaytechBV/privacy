@@ -73,6 +73,12 @@ APPS = {
         play={"nb": "Fødselsklar: Rieteller og rier", "da": "Fødselsklar: Ve-tæller og veer", "fi": "Synnytysvalmis: Supistukset",
               "en": "Fødselsklar: Contraction Timer"},
         ios={"*": "Fødselsklar", "fi": "Synnytysvalmis"}),
+    # added 2026-11-29: feat/android has no permissions (no notifications), allowBackup=false, one-time purchase only.
+    "kryssklar-nordic": dict(pkg="com.baytechbv.kryssklar", backup=False, notif=None, extra=[],
+        play={"nb": "Kryssklar – kryssordhjelp", "da": "Krydsklar – krydsordshjælp", "fi": "Ristikkoapu – sanakirja",
+              "sv": "Kryssklar – korsordshjälp", "nl": "Kryssklar – puzzelhulp", "de": "Kryssklar – Kreuzworthilfe",
+              "en": "Kryssklar – crossword helper"},
+        ios={"*": "Kryssklar", "da": "Krydsklar", "fi": "Ristikkoapu"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
