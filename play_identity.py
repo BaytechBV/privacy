@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, Stepsize, Sågklar, 2026-11-30) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, Stepsize, Sågklar, Bilboka, 2026-11-30) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -161,6 +161,15 @@ APPS = {
     "motorsagskorkort-se": dict(pkg="com.baytechbv.sagklar", backup=True, notif="reminder", extra=[],
         play={"sv": "Sågklar – motorsågskörkort", "en": "Sågklar – motorsågskörkort"},
         ios={"*": "Sågklar"}),
+    # added 2026-11-30: feat/android (4eb67f3) has no google-services.json, AD_ID removed, no CAMERA permission (receipts
+    # and documents come from the camera app via ACTION_IMAGE_CAPTURE or the system photo picker and are copied into the
+    # app), calendar insert intent without calendar permission, POST_NOTIFICATIONS for local reminders (+ boot re-arm),
+    # Glance home-screen widget, allowBackup=false (backups are files the user exports through the share sheet),
+    # one-time purchase com.baytechbv.bilbok.fullaccess, Play In-App Review (review-ktx).
+    "bilbok-nordic": dict(pkg="com.baytechbv.bilbok", backup=False, notif="reminder", extra=["media_bilbok", "share"],
+        play={"nb": "Bilboka – EU-kontroll og dekk", "sv": "Bilboken – besiktning & däck", "da": "Bilbogen – syn og service",
+              "fi": "Autokirja – katsastus", "en": "Bilboka – Car Service Log"},
+        ios={"nb": "Bilboka", "sv": "Bilboken", "da": "Bilbogen", "fi": "Autokirja", "*": "Bilboka"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -361,6 +370,17 @@ for _l, _v in CAMERA_FOOT.items():
     L[_l]["camera_foot"] = _v
 L["pl"].setdefault("share", "Eksporty i teksty opuszczają telefon tylko wtedy, gdy sam je wyślesz przez menu udostępniania Androida.")
 L["fr"].setdefault("share", "Les exports et les textes ne quittent le téléphone que si vous les envoyez vous-même via le menu de partage d’Android.")
+# Bilboka (2026-11-30): receipts/documents via the camera app or photo picker (no permission), calendar intent, widget,
+# backups as files the user exports.
+MEDIA_BILBOK = {
+    "nb": "Kvitteringer og dokumenter legges til med telefonens kameraapp eller Androids bildevelger; appen selv har ingen tillatelse til kamera eller bilder, og kopiene lagres bare i appen på telefonen. Når du legger EU-kontrollen inn i kalenderen, åpnes kalenderappen med avtalen ferdig utfylt; appen har ingen kalendertillatelse. Widgeten på startskjermen viser de neste fristene fra dataene på telefonen. En sikkerhetskopi er en fil du selv eksporterer via delingsmenyen og lagrer der du vil; den sendes ikke til oss.",
+    "sv": "Kvitton och dokument läggs till med telefonens kameraapp eller Androids bildväljare; appen själv har ingen behörighet till kamera eller bilder, och kopiorna sparas bara i appen på telefonen. När du lägger in besiktningen i kalendern öppnas kalenderappen med händelsen ifylld; appen har ingen kalenderbehörighet. Widgeten på startskärmen visar de närmaste datumen från uppgifterna på telefonen. En säkerhetskopia är en fil som du själv exporterar via delningsmenyn och sparar där du vill; den skickas inte till oss.",
+    "da": "Kvitteringer og dokumenter tilføjes med telefonens kameraapp eller Androids billedvælger; appen selv har ingen tilladelse til kamera eller billeder, og kopierne gemmes kun i appen på telefonen. Når du lægger synet i kalenderen, åbnes kalenderappen med begivenheden udfyldt; appen har ingen kalendertilladelse. Widgetten på startskærmen viser de næste frister ud fra dataene på telefonen. En backup er en fil, som du selv eksporterer via delingsmenuen og gemmer, hvor du vil; den sendes ikke til os.",
+    "fi": "Kuitit ja asiakirjat lisätään puhelimen kamerasovelluksella tai Androidin kuvavalitsimella; sovelluksella itsellään ei ole kamera- tai kuvalupaa, ja kopiot tallennetaan vain sovellukseen puhelimessa. Kun lisäät katsastuksen kalenteriin, kalenterisovellus avautuu valmiiksi täytetyn tapahtuman kanssa; sovelluksella ei ole kalenterilupaa. Aloitusnäytön widget näyttää seuraavat määräpäivät puhelimen tiedoista. Varmuuskopio on tiedosto, jonka viet itse jakovalikon kautta ja tallennat haluamaasi paikkaan; sitä ei lähetetä meille.",
+    "en": "Receipts and documents are added with your phone's camera app or Android's photo picker; the app itself has no camera or photo permission, and the copies are kept only inside the app on your phone. Adding the inspection date to your calendar opens your calendar app with the event filled in; the app has no calendar permission. The home-screen widget shows your next dates from the data on the phone. A backup is a file that you export yourself through the share menu and keep where you choose; it is not sent to us.",
+}
+for _l, _v in MEDIA_BILBOK.items():
+    L[_l]["media_bilbok"] = _v
 
 
 def t(lang, key):
