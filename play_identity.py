@@ -1,4 +1,4 @@
-# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, Stepsize, 2026-11-30) put on Google Play in week 48 (Play rejected
+# Google Play identity for the privacy pages of the 14 apps (+ Ledigplan, Folienzeit, Rustio, Apisona, Nomira, Kürzel, Tegnklar, 2026-11-29; Cavalino, Ancia, Stepsize, Sågklar, 2026-11-30) put on Google Play in week 48 (Play rejected
 # "Vaarbewijs KVB 1 & 2 Oefenen" on 2026-11-24: "privacy policy does not clearly identify the app, developer name, or
 # legal entity associated with your Google Play store listing").
 # For every language section of each page this script
@@ -155,6 +155,12 @@ APPS = {
         play={"de": "Stepsize – Kinderfuß messen", "nl": "Stepsize – kindervoet meten", "pl": "Stepsize – stopa dziecka",
               "fr": "Stepsize – pied de l’enfant", "en": "Stepsize – Kids' Foot Size"},
         ios={"*": "Stepsize"}),
+    # added 2026-11-30: feat/android (f7b2731) has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the
+    # course reminders 7 and 2 days before the course (+ RECEIVE_BOOT_COMPLETED to re-arm them), allowBackup=true,
+    # no share export, one-time purchase sagklar.full, Play In-App Review (review-ktx).
+    "motorsagskorkort-se": dict(pkg="com.baytechbv.sagklar", backup=True, notif="reminder", extra=[],
+        play={"sv": "Sågklar – motorsågskörkort", "en": "Sågklar – motorsågskörkort"},
+        ios={"*": "Sågklar"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
