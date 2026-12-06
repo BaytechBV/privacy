@@ -182,6 +182,14 @@ APPS = {
     "patent-zeglarski-pl": dict(pkg="com.baytechbv.zeglarztesty", backup=True, notif="reminder", extra=[],
         play={"pl": "Żeglarz Jachtowy Testy", "en": "Żeglarz – Sternik motorowodny"},
         ios={"*": "Żeglarz Jachtowy Testy"}),
+    # added 2026-12-06: kastklar-eu android (PR #8) has no google-services.json, AD_ID removed, no notification, camera
+    # or microphone permission, allowBackup=false, share card / PDF / text through the share sheet (FileProvider),
+    # one-time purchase kastklar.full, no Play In-App Review.
+    "kastklar-eu": dict(pkg="com.baytechbv.kastklar", backup=False, review=False, notif=None, extra=["share"],
+        play={"da": "Kastklar – håndboldstatistik", "nl": "Handbalstat – statistieken", "nb": "Kastklar – håndballstatistikk",
+              "sv": "Kastklar – handbollsstatistik", "de": "Kastklar – Handballstatistik", "fr": "Kastklar – stats de handball",
+              "en": "Kastklar – handball stats"},
+        ios={"*": "Kastklar", "nl": "Handbalstat"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
