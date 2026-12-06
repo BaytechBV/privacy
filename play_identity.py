@@ -209,6 +209,11 @@ APPS = {
         play={"nb": "Kirkeåret: søndager og tekster", "da": "Kirkeåret – søndage og tekster",
               "fi": "Kirkkovuosi – evankeliumit", "en": "Kirkeåret – Nordic Church Year"},
         ios={"*": "Kirkeåret", "fi": "Kirkkovuosi"}),
+    # added 2026-12-06: dioptrel-eu android has no google-services.json, no permissions (AD_ID removed), allowBackup=false,
+    # PDF customer card through the share sheet, one-time purchase dioptrel.plus, no Play In-App Review library (review=False).
+    "dioptrel-eu": dict(pkg="com.baytechbv.dioptrel", backup=False, notif=None, extra=["share"], review=False,
+        play={"de": "Dioptrel – Optiker-Rechner", "en": "Dioptrel – Optician Calculator"},
+        ios={"*": "Dioptrel"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
