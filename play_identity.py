@@ -209,6 +209,13 @@ APPS = {
         play={"nb": "Kirkeåret: søndager og tekster", "da": "Kirkeåret – søndage og tekster",
               "fi": "Kirkkovuosi – evankeliumit", "en": "Kirkeåret – Nordic Church Year"},
         ios={"*": "Kirkeåret", "fi": "Kirkkovuosi"}),
+    # added 2026-12-06: glaesum-eu android has no google-services.json, AD_ID removed, ACCESS_COARSE_LOCATION (foreground only,
+    # nearest beach / map centre; SMHI wind data fetched for beach coordinates), POST_NOTIFICATIONS for the evening good-day
+    # notification, allowBackup=false, CSV export through the share sheet, one-time purchase glaesum.plus, no In-App Review.
+    "glaesum-eu": dict(pkg="com.baytechbv.glaesum", backup=False, notif="reminder", extra=["share"], review=False,
+        play={"pl": "Glaesum – bursztyn po sztormie", "de": "Glaesum – Bernstein-Prognose", "da": "Glaesum – ravprognose",
+              "sv": "Glaesum – bärnstensprognos", "en": "Glaesum – Amber Forecast"},
+        ios={"*": "Glaesum"}),
     # added 2026-12-06: dioptrel-eu android has no google-services.json, no permissions (AD_ID removed), allowBackup=false,
     # PDF customer card through the share sheet, one-time purchase dioptrel.plus, no Play In-App Review library (review=False).
     "dioptrel-eu": dict(pkg="com.baytechbv.dioptrel", backup=False, notif=None, extra=["share"], review=False,
