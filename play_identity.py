@@ -170,6 +170,12 @@ APPS = {
         play={"nb": "Bilboka – EU-kontroll og dekk", "sv": "Bilboken – besiktning & däck", "da": "Bilbogen – syn og service",
               "fi": "Autokirja – katsastus", "en": "Bilboka – Car Service Log"},
         ios={"nb": "Bilboka", "sv": "Bilboken", "da": "Bilbogen", "fi": "Autokirja", "*": "Bilboka"}),
+    # added 2026-12-06: lkw-theorie-at android (f8f0573, PR #9) has no google-services.json, AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, no share
+    # export, one-time purchase brummiklar.full, Play In-App Review (review-ktx).
+    "lkw-theorie-at": dict(pkg="com.baytechbv.brummiklar", backup=True, notif="reminder", extra=[],
+        play={"de": "Brummiklar – Lkw-Führerschein", "en": "Brummiklar – Truck Licence AT"},
+        ios={"*": "Brummiklar"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
