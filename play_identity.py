@@ -221,6 +221,42 @@ APPS = {
     "dioptrel-eu": dict(pkg="com.baytechbv.dioptrel", backup=False, notif=None, extra=["share"], review=False,
         play={"de": "Dioptrel – Optiker-Rechner", "en": "Dioptrel – Optician Calculator"},
         ios={"*": "Dioptrel"}),
+    # added 2026-12-06: muffix-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily task reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, no share
+    # export, one-time purchase muffix.plus, Play In-App Review (review-ktx, ui/screens/Fragen.kt).
+    "muffix-dach": dict(pkg="com.baytechbv.muffix", backup=True, notif="reminder", extra=[],
+        play={"de": "Muffix – SHK Gesellenprüfung", "en": "Muffix – SHK Exam Prep (DE)"},
+        ios={"*": "Muffix"}),
+    # added 2026-12-06: sonitens-eu android has no google-services.json, AD_ID removed, RECORD_AUDIO only while measuring
+    # (AudioRecord chunks analysed in memory, never recorded, saved or sent; manual entry without it), POST_NOTIFICATIONS
+    # for the next-check reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, PDF report through the share
+    # sheet, one-time purchase sonitens.plus, no Play In-App Review library (review=False).
+    "sonitens-eu": dict(pkg="com.baytechbv.sonitens", backup=True, notif="reminder", extra=["mic_belt", "share"], review=False,
+        play={"de": "Sonitens – Riemenspannung", "fr": "Sonitens – Tension courroie", "it": "Sonitens – Tensione cinghie",
+              "es": "Sonitens – Tensión de correa", "pl": "Sonitens – Napięcie pasków", "nl": "Sonitens – Riemspanning",
+              "cs": "Sonitens – Napnutí řemene", "en": "Sonitens – Belt Tension"},
+        ios={"*": "Sonitens"}),
+    # added 2026-12-06: repliko-eu android has no google-services.json, AD_ID removed, RECORD_AUDIO only while it is the
+    # user's turn (on-device recognizer by default; opt-in online recognition lets the phone's speech service send audio to
+    # Google), ML Kit document scanner in Play services (no CAMERA permission) + on-device text recognition,
+    # POST_NOTIFICATIONS for the rehearsal reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, .repliko files through
+    # the share sheet, one-time purchase repliko.plus, no Play In-App Review library (review=False).
+    "repliko-eu": dict(pkg="com.baytechbv.repliko", backup=False, notif="reminder", extra=["mic_repliko", "share"], review=False,
+        play={"nl": "Repliko – tekst uit je hoofd", "pl": "Repliko – nauka roli na pamięć", "fr": "Repliko – apprendre son texte",
+              "it": "Repliko – impara la parte", "es": "Repliko – aprende tu papel", "de": "Repliko – Rollentext lernen",
+              "en": "Repliko – Learn Your Lines"},
+        ios={"*": "Repliko"}),
+    # added 2026-12-06: hlasko-eu android has no google-services.json, AD_ID removed, RECORD_AUDIO only while listening
+    # (on-device recognizer; the phone's online recognizer only after the user's opt-in, app gets text only),
+    # POST_NOTIFICATIONS + SCHEDULE_EXACT_ALARM for user-set reminders / timers (+ RECEIVE_BOOT_COMPLETED), calendar insert /
+    # contact picker / dial / smsto intents without those permissions, shopping list sent as text through the share sheet,
+    # allowBackup=true, one-time purchase hlasko.plus, no Play In-App Review library (review=False).
+    "hlasko-eu": dict(pkg="com.baytechbv.hlasko", backup=True, notif="reminder", extra=["mic_hlasko", "intents_hlasko"],
+        review=False,
+        play={"sk": "Hlasko – hlasový asistent", "cs": "Hlasko – hlasový asistent", "pl": "Hlasko – asystent głosowy",
+              "hu": "Hlasko – hangalapú segéd", "ro": "Hlasko – asistent vocal", "el": "Hlasko – φωνητικός βοηθός",
+              "en": "Hlasko – voice assistant"},
+        ios={"*": "Hlasko"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -446,6 +482,85 @@ L["sk"] = dict(about="Aplikácia a vydavateľ", also="aj ako",
     share="Exporty a texty opustia telefón len vtedy, keď ich sám pošleš cez ponuku zdieľania Androidu.",
     review="Hodnotenie používa dialóg na hodnotenie v aplikácii od Google Play, ktorý spravuje Google.",
     notif="Pripomienky sú miestne oznámenia v tvojom zariadení; od Androidu 13 aplikácia najprv požiada o povolenie zobrazovať oznámenia.")
+
+# Sonitens (2026-12-06): microphone while measuring a belt, sound analysed in memory on the phone.
+MIC_BELT = {
+    "de": "Die App nutzt das Mikrofon nur, während du misst (nach deiner Erlaubnis). Der Ton des Riemens wird im Arbeitsspeicher des Handys ausgewertet, um Frequenz und Spannung zu berechnen; er wird nie aufgenommen, gespeichert oder gesendet. Ohne Erlaubnis kannst du die Werte von Hand eingeben.",
+    "fr": "L’app n’utilise le micro que pendant que vous mesurez (après votre autorisation). Le son de la courroie est analysé dans la mémoire du téléphone pour calculer la fréquence et la tension ; il n’est jamais enregistré, conservé ni envoyé. Sans l’autorisation, vous pouvez saisir les valeurs à la main.",
+    "it": "L'app usa il microfono solo mentre misuri (dopo il tuo permesso). Il suono della cinghia viene analizzato nella memoria del telefono per calcolare frequenza e tensione; non viene mai registrato, salvato né inviato. Senza il permesso puoi inserire i valori a mano.",
+    "es": "La app usa el micrófono solo mientras mides (después de tu permiso). El sonido de la correa se analiza en la memoria del teléfono para calcular la frecuencia y la tensión; nunca se graba, se guarda ni se envía. Sin el permiso puedes introducir los valores a mano.",
+    "pl": "Aplikacja używa mikrofonu tylko podczas pomiaru (po Twojej zgodzie). Dźwięk paska jest analizowany w pamięci telefonu, aby obliczyć częstotliwość i napięcie; nigdy nie jest nagrywany, zapisywany ani wysyłany. Bez zgody możesz wpisać wartości ręcznie.",
+    "nl": "De app gebruikt de microfoon alleen terwijl je meet (na je toestemming). Het geluid van de riem wordt in het werkgeheugen van de telefoon geanalyseerd om frequentie en spanning te berekenen; het wordt nooit opgenomen, bewaard of verstuurd. Zonder toestemming kun je de waarden met de hand invoeren.",
+    "cs": "Aplikace používá mikrofon jen během měření (po tvém svolení). Zvuk řemene se analyzuje v paměti telefonu, aby se spočítala frekvence a napnutí; nikdy se nenahrává, neukládá ani neodesílá. Bez svolení můžeš hodnoty zadat ručně.",
+    "en": "The app uses the microphone only while you measure (after you allow it). The belt's sound is analysed in the phone's memory to calculate frequency and tension; it is never recorded, saved or sent. Without the permission you can enter the values by hand.",
+}
+for _l, _v in MIC_BELT.items():
+    L[_l]["mic_belt"] = _v
+
+# Repliko (2026-12-06): microphone while it is your turn (on-device recognition, opt-in online recognition by Google)
+# and the ML Kit document scanner.
+MIC_REPLIKO = {
+    "nl": "Als je je tekst hardop zegt, luistert de app via de microfoon (na je toestemming) alleen terwijl jij aan de beurt bent. Standaard herkent je telefoon de woorden op het apparaat zelf; het geluid wordt door de app niet bewaard of verstuurd. Zet je de instelling voor online herkenning door Google aan (standaard uit), dan kan de spraakdienst van je telefoon het geluid naar Google sturen; het komt nooit bij ons. Zonder microfoon kun je je tekst typen. Een papieren script scan je met de documentscanner van Google Play-services; de app zelf heeft geen cameratoestemming en de tekst wordt op je telefoon herkend.",
+    "pl": "Gdy mówisz swój tekst na głos, aplikacja słucha przez mikrofon (po Twojej zgodzie) tylko wtedy, gdy jest Twoja kolej. Domyślnie telefon rozpoznaje słowa bezpośrednio na urządzeniu; aplikacja nie zapisuje ani nie wysyła dźwięku. Jeśli włączysz ustawienie rozpoznawania online przez Google (domyślnie wyłączone), usługa mowy w telefonie może wysłać dźwięk do Google; nigdy nie trafia on do nas. Bez mikrofonu możesz wpisywać tekst. Papierowy scenariusz skanujesz skanerem dokumentów z usług Google Play; sama aplikacja nie ma uprawnienia do aparatu, a tekst jest rozpoznawany na Twoim telefonie.",
+    "fr": "Lorsque vous dites votre texte à voix haute, l’app écoute par le micro (après votre autorisation) uniquement quand c’est votre tour. Par défaut, le téléphone reconnaît les mots sur l’appareil ; l’app n’enregistre ni n’envoie le son. Si vous activez le réglage de reconnaissance en ligne par Google (désactivé par défaut), le service vocal du téléphone peut envoyer le son à Google ; il ne nous parvient jamais. Sans micro, vous pouvez taper votre texte. Un script papier se scanne avec le scanner de documents des services Google Play ; l’app elle-même n’a pas d’autorisation d’appareil photo et le texte est reconnu sur votre téléphone.",
+    "it": "Quando dici la tua battuta ad alta voce, l'app ascolta tramite il microfono (dopo il tuo permesso) solo mentre è il tuo turno. Per impostazione predefinita il telefono riconosce le parole sul dispositivo; l'app non salva né invia l'audio. Se attivi l'impostazione per il riconoscimento online di Google (disattivata per impostazione predefinita), il servizio vocale del telefono può inviare l'audio a Google; non arriva mai a noi. Senza microfono puoi digitare il testo. Un copione cartaceo si scansiona con lo scanner di documenti dei servizi Google Play; l'app non ha l'autorizzazione per la fotocamera e il testo viene riconosciuto sul tuo telefono.",
+    "es": "Cuando dices tu texto en voz alta, la app escucha por el micrófono (después de tu permiso) solo mientras es tu turno. De forma predeterminada, el teléfono reconoce las palabras en el propio dispositivo; la app no guarda ni envía el audio. Si activas el ajuste de reconocimiento en línea de Google (desactivado de forma predeterminada), el servicio de voz del teléfono puede enviar el audio a Google; nunca nos llega a nosotros. Sin micrófono puedes escribir tu texto. Un guion en papel se escanea con el escáner de documentos de los servicios de Google Play; la app no tiene permiso de cámara y el texto se reconoce en tu teléfono.",
+    "de": "Wenn du deinen Text laut sprichst, hört die App über das Mikrofon (nach deiner Erlaubnis) nur zu, während du an der Reihe bist. Standardmäßig erkennt dein Handy die Wörter direkt auf dem Gerät; der Ton wird von der App weder gespeichert noch gesendet. Schaltest du die Einstellung für die Online-Erkennung durch Google ein (standardmäßig aus), kann der Sprachdienst deines Handys den Ton an Google senden; er erreicht uns nie. Ohne Mikrofon kannst du deinen Text tippen. Ein Papierskript scannst du mit dem Dokumentenscanner der Google-Play-Dienste; die App selbst hat keine Kameraberechtigung, und der Text wird auf deinem Handy erkannt.",
+    "en": "When you say your lines aloud, the app listens through the microphone (after you allow it) only while it is your turn. By default your phone recognises the words on the device; the app does not save or send the audio. If you turn on the setting for online recognition by Google (off by default), the phone's speech service may send the audio to Google; it never reaches us. Without the microphone you can type your lines. A paper script is scanned with the document scanner of Google Play services; the app itself has no camera permission and the text is recognised on your phone.",
+}
+for _l, _v in MIC_REPLIKO.items():
+    L[_l]["mic_repliko"] = _v
+
+# Hlasko (2026-12-06): Hungarian, Romanian and Greek page sections, the speech sentence and the reminders / intents sentence.
+L["hu"] = dict(about="Alkalmazás és kiadó", also="más néven",
+    ident="Ez az adatvédelmi tájékoztató a Google Playen elérhető {play} Android-alkalmazásra (csomag: {pkg}) és az App Store-ban elérhető {ios} iPhone-alkalmazásra vonatkozik. A Google Playen az alkalmazás kiadója a Baytech B.V., az App Store-ban Mustafa Utku Bayık. Kapcsolat: {mail}.",
+    intro="A Google Playről letöltött Android-verzió nem tartalmaz elemző vagy hirdetési SDK-t, és nem küld használati statisztikát: amit megadsz, az eszközödön marad, és semmi nem jut el hozzánk. A tájékoztató használati statisztikáról (Google Analytics for Firebase), Apple-vásárlásokról és Apple-értékelésekről szóló részei csak az iPhone-verzióra vonatkoznak.",
+    backup="Ha a telefon beállításaiban be van kapcsolva a biztonsági mentés, az Android az alkalmazás adatait is belefoglalhatja a Google-fiókodba készülő mentésbe; ezt a mentést a Google kezeli, nem mi.",
+    nobackup="Androidon az alkalmazás adatai nem kerülnek bele a telefon Google-fiókodba készülő biztonsági mentésébe.",
+    buy=f"A vásárlás a Google Play Billing rendszerén keresztül történik; fizetési adatokat nem kapunk. A {gp('Google adatvédelmi irányelvei')} érvényesek.",
+    share="Az exportok és szövegek csak akkor hagyják el a telefont, ha te magad küldöd el őket az Android megosztás menüjén keresztül.",
+    review="Az értékelés a Google Play alkalmazáson belüli értékelő ablakát használja, amelyet a Google kezel.",
+    notif="Az emlékeztetők helyi értesítések az eszközödön; Android 13-tól az alkalmazás először engedélyt kér az értesítések megjelenítéséhez.")
+L["ro"] = dict(about="Aplicația și editorul", also="și ca",
+    ident="Această politică de confidențialitate se aplică aplicației Android {play} de pe Google Play (pachet {pkg}) și aplicației pentru iPhone {ios} din App Store. Pe Google Play, aplicația este publicată de Baytech B.V.; în App Store, de Mustafa Utku Bayık. Contact: {mail}.",
+    intro="Versiunea Android de pe Google Play nu conține niciun SDK de analiză sau de publicitate și nu trimite statistici de utilizare: ce introduci rămâne pe dispozitivul tău și nu ne este trimis nimic. Părțile acestei politici despre statisticile de utilizare (Google Analytics for Firebase), cumpărăturile prin Apple și evaluările prin Apple se aplică doar versiunii pentru iPhone.",
+    backup="Dacă backupul este activat în setările telefonului, Android poate include datele aplicației în backupul din contul tău Google; acel backup este gestionat de Google, nu de noi.",
+    nobackup="Pe Android, datele aplicației sunt excluse din backupul telefonului în contul tău Google.",
+    buy=f"Cumpărăturile se fac prin Google Play Billing; nu primim date de plată. Se aplică {gp('politica de confidențialitate Google')}.",
+    share="Exporturile și textele părăsesc telefonul doar când le trimiți tu prin meniul de partajare al Android.",
+    review="Evaluările folosesc fereastra de evaluare din aplicație a Google Play, gestionată de Google.",
+    notif="Mementourile sunt notificări locale pe dispozitivul tău; de la Android 13, aplicația cere mai întâi permisiunea de a afișa notificări.")
+L["el"] = dict(about="Εφαρμογή και εκδότης", also="επίσης ως",
+    ident="Η παρούσα πολιτική απορρήτου ισχύει για την εφαρμογή Android {play} στο Google Play (πακέτο {pkg}) και για την εφαρμογή iPhone {ios} στο App Store. Στο Google Play η εφαρμογή εκδίδεται από την Baytech B.V. και στο App Store από τον Mustafa Utku Bayık. Επικοινωνία: {mail}.",
+    intro="Η έκδοση Android από το Google Play δεν περιέχει SDK ανάλυσης ή διαφήμισης και δεν στέλνει στατιστικά χρήσης: ό,τι καταχωρείς μένει στη συσκευή σου και τίποτα δεν αποστέλλεται σε εμάς. Τα μέρη αυτής της πολιτικής για τα στατιστικά χρήσης (Google Analytics for Firebase), τις αγορές μέσω Apple και τις αξιολογήσεις μέσω Apple ισχύουν μόνο για την έκδοση iPhone.",
+    backup="Αν η δημιουργία αντιγράφων ασφαλείας είναι ενεργή στις ρυθμίσεις του τηλεφώνου, το Android μπορεί να συμπεριλάβει τα δεδομένα της εφαρμογής στο αντίγραφο ασφαλείας στον λογαριασμό σου Google· αυτό το αντίγραφο το διαχειρίζεται η Google, όχι εμείς.",
+    nobackup="Στο Android τα δεδομένα της εφαρμογής εξαιρούνται από το αντίγραφο ασφαλείας του τηλεφώνου στον λογαριασμό σου Google.",
+    buy=f"Οι αγορές γίνονται μέσω του Google Play Billing· δεν λαμβάνουμε στοιχεία πληρωμής. Ισχύει η {gp('πολιτική απορρήτου της Google')}.",
+    share="Οι εξαγωγές και τα κείμενα φεύγουν από το τηλέφωνο μόνο όταν τα στέλνεις εσύ μέσω του μενού κοινοποίησης του Android.",
+    review="Οι αξιολογήσεις χρησιμοποιούν το παράθυρο αξιολόγησης εντός εφαρμογής του Google Play, το οποίο διαχειρίζεται η Google.",
+    notif="Οι υπενθυμίσεις είναι τοπικές ειδοποιήσεις στη συσκευή σου· από το Android 13 και μετά η εφαρμογή ζητά πρώτα άδεια για να εμφανίζει ειδοποιήσεις.")
+MIC_HLASKO = {
+    "sk": "Keď vyslovíš príkaz, aplikácia používa mikrofón (po tvojom povolení) len počas počúvania. Reč rozpoznáva hlasová služba telefónu, priamo v telefóne, ak je jazyk nainštalovaný; aplikácia zvuk nenahráva, neukladá ani neodosiela a dostane len rozpoznaný text, ktorý zostáva v telefóne. Len ak zapneš rozpoznávanie online (predvolene vypnuté), môže zvuk na rozpoznanie dostať táto služba (zvyčajne Google); k nám sa nikdy nedostane. Bez toho môžeš príkazy písať.",
+    "cs": "Když vyslovíš příkaz, aplikace používá mikrofon (po tvém svolení) jen během poslechu. Řeč rozpoznává hlasová služba telefonu, přímo v telefonu, pokud je jazyk nainstalovaný; aplikace zvuk nenahrává, neukládá ani neodesílá a dostane jen rozpoznaný text, který zůstává v telefonu. Jen pokud zapneš rozpoznávání online (ve výchozím stavu vypnuté), může zvuk k rozpoznání dostat tato služba (obvykle Google); k nám se nikdy nedostane. Bez toho můžeš příkazy psát.",
+    "pl": "Gdy wypowiadasz polecenie, aplikacja używa mikrofonu (po Twojej zgodzie) tylko podczas słuchania. Mowę rozpoznaje usługa mowy w telefonie, bezpośrednio na urządzeniu, jeśli język jest zainstalowany; aplikacja nie nagrywa, nie zapisuje ani nie wysyła dźwięku i otrzymuje tylko rozpoznany tekst, który zostaje w telefonie. Tylko jeśli włączysz rozpoznawanie online (domyślnie wyłączone), ta usługa (zwykle Google) może otrzymać dźwięk do rozpoznania; nigdy nie trafia on do nas. Bez tego możesz wpisywać polecenia.",
+    "hu": "Amikor kimondasz egy parancsot, az alkalmazás csak a hallgatás idejére használja a mikrofont (az engedélyed után). A beszédet a telefon beszédszolgáltatása ismeri fel, magán a telefonon, ha a nyelv telepítve van; az alkalmazás nem rögzít, nem ment és nem küld el hangot, csak a felismert szöveget kapja meg, amely a telefonon marad. Csak ha bekapcsolod az online felismerést (alapból ki van kapcsolva), kaphatja meg a hangot felismerésre ez a szolgáltatás (általában a Google); hozzánk soha nem jut el. Enélkül begépelheted a parancsokat.",
+    "ro": "Când rostești o comandă, aplicația folosește microfonul (după ce îți dai permisiunea) doar cât timp ascultă. Vorbirea este recunoscută de serviciul vocal al telefonului, chiar pe telefon, dacă limba este instalată; aplicația nu înregistrează, nu salvează și nu trimite sunetul și primește doar textul recunoscut, care rămâne pe telefon. Numai dacă activezi recunoașterea online (dezactivată implicit), acest serviciu (de obicei Google) poate primi sunetul pentru recunoaștere; nu ajunge niciodată la noi. Fără ea poți tasta comenzile.",
+    "el": "Όταν λες μια εντολή, η εφαρμογή χρησιμοποιεί το μικρόφωνο (αφού το επιτρέψεις) μόνο όσο ακούει. Την ομιλία την αναγνωρίζει η υπηρεσία ομιλίας του τηλεφώνου, πάνω στο ίδιο το τηλέφωνο όταν η γλώσσα είναι εγκατεστημένη· η εφαρμογή δεν ηχογραφεί, δεν αποθηκεύει και δεν στέλνει ήχο και λαμβάνει μόνο το κείμενο που αναγνωρίστηκε, το οποίο μένει στο τηλέφωνο. Μόνο αν ενεργοποιήσεις την online αναγνώριση (απενεργοποιημένη από προεπιλογή) μπορεί αυτή η υπηρεσία (συνήθως η Google) να λάβει τον ήχο για αναγνώριση· σε εμάς δεν φτάνει ποτέ. Χωρίς αυτήν μπορείς να πληκτρολογείς τις εντολές.",
+    "en": "When you speak a command, the app uses the microphone (after you allow it) only while it is listening. Speech is recognised by your phone's speech service, on the phone itself when the language is installed; the app does not record, save or send audio and receives only the recognised text, which stays on your phone. Only if you turn on online recognition (off by default) may that service (usually Google) receive the audio for recognition; it never reaches us. Without it you can type your commands.",
+}
+INTENTS_HLASKO = {
+    "sk": "Pripomienky a časovače, ktoré nastavíš, zazvonia ako miestne oznámenia; ak povolíš „Budíky a pripomienky“, presne načas, inak približne, a po reštarte telefónu sa nastavia znova. Udalosti v kalendári, správy a hovory sa otvoria vyplnené v aplikácii kalendára, správ alebo telefónu a potvrdíš ich ty; aplikácia nemá povolenie ku kalendáru, kontaktom, SMS ani telefónu. Kontakt, ktorý raz vyberieš v systémovom výbere, si aplikácia zapamätá (meno a číslo) len v telefóne. Nákupný zoznam opustí telefón len vtedy, keď ho sám pošleš cez ponuku zdieľania Androidu.",
+    "cs": "Připomínky a časovače, které nastavíš, zazvoní jako místní oznámení; pokud povolíš „Budíky a připomenutí“, přesně načas, jinak přibližně, a po restartu telefonu se nastaví znovu. Události v kalendáři, zprávy a hovory se otevřou vyplněné v aplikaci kalendáře, zpráv nebo telefonu a potvrdíš je ty; aplikace nemá oprávnění ke kalendáři, kontaktům, SMS ani telefonu. Kontakt, který jednou vybereš v systémovém výběru, si aplikace zapamatuje (jméno a číslo) jen v telefonu. Nákupní seznam opustí telefon jen tehdy, když ho sám pošleš přes nabídku sdílení Androidu.",
+    "pl": "Ustawione przez Ciebie przypomnienia i minutniki dzwonią jako lokalne powiadomienia; jeśli zezwolisz na „Alarmy i przypomnienia”, dokładnie o czasie, w przeciwnym razie w przybliżeniu, a po ponownym uruchomieniu telefonu są ustawiane od nowa. Wydarzenia w kalendarzu, wiadomości i połączenia otwierają się wypełnione w aplikacji kalendarza, wiadomości lub telefonu i to Ty je zatwierdzasz; aplikacja nie ma uprawnień do kalendarza, kontaktów, SMS ani telefonu. Kontakt wybrany raz w systemowym selektorze aplikacja zapamiętuje (imię i numer) tylko w telefonie. Lista zakupów opuszcza telefon tylko wtedy, gdy sam wyślesz ją przez menu udostępniania Androida.",
+    "hu": "Az általad beállított emlékeztetők és időzítők helyi értesítésként szólalnak meg; ha engedélyezed az „Ébresztések és emlékeztetők” lehetőséget, pontosan, különben hozzávetőleg, és a telefon újraindítása után újra beállítódnak. A naptáresemények, üzenetek és hívások kitöltve nyílnak meg a naptár-, üzenet- vagy telefonalkalmazásban, és te hagyod jóvá őket; az alkalmazásnak nincs naptár-, névjegy-, SMS- vagy telefonengedélye. A rendszer névjegyválasztójában egyszer kiválasztott névjegyet (nevet és számot) az alkalmazás csak a telefonon jegyzi meg. A bevásárlólista csak akkor hagyja el a telefont, ha te magad küldöd el az Android megosztás menüjén keresztül.",
+    "ro": "Mementourile și cronometrele pe care le setezi sună ca notificări locale; dacă permiți „Alarme și mementouri”, exact la timp, altfel aproximativ, și sunt setate din nou după repornirea telefonului. Evenimentele din calendar, mesajele și apelurile se deschid completate în aplicația de calendar, de mesaje sau de telefon și le confirmi tu; aplicația nu are permisiune pentru calendar, contacte, SMS sau telefon. Un contact ales o dată în selectorul de sistem este reținut de aplicație (nume și număr) doar pe telefon. Lista de cumpărături părăsește telefonul doar când o trimiți tu prin meniul de partajare al Android.",
+    "el": "Οι υπενθυμίσεις και τα χρονόμετρα που ορίζεις χτυπούν ως τοπικές ειδοποιήσεις· αν επιτρέψεις τα «Ξυπνητήρια και υπενθυμίσεις», ακριβώς στην ώρα τους, αλλιώς κατά προσέγγιση, και ορίζονται ξανά μετά από επανεκκίνηση του τηλεφώνου. Τα συμβάντα ημερολογίου, τα μηνύματα και οι κλήσεις ανοίγουν συμπληρωμένα στην εφαρμογή ημερολογίου, μηνυμάτων ή τηλεφώνου και τα επιβεβαιώνεις εσύ· η εφαρμογή δεν έχει άδεια για ημερολόγιο, επαφές, SMS ή τηλέφωνο. Μια επαφή που επιλέγεις μία φορά στον επιλογέα του συστήματος τη θυμάται η εφαρμογή (όνομα και αριθμό) μόνο στο τηλέφωνο. Η λίστα για ψώνια φεύγει από το τηλέφωνο μόνο όταν τη στέλνεις εσύ μέσω του μενού κοινοποίησης του Android.",
+    "en": "Reminders and timers you set ring as local notifications; if you allow “Alarms & reminders”, they ring at the exact time, otherwise approximately, and they are set again after the phone restarts. Calendar events, messages and calls open filled in in your calendar, messaging or phone app, and you confirm them yourself; the app has no calendar, contacts, SMS or phone permission. A contact you pick once in the system picker is remembered by the app (name and number) only on your phone. The shopping list leaves the phone only when you send it yourself through Android's share menu.",
+}
+for _l in MIC_HLASKO:
+    L[_l]["mic_hlasko"] = MIC_HLASKO[_l]
+    L[_l]["intents_hlasko"] = INTENTS_HLASKO[_l]
+
 
 def t(lang, key):
     v = L[lang].get(key) or AT.get(lang, {}).get(key)
