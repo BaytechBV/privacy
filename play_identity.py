@@ -170,6 +170,12 @@ APPS = {
         play={"nb": "Bilboka – EU-kontroll og dekk", "sv": "Bilboken – besiktning & däck", "da": "Bilbogen – syn og service",
               "fi": "Autokirja – katsastus", "en": "Bilboka – Car Service Log"},
         ios={"nb": "Bilboka", "sv": "Bilboken", "da": "Bilbogen", "fi": "Autokirja", "*": "Bilboka"}),
+    # added 2026-12-06: android/ (PR #6) has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the opt-in
+    # daily exam reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, no share export, one-time purchase
+    # nynorsktrenaren.full, no Play In-App Review library (review=False).
+    "nynorsktrenaren-no": dict(pkg="com.baytechbv.nynorsktrenaren", backup=True, notif="reminder", extra=[], review=False,
+        play={"nb": "Nynorsktrenaren – sidemål", "en": "Nynorsktrenaren – sidemål"},
+        ios={"*": "Nynorsktrenaren"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
