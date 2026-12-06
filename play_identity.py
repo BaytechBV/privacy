@@ -202,6 +202,13 @@ APPS = {
     "kodexo-cz": dict(pkg="com.baytechbv.kodexo", backup=True, review=False, notif=None, extra=["share"],
         play={"cs": "Kodexo – přestupky a zákony", "sk": "Kodexo – priestupky a zákony", "en": "Kodexo – CZ & SK Offences"},
         ios={"*": "Kodexo"}),
+    # added 2026-12-06: kirkeaar-nordic android (PR #9) has no google-services.json, AD_ID removed, POST_NOTIFICATIONS
+    # for the Saturday-evening reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, share card through
+    # the share sheet, one-time purchase com.baytechbv.kirkeaar.fullaccess, Play In-App Review (review-ktx).
+    "kirkeaar-nordic": dict(pkg="com.baytechbv.kirkeaar", backup=True, notif="reminder", extra=["share"],
+        play={"nb": "Kirkeåret: søndager og tekster", "da": "Kirkeåret – søndage og tekster",
+              "fi": "Kirkkovuosi – evankeliumit", "en": "Kirkeåret – Nordic Church Year"},
+        ios={"*": "Kirkeåret", "fi": "Kirkkovuosi"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
