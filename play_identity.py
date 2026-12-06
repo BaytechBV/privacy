@@ -176,6 +176,32 @@ APPS = {
     "nynorsktrenaren-no": dict(pkg="com.baytechbv.nynorsktrenaren", backup=True, notif="reminder", extra=[], review=False,
         play={"nb": "Nynorsktrenaren – sidemål", "en": "Nynorsktrenaren – sidemål"},
         ios={"*": "Nynorsktrenaren"}),
+    # added 2026-12-06: lkw-theorie-at android (f8f0573, PR #9) has no google-services.json, AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, no share
+    # export, one-time purchase brummiklar.full, Play In-App Review (review-ktx).
+    "lkw-theorie-at": dict(pkg="com.baytechbv.brummiklar", backup=True, notif="reminder", extra=[],
+        play={"de": "Brummiklar – Lkw-Führerschein", "en": "Brummiklar – Truck Licence AT"},
+        ios={"*": "Brummiklar"}),
+    # added 2026-12-06: patent-zeglarski-pl android (25e4cd2, PR #14) has no google-services.json, AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day and daily reminders (+ RECEIVE_BOOT_COMPLETED to re-arm them),
+    # allowBackup=true, no share export, one-time purchase zeglarztesty.full, Play In-App Review (review-ktx).
+    "patent-zeglarski-pl": dict(pkg="com.baytechbv.zeglarztesty", backup=True, notif="reminder", extra=[],
+        play={"pl": "Żeglarz Jachtowy Testy", "en": "Żeglarz – Sternik motorowodny"},
+        ios={"*": "Żeglarz Jachtowy Testy"}),
+    # added 2026-12-06: kastklar-eu android (PR #8) has no google-services.json, AD_ID removed, no notification, camera
+    # or microphone permission, allowBackup=false, share card / PDF / text through the share sheet (FileProvider),
+    # one-time purchase kastklar.full, no Play In-App Review.
+    "kastklar-eu": dict(pkg="com.baytechbv.kastklar", backup=False, review=False, notif=None, extra=["share"],
+        play={"da": "Kastklar – håndboldstatistik", "nl": "Handbalstat – statistieken", "nb": "Kastklar – håndballstatistikk",
+              "sv": "Kastklar – handbollsstatistik", "de": "Kastklar – Handballstatistik", "fr": "Kastklar – stats de handball",
+              "en": "Kastklar – handball stats"},
+        ios={"*": "Kastklar", "nl": "Handbalstat"}),
+    # added 2026-12-06: kodexo-cz android (PR #11) has no google-services.json, AD_ID removed, no notification, camera or
+    # microphone permission, allowBackup=true, pocket card PDF / text through the share sheet, one-time purchase
+    # kodexo.plus, no Play In-App Review.
+    "kodexo-cz": dict(pkg="com.baytechbv.kodexo", backup=True, review=False, notif=None, extra=["share"],
+        play={"cs": "Kodexo – přestupky a zákony", "sk": "Kodexo – priestupky a zákony", "en": "Kodexo – CZ & SK Offences"},
+        ios={"*": "Kodexo"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -388,6 +414,19 @@ MEDIA_BILBOK = {
 for _l, _v in MEDIA_BILBOK.items():
     L[_l]["media_bilbok"] = _v
 
+
+
+# Kodexo (2026-12-06): Czech backup sentence and the Slovak page section.
+L["cs"].setdefault("backup", "Pokud máš v nastavení telefonu zapnuté zálohování, může Android zahrnout data aplikace do zálohy do tvého účtu Google; tuto zálohu spravuje Google, ne my.")
+L["sk"] = dict(about="Aplikácia a vydavateľ", also="aj ako",
+    ident="Tieto zásady ochrany súkromia platia pre aplikáciu pre Android {play} na Google Play (balík {pkg}) a pre aplikáciu pre iPhone {ios} v App Store. Na Google Play aplikáciu vydáva Baytech B.V., v App Store Mustafa Utku Bayık. Kontakt: {mail}.",
+    intro="Verzia pre Android z Google Play neobsahuje žiadne analytické ani reklamné SDK a neodosiela štatistiky používania: čo zadáš, zostáva v tvojom zariadení a nič sa k nám neodosiela. Časti týchto zásad o štatistikách používania (Google Analytics for Firebase), nákupoch cez Apple a hodnoteniach cez Apple platia len pre verziu pre iPhone.",
+    backup="Ak máš v nastaveniach telefónu zapnuté zálohovanie, Android môže zahrnúť údaje aplikácie do zálohy do tvojho účtu Google; túto zálohu spravuje Google, nie my.",
+    nobackup="V Androide sú údaje aplikácie vylúčené zo zálohy telefónu do tvojho účtu Google.",
+    buy=f"Nákupy prebiehajú cez Google Play Billing; nedostávame žiadne platobné údaje. Platia {gp('zásady ochrany súkromia Google')}.",
+    share="Exporty a texty opustia telefón len vtedy, keď ich sám pošleš cez ponuku zdieľania Androidu.",
+    review="Hodnotenie používa dialóg na hodnotenie v aplikácii od Google Play, ktorý spravuje Google.",
+    notif="Pripomienky sú miestne oznámenia v tvojom zariadení; od Androidu 13 aplikácia najprv požiada o povolenie zobrazovať oznámenia.")
 
 def t(lang, key):
     v = L[lang].get(key) or AT.get(lang, {}).get(key)
