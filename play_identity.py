@@ -176,6 +176,12 @@ APPS = {
     "lkw-theorie-at": dict(pkg="com.baytechbv.brummiklar", backup=True, notif="reminder", extra=[],
         play={"de": "Brummiklar – Lkw-Führerschein", "en": "Brummiklar – Truck Licence AT"},
         ios={"*": "Brummiklar"}),
+    # added 2026-12-06: patent-zeglarski-pl android (25e4cd2, PR #14) has no google-services.json, AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day and daily reminders (+ RECEIVE_BOOT_COMPLETED to re-arm them),
+    # allowBackup=true, no share export, one-time purchase zeglarztesty.full, Play In-App Review (review-ktx).
+    "patent-zeglarski-pl": dict(pkg="com.baytechbv.zeglarztesty", backup=True, notif="reminder", extra=[],
+        play={"pl": "Żeglarz Jachtowy Testy", "en": "Żeglarz – Sternik motorowodny"},
+        ios={"*": "Żeglarz Jachtowy Testy"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
