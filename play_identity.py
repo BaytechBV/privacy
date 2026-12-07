@@ -257,6 +257,33 @@ APPS = {
               "hu": "Hlasko – hangalapú segéd", "ro": "Hlasko – asistent vocal", "el": "Hlasko – φωνητικός βοηθός",
               "en": "Hlasko – voice assistant"},
         ios={"*": "Hlasko"}),
+    # added 2026-12-06: declino-eu android has no google-services.json, AD_ID removed, CAMERA only while the scanner is open
+    # (ML Kit on-device text recognition, model bundled) + system photo picker, ML Kit Translate downloads its language model
+    # from Google once and then translates on the phone, ML Kit diagnostics to Google (declared in Data safety),
+    # allowBackup=false, no notifications, no share export, one-time purchase declino.plus, no Play In-App Review library.
+    "declino-eu": dict(pkg="com.baytechbv.declino", backup=False, notif=None, extra=["mlkit_declino"], review=False,
+        play={"de": "Declino – Latein verstehen", "nl": "Declino – Latijn begrijpen", "it": "Declino – capire il latino",
+              "es": "Declino – entender latín", "fr": "Declino – comprendre le latin", "pl": "Declino – zrozum łacinę",
+              "en": "Declino – Understand Latin"},
+        ios={"*": "Declino"}),
+    # added 2026-12-06: jaktpass-nordic android has no google-services.json (Firebase inactive), AD_ID removed, card photos
+    # through the ML Kit document scanner in Play services (no CAMERA permission) or the system photo picker, ML Kit
+    # diagnostics to Google (declared in Data safety), optional biometric lock, POST_NOTIFICATIONS for expiry reminders
+    # (+ RECEIVE_BOOT_COMPLETED), allowBackup=true, PDF overview through the share sheet, one-time purchase jaktpass.full,
+    # Play In-App Review (review-ktx).
+    "jaktpass-nordic": dict(pkg="com.baytechbv.jaktpass", backup=True, notif="reminder",
+        extra=["scan_jaktpass", "biometric", "share"],
+        play={"nb": "Jaktpass – våpen- og jegerkort", "sv": "Jaktpass – vapenlicens", "da": "Jaktpass – jagttegn og våben",
+              "de": "Jaktpass – Jagdkarte", "fi": "Jaktpass – metsästyskortti", "en": "Jaktpass – hunting cards"},
+        ios={"*": "Jaktpass"}),
+    # added 2026-12-06: dactyla-eu android has no google-services.json, AD_ID removed, CAMERA (front camera) only while
+    # practising, hand landmarks found on the phone with MediaPipe Hand Landmarker (model bundled, no network), frames
+    # never saved or sent, allowBackup=false, no notifications, no share export, one-time purchase dactyla.plus, no Play
+    # In-App Review library.
+    "dactyla-eu": dict(pkg="com.baytechbv.dactyla", backup=False, notif=None, extra=["camera_dactyla"], review=False,
+        play={"it": "Dactyla – alfabeto manuale", "pl": "Dactyla – alfabet palcowy", "es": "Dactyla – dactilología",
+              "de": "Dactyla – Fingeralphabet", "nl": "Dactyla – vingerspellen", "en": "Dactyla – Fingerspelling"},
+        ios={"*": "Dactyla"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -560,6 +587,38 @@ INTENTS_HLASKO = {
 for _l in MIC_HLASKO:
     L[_l]["mic_hlasko"] = MIC_HLASKO[_l]
     L[_l]["intents_hlasko"] = INTENTS_HLASKO[_l]
+
+# Declino, Jaktpass, Dactyla (2026-12-06): ML Kit text recognition / translation (Declino), ML Kit document scanner
+# (Jaktpass), MediaPipe hand recognition with the front camera (Dactyla).
+MLKIT_DECLINO = {
+    "de": "Die App nutzt die Kamera nur, solange der Scanner geöffnet ist, oder ein Foto, das du in der Fotoauswahl des Systems wählst. Der Text wird mit Google ML Kit direkt auf deinem Handy erkannt; Fotos und Texte werden weder gespeichert noch gesendet. Für die Übersetzung lädt ML Kit einmalig ein Sprachmodell von Google herunter und übersetzt danach auf dem Gerät. ML Kit kann Google technische Diagnosedaten senden (Geräte- und App-Informationen, Leistungswerte, eine Installationskennung), damit die Erkennung funktioniert; diese Daten erreichen uns nicht.",
+    "nl": "De app gebruikt de camera alleen zolang de scanner open is, of een foto die je kiest in de fotokiezer van het systeem. De tekst wordt met Google ML Kit op je telefoon zelf herkend; foto's en teksten worden niet bewaard of verstuurd. Voor de vertaling downloadt ML Kit eenmalig een taalmodel van Google en vertaalt daarna op het toestel. ML Kit kan Google technische diagnosegegevens sturen (apparaat- en app-informatie, prestatiegegevens, een installatie-ID) zodat de herkenning werkt; die gegevens komen niet bij ons.",
+    "it": "L'app usa la fotocamera solo mentre lo scanner è aperto, oppure una foto che scegli nel selettore di foto del sistema. Il testo viene riconosciuto con Google ML Kit direttamente sul telefono; foto e testi non vengono salvati né inviati. Per la traduzione ML Kit scarica una volta un modello linguistico da Google e poi traduce sul dispositivo. ML Kit può inviare a Google dati diagnostici tecnici (informazioni su dispositivo e app, prestazioni, un identificativo di installazione) per far funzionare il riconoscimento; questi dati non arrivano a noi.",
+    "es": "La app usa la cámara solo mientras el escáner está abierto, o una foto que eliges en el selector de fotos del sistema. El texto se reconoce con Google ML Kit en el propio teléfono; las fotos y los textos no se guardan ni se envían. Para la traducción, ML Kit descarga una vez un modelo de idioma de Google y después traduce en el dispositivo. ML Kit puede enviar a Google datos técnicos de diagnóstico (información del dispositivo y de la app, rendimiento, un identificador de instalación) para que el reconocimiento funcione; esos datos no nos llegan a nosotros.",
+    "fr": "L’app n’utilise l’appareil photo que lorsque le scanner est ouvert, ou une photo que vous choisissez dans le sélecteur de photos du système. Le texte est reconnu avec Google ML Kit directement sur le téléphone ; photos et textes ne sont ni enregistrés ni envoyés. Pour la traduction, ML Kit télécharge une fois un modèle de langue depuis Google, puis traduit sur l’appareil. ML Kit peut envoyer à Google des données techniques de diagnostic (informations sur l’appareil et l’app, performances, un identifiant d’installation) pour que la reconnaissance fonctionne ; ces données ne nous parviennent pas.",
+    "pl": "Aplikacja używa aparatu tylko wtedy, gdy skaner jest otwarty, albo zdjęcia, które wybierzesz w systemowym selektorze zdjęć. Tekst jest rozpoznawany przez Google ML Kit bezpośrednio w telefonie; zdjęcia i teksty nie są zapisywane ani wysyłane. Do tłumaczenia ML Kit jednorazowo pobiera model językowy od Google, a potem tłumaczy na urządzeniu. ML Kit może wysyłać do Google techniczne dane diagnostyczne (informacje o urządzeniu i aplikacji, wydajność, identyfikator instalacji), aby rozpoznawanie działało; te dane nie trafiają do nas.",
+    "en": "The app uses the camera only while the scanner is open, or a photo you choose in the system photo picker. The text is recognised with Google ML Kit on your phone itself; photos and texts are not saved or sent. For translation, ML Kit downloads a language model from Google once and then translates on the device. ML Kit may send Google technical diagnostics (device and app information, performance data, an installation identifier) so that recognition works; this data does not reach us.",
+}
+SCAN_JAKTPASS = {
+    "nb": "Bilder av kortene tar du med dokumentskanneren i Google Play-tjenester (appen selv har ingen kameratillatelse) eller velger i systemets bildevelger; bildene lagres bare i appen på telefonen og sendes ikke til oss. Skanneren (Google ML Kit) kan sende Google tekniske diagnosedata (enhets- og appinformasjon, ytelse, en installasjons-ID) slik at den fungerer; disse dataene når ikke oss.",
+    "sv": "Bilder av korten tar du med dokumentskannern i Google Play-tjänster (appen själv har ingen kamerabehörighet) eller väljer i systemets bildväljare; bilderna sparas bara i appen på telefonen och skickas inte till oss. Skannern (Google ML Kit) kan skicka tekniska diagnosdata till Google (enhets- och appinformation, prestanda, ett installations-ID) så att den fungerar; dessa data når inte oss.",
+    "da": "Billeder af kortene tager du med dokumentscanneren i Google Play-tjenester (appen selv har ingen kameratilladelse) eller vælger i systemets billedvælger; billederne gemmes kun i appen på telefonen og sendes ikke til os. Scanneren (Google ML Kit) kan sende Google tekniske diagnosedata (enheds- og appoplysninger, ydeevne, et installations-id), så den virker; disse data når ikke os.",
+    "de": "Fotos deiner Karten machst du mit dem Dokumentenscanner der Google-Play-Dienste (die App selbst hat keine Kameraberechtigung) oder wählst sie in der Fotoauswahl des Systems; die Bilder bleiben nur in der App auf deinem Handy und werden nicht an uns gesendet. Der Scanner (Google ML Kit) kann Google technische Diagnosedaten senden (Geräte- und App-Informationen, Leistungswerte, eine Installationskennung), damit er funktioniert; diese Daten erreichen uns nicht.",
+    "fi": "Korttien kuvat otat Google Play -palveluiden asiakirjaskannerilla (sovelluksella itsellään ei ole kameran käyttöoikeutta) tai valitset järjestelmän kuvavalitsimesta; kuvat tallentuvat vain sovellukseen puhelimessasi eikä niitä lähetetä meille. Skanneri (Google ML Kit) voi lähettää Googlelle teknisiä diagnostiikkatietoja (laite- ja sovellustiedot, suorituskyky, asennustunniste), jotta se toimii; nämä tiedot eivät tule meille.",
+    "en": "You take photos of your cards with the document scanner in Google Play services (the app itself has no camera permission) or choose them in the system photo picker; the pictures stay only in the app on your phone and are not sent to us. The scanner (Google ML Kit) may send Google technical diagnostics (device and app information, performance data, an installation identifier) so that it works; this data does not reach us.",
+}
+CAMERA_DACTYLA = {
+    "it": "L'app usa la fotocamera frontale (dopo il tuo permesso) solo mentre ti eserciti. La posizione della mano viene riconosciuta direttamente sul telefono con MediaPipe di Google, il cui modello è incluso nell'app; il riconoscimento non usa Internet. Le immagini della fotocamera vengono analizzate in memoria e mai salvate o inviate, né a noi né a Google.",
+    "pl": "Aplikacja używa przedniej kamery (po Twojej zgodzie) tylko podczas ćwiczeń. Układ dłoni jest rozpoznawany bezpośrednio w telefonie za pomocą MediaPipe od Google, którego model jest zawarty w aplikacji; rozpoznawanie nie korzysta z internetu. Obraz z kamery jest analizowany w pamięci i nigdy nie jest zapisywany ani wysyłany – ani do nas, ani do Google.",
+    "cs": "Aplikace používá přední kameru (po tvém svolení) jen během cvičení. Tvar ruky se rozpoznává přímo v telefonu pomocí MediaPipe od Googlu, jehož model je součástí aplikace; rozpoznávání nepoužívá internet. Obraz z kamery se analyzuje v paměti a nikdy se neukládá ani neodesílá – ani nám, ani Googlu.",
+    "es": "La app usa la cámara frontal (después de tu permiso) solo mientras practicas. La forma de la mano se reconoce en el propio teléfono con MediaPipe de Google, cuyo modelo va incluido en la app; el reconocimiento no usa Internet. Las imágenes de la cámara se analizan en memoria y nunca se guardan ni se envían, ni a nosotros ni a Google.",
+    "de": "Die App nutzt die Frontkamera (nach deiner Erlaubnis) nur, während du übst. Die Handform wird direkt auf deinem Handy mit MediaPipe von Google erkannt, dessen Modell in der App enthalten ist; die Erkennung nutzt kein Internet. Die Kamerabilder werden im Speicher ausgewertet und nie gespeichert oder gesendet, weder an uns noch an Google.",
+    "nl": "De app gebruikt de voorcamera (na je toestemming) alleen terwijl je oefent. De handvorm wordt op je telefoon zelf herkend met MediaPipe van Google, waarvan het model in de app zit; de herkenning gebruikt geen internet. De camerabeelden worden in het geheugen verwerkt en nooit bewaard of verstuurd, niet naar ons en niet naar Google.",
+    "en": "The app uses the front camera (after you allow it) only while you practise. Your handshape is recognised on the phone itself with Google's MediaPipe, whose model is included in the app; recognition does not use the internet. Camera images are analysed in memory and never saved or sent, neither to us nor to Google.",
+}
+for _k, _d in [("mlkit_declino", MLKIT_DECLINO), ("scan_jaktpass", SCAN_JAKTPASS), ("camera_dactyla", CAMERA_DACTYLA)]:
+    for _l, _v in _d.items():
+        L[_l][_k] = _v
 
 
 def t(lang, key):
