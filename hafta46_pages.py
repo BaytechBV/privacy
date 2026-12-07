@@ -241,6 +241,13 @@ NOSTATS = {
  "de": ("Keine Statistik", "Die App erfasst keine Nutzungsstatistik und enthält keine Analyse-Tools, keine Werbung und keine externen Links. Nichts wird an uns oder Dritte gesendet."),
  "pl": ("Brak statystyk", "Aplikacja nie zbiera statystyk użycia i nie zawiera narzędzi analitycznych, reklam ani linków zewnętrznych. Nic nie jest wysyłane do nas ani do innych."),
 }
+REGELK = {
+ "sv": ("Dina svar, framsteg per ämne, Fel-fickan (dina felsvar), resultat från provpass, provdatum och inställningar sparas bara på din iPhone. Vi kan inte se dem.", "situation besvarad, kortet visat, provpass startat och avslutat (resultatet som intervall), köperbjudandet visat", "situationstexter eller vilket kort du valde"),
+ "de": ("Deine Antworten, dein Fortschritt pro Thema, die Fehler-Tasche, Ergebnisse der Probeläufe, dein Prüfungsdatum und die Einstellungen werden nur auf deinem iPhone gespeichert. Wir können sie nicht sehen.", "Situation beantwortet, Karte gezeigt, Probelauf gestartet und beendet (Ergebnis als Bereich), Kaufangebot angezeigt", "Situationstexte oder welche Karte du gewählt hast"),
+ "nl": ("Je antwoorden, voortgang per onderwerp, het foutenzakje, resultaten van proefpassen, je examendatum en instellingen worden alleen op je iPhone opgeslagen. Wij kunnen ze niet zien.", "situatie beantwoord, kaart getoond, proefpas gestart en afgerond (resultaat als bereik), aankoopaanbod getoond", "situatieteksten of welke kaart je koos"),
+ "nb": ("Svarene dine, fremgang per emne, feillommen, resultater fra prøveøkter, prøvedato og innstillinger lagres bare på iPhonen din. Vi kan ikke se dem.", "situasjon besvart, kortet vist, prøveøkt startet og avsluttet (resultatet som intervall), kjøpstilbudet vist", "situasjonstekster eller hvilket kort du valgte"),
+ "pl": ("Twoje odpowiedzi, postępy w każdym temacie, kieszeń błędów, wyniki próbnych zestawów, data egzaminu i ustawienia są zapisywane wyłącznie na Twoim iPhonie. Nie mamy do nich dostępu.", "odpowiedź na sytuację, pokazanie kartki, rozpoczęcie i zakończenie próbnego zestawu (wynik jako przedział), wyświetlenie oferty zakupu", "tekstów sytuacji ani tego, którą kartę wybrano"),
+}
 APPS = {
  "botekalk-nordic": dict(name={"sv": "Böteskoll", "nb": "Bøtekalk", "da": "Bøtekalk", "fi": "Sakkolaskuri", "nl": "Bøtekalk", "de": "Bøtekalk"}, langs=["sv", "nb", "da", "fi", "nl", "de"], updated="2026-10-28", data={
    "sv": ("Dina beräkningar, sparade böter med förfallodag, checklistan och inställningar sparas bara på din iPhone. Vi kan inte se dem. Årets bötestabeller följer med appen och fungerar utan internet.", "beräkning gjord, land bytt, påminnelse inställd", "hastigheter, belopp, inkomst, registreringsnummer eller datum"),
@@ -382,7 +389,7 @@ APPS = {
           "nl": "Je kiest zelf het tijdstip en de dagen van de trainingsherinneringen en kunt ze altijd uitzetten."}),
  # ---- nightly apps 2026-10-22
  "antincendio-it": dict(name="Antincendio Pronto", langs=["it"], data=EXAM, updated="2026-10-22", notif=EXAMDAY),
- "regeltest-eu": dict(name="Regelklar", langs=["sv", "de", "nl", "nb", "pl"], data=EXAM, updated="2026-10-22", notif=EXAMDAY),
+ "regeltest-eu": dict(name="Regelklar", langs=["sv", "de", "nl", "nb", "pl"], data=REGELK, updated="2026-12-07", notif=EXAMDAY),
  "skismoring-nordic": dict(name={"nb": "Smørklar", "sv": "Vallaklar", "fi": "Smørklar"}, langs=["nb", "sv", "fi"], updated="2026-10-22", data={
    "nb": ("Det du legger inn (snø- og lufttemperatur, føretype og stil), voksboksen din (voksnavn du selv skriver inn, type, temperaturområde, beholdning), smøreloggen (dato, sted, forhold, voks, vurdering av feste og gli, notater) og innstillingene lagres bare på iPhonen din. Vi kan ikke se dem. Appen bruker ikke posisjon (GPS) og henter ingen værdata.", "føre valgt, anbefaling vist, smøring logget", "voksnavn, steder, notater"),
    "sv": ("Det du lägger in (snö- och lufttemperatur, företyp och stil), din vallabox (vallanamn som du själv skriver in, typ, temperaturintervall, lager), vallaloggen (datum, plats, förhållanden, valla, betyg på fäste och glid, anteckningar) och inställningarna sparas bara på din iPhone. Vi kan inte se dem. Appen använder inte plats (GPS) och hämtar ingen väderdata.", "före valt, rekommendation visad, vallning loggad", "vallanamn, platser, anteckningar"),
