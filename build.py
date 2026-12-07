@@ -192,7 +192,11 @@ APPS = {
         "de": ("Erinnerungen und Ton", "Die tägliche Erinnerung ist eine lokale Mitteilung, die dein iPhone selbst plant; dafür wird nichts gesendet. Schallsignale werden auf deinem Gerät als Ton erzeugt; die App nutzt kein Mikrofon."),
     }),
     "fischereischein": ("Fischereischein: Angelschein", ["de", "en"], {}),
-    "golf-platzreife": ("Platzreife: Golfregeln Quiz", ["de", "nl", "en"], {}),
+    "golf-platzreife": ("Platzreife: Golfregeln Quiz", ["de", "nl", "en"], {
+        "de": ("Erinnerung und Statistik-Schalter", "Die optionale tägliche Erinnerung ist eine lokale Mitteilung, die dein iPhone selbst plant; dafür wird nichts gesendet. Du legst sie in den Einstellungen fest und kannst sie jederzeit ausschalten. Die anonyme Nutzungsstatistik ist ab dem ersten Start eingeschaltet (in der Einführung erklärt) und lässt sich in den Einstellungen mit dem Schalter „Anonyme Nutzungsstatistik“ jederzeit ausschalten."),
+        "nl": ("Herinnering en statistiekschakelaar", "De optionele dagelijkse herinnering is een lokale melding die je iPhone zelf plant; daarvoor wordt niets verstuurd. Je stelt haar in bij Instellingen en kunt haar altijd uitzetten. De anonieme gebruiksstatistiek staat vanaf de eerste start aan (uitgelegd in de introductie) en zet je op elk moment uit bij Instellingen met de schakelaar ‘Anonieme gebruiksstatistiek’."),
+        "en": ("Reminder and statistics switch", "The optional daily reminder is a local notification scheduled by your iPhone; nothing is sent for it. You set it in Settings and can turn it off at any time. The anonymous usage statistics are on from the first launch (explained in the intro) and can be switched off at any time in Settings with the switch “Anonyme Nutzungsstatistik” (Dutch UI: “Anonieme gebruiksstatistiek”)."),
+    }),
     "duelighedsbevis-dk": ("Duelighedsbevis – Teori & Test", ["da", "en", "de"], {}),
     "metsastajatutkinto-fi": ("Metsästäjätutkinto 2026", ["fi", "sv", "en"], {
         "fi": ("Metsästysajat", "Lajikorttien metsästysajat ja rauhoitustiedot ovat sovelluksen mukana; sovellus ei hae tietoja verkosta. Tarkista voimassa oleva tilanne ennen metsälle lähtöä."),
@@ -223,10 +227,21 @@ def section(lang, name, extra, slug=None):
     return "".join(parts) + "</section>"
 
 
+POST = {"golf-platzreife": [
+    ("<p class='mu'>Stand: 2026-10-14</p>", "<p class='mu'>Stand: 2026-12-07</p>"),
+    ("<p class='mu'>Laatst bijgewerkt: 2026-10-14</p>", "<p class='mu'>Laatst bijgewerkt: 2026-12-07</p>"),
+    ("<p class='mu'>Last updated: 2026-10-14</p>", "<p class='mu'>Last updated: 2026-12-07</p>"),
+    ("(„Nutzungsstatistik senden“)", "(„Anonyme Nutzungsstatistik“)"),
+    ("(‘Gebruiksstatistieken versturen’)", "(‘Anonieme gebruiksstatistiek’)"),
+    ("(“Send usage statistics”)", "(“Anonyme Nutzungsstatistik”)"),
+]}
 for slug, (name, langs, extra) in APPS.items():
     os.makedirs(slug, exist_ok=True)
     nav = "".join(f"<a href='#{l}'>{l.upper()}</a>" for l in langs)
     body = "<hr>".join(section(l, name, extra, slug) for l in langs)
+    for old, new in POST.get(slug, []):
+        assert old in body, (slug, old)
+        body = body.replace(old, new)
     with open(f"{slug}/index.html", "w") as f:
         f.write(f"<!doctype html><html lang='{langs[0]}'><head><meta charset='utf-8'>"
                 f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
@@ -293,6 +308,15 @@ S = {
                priv="Integritetspolicy"),
 }
 
+_L = "<p><a href='../'>"
+SPOST = {"golf-platzreife": [
+    ("de", ("„Käufe wiederherstellen“", "„Kauf wiederherstellen“")),
+    ("de", (_L, "<h3>Wie schalte ich die Nutzungsstatistik aus?</h3><p>Öffne die Einstellungen und schalte „Anonyme Nutzungsstatistik“ aus. Danach werden keine Ereignisse mehr gesendet.</p>" + _L)),
+    ("nl", ("‘Aankopen herstellen’", "‘Aankoop herstellen’")),
+    ("nl", (_L, "<h3>Hoe zet ik de gebruiksstatistiek uit?</h3><p>Open Instellingen en zet ‘Anonieme gebruiksstatistiek’ uit. Daarna worden geen gebeurtenissen meer verstuurd.</p>" + _L)),
+    ("en", ("“Restore purchases”", "“Kauf wiederherstellen” (Dutch UI: “Aankoop herstellen”)")),
+    ("en", (_L, "<h3>How do I turn off the usage statistics?</h3><p>Open Settings and switch off “Anonyme Nutzungsstatistik” (Dutch UI: “Anonieme gebruiksstatistiek”). From then on no events are sent.</p>" + _L)),
+]}
 for slug, (name, langs, _) in APPS.items():
     os.makedirs(f"{slug}/support", exist_ok=True)
     secs = []
@@ -302,6 +326,10 @@ for slug, (name, langs, _) in APPS.items():
         secs.append(f"<section id='{l}' lang='{l}'><h1>{s['h']} – {name}</h1><p>{s['contact'].format(c=CONTACT)}</p>"
                     f"<h2>{s['faq']}</h2>{qa}<p><a href='../'>{s['priv']}</a></p></section>")
     nav = "".join(f"<a href='#{l}'>{l.upper()}</a>" for l in langs)
+    for l, (old_, new_) in SPOST.get(slug, []):
+        i = next(k for k, x in enumerate(langs) if x == l)
+        assert old_ in secs[i], (slug, old_)
+        secs[i] = secs[i].replace(old_, new_)
     with open(f"{slug}/support/index.html", "w") as f:
         f.write(f"<!doctype html><html lang='{langs[0]}'><head><meta charset='utf-8'>"
                 f"<meta name='viewport' content='width=device-width,initial-scale=1'><title>{name} – Support</title>"
