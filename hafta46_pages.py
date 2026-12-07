@@ -538,11 +538,11 @@ APPS = {
    "sv": ("Dina sökningar, favoritord, historik och inställningar sparas bara på din iPhone. Vi kan inte se dem. Ordlistorna och synonymlexikonen följer med appen (öppna licenser) och fungerar utan internet.", "sökning gjord, synonymer öppnade, anagram använt", "sökord, mönster eller favoritord"),
    "nl": ("Je zoekopdrachten, favoriete woorden, geschiedenis en instellingen worden alleen op je iPhone opgeslagen. Wij kunnen ze niet zien. De woordenlijsten en synoniemenwoordenboeken worden met de app meegeleverd (open licenties) en werken zonder internet.", "zoekopdracht uitgevoerd, synoniemen geopend, anagram gebruikt", "zoekwoorden, patronen of favoriete woorden"),
    "de": ("Deine Suchen, Lieblingswörter, der Verlauf und die Einstellungen werden nur auf deinem iPhone gespeichert. Wir können sie nicht sehen. Die Wortlisten und Synonymwörterbücher werden mit der App geliefert (offene Lizenzen) und funktionieren ohne Internet.", "Suche ausgeführt, Synonyme geöffnet, Anagramm genutzt", "Suchbegriffe, Muster oder Lieblingswörter")}),
- "skalklar-nordic": dict(name={"sv": "Skålklar", "da": "Skålklar", "fi": "Visklar", "nb": "Skålklar"}, langs=["sv", "da", "fi", "nb"], updated="2026-10-26", data={
-   "sv": ("Dina favoritvisor, festlistor och inställningar sparas bara på din iPhone. Vi kan inte se dem. Visorna och melodierna följer med appen och fungerar utan internet; appen spelar inte in ljud och använder inte mikrofonen. Festlistan delas som text eller PDF bara om du själv delar den.", "visa öppnad, festlista skapad, scenläge startat", "vistexter eller namn på festlistor"),
-   "da": ("Dine favoritviser, festlister og indstillinger gemmes kun på din iPhone. Vi kan ikke se dem. Viserne og melodierne følger med appen og virker uden internet; appen optager ikke lyd og bruger ikke mikrofonen. Festlisten deles som tekst eller PDF kun, hvis du selv deler den.", "vise åbnet, festliste oprettet, scenetilstand startet", "visetekster eller navne på festlister"),
-   "fi": ("Suosikkilaulusi, juhlalistat ja asetukset tallennetaan vain iPhoneesi. Emme näe niitä. Laulut ja melodiat tulevat sovelluksen mukana ja toimivat ilman internetyhteyttä; sovellus ei äänitä eikä käytä mikrofonia. Juhlalista jaetaan tekstinä tai PDF:nä vain, jos jaat sen itse.", "laulu avattu, juhlalista luotu, esitystila käynnistetty", "laulujen sanoja tai juhlalistojen nimiä"),
-   "nb": ("Favorittvisene dine, festlister og innstillinger lagres bare på iPhonen din. Vi kan ikke se dem. Visene og melodiene følger med appen og virker uten internett; appen tar ikke opp lyd og bruker ikke mikrofonen. Festlisten deles som tekst eller PDF bare hvis du deler den selv.", "vise åpnet, festliste opprettet, scenemodus startet", "visetekster eller navn på festlister")}),
+ "skalklar-nordic": dict(name={"sv": "Skålklar", "da": "Skålklar", "fi": "Skålklar", "nb": "Skålklar"}, langs=["sv", "da", "fi", "nb"], updated="2026-12-07", data={
+   "sv": ("Dina inställningar (häfte, antal platser) och kvällens bunt sparas bara på din iPhone. Vi kan inte se dem. Visorna följer med appen och fungerar utan internet; appen använder varken mikrofon, kamera, plats eller kontakter och spelar inga ljud. Bordsvändning läser bara telefonens rörelsesensor för att veta att den ligger plant (ingen behörighet krävs). Delningskortet skapas på din iPhone och delas bara om du själv delar det.", "lapp öppnad, Bordsvändning startad, Versaxen använd", "söktexter, namn på valda visor"),
+   "da": ("Dine indstillinger (hæfte, antal pladser) og aftenens bunke gemmes kun på din iPhone. Vi kan ikke se dem. Sangene følger med appen og virker uden internet; appen bruger hverken mikrofon, kamera, placering eller kontakter og afspiller ingen lyd. Bordvending læser kun telefonens bevægelsessensor for at vide, at den ligger fladt (ingen tilladelse kræves). Delekortet laves på din iPhone og deles kun, hvis du selv deler det.", "sang åbnet, Bordvending startet, Verssaksen brugt", "søgetekster eller navne på valgte sange"),
+   "fi": ("Asetuksesi (vihko, paikkojen määrä) ja illan nippu tallennetaan vain iPhoneesi. Emme näe niitä. Laulut tulevat sovelluksen mukana ja toimivat ilman internetyhteyttä; sovellus ei käytä mikrofonia, kameraa, sijaintia eikä yhteystietoja eikä soita ääniä. Pöytäkierto lukee vain puhelimen liikeanturia tietääkseen, että puhelin on tasaisella (lupaa ei tarvita). Jakokortti luodaan iPhonessasi ja jaetaan vain, jos jaat sen itse.", "laulu avattu, Pöytäkierto käynnistetty, Säkeistösakset käytetty", "hakutekstejä tai valittujen laulujen nimiä"),
+   "nb": ("Innstillingene dine (hefte, antall plasser) og kveldens bunke lagres bare på iPhonen din. Vi kan ikke se dem. Sangene følger med appen og virker uten internett; appen bruker verken mikrofon, kamera, posisjon eller kontakter og spiller ingen lyd. Bordvending leser bare telefonens bevegelsessensor for å vite at den ligger flatt (ingen tillatelse kreves). Delekortet lages på iPhonen din og deles bare hvis du deler det selv.", "sang åpnet, Bordvending startet, Verssaksa brukt", "søketekster eller navn på valgte sanger")}),
  "kastklar-eu": dict(name={"da": "Kastklar", "nl": "Handbalstat", "nb": "Kastklar", "sv": "Kastklar", "de": "Kastklar", "fr": "Kastklar"}, langs=["da", "nl", "nb", "sv", "de", "fr"], updated="2026-10-28", data={
    "da": ("Truppen (navne, trøjenumre, positioner), kampene og alle registreringer (mål, skud, redninger, udvisninger, kort, positioner), holdnavnet og indstillingerne gemmes kun på din iPhone. Vi kan ikke se dem. Delekort, PDF og tekst laves på din iPhone og forlader den kun, når du selv trykker Del. Del kun navne og billeder af børn med forældrenes samtykke.", "kamp startet, registrering lavet, kamp afsluttet", "spiller-, hold- eller modstandernavne, trøjenumre, resultater"),
    "nl": ("De selectie (namen, rugnummers, posities), de wedstrijden en alle invoer (goals, schoten, reddingen, tijdstraffen, kaarten, posities), de teamnaam en de instellingen worden alleen op je iPhone opgeslagen. Wij kunnen ze niet zien. Deelkaart, pdf en tekst maakt de app op je iPhone; ze verlaten je apparaat alleen als je zelf op Deel tikt. Deel namen en foto's van kinderen alleen met toestemming van de ouders.", "wedstrijd gestart, invoer gedaan, wedstrijd afgesloten", "namen van spelers, teams of tegenstanders, rugnummers, uitslagen"),
@@ -1059,6 +1059,22 @@ def page(title, lang0, nav, body):
             f"<title>{html.escape(title)}</title><style>{CSS}</style></head><body><nav>{nav}</nav>{body}</body></html>")
 
 
+SKAL_POST = [("Skicka användningsstatistik", "Anonym statistik"), ("Send brugsstatistik", "Anonym statistik"),
+             ("Lähetä käyttötilastoja", "Nimetön tilasto"), ("Send bruksstatistikk", "Anonym statistikk"),
+             ("Palauta ostokset", "Palauta ostot")]  # the rebuilt Skålklar (2026-12-07): Settings row names as in the app
+
+
+def _skal(slug, htmls):
+    if slug != "skalklar-nordic":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in SKAL_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -1091,6 +1107,7 @@ for slug, a in APPS.items():
         qa = "".join(f"<h3>{q}</h3><p>{ans}</p>" for q, ans in (t["q"] if a.get("stats", True) else t["q"][:-1]))
         sups.append(f"<section id='{l}' lang='{l}'><h1>{t['sup']} – {html.escape(name)}</h1><p>{t['sup_t'].format(c=CONTACT)}</p>"
                     f"<h2>{t['faq']}</h2>{qa}<p><a href='../'>{t['priv']}</a></p></section>")
+    secs, sups = _skal(slug, secs), _skal(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
