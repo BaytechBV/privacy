@@ -1048,6 +1048,11 @@ APPS_NEW.update({
   'cs': 'Postup, kartičky a výsledky testů se synchronizují přes iCloud od Applu (CloudKit, soukromá databáze) do tvého vlastního účtu iCloud. Nemáme k nim přístup. Když je iCloud vypnutý, vše zůstává v telefonu.',
   'en': 'Progress, cards and test results sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your phone.'},
   notif={'sk': 'Platí to aj pre dennú pripomienku učenia.', 'cs': 'Platí to i pro denní připomínku učení.', 'en': 'This includes the daily study reminder.'}),
+ 'pka-de': dict(name='PKA Prüfung – Warenwirtschaft', langs=['de'], updated='2026-12-10', data={
+  'de': ('PKA Prüfung fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos oder Kontakte ab. Die einzige optionale Berechtigung sind Erinnerungen (zum Beispiel zum Meldebestand), und nur wenn du sie selbst einschaltest. Antworten, Fehlerliste, Prüfungssätze und Rechenergebnisse bleiben auf deinem iPhone.', 'Bildschirm geöffnet, Frage beantwortet (richtig/falsch), Prüfungssatz beendet (Ergebnisspanne), Kaufschritte', 'Antworttexte, Rechenergebnisse, Prüfungstermin oder persönliche Daten'),
+ }, icloud={
+  'de': 'Fortschritt, Fehlerliste und Einstellungen werden über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles auf dem Telefon.'},
+  notif={'de': 'Das gilt auch für die Erinnerung „Meldebestand erreicht“.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
