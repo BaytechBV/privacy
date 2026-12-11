@@ -1055,8 +1055,7 @@ APPS_NEW.update({
   notif={'de': 'Das gilt auch für die Erinnerung „Meldebestand erreicht“.'}),
  'aca-certificate-gb': dict(name='ACA Certificate Level Prep', langs=['en'], updated='2026-12-10', data={
   'en': ('ACA Certificate Level Prep asks for no access to the camera, microphone, location, photos or contacts. The only optional permission is notifications for the daily study reminder, and only if you turn it on yourself. Answers, mock results, your suspense list and your exam date stay on your device.', 'module opened, question answered (right/wrong), worked example opened, mock finished (score band), paywall steps', 'answer content, exam date or personal data')
-  }, icloud={
-  'en': 'Progress, answers and mock results sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
+  },
   notif={'en': 'This includes the daily study reminder. The app is independent and not affiliated with ICAEW or any exam provider.'}),
 })
 T.update(T_NEW)
