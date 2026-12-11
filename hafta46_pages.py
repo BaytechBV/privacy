@@ -1062,6 +1062,11 @@ APPS_NEW.update({
   }, icloud={
   'en': 'Progress, near-miss log and open-book drafts sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
   notif={'en': 'This includes the daily walk reminder and the open-book exam window reminder. The app is independent and not affiliated with NEBOSH or any exam provider.'}),
+ 'cemap-gb': dict(name='Mortwise – CeMAP 1, 2 & 3', langs=['en'], updated='2026-12-11', data={
+  'en': ('Mortwise asks for no access to the camera, microphone, location, photos or contacts. The only optional permission is notifications for the daily revision reminder and the exam-day reminder, and only if you turn them on yourself. Answers, mock results, your snag list and your exam date stay on your device and in your own iCloud account.', 'unit opened, question answered (right/wrong), client case finished, mock finished (score band), paywall steps', 'answer content, exam date, client figures you type in or personal data')
+  }, icloud={
+  'en': 'Progress, snag list and saved case state sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
+  notif={'en': 'This includes the daily revision reminder and the exam-day reminder. The app is independent and not affiliated with LIBF, the FCA or any awarding body.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
