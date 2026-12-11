@@ -1057,6 +1057,11 @@ APPS_NEW.update({
   'en': ('ACA Certificate Level Prep asks for no access to the camera, microphone, location, photos or contacts. The only optional permission is notifications for the daily study reminder, and only if you turn it on yourself. Answers, mock results, your suspense list and your exam date stay on your device.', 'module opened, question answered (right/wrong), worked example opened, mock finished (score band), paywall steps', 'answer content, exam date or personal data')
   },
   notif={'en': 'This includes the daily study reminder. The app is independent and not affiliated with ICAEW or any exam provider.'}),
+ 'nebosh-gc-gb': dict(name='Riskboard – NEBOSH GC Prep', langs=['en'], updated='2026-12-11', data={
+  'en': ('Riskboard asks for no access to the camera, microphone, location, photos or contacts. The only optional permission is notifications for the daily walk and the open-book exam window reminder, and only if you turn them on yourself. Answers, mock results, your near-miss log and your exam date stay on your device and in your own iCloud account.', 'topic opened, question answered (right/wrong), scenario set finished, open-book practice paper finished (score band), paywall steps', 'answer content, exam date, free text you write or personal data')
+  }, icloud={
+  'en': 'Progress, near-miss log and open-book drafts sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
+  notif={'en': 'This includes the daily walk reminder and the open-book exam window reminder. The app is independent and not affiliated with NEBOSH or any exam provider.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
