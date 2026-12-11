@@ -1076,6 +1076,11 @@ APPS_NEW.update({
   }, icloud={
   'en': 'Progress, snag list and saved case state sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
   notif={'en': 'This includes the daily revision reminder and the exam-day reminder. The app is independent and not affiliated with LIBF, the FCA or any awarding body.'}),
+ 'anre-electrician-ro': dict(name='Voltaro – grile electrician', langs=['ro'], updated='2026-12-11', data={
+  'ro': ('Voltaro nu cere acces la cameră, microfon, locație, fotografii sau contacte. Singura permisiune opțională este notificarea pentru mementoul zilnic de studiu, doar dacă o activezi tu. Răspunsurile, rezultatele simulărilor, greșelile tale și data examenului rămân pe dispozitivul tău și în propriul tău cont iCloud. Aplicația este independentă și nu este afiliată ANRE.', 'ecran deschis, grilă răspunsă (corect/greșit), simulare terminată (interval de scor), pașii ecranului de plată', 'conținutul răspunsurilor, data examenului sau alte texte introduse de tine')
+  }, icloud={
+  'ro': 'Progresul, greșelile și profilul (grad, tip, data examenului) se sincronizează prin iCloud de la Apple (CloudKit, bază de date privată) în propriul tău cont iCloud. Nu avem acces. Cu iCloud oprit, totul rămâne pe telefon.'},
+  notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând din Configurări.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
