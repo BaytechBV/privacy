@@ -1091,9 +1091,9 @@ APPS_NEW.update({
   'en': 'Progress, snag list and saved case state sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
   notif={'en': 'This includes the daily revision reminder and the exam-day reminder. The app is independent and not affiliated with LIBF, the FCA or any awarding body.'}),
  'anre-electrician-ro': dict(name='Voltaro – grile electrician', langs=['ro'], updated='2026-12-12', data={
-  'ro': ('Voltaro nu cere acces la cameră, microfon, locație, fotografii sau contacte. Singura permisiune opțională este notificarea pentru mementoul zilnic de studiu, doar dacă o activezi tu. Răspunsurile, rezultatele simulărilor, greșelile tale și data examenului rămân pe dispozitivul tău. Aplicația este independentă și nu este afiliată ANRE.', 'ecran deschis, grilă răspunsă (corect/greșit), simulare terminată (interval de scor), pașii ecranului de plată', 'conținutul răspunsurilor, data examenului sau alte texte introduse de tine')
+  'ro': ('Voltaro nu cere acces la cameră, microfon, locație, fotografii sau contacte. Singura permisiune opțională este notificarea pentru mementoul zilnic de studiu, doar dacă o activezi tu. Răspunsurile, rezultatele simulărilor, greșelile tale și data examenului rămân pe dispozitivul tău. Aplicația este independentă și nu este afiliată ANRE.', 'ecran deschis, grilă răspunsă (corect/greșit), simulare terminată (interval de scor), pașii ecranului de plată', 'conținutul răspunsurilor, data examenului')
   },
-notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând din Configurări.'}),
+notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând din Servicii interne › Memento.'}),
  'tuzvedelmi-hu': dict(name='Tűzvédelmi szakvizsga – Lángőr', langs=['hu'], updated='2026-12-12', data={
   'hu': ('A Lángőr nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a bizonyítvány-lejárati emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban marad. A kérdések az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
   }, icloud={
@@ -1146,12 +1146,18 @@ SKAL_POST = [("Skicka användningsstatistik", "Anonym statistik"), ("Send brugss
              ("Palauta ostokset", "Palauta ostot")]  # the rebuilt Skålklar (2026-12-07): Settings row names as in the app
 
 
+VOLT_POST = [("Setări › Trimite statistici de utilizare", "Servicii interne › Analiză anonimă (Firebase)"),
+             ("Deschide Setări în aplicație și atinge „Restaurează achizițiile”.",
+              "Pe ecranul de plată atinge „Restaurează” sau deschide Servicii interne și atinge „Restabilește achizițiile”.")]  # Voltaro: Settings row names as in the app
+
+
 def _skal(slug, htmls):
-    if slug != "skalklar-nordic":
+    posts = {"skalklar-nordic": SKAL_POST, "anre-electrician-ro": VOLT_POST}.get(slug)
+    if posts is None:
         return htmls
     out = []
     for h in htmls:
-        for old, new in SKAL_POST:
+        for old, new in posts:
             h = h.replace(old, new)
         out.append(h)
     return out

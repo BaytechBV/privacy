@@ -1,0 +1,45 @@
+{
+ "ro": {
+  "title": "Voltaro – grile electrician autorizat, simulări și manevre",
+  "description": "600 de grile cu temei legal, 15 simulări de 25 de întrebări, 120 de fișe, 30 de manevre și 40 de probleme de calcul pentru examenul de electrician autorizat, grad I–IV.",
+  "h1": "Grile pentru examenul de electrician autorizat",
+  "lead": "Voltaro te pregătește pentru examenul scris cu 600 de grile cu 3 variante, fiecare cu articolul de lege și o explicație scurtă. Totul rămâne pe iPhone-ul tău, fără cont.",
+  "definition": "Voltaro este o aplicație independentă pentru iPhone, în limba română, pentru pregătirea examenului de electrician autorizat (grad I, II, III, IV; tip A și B). Conține grile scrise de noi, cu trimitere la articolul de lege, simulări de 25 de întrebări în 60 de minute cu pragul de 18 din 25, fișe normative, manevre pe schema monofilară și probleme de calcul. Nu este afiliată ANRE și nu este chestionarul oficial.",
+  "benefits": [
+   {
+    "t": "600 de grile cu temei legal",
+    "d": "Fiecare grilă are 3 variante, articolul pe care se sprijină și o explicație scurtă."
+   },
+   {
+    "t": "15 simulări de 25 de întrebări",
+    "d": "60 de minute și pragul de 18 din 25, cu rezultat pe capitole."
+   },
+   {
+    "t": "30 de manevre pe schema monofilară",
+    "d": "Execuți pașii de comutare în ordinea corectă, ca la tabloul real."
+   },
+   {
+    "t": "120 de fișe și 40 de probleme",
+    "d": "Fișe normative pe scurt și calcule cu rezultat verificat."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Cine a scris grilele?",
+    "a": "Grilele sunt scrise de noi, cu trimitere la articolul de lege. Aplicația nu conține chestionarul oficial și nu este afiliată ANRE."
+   },
+   {
+    "q": "Am nevoie de cont?",
+    "a": "Nu. Nu există cont și nici server: progresul rămâne pe iPhone-ul tău."
+   },
+   {
+    "q": "Cât costă versiunea completă?",
+    "a": "Este o singură plată în aplicație, fără abonament; prețul îl vezi în App Store. Poți începe cu o parte din conținut fără să cumperi nimic."
+   },
+   {
+    "q": "Ce date trimite aplicația?",
+    "a": "Doar statistici anonime de utilizare (Firebase), fără răspunsurile tale; le poți opri din Servicii interne › Analiză anonimă."
+   }
+  ]
+ }
+}
