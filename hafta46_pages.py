@@ -1086,6 +1086,11 @@ APPS_NEW.update({
   }, icloud={
   'hu': 'A haladás, a hibalista és a bizonyítvány dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
   notif={'hu': 'A napi felkészülési és a bizonyítvány-lejárati emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Műhelyben bármikor kikapcsolható.'}),
+ 'vadaszvizsga-hu': dict(name='Vadászvizsga – Vadles', langs=['hu'], updated='2026-12-12', data={
+  'hu': ('A Vadles nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések és a felismerő képek az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  }, icloud={
+  'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+  notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
