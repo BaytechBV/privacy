@@ -1121,6 +1121,11 @@ APPS_NEW.update({
   }, icloud={
   'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
   notif={'hu': 'A napi felkészülési emlékeztetőről van szó; helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
+ 'fonia-aeronautica-it': dict(name='Fonia aeronautica – Radiopista', langs=['it'], updated='2026-12-12', data={
+  'it': ("Radiopista non chiede l'accesso a fotocamera, microfono, posizione, foto o contatti. L'unica autorizzazione facoltativa sono le notifiche per il promemoria di studio giornaliero e per quello prima dell'esame, e solo se le attivi tu. Le tue risposte, i progressi, l'elenco degli errori, i risultati delle simulazioni e la data dell'esame restano sul tuo dispositivo e nel tuo account iCloud. Domande, scenari radio e contenuti arrivano con l'app e funzionano senza internet. La lettura ad alta voce usa la voce dell'iPhone e il microfono non viene usato. L'app è indipendente e non è collegata ad alcuna autorità o organizzatore di esami.", 'domanda risposta, simulazione avviata e conclusa (risultato come fascia), schermata di acquisto vista, visualizzazione di schermata e tocco di un pulsante', 'testo di domande o risposte, data dell\'esame o tuoi dati personali')
+  }, icloud={
+  'it': 'I progressi, l\'elenco degli errori e la data dell\'esame si sincronizzano tramite iCloud di Apple (CloudKit, database privato) nel tuo account iCloud. Non abbiamo accesso. Con iCloud disattivato tutto resta solo sul telefono.'},
+  notif={'it': 'Si tratta del promemoria di studio giornaliero e di quello prima dell\'esame; entrambi sono notifiche locali sul tuo iPhone e si disattivano in qualsiasi momento in Impostazioni.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
