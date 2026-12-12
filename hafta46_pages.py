@@ -1126,6 +1126,11 @@ APPS_NEW.update({
   }, icloud={
   'it': 'I progressi, l\'elenco degli errori e la data dell\'esame si sincronizzano tramite iCloud di Apple (CloudKit, database privato) nel tuo account iCloud. Non abbiamo accesso. Con iCloud disattivato tutto resta solo sul telefono.'},
   notif={'it': 'Si tratta del promemoria di studio giornaliero e di quello prima dell\'esame; entrambi sono notifiche locali sul tuo iPhone e si disattivano in qualsiasi momento in Impostazioni.'}),
+ 'mednieku-eksamens-lv': dict(name='Stirnāns – mednieku eksāmens', langs=['en'], updated='2026-12-12', data={
+  'en': ("Stirnāns does not ask for access to the camera, microphone, location, health data, photos or contacts. The only optional permission is notifications for the daily practice reminder, and only if you switch it on yourself. Your answers, progress, mistake list, practice exam results and exam date stay on your device and in your own iCloud account. The questions, summaries and maps ship with the app and work offline. The app is independent and is not affiliated with any authority or exam board.", 'question answered, practice exam started and finished (result as a band), paywall viewed, screen views and button taps', 'question or answer text, your exam date or any of your own entries')
+  }, icloud={
+  'en': 'Progress, the mistake list and the exam date sync through Apple iCloud (CloudKit, private database) in your own iCloud account. We have no access to it. With iCloud switched off, everything stays on your phone only.'},
+  notif={'en': 'This covers the daily practice reminder; it is a local notification on your iPhone and can be turned off at any time in Settings.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
