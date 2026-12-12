@@ -1116,6 +1116,11 @@ APPS_NEW.update({
   notif={'hr': 'Riječ je o dnevnom podsjetniku za vježbu i podsjetniku uoči ispita; oba su lokalne obavijesti na tvom iPhoneu i mogu se bilo kada isključiti u Postavkama.',
   'de': 'Es geht um die tägliche Übungserinnerung und die Erinnerung vor der Prüfung; beides sind lokale Mitteilungen auf deinem iPhone und lassen sich jederzeit in den Einstellungen ausschalten.',
   'en': 'This covers the daily practice reminder and the reminder before the exam; both are local notifications on your iPhone and can be turned off at any time in Settings.'}),
+ 'kishajo-hu': dict(name='Kishajó vizsga – Horgonyzó', langs=['hu'], updated='2026-12-12', data={
+  'hu': ('A Horgonyzó nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések, a jelzések és a térképek az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve, képernyőmegtekintés és gombérintés', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  }, icloud={
+  'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+  notif={'hu': 'A napi felkészülési emlékeztetőről van szó; helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
