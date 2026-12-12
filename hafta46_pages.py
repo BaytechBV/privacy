@@ -714,8 +714,22 @@ T_NEW = {
      ("Πώς παίρνω πίσω τα χρήματά μου;", "Τις επιστροφές χρημάτων τις χειρίζεται η Apple: <a href='https://reportaproblem.apple.com'>reportaproblem.apple.com</a>."),
      ("Πού αποθηκεύονται τα δεδομένα μου;", "Στη συσκευή σου. Αν διαγράψεις την εφαρμογή, διαγράφονται."),
      ("Πώς απενεργοποιώ τα στατιστικά χρήσης;", "Ρυθμίσεις › Αποστολή στατιστικών χρήσης.")], priv="Πολιτική απορρήτου"),
+ "hr": dict(h="Pravila privatnosti", upd="Zadnje ažuriranje", sum="Ukratko",
+  sum_t="{name} ne traži račun i za njega nemamo vlastiti poslužitelj. Što uneseš, ostaje na tvom iPhoneu. Do nas stiže samo anonimna statistika korištenja koju možeš isključiti.",
+  data="Tvoji podaci", stats="Statistika korištenja",
+  stats_t="Koristimo Google Analytics for Firebase (FirebaseAnalyticsCore, bez oglasnog identifikatora) tvrtke Google Ireland Ltd. Prikuplja: nasumični identifikator instalacije koji aplikacija stvara (nije oglasni identifikator), koje zaslone i tipke koristiš, korake tijeka (npr. {funnel}), događaje kupnje u aplikaciji (proizvod i cijena), približnu lokaciju (država/regija) koju Google procjenjuje iz IP adrese te tehničke podatke o instalaciji (Firebase Installations). Događaji nikada ne sadrže {never} ni drugi tekst koji upišeš. Podaci nisu povezani s tobom, ne koristimo ih za praćenje niti oglašavanje; Google ih obrađuje u naše ime i čuva najviše 14 mjeseci. Pravna osnova: naš legitimni interes za poboljšanje aplikacije (čl. 6. st. 1. t. f GDPR); Google podatke može obrađivati i u SAD-u na temelju okvira EU–SAD o privatnosti podataka. Isključivanje u aplikaciji: Postavke › Slanje statistike korištenja.",
+  buy="Kupnje", buy_t="Kupnje obrađuje Apple. Ne primamo podatke o plaćanju; aplikacija samo pita Apple je li kupnja otključana.",
+  notif="Obavijesti", notif_t="Podsjetnici su lokalne obavijesti zakazane na tvom iPhoneu; nama se ništa ne šalje.",
+  icloud="iCloud", rights="Tvoja prava i kontakt",
+  rights_t="Ako izbrišeš unos u aplikaciji, nestaje; ako izbrišeš aplikaciju, nestaje sve što je bilo spremljeno na tvom iPhoneu. Statistici korištenja možeš se bilo kada usprotiviti isključivanjem (čl. 21. GDPR). Pitanja: <a href='mailto:{c}'>{c}</a>. Voditelj obrade: Mustafa Utku Bayık (BaytechBV).",
+  sup="Podrška", sup_t="Imaš pitanje ili problem? Piši nam na <a href='mailto:{c}'>{c}</a>. Obično odgovaramo unutar 2 radna dana.", faq="Česta pitanja",
+  q=[("Kako vraćam kupnju?", "U aplikaciji otvori Postavke i dodirni „Vrati kupnju”. Koristi isti Apple ID kojim si kupio/kupila."),
+     ("Vrijedi li kupnja i na mojim drugim uređajima?", "Da. Jednokratna kupnja vezana je uz tvoj Apple ID. Vrati je na svakom uređaju."),
+     ("Kako dobivam povrat novca?", "Povrate obrađuje Apple: <a href='https://reportaproblem.apple.com'>reportaproblem.apple.com</a>."),
+     ("Gdje se pohranjuju moji podaci?", "Na tvom uređaju. Brisanjem aplikacije brišu se i oni."),
+     ("Kako isključujem statistiku korištenja?", "Postavke › Slanje statistike korištenja.")], priv="Pravila privatnosti"),
 }
-LBL_NEW = {"sk": "SK", "hu": "HU", "ro": "RO", "el": "EL"}
+LBL_NEW = {"hr": "HR", "sk": "SK", "hu": "HU", "ro": "RO", "el": "EL"}
 
 U = "2026-11-03"
 APPS_NEW = {
@@ -1091,6 +1105,17 @@ APPS_NEW.update({
   }, icloud={
   'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
   notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
+ 'voditelj-brodice-hr': dict(name='Kormilo – voditelj brodice', langs=['hr', 'de', 'en'], updated='2026-12-12', data={
+  'hr': ('Kormilo ne traži pristup kameri, mikrofonu, lokaciji, fotografijama ni kontaktima. Jedino izborno dopuštenje su obavijesti za dnevni podsjetnik za vježbu i podsjetnik uoči ispita, i to samo ako ga sam uključiš. Tvoji odgovori, napredak, popis pogrešaka, rezultati probnih ispita i datum ispita ostaju na tvom uređaju i u tvom iCloud računu. Pitanja dolaze s aplikacijom i rade bez interneta. Glasovno čitanje koristi glas samog iPhonea, a mikrofon se ne koristi. Aplikacija je neovisna i nije povezana s nijednim tijelom vlasti ni organizatorom ispita.', 'pitanje odgovoreno, probni ispit pokrenut i završen (rezultat kao raspon), prikazan zaslon kupnje', 'tekst pitanja ili odgovora, datum ispita ili tvoji podaci'),
+  'de': ('Kormilo fragt nicht nach Zugriff auf Kamera, Mikrofon, Standort, Fotos oder Kontakte. Die einzige optionale Berechtigung sind Mitteilungen für die tägliche Übungserinnerung und die Erinnerung vor der Prüfung, und nur, wenn du sie selbst einschaltest. Deine Antworten, dein Fortschritt, deine Fehlerliste, die Ergebnisse der Probeprüfungen und das Prüfungsdatum bleiben auf deinem Gerät und in deinem eigenen iCloud-Konto. Die Fragen sind in der App enthalten und funktionieren ohne Internet. Das Vorlesen nutzt die Stimme des iPhones, das Mikrofon wird nicht verwendet. Die App ist unabhängig und nicht mit einer Behörde oder einem Prüfungsveranstalter verbunden.', 'Frage beantwortet, Probeprüfung gestartet und beendet (Ergebnis als Spanne), Kaufbildschirm angezeigt', 'Text von Fragen oder Antworten, dein Prüfungsdatum oder deine persönlichen Daten'),
+  'en': ('Kormilo asks for no access to the camera, microphone, location, photos or contacts. The only optional permission is notifications for the daily practice reminder and the reminder before the exam, and only if you turn it on yourself. Your answers, progress, mistake list, practice exam results and exam date stay on your device and in your own iCloud account. The questions ship with the app and work offline. Read-aloud uses the iPhone\u2019s own voice, and the microphone is not used. The app is independent and not affiliated with any authority or exam organiser.', 'question answered, practice exam started and finished (result as a range), paywall viewed', 'question or answer text, your exam date or your personal data')
+  }, icloud={
+  'hr': 'Napredak, popis pogrešaka i datum ispita sinkroniziraju se putem Appleova iClouda (CloudKit, privatna baza) u tvom vlastitom iCloud računu. Mi nemamo pristup. S isključenim iCloudom sve ostaje samo na tvom telefonu.',
+  'de': 'Fortschritt, Fehlerliste und Prüfungsdatum werden über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Bei ausgeschaltetem iCloud bleibt alles nur auf deinem Telefon.',
+  'en': 'Progress, mistake list and exam date sync through Apple\u2019s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your phone only.'},
+  notif={'hr': 'Riječ je o dnevnom podsjetniku za vježbu i podsjetniku uoči ispita; oba su lokalne obavijesti na tvom iPhoneu i mogu se bilo kada isključiti u Postavkama.',
+  'de': 'Es geht um die tägliche Übungserinnerung und die Erinnerung vor der Prüfung; beides sind lokale Mitteilungen auf deinem iPhone und lassen sich jederzeit in den Einstellungen ausschalten.',
+  'en': 'This covers the daily practice reminder and the reminder before the exam; both are local notifications on your iPhone and can be turned off at any time in Settings.'}),
 })
 T.update(T_NEW)
 LBL.update(LBL_NEW)
