@@ -335,6 +335,30 @@
   "rating": 0,
   "ratings": 0
  },
+ "anre-electrician-ro": {
+  "country": "ro",
+  "currency": "RON",
+  "genre": "Education",
+  "icon": "file:///tmp/volt_land/icon.jpg",
+  "id": "6846186203",
+  "locales": {
+   "ro": {
+    "description": "O singură plată, fără abonament. Exersează pentru examenul scris de electrician autorizat (grad I, II, III, IV; tip A și B) cu 600 de grile cu 3 variante, 15 simulări de 25 de întrebări în 60 de minute, 120 de fișe normative, 30 de manevre și 40 de probleme de calcul.\n\nEcranul principal este un tablou sinoptic: un voltmetru de tablou arată scorul tău estimat față de pragul de 18 din 25, iar șase fidere duc la Învățare, Grile, Simulare, Manevre, Fișe normative și Greșeli. Închizi fiderul, intri în secțiune.\n\nCe găsești:\n- 600 de grile originale, fiecare cu explicație și trimitere la articolul sau norma de la care pleacă, plus butonul „Raportează o eroare”.\n- 15 simulări în formatul examenului: 25 de întrebări, 3 variante, 60 de minute, prag 18. Rezultatul îl vezi pe blocuri: trunchi comun și gradul ales.\n- 30 de manevre pe schema sinoptică (tablou de locuință, firidă de branșament, post de transformare, stație): faci pașii pe rând, iar o ordine greșită îți arată ordinea corectă și sursa.\n- 120 de fișe normative: pe scurt, ce spun articolele și unde apar la examen.\n- 40 de probleme de calcul rezolvate pas cu pas: cădere de tensiune, secțiune, curent trifazat, putere.\n- Lista greșelilor: ce ai greșit revine până o știi. Data examenului o alegi tu, iar contorul de zile te ține în ritm.\n- Fără cont, fără reclame. Funcționează complet offline; progresul rămâne pe telefonul tău. Mod luminos și mod de noapte, vizualizare cu text mare.\n\nÎncearcă înainte să plătești: 40 de grile, o simulare completă, 8 fișe, 2 manevre și 3 probleme sunt deschise de la prima pornire. Versiunea Plus deblochează tot cu o singură plată și funcționează cu Partajare în familie.\n\nVoltaro este o aplicație independentă de pregătire. Nu este afiliată ANRE și nu este susținută de ANRE sau de vreun furnizor de cursuri, nu eliberează nicio autorizație și nu înlocuiește tematica publicată de ANRE. Toate întrebările, manevrele și problemele sunt scrise de noi. Scorul din aplicație este o estimare de exercițiu, nu un rezultat al examenului. Verifică mereu tematica, calendarul sesiunilor și taxele pe site-ul ANRE.\n\nTermeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidențialitate: https://apps.baytech.nl/anre-electrician-ro/\n",
+    "name": "Voltaro – grile electrician",
+    "promo": "600 de grile, 15 simulări, 120 de fișe, 30 de manevre și 40 de probleme pentru examenul de electrician autorizat. O singură plată, fără abonament.",
+    "shots": [
+     "file:///tmp/volt_land/s1.jpg",
+     "file:///tmp/volt_land/s2.jpg",
+     "file:///tmp/volt_land/s3.jpg"
+    ],
+    "subtitle": "Simulări și manevre grad I–IV"
+   }
+  },
+  "price": 0,
+  "primary": "ro",
+  "rating": 0,
+  "ratings": 0
+ },
  "antincendio-it": {
   "country": "it",
   "currency": "EUR",
