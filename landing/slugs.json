@@ -69,6 +69,10 @@
   "nl": "bloeddonor-logboek",
   "sv": "bloedmaatje-blodgivning"
  },
+ "cpz-kod95-cz": {
+  "cs": "profesni-zpusobilost-ridicu-testy",
+  "sk": "kvalifikacna-karta-vodica-testy"
+ },
  "dosering-nordic": {
   "da": "medicinregning-proeve",
   "en": "dosisklar-drug-calculations",

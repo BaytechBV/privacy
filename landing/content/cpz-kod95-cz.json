@@ -1,0 +1,104 @@
+{
+ "cs": {
+  "slug": "profesni-zpusobilost-ridicu-testy",
+  "title": "Profesní způsobilost řidičů – testy kód 95 | Návěs",
+  "description": "860 otázek, 12 zkoušek nanečisto a 40 výpočtů doby řízení pro řidiče C, D a C+D. Zaplatíte jednou, bez předplatného a bez účtu.",
+  "h1": "Profesní způsobilost řidičů (kód 95) – testy a výpočty",
+  "lead": "Návěs připravuje na zkoušku profesní způsobilosti řidičů C, D a C+D: 8 okruhů, zkoušky nanečisto, výpočty doby řízení a odpočinku a krátká Dnešní jízda. Plně offline, jednorázový nákup.",
+  "benefits": [
+   {
+    "t": "860 vlastních otázek",
+    "d": "Ke každé 3 odpovědi, vysvětlení „Proč“ a odkaz na předpis."
+   },
+   {
+    "t": "12 zkoušek nanečisto",
+    "d": "80 otázek, 8 okruhů po 10, 90 minut; v každém okruhu je potřeba aspoň 7 správně."
+   },
+   {
+    "t": "40 výpočtů doby řízení",
+    "d": "Posunete konec jízdy po časové ose a aplikace ukáže porušení řízení, přestávky a odpočinku."
+   },
+   {
+    "t": "24 lekcí a 180 pojmů",
+    "d": "Skupiny C, D a C+D, seznam chyb s exportem do PDF, odpočet do zkoušky."
+   },
+   {
+    "t": "Bez reklam a bez účtu",
+    "d": "Postup zůstává ve vašem telefonu; světlý i tmavý režim."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Pro koho je aplikace?",
+    "a": "Pro řidiče skupin C, D a C+D, kteří se připravují na zkoušku profesní způsobilosti (kód 95)."
+   },
+   {
+    "q": "Kolik je v aplikaci otázek?",
+    "a": "860 otázek, 12 zkoušek nanečisto, 40 výpočtů doby řízení, 24 lekcí a 180 pojmů."
+   },
+   {
+    "q": "Je to předplatné?",
+    "a": "Ne. Plná verze je jednorázový nákup a funguje s Rodinným sdílením."
+   },
+   {
+    "q": "Co si mohu vyzkoušet před nákupem?",
+    "a": "60 otázek, 1 zkoušku nanečisto, 3 výpočty, 2 lekce a 16 pojmů od prvního spuštění."
+   },
+   {
+    "q": "Je Návěs oficiální aplikace?",
+    "a": "Ne. Je to nezávislá cvičná aplikace; nevydává osvědčení a nenahrazuje školení. Otázky jsou naše vlastní."
+   }
+  ]
+ },
+ "sk": {
+  "slug": "kvalifikacna-karta-vodica-testy",
+  "title": "Kvalifikačná karta vodiča – testy kód 95 | Návěs",
+  "description": "820 otázok, 10 cvičných testov a 40 výpočtov času jazdy pre vodičov C, D a C+D. Zaplatíte raz, bez predplatného a bez účtu.",
+  "h1": "Kvalifikačná karta vodiča (kód 95) – testy a výpočty",
+  "lead": "Návěs pripravuje na skúšku pre kvalifikačnú kartu vodiča C, D a C+D: 4 skupiny, cvičné testy, výpočty času jazdy a odpočinku a krátka Denná jazda. Plne offline, jednorazový nákup.",
+  "benefits": [
+   {
+    "t": "820 vlastných otázok",
+    "d": "Ku každej 4 odpovede, vysvetlenie „Prečo“ a odkaz na predpis."
+   },
+   {
+    "t": "10 cvičných testov",
+    "d": "80 otázok, 4 skupiny po 20; v každej skupine je potrebných aspoň 14 správnych."
+   },
+   {
+    "t": "40 výpočtov času jazdy",
+    "d": "Posuniete koniec jazdy po časovej osi a aplikácia ukáže porušenie jazdy, prestávky a odpočinku."
+   },
+   {
+    "t": "20 lekcií a 170 pojmov",
+    "d": "Skupiny C, D a C+D, zoznam chýb s exportom do PDF, odpočet do skúšky."
+   },
+   {
+    "t": "Bez reklám a bez účtu",
+    "d": "Postup ostáva vo vašom telefóne; svetlý aj tmavý režim."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Pre koho je aplikácia?",
+    "a": "Pre vodičov skupín C, D a C+D, ktorí sa pripravujú na skúšku pre kvalifikačnú kartu vodiča (kód 95)."
+   },
+   {
+    "q": "Koľko je v aplikácii otázok?",
+    "a": "820 otázok, 10 cvičných testov, 40 výpočtov času jazdy, 20 lekcií a 170 pojmov."
+   },
+   {
+    "q": "Je to predplatné?",
+    "a": "Nie. Plná verzia je jednorazový nákup a funguje s Rodinným zdieľaním."
+   },
+   {
+    "q": "Čo si môžem vyskúšať pred nákupom?",
+    "a": "60 otázok, 1 cvičný test, 3 výpočty, 2 lekcie a 16 pojmov od prvého spustenia."
+   },
+   {
+    "q": "Je Návěs oficiálna aplikácia?",
+    "a": "Nie. Je to nezávislá cvičná aplikácia; nevydáva osvedčenie a nenahrádza kurz. Otázky sú naše vlastné."
+   }
+  ]
+ }
+}
