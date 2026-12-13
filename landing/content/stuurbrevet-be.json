@@ -1,0 +1,104 @@
+{
+ "nl-NL": {
+  "slug": "stuurbrevet-oefenen-roerganger",
+  "title": "Stuurbrevet oefenen | Roerganger",
+  "description": "750 vragen, 15 proefexamens en 150 kaarten met tekens, lichten en boeien voor het stuurbrevet in België. Oefen het schutten stap voor stap.",
+  "h1": "Stuurbrevet theorie-examen oefenen: vragen, proefexamens en schuttingen",
+  "lead": "Roerganger bereidt je voor op het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet. Het beginscherm is een sluizentrap in doorsnede: elke kamer is een onderdeel van het examen. In het Nederlands en het Frans, zonder account en volledig offline.",
+  "benefits": [
+   {
+    "t": "750 eigen vragen",
+    "d": "Met uitleg en verwijzing naar het koninklijk besluit of reglement; een fout meld je met één tik."
+   },
+   {
+    "t": "15 proefexamens",
+    "d": "Dezelfde opbouw als het examen: 30 vragen, minstens 50 % per onderdeel en 60 % in totaal. De uitslag toont het per kamer."
+   },
+   {
+    "t": "150 kaarten met tekens, lichten en boeien",
+    "d": "Bordenserie, navigatielichten, dagtekens, geluidsseinen en betonning als kaarten."
+   },
+   {
+    "t": "Schutten stap voor stap",
+    "d": "20 schuttingen: je sleept de boot naar de juiste plek en krijgt de reden met het artikel erbij."
+   },
+   {
+    "t": "Fouten en aftelling",
+    "d": "Lijst met fouten per onderdeel, naar PDF, en een aftelling naar je examendatum met herinnering."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Voor welk examen is de app?",
+    "a": "Voor het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet. Het is een onafhankelijke oefenapp: niet verbonden met een overheidsdienst of examencentrum, geeft geen brevet af en vervangt geen opleiding."
+   },
+   {
+    "q": "Hoeveel inhoud zit erin?",
+    "a": "750 eigen vragen in het Nederlands en het Frans, 15 proefexamens, 150 kaarten, 32 lesfiches en 20 schuttingen."
+   },
+   {
+    "q": "Is er een abonnement?",
+    "a": "Nee. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin."
+   },
+   {
+    "q": "Wat kan ik eerst proberen?",
+    "a": "Vanaf de eerste start: 50 vragen, 1 proefexamen, 15 kaarten, 3 lesfiches en 2 schuttingen."
+   },
+   {
+    "q": "Is het percentage mijn examenuitslag?",
+    "a": "Nee, het is een oefenresultaat. Controleer de actuele examenregels altijd bij de bevoegde overheidsdienst."
+   }
+  ]
+ },
+ "fr-FR": {
+  "slug": "brevet-bateau-be-roerganger",
+  "title": "Brevet bateau Belgique : s'entraîner | Roerganger",
+  "description": "750 questions, 15 examens blancs et 150 fiches de signaux, feux et bouées pour le brevet de conduite en Belgique. Exercez l'éclusage pas à pas.",
+  "h1": "Brevet de conduite en Belgique : questions, examens blancs et éclusages",
+  "lead": "Roerganger prépare l'examen théorique du brevet de conduite limité et le complément du brevet général. L'écran d'accueil est une échelle d'écluses en coupe : chaque sas est une partie de l'examen. En néerlandais et en français, sans compte et entièrement hors ligne.",
+  "benefits": [
+   {
+    "t": "750 questions originales",
+    "d": "Avec explication et référence à l'arrêté royal ou au règlement ; une erreur se signale d'un toucher."
+   },
+   {
+    "t": "15 examens blancs",
+    "d": "Même structure que l'examen : 30 questions, au moins 50 % par partie et 60 % au total. Le résultat s'affiche sas par sas."
+   },
+   {
+    "t": "150 fiches de signaux, feux et bouées",
+    "d": "Séries de panneaux, feux de navigation, marques de jour, signaux sonores et balisage."
+   },
+   {
+    "t": "Éclusage pas à pas",
+    "d": "20 éclusages : vous faites glisser le bateau au bon endroit et vous recevez la raison avec l'article."
+   },
+   {
+    "t": "Erreurs et compte à rebours",
+    "d": "Liste des erreurs par partie, exportable en PDF, et compte à rebours jusqu'à la date de l'examen avec rappel."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Pour quel examen est l'application ?",
+    "a": "Pour l'examen théorique du brevet de conduite limité et le complément du brevet général. C'est une application d'entraînement indépendante : elle n'est liée à aucun service public ni centre d'examen, ne délivre pas de brevet et ne remplace pas une formation."
+   },
+   {
+    "q": "Combien de contenu ?",
+    "a": "750 questions originales en néerlandais et en français, 15 examens blancs, 150 fiches, 32 fiches de cours et 20 éclusages."
+   },
+   {
+    "q": "Y a-t-il un abonnement ?",
+    "a": "Non. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial."
+   },
+   {
+    "q": "Que puis-je essayer d'abord ?",
+    "a": "Dès le premier lancement : 50 questions, 1 examen blanc, 15 fiches, 3 fiches de cours et 2 éclusages."
+   },
+   {
+    "q": "Le pourcentage est-il mon résultat d'examen ?",
+    "a": "Non, c'est un résultat d'entraînement. Vérifiez toujours les règles d'examen en vigueur auprès du service compétent."
+   }
+  ]
+ }
+}

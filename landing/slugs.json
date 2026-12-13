@@ -386,6 +386,12 @@
   "nb": "statsborgerproven-oving",
   "pl": "test-na-obywatelstwo-norwegii"
  },
+ "stuurbrevet-be": {
+  "fr": "brevet-bateau-be-roerganger",
+  "fr-FR": "brevet-bateau-be-roerganger",
+  "nl": "stuurbrevet-oefenen-roerganger",
+  "nl-NL": "stuurbrevet-oefenen-roerganger"
+ },
  "targhe-it": {
   "de": "caccia-alle-targhe",
   "en": "caccia-alle-targhe",
