@@ -4590,6 +4590,26 @@
   "rating": 0,
   "ratings": 0
  },
+ "vadaszvizsga-hu": {
+  "country": "hu",
+  "currency": "HUF",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846482975",
+  "locales": {
+   "hu": {
+    "description": "Egyszer fizetsz, nincs előfizetés. Készülj az állami vadászvizsga elméleti részére 800 saját kérdéssel, 10 teljes próbavizsgával, 300 felismerő képpel, 120 faj- és trófeakártyával, 50 kidolgozott tétellel és 240 vadásznyelvi fogalommal.\n\nA főképernyő egy év-kerék: a vadászati idények körben, a mai napra állítva. Megmutatja, hány faj vadászható ma, és te is ráhúzhatod a fajok idényét a kerékre. A „Lesre fel” gomb egy napi kört indít: kérdések, idény és képek, kb. 6 perc.\n\nA vizsga szerkezetét követi:\n- Írásbeli: 50 kérdés, 50 perc, legalább 40 helyes válasz. Minden kérdésnél 4 válasz, magyarázat és jogszabályi hivatkozás, plusz „Hibát jelzek” gomb.\n- Vadászati idény: 10 vadászható faj idénye, legalább 9 jó.\n- Képfelismerés: 15 kép, képenként 20 másodperc. A távcső elmosódott képet mutat, a fókuszgyűrűvel élesítesz, és megnevezed a fajt. Ha védett fajt vadászhatónak jelölsz, a szóbeli véget ér, és megmutatjuk a szabályt és a két faj különbségét.\n- Szóbeli tétel: 15 perc felkészülés, kidolgozott vázlatok és önellenőrző lista.\n- A lövészetről csak tájékoztató kártya van, lőni nem lehet benne.\n\nMég:\n- 13 témakör, hibák listája, felkészültségi sáv témakörönként, vizsganapig számláló és emlékeztető. A vizsga dátumát te adod meg.\n- Hirdetés és fiók nélkül, teljesen offline. Az előrehaladás a telefonodon marad. Világos és sötét mód, nagy betűméret.\n\nPróbáld ki vásárlás előtt: 50 kérdés, 1 teljes próbavizsga, 20 kép, 10 kártya, 3 tétel és 20 fogalom az első indítástól nyitva van. A Plus egyszeri vásárlással feloldja az összeset, és működik a Családi megosztással.\n\nA Vadles független gyakorló alkalmazás. Nem kapcsolódik a vadászkamarához vagy a vizsgabizottsághoz, nem állít ki bizonyítványt, és nem helyettesíti a felkészítő tanfolyamot. A kérdések, magyarázatok és tételek a saját munkánk, nem a vizsga kérdésbankjából valók. A fajképek a Wikimedia Commons szabad licencű fotói, szerzői megjelöléssel az alkalmazásban. Az itt látott százalék gyakorló eredmény, nem vizsgaeredmény. A vizsga pontos menetét és időpontját mindig a vizsgáztatónál ellenőrizd.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelem: https://apps.baytech.nl/vadaszvizsga-hu/\n",
+    "name": "Vadászvizsga – Vadles",
+    "promo": "800 kérdés, 10 próbavizsga, 300 felismerő kép és idénykerék a vadászvizsgához. Egyszer fizetsz, nincs előfizetés.",
+    "shots": [],
+    "subtitle": "Próbavizsga és képfelismerés"
+   }
+  },
+  "price": 0,
+  "primary": "hu",
+  "rating": 0,
+  "ratings": 0
+ },
  "vaktplan-nordic": {
   "country": "gb",
   "currency": "GBP",

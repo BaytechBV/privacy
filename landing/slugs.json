@@ -472,6 +472,9 @@
   "fi": "tyoturvallisuuskortti-koe",
   "sv": "heta-arbeten-ovningsprov"
  },
+ "vadaszvizsga-hu": {
+  "hu": "vadaszvizsga-vadles"
+ },
  "vaktplan-nordic": {
   "da": "vagtplan-loenberegner",
   "en": "shift-planner-pay-calculator",
