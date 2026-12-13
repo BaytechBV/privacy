@@ -3195,6 +3195,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/fr/argent-de-poche-application/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/fr/brevet-bateau-be-roerganger/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/brevet-bateau-be-roerganger/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/fr/caccia-alle-targhe/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
@@ -5135,6 +5142,13 @@
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/src-klar-marifoon-examen/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/src-provet-ova/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/src-provet-ova/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/brevet-bateau-be-roerganger/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/taxiklar-chauffeurskaart/</loc>
