@@ -3711,6 +3711,12 @@
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/sohbet/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="hu" href="https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/hu/gitar-gyerekeknek-tingir/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/tingir/"/>
