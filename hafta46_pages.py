@@ -728,8 +728,22 @@ T_NEW = {
      ("Kako dobivam povrat novca?", "Povrate obrađuje Apple: <a href='https://reportaproblem.apple.com'>reportaproblem.apple.com</a>."),
      ("Gdje se pohranjuju moji podaci?", "Na tvom uređaju. Brisanjem aplikacije brišu se i oni."),
      ("Kako isključujem statistiku korištenja?", "Postavke › Slanje statistike korištenja.")], priv="Pravila privatnosti"),
+ "sl": dict(h="Pravilnik o zasebnosti", upd="Zadnja posodobitev", sum="Na kratko",
+  sum_t="{name} ne zahteva računa in zanjo nimamo lastnega strežnika. Kar vneseš, ostane na tvojem iPhonu. Do nas pride samo anonimna statistika uporabe, ki jo lahko izklopiš.",
+  data="Tvoji podatki", stats="Statistika uporabe",
+  stats_t="Uporabljamo Google Analytics for Firebase (FirebaseAnalyticsCore, brez oglaševalskega identifikatorja) podjetja Google Ireland Ltd. Zbira: naključni identifikator namestitve, ki ga ustvari aplikacija (ni oglaševalski identifikator), katere zaslone in gumbe uporabljaš, korake poteka (npr. {funnel}), dogodke nakupa v aplikaciji (izdelek in cena), približno lokacijo (država/regija), ki jo Google ugotovi iz naslova IP, ter tehnične podatke o namestitvi (Firebase Installations). Dogodki nikoli ne vsebujejo {never} ali drugega besedila, ki ga vneseš. Podatki niso povezani s tabo in se ne uporabljajo za sledenje ali oglaševanje; Google jih obdeluje v našem imenu in jih hrani največ 14 mesecev. Pravna podlaga: naš zakoniti interes za izboljšanje aplikacije (člen 6(1)(f) GDPR); Google lahko podatke obdeluje v ZDA na podlagi okvira EU-ZDA za varstvo podatkov. Izklop v aplikaciji: Nastavitve › Pošiljanje statistike uporabe.",
+  buy="Nakupi", buy_t="Nakupe obdeluje Apple. Podatkov o plačilu ne prejmemo; aplikacija Apple samo vpraša, ali je nakup odklenjen.",
+  notif="Obvestila", notif_t="Opomniki so lokalna obvestila, načrtovana na tvojem iPhonu; nam se nič ne pošilja.",
+  icloud="iCloud", rights="Tvoje pravice in stik",
+  rights_t="Če v aplikaciji izbrišeš vnos, izgine; če izbrišeš aplikacijo, izgine vse, kar je bilo shranjeno na tvojem iPhonu. Statistiki uporabe lahko kadar koli ugovarjaš z izklopom (člen 21 GDPR). Vprašanja: <a href='mailto:{c}'>{c}</a>. Upravljavec: Mustafa Utku Bayık (BaytechBV).",
+  sup="Podpora", sup_t="Imaš vprašanje ali težavo? Piši nam na <a href='mailto:{c}'>{c}</a>. Običajno odgovorimo v 2 delovnih dneh.", faq="Pogosta vprašanja",
+  q=[("Kako obnovim nakup?", "V aplikaciji odpri Nastavitve in tapni »Obnovi nakup«. Uporabi isti Apple ID, s katerim si kupil/kupila."),
+     ("Ali nakup velja tudi na mojih drugih napravah?", "Da. Enkratni nakup je vezan na tvoj Apple ID. Obnovi ga na vsaki napravi."),
+     ("Kako dobim povračilo?", "Povračila obdeluje Apple: <a href='https://reportaproblem.apple.com'>reportaproblem.apple.com</a>."),
+     ("Kje so shranjeni moji podatki?", "Na tvoji napravi. Z brisanjem aplikacije se izbrišejo tudi oni."),
+     ("Kako izklopim statistiko uporabe?", "Nastavitve › Pošiljanje statistike uporabe.")], priv="Pravilnik o zasebnosti"),
 }
-LBL_NEW = {"hr": "HR", "sk": "SK", "hu": "HU", "ro": "RO", "el": "EL"}
+LBL_NEW = {"sl": "SL", "hr": "HR", "sk": "SK", "hu": "HU", "ro": "RO", "el": "EL"}
 
 U = "2026-11-03"
 APPS_NEW = {
@@ -1181,6 +1195,16 @@ APPS_NEW.update({
   icloud={
   'nl': 'Voortgang, fouten en resultaten van proefexamens synchroniseren via Apple iCloud (CloudKit, priv\u00e9database) naar je eigen iCloud-account. Wij hebben er geen toegang toe. Met iCloud uit blijft alles op je telefoon en werkt de app offline.'},
   notif={'nl': 'Het gaat om de dagelijkse herinnering om te oefenen; de app is onafhankelijk en geen officieel examen.'}),
+})
+APPS_NEW.update({
+ 'prva-pomoc-hr': dict(name='Prva pomoć ispit – Zavoj', langs=['hr', 'sl'], updated='2026-12-13', data={
+  'hr': ('Zavoj ne traži pristup kameri, mikrofonu, lokaciji, zdravstvenim podacima, fotografijama ni kontaktima. Jedino izborno dopuštenje su obavijesti za dnevni podsjetnik za vježbu, i to samo ako ga sam uključiš. Tvoji odgovori, napredak, popis pogrešaka i rezultati probnih ispita ostaju na tvom uređaju i u tvom iCloud računu. Pitanja, situacije i postupci dolaze s aplikacijom i rade bez interneta. Ritam 30:2 samo je vježba i nije medicinski proizvod. Aplikacija je neovisna i nije povezana s Crvenim križem, nijednim tijelom vlasti ni autoškolom.', 'pitanje odgovoreno, probni ispit pokrenut i završen (rezultat kao raspon), prikazan zaslon kupnje', 'tekst pitanja ili odgovora ili tvoji podaci'),
+  'sl': ('Zavoj ne zahteva dostopa do kamere, mikrofona, lokacije, zdravstvenih podatkov, fotografij ali stikov. Edino izbirno dovoljenje so obvestila za dnevni opomnik za vajo, in to samo, če ga vklopiš sam. Tvoji odgovori, napredek, seznam napak in rezultati poskusnih izpitov ostanejo na tvoji napravi in v tvojem računu iCloud. Vprašanja, situacije in postopki so del aplikacije in delujejo brez interneta. Ritem 30:2 je samo vaja in ni medicinski pripomoček. Aplikacija je neodvisna in ni povezana z Rdečim križem, nobenim organom oblasti ali avtošolo.', 'vprašanje odgovorjeno, poskusni izpit začet in končan (rezultat kot razpon), prikazan zaslon nakupa', 'besedilo vprašanj ali odgovorov ali tvoji podatki')
+  }, icloud={
+  'hr': 'Napredak, popis pogrešaka i povijest probnih ispita sinkroniziraju se putem Appleova iClouda (CloudKit, privatna baza) u tvom vlastitom iCloud računu. Mi nemamo pristup. S isključenim iCloudom sve ostaje samo na tvom telefonu.',
+  'sl': 'Napredek, seznam napak in zgodovina poskusnih izpitov se sinhronizirajo prek Applovega iClouda (CloudKit, zasebna zbirka) v tvojem računu iCloud. Mi nimamo dostopa. Z izklopljenim iCloudom vse ostane samo na tvojem telefonu.'},
+  notif={'hr': 'Riječ je o dnevnom podsjetniku za vježbu; to je lokalna obavijest na tvom iPhoneu i može se bilo kada isključiti u Postavkama.',
+  'sl': 'Gre za dnevni opomnik za vajo; to je lokalno obvestilo na tvojem iPhonu in ga lahko kadar koli izklopiš v Nastavitvah.'}),
 })
 APPS.update(APPS_NEW)
 
