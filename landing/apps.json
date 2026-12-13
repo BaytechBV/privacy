@@ -4906,5 +4906,32 @@
   "primary": "nl-NL",
   "rating": 0,
   "ratings": 0
+ },
+ "liiklusteooria-ee": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846688686",
+  "primary": "en-GB",
+  "price": 0,
+  "rating": 0,
+  "ratings": 0,
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 800 questions and 12 mock exams for the Estonian B-category theory exam: 40 questions, 30 minutes, at most 5 mistakes. Works offline, no account.\n\nThe exam has 40 questions in 30 minutes. You pass with at most 5 mistakes in total and at most 1 mistake among the 10 road-safety questions. The mock exam in Vilkur follows exactly this rule and counts the two limits separately. Mistakes are shown only at the end of the mock exam.\n\nQuestion text and explanations are in Estonian and Russian (choose on first launch, change later in Settings). The interface also comes in English.\n\nHow you practise:\n- Käivita: one tap starts today's ride of 12 questions, about 8 minutes.\n- Vilkur & järjekord: a bird's-eye junction. Flick the indicator stalk for your own car, then tap the cars in the order they go and see the rule behind it.\n- 12 topics with a readiness bar. The 80 % line is our own practice measure.\n- Over 100 road signs as flip cards: meaning plus the trap people fall for.\n- A list of your mistakes to repeat, an exam-date countdown, a reminder, dark mode \"Öösõit\", large text and VoiceOver.\n\nIncluded without purchase: 50 questions, 1 full mock exam, 10 signs, 4 junction tasks, 2 topic summaries and 1 road-safety set of 10 questions. The full version unlocks 800 questions, 12 mock exams, over 100 signs, 48 junction tasks, 24 topic summaries and 12 road-safety sets with a single purchase, and it works with Family Sharing.\n\nVilkur is an independent practice app and is not affiliated with the Estonian Transport Administration or any exam body. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Check the current rules with the authority where you book your exam. Do not use the app while driving.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/liiklusteooria-ee/\n",
+    "name": "Vilkur – liiklusteooria B",
+    "promo": "800 questions, 12 mock exams and 48 junction tasks for the Estonian B theory exam: 40 questions, 30 minutes. Works offline, no account.",
+    "shots": [],
+    "subtitle": "Estonian B theory exam prep"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 800 вопросов и 12 пробных экзаменов к теоретическому экзамену категории B в Эстонии: 40 вопросов, 30 минут, не более 5 ошибок. Работает без интернета, без аккаунта.\n\nНа экзамене 40 вопросов за 30 минут. Сдать можно с не более чем 5 ошибками в сумме и не более чем 1 ошибкой среди 10 вопросов по безопасности движения. Пробный экзамен в Vilkur работает по тому же правилу и считает оба лимита отдельно. Ошибки показываются только в конце пробного экзамена.\n\nВопросы и объяснения доступны на эстонском и русском языках (выбор при первом запуске, потом в настройках). Интерфейс есть и на английском.\n\nКак заниматься:\n- Käivita: одно касание запускает сегодняшнюю поездку из 12 вопросов, около 8 минут.\n- Vilkur & järjekord: перекрёсток сверху. Включите поворотник своей машины, затем нажимайте на машины в порядке проезда и смотрите правило.\n- 12 тем с шкалой готовности. Отметка 80 % это наш собственный тренировочный показатель.\n- Более 100 дорожных знаков в виде карточек: значение и ошибка, на которой чаще всего попадаются.\n- Список ваших ошибок для повторения, обратный отсчёт до даты экзамена, напоминание, тёмная тема «Öösõit», крупный шрифт и VoiceOver.\n\nБез покупки доступно: 50 вопросов, 1 полный пробный экзамен, 10 знаков, 4 задачи на перекрёстки, 2 конспекта тем и 1 набор из 10 вопросов по безопасности. Полная версия открывает 800 вопросов, 12 пробных экзаменов, более 100 знаков, 48 задач на перекрёстки, 24 конспекта тем и 12 наборов по безопасности одной покупкой и работает с «Семейным доступом».\n\nVilkur независимое приложение для тренировки и не связано с Эстонским транспортным департаментом или другой экзаменационной организацией. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Актуальные правила уточняйте там, где записываетесь на экзамен. Не пользуйтесь приложением за рулём.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/liiklusteooria-ee/\n",
+    "name": "Vilkur – теория ПДД B",
+    "promo": "800 вопросов, 12 пробных экзаменов и 48 задач на перекрёстки к теории B в Эстонии: 40 вопросов, 30 минут. Работает офлайн, без аккаунта.",
+    "shots": [],
+    "subtitle": "Экзамен на права в Эстонии"
+   }
+  }
  }
 }
