@@ -4953,5 +4953,32 @@
     "subtitle": "Экзамен на права в Эстонии"
    }
   }
+ },
+ "stuurbrevet-be": {
+  "country": "be",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846690186",
+  "locales": {
+   "nl-NL": {
+    "description": "Oefen het schutten stap voor stap. Oefen voor het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet met 750 eigen vragen in het Nederlands en het Frans, 15 proefexamens, 150 kaarten met tekens, lichten en boeien, 32 lesfiches en 20 schuttingen.\n\nHet beginscherm is een sluizentrap in doorsnede. Elke kamer is een onderdeel van het examen: reglementen, navigatie, veiligheid en manoeuvres. Het waterpeil in de kamer is jouw niveau, met het streepje voor 50 % op de muur. Zo zie je meteen waar je nog onder de grens zit. Het keuzeblokje Schutten legt een situatie voor: welke lichten brandt de sluis, waar vaar je heen, waar leg je aan? Je sleept de boot naar de juiste plek en krijgt de reden met het artikel erbij.\n\nHet proefexamen volgt de opbouw van het examen:\n- Beperkt stuurbrevet: 30 meerkeuzevragen, 12 over reglementen, 10 over navigatie, 8 over veiligheid en manoeuvres.\n- Aanvulling algemeen stuurbrevet: 30 vragen, 10 per onderdeel, met onder meer de Beneden-Zeeschelde.\n- Je moet in elk onderdeel minstens 50 % halen en in totaal minstens 60 %. Een goed totaal met één onvoldoende onderdeel is dus niet genoeg, en de uitslag laat dat per kamer zien.\n- Bij elke vraag staat de uitleg met verwijzing naar het koninklijk besluit of reglement.\n\nVerder:\n- Tekens en lichten: bordenserie, navigatielichten, dagtekens, geluidsseinen en betonning als kaarten.\n- Lijst met fouten per onderdeel, uitgebreid naar PDF.\n- Aftelling naar je examendatum en een herinnering. De datum vul je zelf in.\n- Nederlands en Frans, ook voor de uitleg. Zonder reclame en zonder account, volledig offline. Je voortgang blijft op je toestel. Licht en donker, groot lettertype.\n\nProbeer eerst 50 vragen, 1 proefexamen, 15 kaarten, 3 lesfiches en 2 schuttingen vanaf de eerste start. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.\n\nRoerganger is een onafhankelijke oefenapp. De app is niet verbonden met een overheidsdienst of een examencentrum, geeft geen brevet af en vervangt geen opleiding. Alle vragen, uitleg en lesfiches zijn eigen werk en komen niet uit een officiële vragenlijst. Het percentage in de app is een oefenresultaat, geen examenuitslag. Controleer de actuele examenregels altijd bij de bevoegde overheidsdienst.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/stuurbrevet-be/",
+    "name": "Stuurbrevet – Roerganger",
+    "promo": "750 vragen, 15 proefexamens en 150 kaarten met tekens, lichten en boeien. Oefen het schutten stap voor stap.",
+    "shots": [],
+    "subtitle": "Beperkt & algemeen, theorie"
+   },
+   "fr-FR": {
+    "description": "Exercez l’éclusage pas à pas. Préparez l'examen théorique du brevet de conduite limité et le complément du brevet général avec 750 questions originales en néerlandais et en français, 15 examens blancs, 150 fiches de signaux, feux et bouées, 32 fiches de cours et 20 éclusages.\n\nL'écran d'accueil est une échelle d'écluses en coupe. Chaque sas est une partie de l'examen : règlements, navigation, sécurité et manœuvres. Le niveau de l'eau dans le sas est votre niveau, avec le repère des 50 % tracé sur le mur. Vous voyez tout de suite où vous êtes encore sous le seuil. Le mode Éclusage pose une situation : quels feux montre l'écluse, où allez-vous, où vous amarrez-vous ? Vous faites glisser le bateau au bon endroit et vous recevez la raison avec l'article.\n\nL'examen blanc suit la structure de l'examen :\n- Brevet limité : 30 questions à choix multiple, 12 sur les règlements, 10 sur la navigation, 8 sur la sécurité et les manœuvres.\n- Complément du brevet général : 30 questions, 10 par partie, avec notamment l'Escaut maritime.\n- Il faut au moins 50 % dans chaque partie et au moins 60 % au total. Un bon total avec une partie insuffisante ne suffit donc pas, et le résultat l'affiche sas par sas.\n- Chaque question a son explication avec la référence à l'arrêté royal ou au règlement.\n\nEt aussi :\n- Signaux et feux : séries de panneaux, feux de navigation, marques de jour, signaux sonores et balisage en fiches.\n- Liste des erreurs par partie, exportable en PDF.\n- Compte à rebours jusqu'à la date de l'examen et rappel. La date, c'est vous qui la saisissez.\n- Néerlandais et français, y compris pour les explications. Sans publicité et sans compte, entièrement hors ligne. Votre progression reste sur votre appareil. Mode clair et sombre, grande police.\n\nEssayez d'abord 50 questions, 1 examen blanc, 15 fiches, 3 fiches de cours et 2 éclusages dès le premier lancement. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.\n\nRoerganger est une application d'entraînement indépendante. Elle n'est liée à aucun service public ni centre d'examen, ne délivre pas de brevet et ne remplace pas une formation. Les questions, explications et fiches sont notre propre travail et ne proviennent pas d'une liste de questions d'examen. Le pourcentage dans l'application est un résultat d'entraînement, pas un résultat d'examen. Vérifiez toujours les règles d'examen en vigueur auprès du service compétent.\n\nConditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidentialité : https://apps.baytech.nl/stuurbrevet-be/",
+    "name": "Brevet bateau BE – Roerganger",
+    "promo": "750 questions, 15 examens blancs et 150 fiches de signaux, feux et bouées. Exercez l’éclusage pas à pas.",
+    "shots": [],
+    "subtitle": "Théorie limité et général"
+   }
+  },
+  "price": 0,
+  "primary": "nl-NL",
+  "rating": 0,
+  "ratings": 0
  }
 }
