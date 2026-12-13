@@ -1564,6 +1564,26 @@
   "rating": 0,
   "ratings": 0
  },
+ "kishajo-hu": {
+  "country": "hu",
+  "currency": "HUF",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846516670",
+  "locales": {
+   "hu": {
+    "description": "Egyszer fizetsz, nincs előfizetés. Gyakorolj a kishajó-vezetői elméleti vizsgára 500 saját kérdéssel, 80 jelzéskártyával, 10 próbavizsgával, 48 szél- és vitorlahelyzettel, 36 kitérési helyzettel és 30 leckével. Motoros kisgéphajó és vitorlás is benne van, Balatonra és a Dunára.\n\nA főképernyő a Balaton térképe. A tó nyolc kikötője nyolc témakör: Keszthely, Szigliget, Badacsony, Balatonfüred, Fonyód, Tihany, Siófok és a Duna-kanyar. Minél többet tudsz egy témából, annál mélyebb a kikötő vize. A jobb szélen vízmérce vezet a Mai körhöz, a kérdésekhez, a jelzésekhez, a próbavizsgához és a hajónaplóhoz.\n\nA Szélkakas és szkót gyakorlatban a szél irányát és erejét látod, te állítod a vitorlát és a kormányt, az alkalmazás pedig megmondja, milyen vitorlázási irányban vagy: hátszél, bőszél, félszél, élesszél vagy holtszög. Utána jön a kérdés, ki tér ki.\n\nMit találsz benne:\n- 500 kérdés magyarázattal és a Hajózási Szabályzat (57/2011. NFM rendelet) témájára hivatkozással. A vizsgán kérdésenként 1 perced van, és több válasz is lehet helyes. Nálunk is.\n- 80 jelzéskártya: fények, nappali jelek, hangjelek, hajóút- és bójajelzések, parti jelek és a balatoni viharjelzés.\n- 10 próbavizsga, 45 kérdéssel és 45 perccel (saját gyakorló formátum). Az eredmény kikötőnként mutatja, mi kész és mi nem.\n- 48 szél- és vitorlahelyzet, 36 kitérési helyzet, 30 rövid lecke, köztük az, hogy kinek kell egyáltalán képesítés (7 méter alatt, 14,7 kW-ig csónak).\n- Hibalista, amit PDF-ben is elmenthetsz, napi emlékeztető, a vizsga dátuma, amit te adsz meg, felolvasás.\n- Hirdetés és fiók nélkül, teljesen offline. Az előrehaladás csak a telefonodon marad. Világos és sötét mód, nagy betűméret.\n\nPróbáld ki vásárlás előtt: 40 kérdés, 8 jelzéskártya, 1 próbavizsga (45 kérdés az 500-as bankból, rögzített sor), 4 szélhelyzet, 3 kitérési helyzet és 3 lecke az első indítástól nyitva van. A Plus egyszeri vásárlással feloldja az összeset, és működik a Családi megosztással, így a család minden tagja használhatja.\n\nA Horgonyzó független gyakorló alkalmazás. Nem kapcsolódik a hajózási hatósághoz vagy vizsgaszervezőhöz, nem állít ki bizonyítványt, és nem helyettesíti a felkészítő tanfolyamot. Minden kérdés és magyarázat a saját munkánk. A vizsga kérdésszámát és pontszámát a hatóság tematikája határozza meg, ezt mi nem közöljük. Az alkalmazásban látott százalék gyakorló eredmény, nem vizsgaeredmény. A balatoni viharjelzés ismertető jellegű, nem élő adat. A vizsga formáját és időpontját mindig a vizsgaszervezőnél ellenőrizd.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelem: https://apps.baytech.nl/kishajo-hu/",
+    "name": "Kishajó vizsga – Horgonyzó",
+    "promo": "500 kérdés, 80 jelzés, 10 próbavizsga, 48 szélhelyzet és 36 kitérés Balatonra és Dunára. Egyszer fizetsz, nincs előfizetés.",
+    "shots": [],
+    "subtitle": "Kisgéphajó és vitorlás"
+   }
+  },
+  "price": 0,
+  "primary": "hu",
+  "rating": 0,
+  "ratings": 0
+ },
  "klein-vaarbewijs-nl": {
   "country": "nl",
   "currency": "EUR",
