@@ -1,0 +1,53 @@
+{
+ "hu": {
+  "slug": "kishajo-vizsga-horgonyzo",
+  "title": "Kishajó vizsga gyakorló | Horgonyzó",
+  "description": "500 kérdés, 80 jelzéskártya, 10 próbavizsga, 48 szélhelyzet és 36 kitérési helyzet a kishajó-vezetői elméleti vizsgához, Balatonra és Dunára. Egyszer fizetsz, nincs előfizetés.",
+  "h1": "Kishajó vizsga – gyakorló Balatonra és Dunára",
+  "lead": "A Horgonyzó a kishajó-vezetői elméleti vizsgára készít fel: a főképernyő a Balaton térképe, nyolc kikötő nyolc témakör. Motoros kisgéphajó és vitorlás is benne van, offline, egyszeri vásárlással.",
+  "benefits": [
+   {
+    "t": "500 saját kérdés",
+    "d": "Magyarázat és szabályzati témahivatkozás minden tételnél; több válasz is lehet helyes."
+   },
+   {
+    "t": "10 próbavizsga",
+    "d": "45 kérdés, 45 perc (saját gyakorló formátum); az eredmény kikötőnként mutatja, mi kész."
+   },
+   {
+    "t": "80 jelzéskártya",
+    "d": "Fények, nappali jelek, hangjelek, hajóút- és bójajelzések, parti jelek."
+   },
+   {
+    "t": "Szélkakas és szkót",
+    "d": "48 szél- és vitorlahelyzet, 36 kitérési helyzet: állítsd a vitorlát, olvasd le az irányt, döntsd el, ki tér ki."
+   },
+   {
+    "t": "Offline",
+    "d": "Hirdetés és fiók nélkül; az előrehaladás csak a telefonodon marad."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mire való az alkalmazás?",
+    "a": "A kishajó-vezetői elméleti vizsga gyakorlására, motoros kisgéphajóra és vitorlásra. Független alkalmazás; nem állít ki bizonyítványt, és nem helyettesíti a felkészítő tanfolyamot."
+   },
+   {
+    "q": "Mennyi tartalom van benne?",
+    "a": "500 kérdés, 80 jelzéskártya, 10 próbavizsga, 48 szél- és vitorlahelyzet, 36 kitérési helyzet és 30 lecke."
+   },
+   {
+    "q": "Van előfizetés?",
+    "a": "Nincs. A Plus egyszeri vásárlás, és működik a Családi megosztással."
+   },
+   {
+    "q": "Mit próbálhatok vásárlás előtt?",
+    "a": "40 kérdés, 8 jelzéskártya, 1 próbavizsga, 4 szélhelyzet, 3 kitérési helyzet és 3 lecke az első indítástól nyitva van."
+   },
+   {
+    "q": "Kinek kell képesítés?",
+    "a": "7 méter alatt, 14,7 kW-ig a hajó csónaknak számít; az alkalmazás egy leckében összefoglalja, kinek kell egyáltalán képesítés."
+   }
+  ]
+ }
+}

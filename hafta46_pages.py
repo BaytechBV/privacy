@@ -1114,10 +1114,9 @@ notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând 
   notif={'hr': 'Riječ je o dnevnom podsjetniku za vježbu i podsjetniku uoči ispita; oba su lokalne obavijesti na tvom iPhoneu i mogu se bilo kada isključiti u Postavkama.',
   'de': 'Es geht um die tägliche Übungserinnerung und die Erinnerung vor der Prüfung; beides sind lokale Mitteilungen auf deinem iPhone und lassen sich jederzeit in den Einstellungen ausschalten.',
   'en': 'This covers the daily practice reminder and the reminder before the exam; both are local notifications on your iPhone and can be turned off at any time in Settings.'}),
- 'kishajo-hu': dict(name='Kishajó vizsga – Horgonyzó', langs=['hu'], updated='2026-12-12', data={
-  'hu': ('A Horgonyzó nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések, a jelzések és a térképek az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve, képernyőmegtekintés és gombérintés', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
-  }, icloud={
-  'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+ 'kishajo-hu': dict(name='Kishajó vizsga – Horgonyzó', langs=['hu'], updated='2026-12-13', data={
+  'hu': ('A Horgonyzó nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön csak az eszközödön marad. A kérdések, a jelzések és a térképek az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve, képernyőmegtekintés és gombérintés', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  },
   notif={'hu': 'A napi felkészülési emlékeztetőről van szó; helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
  'fonia-aeronautica-it': dict(name='Fonia aeronautica – Radiopista', langs=['it'], updated='2026-12-13', data={
   'it': ("Radiopista non chiede l'accesso a fotocamera, microfono, posizione, foto o contatti. L'unica autorizzazione facoltativa sono le notifiche per il promemoria di studio giornaliero e per quello prima dell'esame, e solo se le attivi tu. Le tue risposte, i progressi, l'elenco degli errori, i risultati delle simulazioni e la data dell'esame restano solo sul tuo iPhone. Domande, scenari radio e contenuti arrivano con l'app e funzionano senza internet. La lettura ad alta voce usa la voce dell'iPhone e il microfono non viene usato. L'app è indipendente e non è collegata ad alcuna autorità o organizzatore di esami.", 'domanda risposta, simulazione avviata e conclusa (risultato come fascia), schermata di acquisto vista, visualizzazione di schermata e tocco di un pulsante', 'testo di domande o risposte, data dell\'esame o tuoi dati personali')
@@ -1158,6 +1157,20 @@ LANGOR_POST = [
 ]  # Lángőr Settings = Műhely (2026-12-13 D2)
 
 
+
+
+HRG_POST = [("„Vásárlások visszaállítása”", "„Vásárlás visszaállítása”")]  # Horgonyzó button label (2026-12-13 D2)
+
+
+def _hrg(slug, htmls):
+    if slug != "kishajo-hu":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in HRG_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
 
 
 def _langor(slug, htmls):
@@ -1238,6 +1251,7 @@ for slug, a in APPS.items():
     secs, sups = _skal(slug, secs), _skal(slug, sups)
     secs, sups = _fonia(slug, secs), _fonia(slug, sups)
     secs, sups = _langor(slug, secs), _langor(slug, sups)
+    secs, sups = _hrg(slug, secs), _hrg(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
