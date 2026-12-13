@@ -1120,10 +1120,9 @@ notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând 
   }, icloud={
   'hu': 'A haladás, a hibalista és a vizsga dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
   notif={'hu': 'A napi felkészülési emlékeztetőről van szó; helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
- 'fonia-aeronautica-it': dict(name='Fonia aeronautica – Radiopista', langs=['it'], updated='2026-12-12', data={
-  'it': ("Radiopista non chiede l'accesso a fotocamera, microfono, posizione, foto o contatti. L'unica autorizzazione facoltativa sono le notifiche per il promemoria di studio giornaliero e per quello prima dell'esame, e solo se le attivi tu. Le tue risposte, i progressi, l'elenco degli errori, i risultati delle simulazioni e la data dell'esame restano sul tuo dispositivo e nel tuo account iCloud. Domande, scenari radio e contenuti arrivano con l'app e funzionano senza internet. La lettura ad alta voce usa la voce dell'iPhone e il microfono non viene usato. L'app è indipendente e non è collegata ad alcuna autorità o organizzatore di esami.", 'domanda risposta, simulazione avviata e conclusa (risultato come fascia), schermata di acquisto vista, visualizzazione di schermata e tocco di un pulsante', 'testo di domande o risposte, data dell\'esame o tuoi dati personali')
-  }, icloud={
-  'it': 'I progressi, l\'elenco degli errori e la data dell\'esame si sincronizzano tramite iCloud di Apple (CloudKit, database privato) nel tuo account iCloud. Non abbiamo accesso. Con iCloud disattivato tutto resta solo sul telefono.'},
+ 'fonia-aeronautica-it': dict(name='Fonia aeronautica – Radiopista', langs=['it'], updated='2026-12-13', data={
+  'it': ("Radiopista non chiede l'accesso a fotocamera, microfono, posizione, foto o contatti. L'unica autorizzazione facoltativa sono le notifiche per il promemoria di studio giornaliero e per quello prima dell'esame, e solo se le attivi tu. Le tue risposte, i progressi, l'elenco degli errori, i risultati delle simulazioni e la data dell'esame restano solo sul tuo iPhone. Domande, scenari radio e contenuti arrivano con l'app e funzionano senza internet. La lettura ad alta voce usa la voce dell'iPhone e il microfono non viene usato. L'app è indipendente e non è collegata ad alcuna autorità o organizzatore di esami.", 'domanda risposta, simulazione avviata e conclusa (risultato come fascia), schermata di acquisto vista, visualizzazione di schermata e tocco di un pulsante', 'testo di domande o risposte, data dell\'esame o tuoi dati personali')
+  },
   notif={'it': 'Si tratta del promemoria di studio giornaliero e di quello prima dell\'esame; entrambi sono notifiche locali sul tuo iPhone e si disattivano in qualsiasi momento in Impostazioni.'}),
  'mednieku-eksamens-lv': dict(name='Stirnāns – mednieku eksāmens', langs=['en'], updated='2026-12-12', data={
   'en': ("Stirnāns does not ask for access to the camera, microphone, location, health data, photos or contacts. The only optional permission is notifications for the daily practice reminder, and only if you switch it on yourself. Your answers, progress, mistake list, practice exam results and exam date stay on your device and in your own iCloud account. The questions, summaries and maps ship with the app and work offline. The app is independent and is not affiliated with any authority or exam board.", 'question answered, practice exam started and finished (result as a band), paywall viewed, screen views and button taps', 'question or answer text, your exam date or any of your own entries')
@@ -1139,6 +1138,20 @@ APPS.update(APPS_NEW)
 def page(title, lang0, nav, body):
     return (f"<!doctype html><html lang='{lang0}'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
             f"<title>{html.escape(title)}</title><style>{CSS}</style></head><body><nav>{nav}</nav>{body}</body></html>")
+
+
+FONIA_POST = [("Invia statistiche d'uso", "Statistiche d'uso anonime")]  # ICS toggle name = app (2026-12-13)
+
+
+def _fonia(slug, htmls):
+    if slug != "fonia-aeronautica-it":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in FONIA_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
 
 
 SKAL_POST = [("Skicka användningsstatistik", "Anonym statistik"), ("Send brugsstatistik", "Anonym statistik"),
@@ -1196,6 +1209,7 @@ for slug, a in APPS.items():
         sups.append(f"<section id='{l}' lang='{l}'><h1>{t['sup']} – {html.escape(name)}</h1><p>{t['sup_t'].format(c=CONTACT)}</p>"
                     f"<h2>{t['faq']}</h2>{qa}<p><a href='../'>{t['priv']}</a></p></section>")
     secs, sups = _skal(slug, secs), _skal(slug, sups)
+    secs, sups = _fonia(slug, secs), _fonia(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
