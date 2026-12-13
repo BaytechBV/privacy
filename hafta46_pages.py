@@ -1184,9 +1184,8 @@ APPS_NEW.update({
 })
 APPS_NEW.update({
  'elsosegely-hu': dict(name='Elsősegély vizsga – Mentőlap', langs=['hu'], updated='2026-12-13', data={
-  'hu': ('A Mentőlap nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések, a leckék és az ábrák az alkalmazással érkeznek és internet nélkül is működnek. A tapintásos 30:2 ütem csak gyakorlásra való, nem orvosi eszköz. Az alkalmazás független, és nem áll kapcsolatban hatósággal, a Vöröskereszttel vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
-  }, icloud={
-  'hu': 'A haladás, a hibalista, a próbavizsga-előzmények és a beállítások az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódnak a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+  'hu': ('A Mentőlap nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma csak az eszközödön maradnak. A kérdések, a leckék és az ábrák az alkalmazással érkeznek és internet nélkül is működnek. A tapintásos 30:2 ütem csak gyakorlásra való, nem orvosi eszköz. Az alkalmazás független, és nem áll kapcsolatban hatósággal, a Vöröskereszttel vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  },
   notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
 })
 APPS_NEW.update({
@@ -1253,6 +1252,21 @@ def _vadles(slug, htmls):
     out = []
     for h in htmls:
         for old, new in VADLES_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
+MNL_POST = [("„Vásárlások visszaállítása”", "„Vásárlás visszaállítása”"),
+            ("Használati statisztika küldése", "Használati statisztika megosztása")]  # Mentőlap labels (2026-12-13 D2)
+
+
+def _mnl(slug, htmls):
+    if slug != "elsosegely-hu":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in MNL_POST:
             h = h.replace(old, new)
         out.append(h)
     return out
@@ -1336,6 +1350,7 @@ for slug, a in APPS.items():
     secs, sups = _skal(slug, secs), _skal(slug, sups)
     secs, sups = _fonia(slug, secs), _fonia(slug, sups)
     secs, sups = _langor(slug, secs), _langor(slug, sups)
+    secs, sups = _mnl(slug, secs), _mnl(slug, sups)
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)

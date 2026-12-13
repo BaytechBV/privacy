@@ -1,0 +1,53 @@
+{
+ "hu": {
+  "slug": "elsosegely-vizsga-mentolap",
+  "title": "Elsősegély vizsga gyakorló | Mentőlap",
+  "description": "600 kérdés, 48 tétel, 60 helyzetgyakorlat és 12 próbavizsga a közúti elsősegélynyújtó vizsgához, plusz 30:2 ütemgyakorló. Egyszer fizetsz, nincs előfizetés.",
+  "h1": "Közúti elsősegély vizsga – gyakorló kérdésekkel és tételekkel",
+  "lead": "A Mentőlap a B kategóriás közúti elsősegélynyújtó vizsgára készít fel: a főképernyő egy nyitott autós elsősegélydoboz, 12 rekesz 12 témakör. Magyarul, internet és fiók nélkül, egyszeri vásárlással.",
+  "benefits": [
+   {
+    "t": "600 saját kérdés",
+    "d": "Magyarázattal és forrásmegjelöléssel; hibás kérdést a „Hibát jelzek” gombbal jelezhetsz."
+   },
+   {
+    "t": "48 tétel, tételhúzás",
+    "d": "Kihúzol egy kártyát két témakörrel, a kulcsszavakat szóbeli sorrendbe rakod, majd összeveted az ellenőrző listával."
+   },
+   {
+    "t": "12 próbavizsga",
+    "d": "Egy lépéssor, egy húzott tétel és 20 kérdés; súlyos hibánál a próba azonnal véget ér, és megmutatjuk, miért."
+   },
+   {
+    "t": "60 helyzetgyakorlat",
+    "d": "Jelenet, amelyben te állítod sorba a teendőket; 12 gyakorlati lépéssor megjelölt hibapontokkal."
+   },
+   {
+    "t": "30:2 ütemgyakorló",
+    "d": "Hüvelykujjas ritmusgyakorlás 100–120/perc sávban, csak gyakorlásra, nem orvosi eszköz."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mire való az alkalmazás?",
+    "a": "A közúti elsősegélynyújtó vizsga gyakorlására. Független alkalmazás: nem kapcsolódik vizsgaszervezőhöz vagy mentőszervezethez, nem állít ki igazolást, és nem helyettesíti a tanfolyamot."
+   },
+   {
+    "q": "Mennyi tartalom van benne?",
+    "a": "600 kérdés, 48 tétel, 60 helyzetgyakorlat, 12 gyakorlati lépéssor, 12 próbavizsga, 24 lecke és 150 fogalom."
+   },
+   {
+    "q": "Van előfizetés?",
+    "a": "Nincs. A Plus egyszeri vásárlás, és működik a Családi megosztással."
+   },
+   {
+    "q": "Mit próbálhatok vásárlás előtt?",
+    "a": "50 kérdés, 4 tétel, 6 helyzet, 1 lépéssor, 1 teljes próbavizsga, 2 lecke és 15 fogalom az első indítástól nyitva van."
+   },
+   {
+    "q": "Ad orvosi tanácsot?",
+    "a": "Nem. Gyakorló alkalmazás, a tartalom az európai újraélesztési irányelvekre épül. Vészhelyzetben hívd a 112-t."
+   }
+  ]
+ }
+}
