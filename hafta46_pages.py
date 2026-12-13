@@ -1162,6 +1162,15 @@ APPS_NEW.update({
   'ru': 'Прогресс, ошибки и результаты пробных экзаменов синхронизируются через iCloud от Apple (CloudKit, частная база данных) с вашей учётной записью iCloud. У нас нет к ним доступа. Если iCloud выключен, всё остаётся в телефоне, и приложение работает офлайн.'},
   notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
 })
+APPS_NEW.update({
+ 'stuurbrevet-be': dict(name={'nl': 'Stuurbrevet – Roerganger', 'fr': 'Brevet bateau BE – Roerganger'}, langs=['nl', 'fr'], updated='2026-12-13', data={
+  'nl': ('Roerganger vraagt geen toegang tot je camera, microfoon, locatie, foto\'s, contacten of gezondheidsgegevens. De enige optionele toestemming is meldingen (een herinnering voor oefenen en je examendatum), en alleen als je ze aanzet. Je antwoorden, proefexamens, foutenlijst en examendatum blijven op je iPhone en in je eigen privé-iCloud. De app is onafhankelijk en geen officieel examen.', 'oefenronde afgerond, proefexamen afgerond, schutting geopend, aankoopstappen', 'je antwoorden, foutenlijst, examendatum of proefexamenresultaten'),
+  'fr': ('Roerganger ne demande pas l\'accès à votre appareil photo, micro, position, photos, contacts ou données de santé. La seule autorisation facultative est celle des notifications (un rappel d\'entraînement et de date d\'examen), et seulement si vous l\'activez. Vos réponses, examens blancs, liste d\'erreurs et date d\'examen restent sur votre iPhone et dans votre iCloud privé. L\'application est indépendante et n\'est pas un examen officiel.', 'série d\'entraînement terminée, examen blanc terminé, éclusage ouvert, étapes d\'achat', 'vos réponses, liste d\'erreurs, date d\'examen ou résultats d\'examens blancs')},
+  icloud={
+  'nl': 'Voortgang, fouten en resultaten van proefexamens synchroniseren via Apple iCloud (CloudKit, privédatabase) naar je eigen iCloud-account. Wij hebben er geen toegang toe. Met iCloud uit blijft alles op je telefoon en werkt de app offline.',
+  'fr': 'La progression, les erreurs et les résultats des examens blancs se synchronisent via iCloud d\'Apple (CloudKit, base privée) vers votre propre compte iCloud. Nous n\'y avons pas accès. Avec iCloud désactivé, tout reste sur le téléphone et l\'application fonctionne hors ligne.'},
+  notif={'nl': 'Het gaat om de herinnering voor oefenen en je examendatum; de app is onafhankelijk en geen officieel examen.', 'fr': 'Il s\'agit du rappel d\'entraînement et de date d\'examen ; l\'application est indépendante et n\'est pas un examen officiel.'}),
+})
 APPS.update(APPS_NEW)
 
 
