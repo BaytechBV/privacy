@@ -1171,6 +1171,13 @@ APPS_NEW.update({
   'fr': 'La progression, les erreurs et les résultats des examens blancs se synchronisent via iCloud d\'Apple (CloudKit, base privée) vers votre propre compte iCloud. Nous n\'y avons pas accès. Avec iCloud désactivé, tout reste sur le téléphone et l\'application fonctionne hors ligne.'},
   notif={'nl': 'Het gaat om de herinnering voor oefenen en je examendatum; de app is onafhankelijk en geen officieel examen.', 'fr': 'Il s\'agit du rappel d\'entraînement et de date d\'examen ; l\'application est indépendante et n\'est pas un examen officiel.'}),
 })
+APPS_NEW.update({
+ 'elsosegely-hu': dict(name='Elsősegély vizsga – Mentőlap', langs=['hu'], updated='2026-12-13', data={
+  'hu': ('A Mentőlap nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések, a leckék és az ábrák az alkalmazással érkeznek és internet nélkül is működnek. A tapintásos 30:2 ütem csak gyakorlásra való, nem orvosi eszköz. Az alkalmazás független, és nem áll kapcsolatban hatósággal, a Vöröskereszttel vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  }, icloud={
+  'hu': 'A haladás, a hibalista, a próbavizsga-előzmények és a beállítások az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódnak a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+  notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
+})
 APPS.update(APPS_NEW)
 
 
