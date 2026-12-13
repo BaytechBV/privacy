@@ -1127,6 +1127,21 @@ notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând 
   'en': 'Progress, the mistake list and the exam date sync through Apple iCloud (CloudKit, private database) in your own iCloud account. We have no access to it. With iCloud switched off, everything stays on your phone only.'},
   notif={'en': 'This covers the daily practice reminder; it is a local notification on your iPhone and can be turned off at any time in Settings.'}),
 })
+T_NEW["ru"] = dict(h="Политика конфиденциальности", upd="Последнее обновление", sum="Коротко",
+  sum_t="У {name} нет учётной записи и нет нашего собственного сервера. Всё, что вы вводите, остаётся на вашем iPhone. До нас доходит только анонимная статистика использования, которую можно отключить.",
+  data="Ваши данные", stats="Статистика использования",
+  stats_t="Мы используем Google Analytics for Firebase (FirebaseAnalyticsCore, без рекламного идентификатора) от Google Ireland Ltd. Собираются: случайный идентификатор установки, созданный приложением (не рекламный идентификатор), какие экраны и кнопки используются, шаги сценария (например, {funnel}), события покупок в приложении (товар и цена), примерное местоположение (страна/регион), определяемое Google по IP-адресу, и технические данные установки (Firebase Installations). События никогда не содержат {never} или иной введённый вами текст. Данные не связаны с вами и не используются для отслеживания или рекламы; Google обрабатывает их по нашему поручению и хранит не более 14 месяцев. Правовое основание: наш законный интерес в улучшении приложения (ст. 6(1)(f) GDPR); Google может обрабатывать данные в США на основании EU-US Data Privacy Framework. Отключение в приложении: Настройки › Отправка статистики использования.",
+  buy="Покупки", buy_t="Покупки обрабатывает Apple. Мы не получаем платёжные данные; приложение лишь спрашивает у Apple, разблокирована ли покупка.",
+  notif="Уведомления", notif_t="Напоминания — это локальные уведомления, запланированные на вашем iPhone; нам ничего не отправляется.",
+  icloud="iCloud", rights="Ваши права и контакты",
+  rights_t="Если вы удалите запись в приложении, она исчезнет; если удалите приложение, исчезнет всё, что было сохранено на iPhone. Вы можете в любой момент возразить против статистики использования, отключив её (ст. 21 GDPR). Вопросы: <a href='mailto:{c}'>{c}</a>. Оператор: Mustafa Utku Bayık (BaytechBV).",
+  sup="Поддержка", sup_t="Есть вопрос или проблема? Напишите нам: <a href='mailto:{c}'>{c}</a>. Обычно отвечаем в течение 2 рабочих дней.", faq="Частые вопросы",
+  q=[("Как восстановить покупку?", "Откройте Настройки в приложении и нажмите «Восстановить покупки». Используйте тот же Apple ID, с которым покупали."),
+     ("Работает ли покупка на других моих устройствах?", "Да. Разовая покупка привязана к вашему Apple ID. Восстановите её на каждом устройстве."),
+     ("Как вернуть деньги?", "Возвраты обрабатывает Apple: <a href='https://reportaproblem.apple.com'>reportaproblem.apple.com</a>."),
+     ("Где хранятся мои данные?", "На вашем устройстве. При удалении приложения они удаляются."),
+     ("Как отключить статистику использования?", "Настройки › Отправка статистики использования.")], priv="Политика конфиденциальности")
+LBL_NEW["ru"] = "RU"
 T.update(T_NEW)
 LBL.update(LBL_NEW)
 APPS_NEW.update({
@@ -1137,6 +1152,15 @@ APPS_NEW.update({
   'cs': 'Postup, chyby a výsledky zkoušek nanečisto se synchronizují přes iCloud od Applu (CloudKit, soukromá databáze) do tvého vlastního účtu iCloud. Nemáme k nim přístup. Když je iCloud vypnutý, vše zůstává v telefonu a aplikace funguje offline.',
   'sk': 'Postup, chyby a výsledky skúšok nanečisto sa synchronizujú cez iCloud od Applu (CloudKit, súkromná databáza) do tvojho vlastného účtu iCloud. Nemáme k nim prístup. Keď je iCloud vypnutý, všetko zostáva v telefóne a aplikácia funguje offline.'},
   notif={'cs': 'Týká se to připomínky denní jízdy a data zkoušky; aplikace je nezávislá a nepředstavuje oficiální zkoušku.', 'sk': 'Týka sa to pripomienky dennej jazdy a dátumu skúšky; aplikácia je nezávislá a nepredstavuje oficiálnu skúšku.'}),
+})
+APPS_NEW.update({
+ 'liiklusteooria-ee': dict(name={'en': 'Vilkur – liiklusteooria B', 'ru': 'Vilkur – теория ПДД B'}, langs=['en', 'ru'], updated='2026-12-13', data={
+  'en': ('Vilkur does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice and exam-date reminder), and only if you turn them on. Your answers, mock exams, mistake list and exam date stay on your iPhone. The app is independent and is not an official exam.', 'practice round finished, mock exam finished, junction task opened, purchase steps', 'your answers, mistake list, exam date or mock exam results'),
+  'ru': ('Vilkur не запрашивает доступ к камере, микрофону, геолокации, фото, контактам и данным о здоровье. Единственное необязательное разрешение — уведомления (ежедневное напоминание о практике и дате экзамена), и только если вы их включили. Ваши ответы, пробные экзамены, список ошибок и дата экзамена остаются на вашем iPhone. Приложение независимое и не является официальным экзаменом.', 'завершён раунд практики, завершён пробный экзамен, открыто задание на перекрёсток, шаги покупки', 'ваши ответы, список ошибок, дату экзамена и результаты пробных экзаменов')},
+  icloud={
+  'en': 'Progress, mistakes and mock exam results sync through Apple iCloud (CloudKit, private database) to your own iCloud account. We cannot access them. With iCloud turned off everything stays on the phone and the app works offline.',
+  'ru': 'Прогресс, ошибки и результаты пробных экзаменов синхронизируются через iCloud от Apple (CloudKit, частная база данных) с вашей учётной записью iCloud. У нас нет к ним доступа. Если iCloud выключен, всё остаётся в телефоне, и приложение работает офлайн.'},
+  notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
 })
 APPS.update(APPS_NEW)
 
