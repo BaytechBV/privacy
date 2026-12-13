@@ -1175,6 +1175,13 @@ APPS_NEW.update({
   'hu': 'A haladás, a hibalista, a próbavizsga-előzmények és a beállítások az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódnak a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
   notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
 })
+APPS_NEW.update({
+ 'vrachtwagen-theorie-nl': dict(name={'nl': 'Asdruk \u2013 theorie C & D'}, langs=['nl'], updated='2026-12-13', data={
+  'nl': ('Asdruk vraagt geen toegang tot je camera, microfoon, locatie, foto\'s, contacten of gezondheidsgegevens. De enige optionele toestemming is meldingen (een dagelijkse herinnering om te oefenen), en alleen als je ze aanzet. Je antwoorden, proefexamens, foutenlijst en examendatum blijven op je iPhone en in je eigen priv\u00e9-iCloud. De app is onafhankelijk en geen officieel examen.', 'oefenronde afgerond, proefexamen afgerond, weegbrug geopend, aankoopstappen', 'je antwoorden, foutenlijst, examendatum of proefexamenresultaten')},
+  icloud={
+  'nl': 'Voortgang, fouten en resultaten van proefexamens synchroniseren via Apple iCloud (CloudKit, priv\u00e9database) naar je eigen iCloud-account. Wij hebben er geen toegang toe. Met iCloud uit blijft alles op je telefoon en werkt de app offline.'},
+  notif={'nl': 'Het gaat om de dagelijkse herinnering om te oefenen; de app is onafhankelijk en geen officieel examen.'}),
+})
 APPS.update(APPS_NEW)
 
 
