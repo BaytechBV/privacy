@@ -1094,10 +1094,9 @@ APPS_NEW.update({
   'ro': ('Voltaro nu cere acces la cameră, microfon, locație, fotografii sau contacte. Singura permisiune opțională este notificarea pentru mementoul zilnic de studiu, doar dacă o activezi tu. Răspunsurile, rezultatele simulărilor, greșelile tale și data examenului rămân pe dispozitivul tău. Aplicația este independentă și nu este afiliată ANRE.', 'ecran deschis, grilă răspunsă (corect/greșit), simulare terminată (interval de scor), pașii ecranului de plată', 'conținutul răspunsurilor, data examenului')
   },
 notif={'ro': 'Este vorba despre mementoul zilnic de studiu. Poți opri oricând din Servicii interne › Memento.'}),
- 'tuzvedelmi-hu': dict(name='Tűzvédelmi szakvizsga – Lángőr', langs=['hu'], updated='2026-12-12', data={
-  'hu': ('A Lángőr nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a bizonyítvány-lejárati emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban marad. A kérdések az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
-  }, icloud={
-  'hu': 'A haladás, a hibalista és a bizonyítvány dátuma az Apple iCloudján (CloudKit, privát adatbázis) szinkronizálódik a saját iCloud-fiókodban. Nekünk nincs hozzáférésünk. Kikapcsolt iCloud mellett minden csak a telefonodon marad.'},
+ 'tuzvedelmi-hu': dict(name='Tűzvédelmi szakvizsga – Lángőr', langs=['hu'], updated='2026-12-13', data={
+  'hu': ('A Lángőr nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a bizonyítvány-lejárati emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma csak az eszközödön marad. A kérdések az alkalmazással érkeznek és internet nélkül is működnek. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
+  },
   notif={'hu': 'A napi felkészülési és a bizonyítvány-lejárati emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Műhelyben bármikor kikapcsolható.'}),
  'vadaszvizsga-hu': dict(name='Vadászvizsga – Vadles', langs=['hu'], updated='2026-12-12', data={
   'hu': ('A Vadles nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma az eszközödön és a saját iCloud-fiókodban maradnak. A kérdések és a felismerő képek az alkalmazással érkeznek és internet nélkül is működnek. A hangos felolvasás az iPhone saját hangját használja. Az alkalmazás független, és nem áll kapcsolatban hatósággal vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
@@ -1142,6 +1141,25 @@ def page(title, lang0, nav, body):
 
 FONIA_POST = [("Invia statistiche d'uso", "Statistiche d'uso anonime")]  # ICS toggle name = app (2026-12-13)
 
+LANGOR_POST = [
+    ("Beállítások › Használati statisztika küldése", "Műhely › Használati statisztika küldése"),
+    ("Nyisd meg az alkalmazásban a Beállításokat, és koppints a „Vásárlások visszaállítása” elemre.",
+     "Nyisd meg a Műhelyt, és koppints a „Vásárlás visszaállítása” sorra."),
+    ("„Vásárlások visszaállítása”", "„Vásárlás visszaállítása”"),
+]  # Lángőr Settings = Műhely (2026-12-13 D2)
+
+
+
+
+def _langor(slug, htmls):
+    if slug != "tuzvedelmi-hu":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in LANGOR_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
 
 def _fonia(slug, htmls):
     if slug != "fonia-aeronautica-it":
@@ -1210,6 +1228,7 @@ for slug, a in APPS.items():
                     f"<h2>{t['faq']}</h2>{qa}<p><a href='../'>{t['priv']}</a></p></section>")
     secs, sups = _skal(slug, secs), _skal(slug, sups)
     secs, sups = _fonia(slug, secs), _fonia(slug, sups)
+    secs, sups = _langor(slug, secs), _langor(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
