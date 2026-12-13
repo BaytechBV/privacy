@@ -1,0 +1,53 @@
+{
+ "hu": {
+  "slug": "tuzvedelmi-szakvizsga-langor",
+  "title": "Tűzvédelmi szakvizsga gyakorló | Lángőr",
+  "description": "780 kérdés, 32 próbavizsga, 48 oltóválasztó, 160 jogszabálykártya és 202 fogalom a munkakörönkénti tűzvédelmi szakvizsgához. Egyszer fizetsz, nincs előfizetés.",
+  "h1": "Tűzvédelmi szakvizsga – gyakorló a munkakörödhöz",
+  "lead": "A Lángőr a munkakörönkénti tűzvédelmi szakvizsga írásbeli részére készít fel: napi kör, próbavizsga, oltóválasztó és jogtár – offline, egyszeri vásárlással.",
+  "benefits": [
+   {
+    "t": "780 saját kérdés",
+    "d": "3 válasz, magyarázat és jogszabály-hivatkozás minden tételnél."
+   },
+   {
+    "t": "32 próbavizsga",
+    "d": "25 kérdéses gyakorló vizsga; a manométer a 50 / 90 %-os sávokat mutatja."
+   },
+   {
+    "t": "48 oltóválasztó",
+    "d": "Mi ég, melyik oltó való hozzá – hibánál a láng nő, és megmutatjuk miért."
+   },
+   {
+    "t": "16 munkakör",
+    "d": "A 45/2011. BM rendelet 1. mellékletének minden ága."
+   },
+   {
+    "t": "Offline",
+    "d": "A tartalom az alkalmazással érkezik; fiók és hirdetés nélkül."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mire való az alkalmazás?",
+    "a": "A munkakörönkénti tűzvédelmi szakvizsga írásbeli részének gyakorlására. Független alkalmazás; nem állít ki bizonyítványt."
+   },
+   {
+    "q": "Hány kérdés van benne?",
+    "a": "780 kérdés, 32 próbavizsga, 48 oltóválasztó helyzet, 160 jogszabálykártya és 202 fogalom."
+   },
+   {
+    "q": "Van előfizetés?",
+    "a": "Nincs. A Plus egyszeri vásárlás; családi megosztással is működik."
+   },
+   {
+    "q": "Mit próbálhatok vásárlás előtt?",
+    "a": "40 kérdés, 1 teljes próbavizsga, 3 oltóválasztó, 10 kártya és 15 fogalom az első indítástól nyitva van."
+   },
+   {
+    "q": "Kapcsolódik a katasztrófavédelemhez?",
+    "a": "Nem. A Lángőr független gyakorló alkalmazás, nem helyettesíti a felkészítő tanfolyamot."
+   }
+  ]
+ }
+}

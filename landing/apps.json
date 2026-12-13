@@ -4504,6 +4504,26 @@
   "rating": 0,
   "ratings": 0
  },
+ "tuzvedelmi-hu": {
+  "country": "hu",
+  "currency": "HUF",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846481900",
+  "locales": {
+   "hu": {
+    "description": "Egyszer fizetsz, nincs előfizetés. Gyakorolj a munkakörönkénti tűzvédelmi szakvizsga írásbeli részére 780 saját kérdéssel, 32 próbavizsgával, 48 oltóválasztó helyzettel, 160 jogszabálykártyával és 202 fogalommal. Mind a 16 munkakör benne van: hegesztők, raktárosok, gázkezelők, oltókészülék-karbantartók, tűzjelző- és oltóberendezés-szerelők és a többiek.\n\nA főképernyő egy falra szerelt poroltó. Kihúzod a biztosítószeget, és indul a napi kör: 10 kérdés és egy oltóválasztó helyzet, kb. 6 perc. A manométer a felkészültségedet mutatja három sávban: 50% alatt piros, 50–89% sárga, 90% fölött zöld. Pontosan így működik a vizsga szabálya is: 90% fölött nincs szóbeli, 50 és 89% között szóbeli rész következik, 50% alatt nem elég.\n\nMit találsz benne:\n- 780 kérdés, mindegyik 3 válasszal, magyarázattal és a jogszabály vagy szabvány hivatkozásával (Ttv., OTSZ, 45/2011. BM rendelet, MSZ EN 2), plusz „Hibát jelzek” gomb.\n- 32 próbavizsga, 25 kérdéssel és időméréssel. Az eredményt három sávban kapod, külön a közös törzsanyagra és a munkakörödre.\n- 48 oltóválasztó helyzet: mi ég, melyik oltó való hozzá? Ha rosszat választasz, a láng nő, és megmutatjuk, miért.\n- 160 jogszabálykártya és 202 fogalom, röviden: mit mond a szabály, és hol kérdezhetik.\n- Hibák listája, napi emlékeztető, a bizonyítvány 5 éves lejáratának számlálója. A vizsga dátumát te adod meg.\n- Hirdetés és fiók nélkül, teljesen offline. Az előrehaladás a telefonodon marad. Világos és sötét („Áramszünet”) mód, nagy betűméret.\n\nPróbáld ki vásárlás előtt: 40 kérdés, 1 teljes próbavizsga, 3 oltóválasztó helyzet, 10 kártya és 15 fogalom az első indítástól nyitva van. A Plus egyszeri vásárlással feloldja az összeset, és működik a Családi megosztással.\n\nA Lángőr független gyakorló alkalmazás. Nem kapcsolódik a katasztrófavédelemhez vagy vizsgaszervezőhöz, nem állít ki bizonyítványt, és nem helyettesíti a felkészítő tanfolyam anyagát. Minden kérdés, magyarázat és helyzet a saját munkánk. Az alkalmazásban látott százalék gyakorló eredmény, nem vizsgaeredmény. A vizsga formája, tematikája és időpontja a tanfolyamot szervező cégtől függ, azt mindig náluk ellenőrizd.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelem: https://apps.baytech.nl/tuzvedelmi-hu/\n",
+    "name": "Tűzvédelmi szakvizsga – Lángőr",
+    "promo": "780 kérdés, 32 próbavizsga, 48 oltóválasztó, 160 jogszabálykártya és 202 fogalom a munkakörödhöz. Egyszer fizetsz, nincs előfizetés.",
+    "shots": [],
+    "subtitle": "Próbavizsga és oltóválasztó"
+   }
+  },
+  "price": 0,
+  "primary": "hu",
+  "rating": 0,
+  "ratings": 0
+ },
  "tyoturva-fi": {
   "country": "fi",
   "currency": "EUR",
