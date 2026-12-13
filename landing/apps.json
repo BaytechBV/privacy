@@ -825,6 +825,26 @@
   "rating": 0,
   "ratings": 0
  },
+ "elsosegely-hu": {
+  "country": "hu",
+  "currency": "HUF",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846743291",
+  "locales": {
+   "hu": {
+    "description": "Egyszer fizetsz, nincs előfizetés. Készülj a közúti elsősegélynyújtó vizsgára 600 saját kérdéssel, 48 gyakorló tétellel, 60 helyzetgyakorlattal, 12 gyakorlati lépéssorral, 12 próbavizsgával, 24 leckével és 150 fogalommal. Magyarul, internet nélkül, fiók nélkül.\n\nA főképernyő egy nyitott autós elsősegélydoboz, 12 rekesszel, mint 12 témakör. Ahogy halad a felkészülésed, a rekeszek megtelnek: üres, félig kész, a helyén. A napi kör kb. 6 perc: 8 kérdés, egy helyzet és egy tétel. Navigálni a jobb alsó sarokban lévő kerek tárcsával tudsz, egy hüvelykujjal, balkezes módban a bal oldalon.\n\nA vizsga nem csak tesztkérdés, ezért a Mentőlap sem az. Ezt találod benne:\n- 30:2 ütemgyakorló: nyomd a ritmust a hüvelykujjaddal, a gyűrű jelzi, ha a tempód a megadott sávban van, a 30. nyomás után jön a két befúvás. Csak ritmusgyakorlás.\n- Tételhúzás: kihúzol egy kártyát két témakörrel, és a kulcsszavakat szóbeli sorrendbe rakod. Utána összeveted az ellenőrző listával.\n- Gyakorlati lépéssorok: a bemutatandó feladatok lépésről lépésre, és megjelölve, melyik lépés hibája véghez vezethet.\n- Helyzetgyakorlatok: valósághű jelenet, te állítod sorba a teendőket.\n- Próbavizsga: egy lépéssor, egy húzott tétel és 20 kérdés. Ha súlyos hibát követsz el, a próba azonnal véget ér, és megmutatjuk, miért.\n- 600 kérdés magyarázattal és forrásmegjelöléssel, plusz „Hibát jelzek” gomb.\n- Hibák listája, amit PDF-ként is kimenthetsz; napi emlékeztető; vizsga előtti számláló; sötét mód; nagy betűméret.\n\nPróbáld ki vásárlás előtt: 50 kérdés, 4 tétel, 6 helyzet, 1 lépéssor, 1 teljes próbavizsga, 2 lecke és 15 fogalom az első indítástól nyitva van. A Plus egyszeri vásárlással feloldja az összeset, és működik a Családi megosztással is.\n\nA Mentőlap független gyakorló alkalmazás. Nem kapcsolódik vizsgaszervezőhöz vagy mentőszervezethez, nem állít ki igazolást, és nem helyettesíti a tanfolyamot. Minden kérdés, tétel és helyzet a saját munkánk, a tartalom az európai újraélesztési irányelvekre épül. Az alkalmazásban látott eredmény gyakorló mérés, nem vizsgaeredmény. A vizsga pontos formáját és követelményeit mindig a tanfolyamot szervezőnél ellenőrizd. Vészhelyzetben hívd a 112-t; az alkalmazás nem ad orvosi tanácsot.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelem: https://apps.baytech.nl/elsosegely-hu/\n",
+    "name": "Elsősegély vizsga – Mentőlap",
+    "promo": "600 kérdés, 48 tétel, 60 helyzet és 12 próbavizsga a közúti elsősegély vizsgához, plusz 30:2 ütemgyakorló. Egyszer fizetsz, nincs előfizetés.",
+    "shots": [],
+    "subtitle": "Tételek és próbavizsga 2026"
+   }
+  },
+  "price": 0,
+  "primary": "hu",
+  "rating": 0,
+  "ratings": 0
+ },
  "enummer-nordic": {
   "country": "se",
   "currency": "SEK",
