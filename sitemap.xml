@@ -412,6 +412,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/afasie-woorden-oefenen/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="cs" href="https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/"/>
+  <xhtml:link rel="alternate" hreflang="sk" href="https://apps.baytech.nl/sk/kvalifikacna-karta-vodica-testy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/cs/sohbet-trenink-komunikace/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/sohbet/"/>
@@ -5808,6 +5815,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/cocuklar-icin-gitar-dersi/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.baytech.nl/zh-hans/tingir/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/tingir/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/sk/kvalifikacna-karta-vodica-testy/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="cs" href="https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/"/>
+  <xhtml:link rel="alternate" hreflang="sk" href="https://apps.baytech.nl/sk/kvalifikacna-karta-vodica-testy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/sk/sohbet-trening-komunikacie/</loc>
