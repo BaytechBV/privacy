@@ -1199,6 +1199,12 @@ APPS_NEW.update({
   notif={'hr': 'Riječ je o dnevnom podsjetniku za vježbu; to je lokalna obavijest na tvom iPhoneu i može se bilo kada isključiti u Postavkama.',
   'sl': 'Gre za dnevni opomnik za vajo; to je lokalno obvestilo na tvojem iPhonu in ga lahko kadar koli izklopiš v Nastavitvah.'}),
 })
+APPS_NEW.update({
+ 'c-kategooria-baltic': dict(name={'en': 'Raskeveok – C-kategooria', 'ru': 'Raskeveok – теория категории C'}, langs=['en', 'ru'], updated='2026-12-14', data={
+  'en': ('Raskeveok does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice and exam-date reminder), and only if you turn them on. Your answers, mock exams, mistake list and exam date stay on your iPhone. The app is independent and is not an official exam.', 'practice round finished, mock exam finished, vehicle check opened, purchase steps', 'your answers, mistake list, exam date or mock exam results'),
+  'ru': ('Raskeveok не запрашивает доступ к камере, микрофону, геолокации, фото, контактам и данным о здоровье. Единственное необязательное разрешение — уведомления (ежедневное напоминание о практике и дате экзамена), и только если вы их включили. Ваши ответы, пробные экзамены, список ошибок и дата экзамена остаются на вашем iPhone. Приложение независимое и не является официальным экзаменом.', 'завершён раунд практики, завершён пробный экзамен, открыта проверка автомобиля, шаги покупки', 'ваши ответы, список ошибок, дата экзамена и результаты пробных экзаменов')},
+  notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
+})
 APPS.update(APPS_NEW)
 
 
