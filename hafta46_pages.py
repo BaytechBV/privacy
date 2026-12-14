@@ -1253,15 +1253,10 @@ APPS_NEW.update({
   'ru': ('Relvaluba не запрашивает доступ к камере, микрофону, геолокации, фото, контактам и данным о здоровье. Единственное необязательное разрешение — уведомления (одно ежедневное напоминание о тренировке), и только если вы их включили. Ваши ответы, результаты практики, список ошибок и дата экзамена остаются на вашем iPhone. Вопросы поставляются с приложением и работают офлайн. Приложение независимое, не является официальным экзаменом и не связано ни с одним органом власти.', 'завершён раунд практики, завершён пробный экзамен, просмотр экрана покупки, просмотры экранов и нажатия кнопок', 'текст вопросов или ответов, дата вашего экзамена или ваши собственные результаты')},
   notif={'en': 'This covers the one daily practice reminder; the app is independent and is not an official exam.', 'ru': 'Речь об одном ежедневном напоминании о тренировке; приложение независимое и не является официальным экзаменом.'}),
  'realie-cz': dict(name={'cs': 'Reálie Plus – zkouška z reálií', 'uk': 'Reálie Plus – тест з реалій', 'ru': 'Reálie Plus – тест по реалиям', 'en': 'Reálie Plus: Czech civics test'}, langs=['cs', 'uk', 'ru', 'en'], updated='2026-12-14', data={
-  'cs': ('Reálie Plus nežádá o přístup k fotoaparátu, mikrofonu, poloze, fotkám, kontaktům ani zdraví. Jediné volitelné oprávnění jsou oznámení (připomínka denního cvičení a odpočet do data zkoušky), a jen pokud je sami zapnete. Vaše odpovědi, postup, seznam chyb, zkušební testy a datum zkoušky zůstávají ve vašem iPhonu a ve vašem vlastním soukromém iCloudu. Otázky a mapy jsou součástí aplikace a fungují offline. Aplikace je nezávislá, nepředstavuje oficiální zkoušku a není spojena s žádným úřadem.', 'otázka zodpovězena, zkušební test zahájen a dokončen (výsledek jako pásmo), zobrazení nákupní obrazovky, zobrazení obrazovek a klepnutí na tlačítka', 'text otázek či odpovědí, datum vaší zkoušky nebo vaše vlastní záznamy'),
-  'uk': ("Reálie Plus не просить доступу до камери, мікрофона, геолокації, фото, контактів чи даних про здоров'я. Єдиний необов'язковий дозвіл — сповіщення (нагадування про щоденне тренування та відлік до дати іспиту), і лише якщо ви самі їх увімкнете. Ваші відповіді, прогрес, список помилок, пробні тести та дата іспиту залишаються на вашому iPhone і у вашому власному приватному iCloud. Питання та мапи постачаються із застосунком і працюють офлайн. Застосунок незалежний, не є офіційним іспитом і не пов'язаний з жодним органом влади.", 'відповідь на питання, початок і завершення пробного тесту (результат як діапазон), перегляд екрана покупки, перегляди екранів і натискання кнопок', 'текст питань чи відповідей, дата вашого іспиту або ваші власні записи'),
-  'ru': ('Reálie Plus не запрашивает доступ к камере, микрофону, геолокации, фото, контактам или данным о здоровье. Единственное необязательное разрешение — уведомления (напоминание о ежедневной тренировке и отсчёт до даты экзамена), и только если вы сами их включите. Ваши ответы, прогресс, список ошибок, пробные тесты и дата экзамена остаются на вашем iPhone и в вашем собственном частном iCloud. Вопросы и карты поставляются с приложением и работают офлайн. Приложение независимое, не является официальным экзаменом и не связано ни с одним органом власти.', 'ответ на вопрос, начало и завершение пробного теста (результат как диапазон), просмотр экрана покупки, просмотры экранов и нажатия кнопок', 'текст вопросов или ответов, дата вашего экзамена или ваши собственные записи'),
-  'en': ('Reálie Plus does not ask for access to the camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice reminder and a countdown to your exam date), and only if you switch them on yourself. Your answers, progress, mistake list, practice test results and exam date stay on your iPhone and in your own private iCloud account. The questions and maps ship with the app and work offline. The app is independent, is not an official exam and is not affiliated with any authority.', 'question answered, practice test started and finished (result as a band), purchase screen viewed, screen views and button taps', 'question or answer text, your exam date or any of your own entries')},
-  icloud={
-  'cs': 'Postup, chyby a výsledky zkušebních testů se synchronizují přes iCloud od Applu (CloudKit, soukromá databáze) ve vašem vlastním účtu iCloud. Nemáme k nim přístup. Když je iCloud vypnutý, vše zůstává jen v iPhonu a aplikace funguje offline.',
-  'uk': 'Прогрес, помилки та результати пробних тестів синхронізуються через iCloud від Apple (CloudKit, приватна база) у вашому власному обліковому записі iCloud. Ми не маємо до них доступу. Коли iCloud вимкнено, усе залишається лише на iPhone, а застосунок працює офлайн.',
-  'ru': 'Прогресс, ошибки и результаты пробных тестов синхронизируются через iCloud от Apple (CloudKit, приватная база) в вашей собственной учётной записи iCloud. У нас нет к ним доступа. Когда iCloud выключен, всё остаётся только на iPhone, а приложение работает офлайн.',
-  'en': 'Progress, mistakes and practice test results sync through Apple iCloud (CloudKit, private database) in your own iCloud account. We have no access to them. With iCloud switched off, everything stays on your iPhone and the app works offline.'},
+  'cs': ('Reálie Plus nežádá o přístup k fotoaparátu, mikrofonu, poloze, fotkám, kontaktům ani zdraví. Jediné volitelné oprávnění jsou oznámení (připomínka denního cvičení a odpočet do data zkoušky), a jen pokud je sami zapnete. Vaše odpovědi, postup, seznam chyb, zkušební testy a datum zkoušky zůstávají ve vašem iPhonu. Otázky a lekce jsou součástí aplikace a fungují offline. Aplikace je nezávislá, nepředstavuje oficiální zkoušku a není spojena s žádným úřadem.', 'otázka zodpovězena, zkušební test zahájen a dokončen (výsledek jako pásmo), zobrazení nákupní obrazovky, zobrazení obrazovek a klepnutí na tlačítka', 'text otázek či odpovědí, datum vaší zkoušky nebo vaše vlastní záznamy'),
+  'uk': ("Reálie Plus не просить доступу до камери, мікрофона, геолокації, фото, контактів чи даних про здоров'я. Єдиний необов'язковий дозвіл — сповіщення (нагадування про щоденне тренування та відлік до дати іспиту), і лише якщо ви самі їх увімкнете. Ваші відповіді, прогрес, список помилок, пробні тести та дата іспиту залишаються на вашому iPhone. Питання та уроки постачаються із застосунком і працюють офлайн. Застосунок незалежний, не є офіційним іспитом і не пов'язаний з жодним органом влади.", 'відповідь на питання, початок і завершення пробного тесту (результат як діапазон), перегляд екрана покупки, перегляди екранів і натискання кнопок', 'текст питань чи відповідей, дата вашого іспиту або ваші власні записи'),
+  'ru': ('Reálie Plus не запрашивает доступ к камере, микрофону, геолокации, фото, контактам или данным о здоровье. Единственное необязательное разрешение — уведомления (напоминание о ежедневной тренировке и отсчёт до даты экзамена), и только если вы сами их включите. Ваши ответы, прогресс, список ошибок, пробные тесты и дата экзамена остаются на вашем iPhone. Вопросы и уроки поставляются с приложением и работают офлайн. Приложение независимое, не является официальным экзаменом и не связано ни с одним органом власти.', 'ответ на вопрос, начало и завершение пробного теста (результат как диапазон), просмотр экрана покупки, просмотры экранов и нажатия кнопок', 'текст вопросов или ответов, дата вашего экзамена или ваши собственные записи'),
+  'en': ('Reálie Plus does not ask for access to the camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice reminder and a countdown to your exam date), and only if you switch them on yourself. Your answers, progress, mistake list, practice test results and exam date stay on your iPhone. The questions and lessons ship with the app and work offline. The app is independent, is not an official exam and is not affiliated with any authority.', 'question answered, practice test started and finished (result as a band), purchase screen viewed, screen views and button taps', 'question or answer text, your exam date or any of your own entries')},
   notif={'cs': 'Jde o denní připomínku a odpočet do data zkoušky; aplikace je nezávislá a nepředstavuje oficiální zkoušku.', 'uk': 'Йдеться про щоденне нагадування та відлік до дати іспиту; застосунок незалежний і не є офіційним іспитом.', 'ru': 'Речь идёт о ежедневном напоминании и отсчёте до даты экзамена; приложение независимое и не является официальным экзаменом.', 'en': 'This covers the daily reminder and the countdown to your exam date; the app is independent and not an official exam.'}),
 })
 APPS_NEW.update({
@@ -1380,6 +1375,23 @@ def _skal(slug, htmls):
     return out
 
 
+RLE_POST = [("Nastavení › Odesílat statistiky používání.", "Nastavení › Sdílet statistiky používání."),
+            ("Налаштування › Надсилання статистики використання.", "Налаштування › Ділитися статистикою використання."),
+            ("Настройки › Отправка статистики использования.", "Настройки › Делиться статистикой использования."),
+            ("Settings › Send usage statistics.", "Settings › Share usage statistics.")]  # Reálie Plus: toggle name as in the app (2026-12-14)
+
+
+def _rle(slug, htmls):
+    if slug != "realie-cz":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in RLE_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -1421,6 +1433,7 @@ for slug, a in APPS.items():
     secs, sups = _mnl(slug, secs), _mnl(slug, sups)
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
+    secs, sups = _rle(slug, secs), _rle(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
