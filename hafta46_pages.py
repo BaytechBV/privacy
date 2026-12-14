@@ -1244,6 +1244,12 @@ APPS_NEW.update({
   'en': 'Progress, mistakes and practice test results sync through Apple iCloud (CloudKit, private database) in your own iCloud account. We have no access to them. With iCloud switched off, everything stays on your iPhone and the app works offline.'},
   notif={'cs': 'Jde o denní připomínku a odpočet do data zkoušky; aplikace je nezávislá a nepředstavuje oficiální zkoušku.', 'uk': 'Йдеться про щоденне нагадування та відлік до дати іспиту; застосунок незалежний і не є офіційним іспитом.', 'ru': 'Речь идёт о ежедневном напоминании и отсчёте до даты экзамена; приложение независимое и не является официальным экзаменом.', 'en': 'This covers the daily reminder and the countdown to your exam date; the app is independent and not an official exam.'}),
 })
+APPS_NEW.update({
+ 'kodakondsus-baltic': dict(name={'en': 'Kodanik – kodakondsuse eksam', 'ru': 'Kodanik – тест на гражданство'}, langs=['en', 'ru'], updated='2026-12-14', data={
+  'en': ('Kodanik does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice and exam-date reminder), and only if you turn them on. Your answers, mock exams, mistake list and exam date stay on your iPhone. The app is independent and is not an official exam.', 'practice round finished, mock exam finished, clause search opened, purchase steps', 'your answers, mistake list, exam date or mock exam results'),
+  'ru': ('Kodanik не запрашивает доступ к камере, микрофону, геолокации, фото, контактам и данным о здоровье. Единственное необязательное разрешение — уведомления (ежедневное напоминание о практике и дате экзамена), и только если вы их включили. Ваши ответы, пробные экзамены, список ошибок и дата экзамена остаются на вашем iPhone. Приложение независимое и не является официальным экзаменом.', 'завершён раунд практики, завершён пробный экзамен, открыт поиск параграфа, шаги покупки', 'ваши ответы, список ошибок, дата экзамена и результаты пробных экзаменов')},
+  notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
+})
 APPS.update(APPS_NEW)
 
 
