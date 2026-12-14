@@ -4980,5 +4980,25 @@
   "primary": "nl-NL",
   "rating": 0,
   "ratings": 0
+ },
+ "vrachtwagen-theorie-nl": {
+  "country": "nl",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846821055",
+  "locales": {
+   "nl-NL": {
+    "description": "Eén keer betalen – geen abonnement. Oefen voor het theorie-examen van rijbewijs C (vrachtwagen) en D (bus) met 700 eigen vragen, 10 proefexamens, 36 rekenopgaven voor rij- en rusttijden, 24 laadopgaven, 28 lessen, 90 borden en 192 begrippen. Voor Nederland en voor Vlaanderen, in het Nederlands, zonder internet en zonder account.\n\nHet examen in Nederland (RVM1-C en RVM1-D bij het CBR) heeft 65 vragen en je slaagt met 52 goed. Het proefexamen werkt precies zo: zelfde aantal vragen, zelfde grens, met de tijd die het examen geeft, met je score per onderwerp. Kies Vlaanderen en de app schakelt over: 560 vragen met de Wegcode, 11 proefexamens van 50 vragen en een grens van 41 goed.\n\nZo oefen je:\n- De weegbrug: op het beginscherm is elk onderwerp een as van je voertuig. Hoe beter je een onderwerp kent, hoe zwaarder die as beladen is. Zijn alle vijf assen klaar, dan ben je klaar voor het examen.\n- Pallets schuiven: laad een oplegger, verschuif de pallets en zie live hoe de aslasten verschuiven. Daarna een vraag over het zekeren van de lading.\n- Rekenopgaven: plan een rit met de rij- en rusttijden van Verordening 561/2006 en kijk hoe laat je uiterlijk moet stoppen.\n- Vragen met uitleg en wetsverwijzing bij elk antwoord, voor vrachtwagen (C), bus (D) of beide.\n- Fouten oefenen, je fouten als PDF bewaren, een herinnering en een aftelling naar je examendatum.\n- Donkere stand, grote letters, VoiceOver.\n\nZonder aankoop open: 65 vragen (Vlaanderen: 50), 1 volledig proefexamen, 3 rekenopgaven, 2 laadopgaven, 2 lessen, 8 borden en 15 begrippen. De volledige versie ontgrendelt alles met één aankoop en werkt ook met Delen met gezin.\n\nAsdruk is een onafhankelijke oefenapp en niet verbonden aan het CBR of een andere examenorganisatie. Alle vragen zijn zelf geschreven; er zijn geen officiële examenvragen gebruikt. Je score in de app is een oefenresultaat en geen examenuitslag. Controleer de actuele examenregels altijd bij de organisatie waar je je examen boekt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/vrachtwagen-theorie-nl/\n",
+    "name": "Asdruk – theorie C & D",
+    "promo": "Voor Nederland en Vlaanderen: 700 of 560 vragen, proefexamens en 36 rekenopgaven voor het theorie-examen C en D, in één app.",
+    "shots": [],
+    "subtitle": "Rijbewijs C/D · proefexamen"
+   }
+  },
+  "price": 0,
+  "primary": "nl-NL",
+  "rating": 0,
+  "ratings": 0
  }
 }
