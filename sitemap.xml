@@ -1882,6 +1882,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/foraldradagar-kalkylator/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/</loc>
+  <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/teoriya-gruzovik-c-pribaltika-testy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/en/metsastajatutkinto-jagarexamen/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/metsastajatutkinto-jagarexamen/"/>
@@ -5750,6 +5757,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/sosyal-kaygi-sohbet-pratigi/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.baytech.nl/zh-hans/sohbet/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/sohbet/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/ru/teoriya-gruzovik-c-pribaltika-testy/</loc>
+  <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/teoriya-gruzovik-c-pribaltika-testy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/ru/teoriya-pdd-estoniya-b-testy/</loc>
