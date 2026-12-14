@@ -5162,6 +5162,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/taxiforarlegitimation-prov/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/nl/theorie-vrachtwagen-bus-oefenen/</loc>
+  <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/theorie-vrachtwagen-bus-oefenen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/theorie-vrachtwagen-bus-oefenen/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/nl/vaarbewijs-oefenen-gratis/</loc>
   <lastmod>2026-11-02</lastmod>
 </url>
