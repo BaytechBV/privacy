@@ -3323,6 +3323,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/onskelista-julklappar/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/fr/loi-armes-examen-theorique-qcm/</loc>
+  <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/loi-armes-examen-theorique-qcm/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/fr/nomira-exercices-de-mots/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://apps.baytech.nl/cs/nomira-cviceni-slov/"/>
@@ -5199,6 +5206,13 @@
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/verlanglijstje-lootjes/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/onskelista-julklappar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/onskelista-julklappar/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/</loc>
+  <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/loi-armes-examen-theorique-qcm/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/woorden-raadspel-partyspel/</loc>
