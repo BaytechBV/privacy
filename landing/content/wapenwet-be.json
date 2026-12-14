@@ -1,0 +1,96 @@
+{
+ "nl-NL": {
+  "slug": "wapenwet-theorie-oefenen-examen",
+  "title": "Wapenwet oefenen: theoretische proef België | Wapenwet",
+  "description": "550 vragen, 12 proefexamens en 120 wapencategoriekaarten voor de theoretische proef van de Belgische wapenwet. In het Nederlands en Frans, offline, zonder account.",
+  "h1": "Wapenwet oefenen: de theoretische proef in België",
+  "lead": "Wapenwet is een onafhankelijke oefenapp voor de theoretische proef van de Belgische wapenwet. Oefen met 550 eigen vragen, 12 proefexamens van 10 vragen, 24 open vragen over wettige verdediging, 120 wapencategoriekaarten, 30 koffer-scenario's en 30 lesfiches. In het Nederlands en het Frans, offline en zonder account.",
+  "benefits": [
+   {
+    "t": "550 vragen met bron",
+    "d": "Elke vraag heeft uitleg en een verwijzing naar de wetsartikelen. Alle vragen zijn eigen werk."
+   },
+   {
+    "t": "12 proefexamens",
+    "d": "Tien vragen: negen meerkeuze en één open vraag over wettige verdediging, met je uitslag aan het einde."
+   },
+   {
+    "t": "Wettige verdediging in eigen woorden",
+    "d": "24 open vragen rond artikel 14 van het Strafwetboek, met zes kernbegrippen."
+   },
+   {
+    "t": "Koffer inpakken en 120 kaarten",
+    "d": "Sleep alles naar de juiste plaats volgens de vervoerregels en leer de wapencategorieën kennen aan de hand van omschrijvingen, zonder wapenfoto's."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Voor wie is Wapenwet?",
+    "a": "Voor iedereen die zich voorbereidt op de theoretische proef over de Belgische wapenwet, bijvoorbeeld voor een vergunning of een sportschutterslicentie."
+   },
+   {
+    "q": "Is dit de officiële proef?",
+    "a": "Nee. Wapenwet is een onafhankelijke oefenapp en niet verbonden met een overheidsdienst of politiezone. Het percentage in de app is een oefenresultaat. Controleer de actuele regels altijd bij de bevoegde dienst."
+   },
+   {
+    "q": "Is er garantie dat ik slaag?",
+    "a": "Nee. De app helpt je oefenen en je fouten te zien, maar kan geen uitslag beloven."
+   },
+   {
+    "q": "Heb ik internet of een account nodig?",
+    "a": "Nee. De app werkt volledig offline, zonder account en zonder reclame. Je voortgang blijft op je toestel en in je privé-iCloud."
+   },
+   {
+    "q": "Welke talen zijn er?",
+    "a": "Nederlands en Frans, ook voor de uitleg."
+   }
+  ]
+ },
+ "fr-FR": {
+  "slug": "loi-armes-examen-theorique-qcm",
+  "title": "Loi armes : épreuve théorique en Belgique, QCM | Loi armes",
+  "description": "550 questions, 12 examens blancs et 120 fiches de catégories d'armes pour l'épreuve théorique de la loi belge sur les armes. En français et néerlandais, hors ligne, sans compte.",
+  "h1": "Loi armes : s'entraîner à l'épreuve théorique en Belgique",
+  "lead": "Loi armes est une application d'entraînement indépendante pour l'épreuve théorique de la loi belge sur les armes. Travaillez avec 550 questions originales, 12 examens blancs de 10 questions, 24 questions ouvertes sur la légitime défense, 120 fiches de catégories, 30 scénarios de valise et 30 fiches de cours. En français et en néerlandais, hors ligne et sans compte.",
+  "benefits": [
+   {
+    "t": "550 questions avec source",
+    "d": "Chaque question a son explication et renvoie aux articles de loi. Toutes les questions sont originales."
+   },
+   {
+    "t": "12 examens blancs",
+    "d": "Dix questions : neuf à choix multiple et une question ouverte sur la légitime défense, avec le résultat à la fin."
+   },
+   {
+    "t": "La légitime défense en vos mots",
+    "d": "24 questions ouvertes autour de l'article 14 du Code pénal, avec six notions clés."
+   },
+   {
+    "t": "Faire sa valise et 120 fiches",
+    "d": "Glissez chaque élément au bon endroit selon les règles de transport et découvrez les catégories d'armes par des descriptions, sans photo d'arme."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Pour qui est Loi armes ?",
+    "a": "Pour toute personne qui prépare l'épreuve théorique sur la loi belge sur les armes, par exemple pour une autorisation ou une licence de tireur sportif."
+   },
+   {
+    "q": "S'agit-il de l'épreuve officielle ?",
+    "a": "Non. Loi armes est une application d'entraînement indépendante, sans lien avec un service public ou une zone de police. Le pourcentage affiché est un résultat d'entraînement. Vérifiez toujours les règles en vigueur auprès du service compétent."
+   },
+   {
+    "q": "Y a-t-il une garantie de réussite ?",
+    "a": "Non. L'application aide à s'entraîner et à repérer ses erreurs, mais ne peut promettre aucun résultat."
+   },
+   {
+    "q": "Faut-il internet ou un compte ?",
+    "a": "Non. L'application fonctionne entièrement hors ligne, sans compte et sans publicité. Votre progression reste sur votre appareil et dans votre iCloud privé."
+   },
+   {
+    "q": "Quelles langues ?",
+    "a": "Français et néerlandais, y compris pour les explications."
+   }
+  ]
+ }
+}
