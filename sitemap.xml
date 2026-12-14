@@ -1688,6 +1688,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/e-nummer-tillsatser/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/</loc>
+  <lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/ekzamen-na-grazhdanstvo-estoniya-latviya-litva/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/en/estonian-b-theory-exam-practice/</loc>
   <lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/estonian-b-theory-exam-practice/"/>
@@ -5727,6 +5734,13 @@
   <lastmod>2026-12-12</lastmod>
   <xhtml:link rel="alternate" hreflang="ro" href="https://apps.baytech.nl/ro/voltaro-grile-electrician/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/ro/voltaro-grile-electrician/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/ru/ekzamen-na-grazhdanstvo-estoniya-latviya-litva/</loc>
+  <lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/ekzamen-na-grazhdanstvo-estoniya-latviya-litva/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/ru/sohbet/</loc>
