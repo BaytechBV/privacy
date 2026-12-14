@@ -1171,7 +1171,7 @@ APPS_NEW.update({
   notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
 })
 APPS_NEW.update({
- 'stuurbrevet-be': dict(name={'nl': 'Stuurbrevet – Roerganger', 'fr': 'Brevet bateau BE – Roerganger'}, langs=['nl', 'fr'], updated='2026-12-13', data={
+ 'stuurbrevet-be': dict(name={'nl': 'Stuurbrevet – Roerganger', 'fr': 'Brevet bateau BE – Roerganger'}, langs=['nl', 'fr'], updated='2026-12-14', never_zin={'nl': ('Gebeurtenissen bevatten nooit je antwoorden, foutenlijst, examendatum of proefexamenresultaten of andere tekst die je invoert.', 'Gebeurtenissen bevatten geen tekst die je invoert en geen examendatum. Ze bevatten wel of een antwoord juist was, de score van een proefexamen (voldoende of niet, met percentage) en het aantal fouten in een schutting, zonder koppeling aan jou; persoonsgegevens zijn het niet.'), 'fr': ("Les événements ne contiennent jamais vos réponses, liste d'erreurs, date d'examen ou résultats d'examens blancs ni aucun autre texte que vous saisissez.", "Les événements ne contiennent aucun texte que vous saisissez ni votre date d'examen. Ils contiennent en revanche si une réponse était juste, le score d'un examen blanc (réussi ou non, avec le pourcentage) et le nombre d'erreurs d'un éclusage, sans lien avec vous ; ce ne sont pas des données personnelles.")}, data={
   'nl': ('Roerganger vraagt geen toegang tot je camera, microfoon, locatie, foto\'s, contacten of gezondheidsgegevens. De enige optionele toestemming is meldingen (een herinnering voor oefenen en je examendatum), en alleen als je ze aanzet. Je antwoorden, proefexamens, foutenlijst en examendatum blijven op je iPhone. De app is onafhankelijk en geen officieel examen.', 'oefenronde afgerond, proefexamen afgerond, schutting geopend, aankoopstappen', 'je antwoorden, foutenlijst, examendatum of proefexamenresultaten'),
   'fr': ('Roerganger ne demande pas l\'accès à votre appareil photo, micro, position, photos, contacts ou données de santé. La seule autorisation facultative est celle des notifications (un rappel d\'entraînement et de date d\'examen), et seulement si vous l\'activez. Vos réponses, examens blancs, liste d\'erreurs et date d\'examen restent sur votre iPhone. L\'application est indépendante et n\'est pas un examen officiel.', 'série d\'entraînement terminée, examen blanc terminé, éclusage ouvert, étapes d\'achat', 'vos réponses, liste d\'erreurs, date d\'examen ou résultats d\'examens blancs')},
   notif={'nl': 'Het gaat om de herinnering voor oefenen en je examendatum; de app is onafhankelijk en geen officieel examen.', 'fr': 'Il s\'agit du rappel d\'entraînement et de date d\'examen ; l\'application est indépendante et n\'est pas un examen officiel.'}),
@@ -1325,7 +1325,10 @@ for slug, a in APPS.items():
         if "icloud" in a:
             p.append(f"<h2>{t['icloud']}</h2><p>{a['icloud'][l]}</p>")
         if a.get("stats", True):
-            p.append(f"<h2>{t['stats']}</h2><p>{t['stats_t'].format(funnel=funnel, never=never)}</p>")
+            _st = t['stats_t'].format(funnel=funnel, never=never)
+            if 'never_zin' in a:  # per-app override of the "events never contain" sentence (stuurbrevet-be 2026-12-14: events do carry juist/score/fouten)
+                _o, _n = a['never_zin'][l]; assert _o in _st, slug; _st = _st.replace(_o, _n)
+            p.append(f"<h2>{t['stats']}</h2><p>{_st}</p>")
         else:
             p.append(f"<h2>{NOSTATS[l][0]}</h2><p>{NOSTATS[l][1]}</p>")
         p.append(f"<h2>{t['buy']}</h2><p>{t['buy_t']}</p>")
