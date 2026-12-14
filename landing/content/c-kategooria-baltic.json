@@ -1,0 +1,80 @@
+{
+ "en-GB": {
+  "slug": "lorry-c-theory-test-estonia-lithuania-latvia",
+  "title": "Lorry C theory test practice: Estonia, Lithuania, Latvia | Raskeveok",
+  "description": "600 questions, 30 vehicle-check points and 12 mock exams for the lorry (category C) theory test in Estonia, Lithuania and Latvia. One purchase, no subscription, no account.",
+  "h1": "Lorry C theory test: Estonia, Lithuania and Latvia",
+  "lead": "Raskeveok prepares you for the category C theory test in the Baltic states. Pick your country and practise with its rules: 600 questions in the exam language (Estonian, Lithuanian or Latvian) with explanations and terms in Russian, 30 vehicle-check points, 12 mock exams, topic cards and calculation tasks. Works offline.",
+  "benefits": [
+   {
+    "t": "600 questions for the lorry theory test",
+    "d": "Estonia 240, Lithuania 240, Latvia 120. Question text in the exam language, explanation and key terms with a Russian line."
+   },
+   {
+    "t": "12 timed mock exams",
+    "d": "Practise under time pressure and see your mistakes at the end. Check the current format with the national authority before the exam."
+   },
+   {
+    "t": "30 vehicle-check points",
+    "d": "A walk around the lorry: tyres, lights, couplings, tachograph and more, as close-up cards."
+   },
+   {
+    "t": "Your mistakes, your countdown",
+    "d": "A mistake list, readiness per topic against a threshold line, an exam-date reminder, dark mode. No account."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who is Raskeveok for?",
+    "a": "For anyone preparing for the category C (lorry) theory test in Estonia, Lithuania or Latvia, including Russian-speaking learners."
+   },
+   {
+    "q": "Is it an official exam?",
+    "a": "No. Raskeveok is an independent practice app and is not affiliated with Transpordiamet, Regitra or CSDD. Always check the current exam format with the authority."
+   },
+   {
+    "q": "Is there a subscription?",
+    "a": "No. One purchase unlocks everything; a sample part lets you try it first. No account, works offline."
+   }
+  ]
+ },
+ "ru": {
+  "slug": "teoriya-gruzovik-c-pribaltika-testy",
+  "title": "Теория на грузовик C: Эстония, Литва, Латвия | Raskeveok",
+  "description": "600 вопросов, 30 пунктов осмотра и 12 пробных экзаменов к теории на грузовик (категория C) в Эстонии, Литве и Латвии. Одна покупка, без подписки и аккаунта.",
+  "h1": "Теория на грузовик C: Эстония, Литва, Латвия",
+  "lead": "Raskeveok готовит к теоретическому экзамену категории C в странах Балтии. Выберите страну и тренируйтесь по её правилам: 600 вопросов на языке экзамена (эстонский, литовский или латышский) с пояснениями и терминами на русском, 30 пунктов осмотра машины, 12 пробных экзаменов, карточки по темам и задачи на расчёт. Работает без интернета.",
+  "benefits": [
+   {
+    "t": "600 вопросов к теории на грузовик",
+    "d": "Эстония 240, Литва 240, Латвия 120. Вопрос на языке экзамена, пояснение и ключевые термины с русской строкой."
+   },
+   {
+    "t": "12 пробных экзаменов на время",
+    "d": "Тренируйтесь с таймером и разбирайте ошибки в конце. Актуальный формат экзамена уточняйте в ведомстве вашей страны."
+   },
+   {
+    "t": "30 пунктов осмотра машины",
+    "d": "Обход грузовика: шины, свет, сцепка, тахограф и другое в виде карточек с крупным планом."
+   },
+   {
+    "t": "Ваши ошибки и обратный отсчёт",
+    "d": "Список ошибок, готовность по темам с пороговой линией, напоминание о дате экзамена, тёмная тема. Без аккаунта."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Для кого Raskeveok?",
+    "a": "Для тех, кто готовится к теории категории C (грузовик) в Эстонии, Литве или Латвии, в том числе для русскоязычных."
+   },
+   {
+    "q": "Это официальный экзамен?",
+    "a": "Нет. Raskeveok — независимое приложение для подготовки, не связанное с Transpordiamet, Regitra и CSDD. Актуальный формат экзамена уточняйте в ведомстве."
+   },
+   {
+    "q": "Есть подписка?",
+    "a": "Нет. Одна покупка открывает всё; пробная часть доступна сразу. Без аккаунта, работает без интернета."
+   }
+  ]
+ }
+}

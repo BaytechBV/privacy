@@ -5000,5 +5000,32 @@
   "primary": "nl-NL",
   "rating": 0,
   "ratings": 0
+ },
+ "c-kategooria-baltic": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847034970",
+  "primary": "en-GB",
+  "price": 0,
+  "rating": 0,
+  "ratings": 0,
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 600 questions, 30 vehicle-check points and 12 mock exams for the lorry (category C) theory test in Estonia, Lithuania and Latvia. Works offline, no account.\n\nPick your country and practise with its rules: Estonia (C-kategooria), Lithuania (C kategorija) and Latvia (C kategorija). Question text is in the exam language (Estonian, Lithuanian or Latvian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nBuilt for the lorry driver, not for cars:\n- Ringkaik: walk around a lorry and check 30 points, from tyre tread to air couplings. Tap Korras (fine) or Viga (fault) and see the rule behind it.\n- Rest and driving time: the Soiduaja riba bar shows how 4.5 hours of driving, a break and the daily limit fit together under EU rules.\n- Dimensions and masses: the Gabariit ruler for height, width, length and axle load, with calculation tasks.\n- Tachograph, load securing, brakes, tyres, mirrors and blind spots, and the basics of dangerous goods.\n- Timed mock exams (Estonia: 35 questions in 35 minutes; Lithuania and Latvia close to the national format), a list of your mistakes, readiness per topic (our own practice measure), an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n- Every question shows its legal source.\n\nIncluded without purchase: 50 questions, 3 vehicle-check points, 1 mock exam, 4 topic cards, 2 calculation tasks, 2 driving-time cases and 15 terms. The full version unlocks 600 questions, 30 check points, 12 mock exams, 48 topic cards, 24 calculation tasks, 24 driving-time cases and 160 terms with a single purchase, and it works with Family Sharing.\n\nRaskeveok is an independent practice app and is not affiliated with the Estonian Transport Administration (Transpordiamet), Regitra in Lithuania or CSDD in Latvia. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules change: check the current requirements with the authority in your country before you book your exam. The app does not replace a driving-school course or an ADR course.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
+    "name": "Raskeveok – C-kategooria",
+    "promo": "600 questions, 30 vehicle-check points and 12 mock exams for the lorry C theory test in Estonia, Lithuania and Latvia. One purchase, no subscription.",
+    "shots": [],
+    "subtitle": "Lorry C licence theory test"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 600 вопросов, 30 пунктов осмотра машины и 12 пробных экзаменов к теории на грузовик (категория C) в Эстонии, Литве и Латвии. Работает без интернета, без аккаунта.\n\nВыберите страну и тренируйтесь по её правилам: Эстония (C-kategooria), Литва (C kategorija), Латвия (C kategorija). Вопросы на языке экзамена (эстонский, литовский или латышский), пояснения и термины идут с русской строкой, так что готовиться можно на двух языках.\n\nСделано для водителя грузовика, не для легковой машины:\n- Ringkaik: обойдите грузовик и проверьте 30 точек, от протектора шин до пневморазъёмов. Нажмите Korras (исправно) или Viga (неисправно) и увидите правило.\n- Время вождения и отдыха: полоса Soiduaja riba показывает, как 4,5 часа за рулём, перерыв и суточный лимит сочетаются по правилам ЕС.\n- Габариты и массы: линейка Gabariit для высоты, ширины, длины и нагрузки на ось, с расчётными задачами.\n- Тахограф, крепление груза, тормоза, шины, зеркала и слепые зоны, основы перевозки опасных грузов.\n- Пробные экзамены на время (Эстония: 35 вопросов за 35 минут; Литва и Латвия — близко к национальному формату), список ошибок, готовность по темам (наш собственный показатель), отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n- У каждого вопроса указан правовой источник.\n\nБез покупки: 50 вопросов, 3 точки осмотра, 1 пробный экзамен, 4 карточки тем, 2 расчётные задачи, 2 случая по времени вождения и 15 терминов. Полная версия одной покупкой открывает 600 вопросов, 30 точек осмотра, 12 пробных экзаменов, 48 карточек тем, 24 расчётные задачи, 24 случая по времени вождения и 160 терминов; работает с семейным доступом.\n\nRaskeveok независимое приложение для тренировки и не связано с Транспортным департаментом Эстонии (Transpordiamet), Regitra в Литве и CSDD в Латвии. Все вопросы написаны нами, вопросы экзамена не копируются. Результат это тренировочный показатель, а не результат экзамена. Правила меняются: перед записью на экзамен уточните актуальные требования в ведомстве вашей страны. Приложение не заменяет курс автошколы или курс ADR.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
+    "name": "Raskeveok – теория категории C",
+    "promo": "600 вопросов, 30 точек осмотра и 12 пробных экзаменов к теории на грузовик C в Эстонии, Литве и Латвии. Одна покупка, без подписки.",
+    "shots": [],
+    "subtitle": "Эстония, Литва, Латвия"
+   }
+  }
  }
 }
