@@ -1,0 +1,96 @@
+{
+ "en-GB": {
+  "slug": "estonia-latvia-lithuania-citizenship-test",
+  "title": "Citizenship test Estonia, Latvia, Lithuania | Kodanik",
+  "description": "550 questions, 24 mock exams and 130 constitution cards for the citizenship exam in Estonia, Latvia and Lithuania. Russian explanations, offline, no account.",
+  "h1": "Citizenship exam practice for Estonia, Latvia and Lithuania",
+  "lead": "Kodanik is an independent practice app for the citizenship exam of Estonia (kodakondsuse eksam), Latvia (pilsonības eksāmens) and Lithuania (pilietybės egzaminas). Practise with 550 original questions, 24 mock exams that follow the published format of each country, 130 constitution cards, 80 clause searches, 36 topic cards, 160 terms and 12 anthem exercises. Questions are in the exam language; explanations and terms come with a Russian line. Works offline, no account.",
+  "benefits": [
+   {
+    "t": "550 questions with a legal source",
+    "d": "Every answer shows the clause it comes from and the date the law text was checked. All questions are our own work."
+   },
+   {
+    "t": "24 mock exams in each country's format",
+    "d": "Estonia: 24 questions in 45 minutes, at least 18 correct. Latvia: 10 history and culture questions, 8 Satversme questions and the anthem text. Lithuania: 20 questions with three answers, at least 14 correct."
+   },
+   {
+    "t": "Find the clause",
+    "d": "For the Estonian open-book exam: read the constitution text and practise finding the right paragraph quickly."
+   },
+   {
+    "t": "Russian line beneath explanations",
+    "d": "Explanations, constitution cards and terms come with a Russian line, so you can prepare in two languages at once."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who is Kodanik for?",
+    "a": "For anyone preparing for the citizenship exam of Estonia, Latvia or Lithuania, especially Russian speakers who want to study in the exam language with a Russian line beside it."
+   },
+   {
+    "q": "Is this the official exam?",
+    "a": "No. Kodanik is an independent practice app and is not affiliated with Harno, the Estonian Police and Border Guard Board, the Latvian Office of Citizenship and Migration Affairs (PMLP), the Lithuanian National Education Agency or the Migration Department. Your score is a practice measure, not an exam result."
+   },
+   {
+    "q": "Can it guarantee that I pass?",
+    "a": "No. The app helps you practise and see your mistakes, but it cannot promise a result. Rules and dates change: check the current requirements with the authority in your country before you register."
+   },
+   {
+    "q": "Do I need internet or an account?",
+    "a": "No. The app works offline and without an account."
+   },
+   {
+    "q": "How does the purchase work?",
+    "a": "A limited part of the content can be used without buying. The full version is a single purchase, not a subscription, and it works with Family Sharing."
+   }
+  ]
+ },
+ "ru": {
+  "slug": "ekzamen-na-grazhdanstvo-estoniya-latviya-litva",
+  "title": "Экзамен на гражданство Эстонии, Латвии, Литвы | Kodanik",
+  "description": "550 вопросов, 24 пробных экзамена и 130 карточек конституции для экзамена на гражданство Эстонии, Латвии и Литвы. Объяснения на русском, без интернета.",
+  "h1": "Подготовка к экзамену на гражданство Эстонии, Латвии и Литвы",
+  "lead": "Kodanik это независимое приложение для подготовки к экзамену на гражданство Эстонии (kodakondsuse eksam), Латвии (pilsonības eksāmens) и Литвы (pilietybės egzaminas). 550 собственных вопросов, 24 пробных экзамена по опубликованному формату каждой страны, 130 карточек конституции, 80 поисков параграфа, 36 карточек тем, 160 терминов и 12 упражнений по гимну. Вопросы даны на языке экзамена, объяснения и термины идут со строкой на русском. Работает без интернета и без аккаунта.",
+  "benefits": [
+   {
+    "t": "550 вопросов с правовым источником",
+    "d": "У каждого ответа указан параграф и дата проверки текста закона. Все вопросы написаны нами."
+   },
+   {
+    "t": "24 пробных экзамена в формате каждой страны",
+    "d": "Эстония: 24 вопроса за 45 минут, не менее 18 верных. Латвия: 10 вопросов по истории и культуре, 8 по Сатверсме и текст гимна. Литва: 20 вопросов с тремя вариантами, не менее 14 верных."
+   },
+   {
+    "t": "Найди параграф",
+    "d": "Для эстонского экзамена с открытыми материалами: читайте текст конституции и тренируйтесь быстро находить нужный параграф."
+   },
+   {
+    "t": "Строка на русском под объяснением",
+    "d": "Объяснения, карточки конституции и термины идут со строкой на русском: можно готовиться сразу на двух языках."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Для кого Kodanik?",
+    "a": "Для тех, кто готовится к экзамену на гражданство Эстонии, Латвии или Литвы, особенно для русскоязычных: учить материал на языке экзамена со строкой на русском рядом."
+   },
+   {
+    "q": "Это официальный экзамен?",
+    "a": "Нет. Kodanik это независимое тренировочное приложение, не связанное с Harno, Департаментом полиции и погранохраны Эстонии, Управлением по делам гражданства и миграции Латвии (PMLP), Национальным агентством образования Литвы и Департаментом миграции. Результат в приложении это тренировочный показатель, а не результат экзамена."
+   },
+   {
+    "q": "Есть ли гарантия, что я сдам?",
+    "a": "Нет. Приложение помогает тренироваться и видеть ошибки, но не обещает результат. Правила и даты меняются: перед регистрацией уточните актуальные требования в ведомстве своей страны."
+   },
+   {
+    "q": "Нужен ли интернет или аккаунт?",
+    "a": "Нет. Приложение работает без интернета и без аккаунта."
+   },
+   {
+    "q": "Как устроена покупка?",
+    "a": "Часть материалов доступна без покупки. Полная версия открывается одной покупкой, без подписки, и работает с Family Sharing."
+   }
+  ]
+ }
+}

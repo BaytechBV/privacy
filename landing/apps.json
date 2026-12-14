@@ -5056,5 +5056,34 @@
     "keywords": "licence,tireur,feu,examen,questions,qcm,legitime defense,transport,munitions,modele 4,entrainement"
    }
   }
+ },
+ "kodakondsus-baltic": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847038941",
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 550 questions, 24 mock exams and 130 constitution cards for the citizenship exam in Estonia, Latvia and Lithuania. Works offline, no account.\n\nPick your country and practise for the exam of that country: Estonia (kodakondsuse eksam), Latvia (pilsonības eksāmens) and Lithuania (pilietybės egzaminas). Question text is in the exam language (Estonian, Latvian or Lithuanian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nHow the practice works:\n- Mock exams follow the published format of each country: Estonia 24 questions in 45 minutes, at least 18 correct, with the constitution and citizenship act open on the desk; Latvia 10 history and culture questions (at least 7 correct), 8 Satversme questions (at least 5 correct) and the national anthem text; Lithuania 20 questions with three answers each, at least 14 correct.\n- Find the clause: for the Estonian open-book exam, practise finding the right paragraph in the constitution text, fast.\n- Every answer shows its legal source and the date the law text was checked.\n- Constitution cards in the local language with a Russian line, topic cards, a bilingual term list, anthem line-by-line practice, a list of your mistakes, an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n\nIncluded without purchase: 40 questions, 1 mock exam, 12 constitution cards, 6 clause searches, 3 topic cards and 15 terms. The full version unlocks 550 questions, 24 mock exams, 130 constitution cards, 80 clause searches, 36 topic cards, 160 terms and 12 anthem exercises with a single purchase, and it works with Family Sharing.\n\nKodanik is an independent practice app and is not affiliated with Harno, the Estonian Police and Border Guard Board, the Latvian Office of Citizenship and Migration Affairs (PMLP), the Lithuanian National Education Agency or the Migration Department. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules and dates change: check the current requirements with the authority in your country before you register.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/kodakondsus-baltic/",
+    "keywords": "pohiseaduse,pilsonibas,eksamens,pilietybes,egzaminas,naturalizacija,Satversme,Estonia,Latvia,Lietuva",
+    "name": "Kodanik – kodakondsuse eksam",
+    "promo": "550 questions and 24 mock exams for the citizenship exam in Estonia, Latvia and Lithuania, with Russian explanations. Works offline, no account.",
+    "shots": [],
+    "subtitle": "Citizenship test: EE, LV, LT"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 550 вопросов, 24 пробных экзамена и 130 карточек конституции к экзамену на гражданство в Эстонии, Латвии и Литве. Работает без интернета, без аккаунта.\n\nВыберите страну и готовьтесь по правилам её экзамена: Эстония (kodakondsuse eksam), Латвия (pilsonības eksāmens) и Литва (pilietybės egzaminas). Вопросы даны на языке экзамена (эстонский, латышский или литовский); объяснения и термины идут со строкой на русском, поэтому можно готовиться сразу на двух языках.\n\nКак устроена подготовка:\n- Пробные экзамены повторяют опубликованный формат каждой страны: Эстония 24 вопроса за 45 минут, не менее 18 верных, конституция и закон о гражданстве открыты на столе; Латвия 10 вопросов по истории и культуре (не менее 7 верных), 8 вопросов по Сатверсме (не менее 5 верных) и текст гимна; Литва 20 вопросов с тремя вариантами ответа, не менее 14 верных.\n- Найди параграф: для эстонского экзамена с открытыми материалами тренируйтесь быстро находить нужный параграф в тексте конституции.\n- У каждого ответа указан правовой источник и дата проверки текста закона.\n- Карточки конституции на местном языке со строкой на русском, карточки тем, двуязычный словарь, гимн по строкам, список ошибок, обратный отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n\nБез покупки доступны: 40 вопросов, 1 пробный экзамен, 12 карточек конституции, 6 поисков параграфа, 3 карточки тем и 15 терминов. Полная версия открывает 550 вопросов, 24 пробных экзамена, 130 карточек конституции, 80 поисков параграфа, 36 карточек тем, 160 терминов и 12 упражнений по гимну одной покупкой и работает с Family Sharing.\n\nKodanik это независимое тренировочное приложение, не связанное с Harno, Департаментом полиции и погранохраны Эстонии, Управлением по делам гражданства и миграции Латвии (PMLP), Национальным агентством образования Литвы и Департаментом миграции. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Правила и даты меняются: перед регистрацией уточните актуальные требования в ведомстве своей страны.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/kodakondsus-baltic/",
+    "keywords": "экзамен,натурализация,конституция,Satversme,pilsonibas,pilietybes",
+    "name": "Kodanik – тест на гражданство",
+    "promo": "550 вопросов и 24 пробных экзамена к экзамену на гражданство Эстонии, Латвии и Литвы, с объяснениями на русском. Работает без интернета, без аккаунта.",
+    "shots": [],
+    "subtitle": "Эстония, Латвия, Литва"
+   }
+  },
+  "price": 0,
+  "primary": "en-GB",
+  "rating": 0,
+  "ratings": 0
  }
 }
