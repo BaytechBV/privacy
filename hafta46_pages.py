@@ -1233,6 +1233,12 @@ APPS_NEW.update({
   notif={'tr': 'Bu, günlük çalışma hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî bir sınav değildir.'}),
 })
 APPS_NEW.update({
+ 'vhf-marine-au': dict(name={'en': 'Radiowise – Marine Radio Test'}, langs=['en'], updated='2026-12-15', data={
+  'en': ('Radiowise does not ask for access to the camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice reminder and a countdown to your exam date), and it works only if you switch it on. Your answers, mock-test results, mistakes list, chosen exam path and exam date stay on your iPhone. Questions, lessons and the radio simulator come with the app and work without internet. The simulator never transmits anything. The app is independent: it is not published by the ACMA, Maritime NZ or any other authority, and it is not an official exam.', 'question answered, mock test started and finished (result as a band), purchase screen viewed, purchase steps', 'question or answer text, your exam date, or data about you')},
+  icloud={'en': 'If you are signed in to iCloud, your progress and settings sync through Apple’s iCloud (CloudKit, private database) in your own iCloud account. We have no access to it. With iCloud off, everything stays on your iPhone.'},
+  notif={'en': 'This is a daily practice reminder and a countdown to your exam date; the app is independent and is not an official exam.'}),
+})
+APPS_NEW.update({
  'tesisat-ustalik-tr': dict(name={'tr': 'Tesisat Ustalık Sınavı 2027'}, langs=['tr'], updated='2026-12-15', data={
   'tr': ('Tesisat Ustalık Sınavı kamera, mikrofon, konum, fotoğraf, kişiler ya da sağlık verilerine erişim istemez. Tek isteğe bağlı izin bildirimlerdir (günlük çalışma hatırlatması ve sınav tarihi geri sayımı) ve yalnızca sen açarsan çalışır. Cevapların, deneme sınavı sonuçların, hatalı sorularının listesi, seçtiğin dal ve sınav tarihin yalnızca iPhone’unda kalır. Sorular, konu kartları ve diyagramlar uygulamayla birlikte gelir ve internet olmadan çalışır. Uygulama bağımsızdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî sınav değildir.', 'soru yanıtlandı, deneme sınavı başladı ve bitti (sonuç aralık olarak), satın alma ekranı görüntülendi, satın alma adımları', 'soru ya da cevap metinleri, sınav tarihi ya da sana ait veriler')},
   notif={'tr': 'Bu, günlük çalışma hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî bir sınav değildir.'}),
