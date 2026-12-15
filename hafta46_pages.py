@@ -1264,6 +1264,9 @@ APPS_NEW.update({
   'en': ('Kodanik does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (a daily practice and exam-date reminder), and only if you turn them on. Your answers, mock exams, mistake list and exam date stay on your iPhone. The app is independent and is not an official exam.', 'practice round finished, mock exam finished, clause search opened, purchase steps', 'your answers, mistake list, exam date or mock exam results'),
   'ru': ('Kodanik не запрашивает доступ к камере, микрофону, геолокации, фото, контактам и данным о здоровье. Единственное необязательное разрешение — уведомления (ежедневное напоминание о практике и дате экзамена), и только если вы их включили. Ваши ответы, пробные экзамены, список ошибок и дата экзамена остаются на вашем iPhone. Приложение независимое и не является официальным экзаменом.', 'завершён раунд практики, завершён пробный экзамен, открыт поиск параграфа, шаги покупки', 'ваши ответы, список ошибок, дата экзамена и результаты пробных экзаменов')},
   notif={'en': 'This covers the daily practice and exam-date reminder; the app is independent and is not an official exam.', 'ru': 'Речь о ежедневном напоминании о практике и дате экзамена; приложение независимое и не является официальным экзаменом.'}),
+ 'elektrosauga-lt': dict(name={'en': 'Įtampa – elektrosauga'}, langs=['en'], updated='2026-12-15', data={
+  'en': ('Įtampa does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (one reminder before your qualification date), and only if you turn it on. Your answers, practice results, mistake list and qualification date stay on your iPhone. The questions ship with the app (in Lithuanian) and work offline. The app is independent, is not an official exam and is not affiliated with any authority.', 'practice test finished, purchase screen viewed, screen views and button taps', 'question or answer text, your qualification date or your own results')},
+  notif={'en': 'This covers the one reminder before your qualification date; it is a local notification on your iPhone and can be turned off at any time.'}),
 })
 APPS.update(APPS_NEW)
 
@@ -1381,6 +1384,21 @@ RLE_POST = [("Nastavení › Odesílat statistiky používání.", "Nastavení �
             ("Settings › Send usage statistics.", "Settings › Share usage statistics.")]  # Reálie Plus: toggle name as in the app (2026-12-14)
 
 
+ELT_POST = [("Open Settings in the app and tap “Restore purchases”.", "Open Nustatymai (Settings) in the app and tap “Atkurti pirkimus” (Restore purchases)."),
+            ("Settings › Send usage statistics", "Nustatymai (Settings) › Send usage statistics")]
+
+
+def _elt(slug, htmls):
+    if slug != "elektrosauga-lt":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in ELT_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 def _rle(slug, htmls):
     if slug != "realie-cz":
         return htmls
@@ -1434,6 +1452,7 @@ for slug, a in APPS.items():
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
     secs, sups = _rle(slug, secs), _rle(slug, sups)
+    secs, sups = _elt(slug, secs), _elt(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
