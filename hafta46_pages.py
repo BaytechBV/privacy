@@ -1224,7 +1224,6 @@ APPS_NEW.update({
 APPS_NEW.update({
  'avcilik-tr': dict(name={'tr': 'Avbelge – Avcılık Sınavı'}, langs=['tr'], updated='2026-12-15', data={
   'tr': ('Avbelge kamera, mikrofon, konum, fotoğraf, kişiler ya da sağlık verilerine erişim istemez. Tek isteğe bağlı izin bildirimlerdir (seçtiğin saatte günlük tur hatırlatması ve sınav tarihi geri sayımı) ve yalnızca sen açarsan çalışır. Cevapların, deneme sınavı sonuçların, boş kovan listen, seçtiğin bölge ve sınav tarihin iPhone’unda kalır. Sorular, tür kartları, ders özetleri ve av dönemi takvimi uygulamayla birlikte gelir ve internet olmadan çalışır. Uygulama bağımsızdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Av dönemi tarihleri her yıl yeniden belirlenir; avlanmadan önce yürürlükteki kararı kontrol et.', 'soru yanıtlandı, deneme sınavı başladı ve bitti (sonuç aralık olarak), satın alma ekranı görüntülendi, satın alma adımları', 'soru ya da cevap metinleri, sınav tarihi ya da sana ait veriler')},
-  icloud={'tr': 'Ayarlar’da iCloud anahtarını açarsan ilerlemen (cevaplar, boş kovanlar, deneme sonuçları) Apple’ın iCloud’u (CloudKit, özel veritabanı) üzerinden kendi iCloud hesabına eşitlenir. Bizim buna erişimimiz yoktur. Anahtar kapalıyken her şey yalnızca iPhone’unda kalır ve uygulama ağ kullanmaz.'},
   notif={'tr': 'Bu, seçtiğin saatteki günlük tur hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî değildir.'}),
 })
 APPS_NEW.update({
@@ -1496,6 +1495,20 @@ def _elt(slug, htmls):
     return out
 
 
+AVB_POST = [("Ayarlar › Kullanım istatistiklerini gönder.", "Ayarlar › Anonim kullanım ölçümü.")]  # Avbelge: anahtar adı uygulamadakiyle aynı (2026-12-15)
+
+
+def _avb(slug, htmls):
+    if slug != "avcilik-tr":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in AVB_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 def _rle(slug, htmls):
     if slug != "realie-cz":
         return htmls
@@ -1549,7 +1562,7 @@ for slug, a in APPS.items():
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
     secs, sups = _luft(slug, secs), _luft(slug, sups)
-    secs, sups = _rle(slug, secs), _rle(slug, sups)
+    secs, sups = _avb(slug, _rle(slug, secs)), _avb(slug, _rle(slug, sups))
     secs, sups = _elt(slug, secs), _elt(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
