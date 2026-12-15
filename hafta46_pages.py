@@ -1233,6 +1233,11 @@ APPS_NEW.update({
   notif={'tr': 'Bu, günlük çalışma hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî bir sınav değildir.'}),
 })
 APPS_NEW.update({
+ 'tesisat-ustalik-tr': dict(name={'tr': 'Tesisat Ustalık Sınavı 2027'}, langs=['tr'], updated='2026-12-15', data={
+  'tr': ('Tesisat Ustalık Sınavı kamera, mikrofon, konum, fotoğraf, kişiler ya da sağlık verilerine erişim istemez. Tek isteğe bağlı izin bildirimlerdir (günlük çalışma hatırlatması ve sınav tarihi geri sayımı) ve yalnızca sen açarsan çalışır. Cevapların, deneme sınavı sonuçların, hatalı sorularının listesi, seçtiğin dal ve sınav tarihin yalnızca iPhone’unda kalır. Sorular, konu kartları ve diyagramlar uygulamayla birlikte gelir ve internet olmadan çalışır. Uygulama bağımsızdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî sınav değildir.', 'soru yanıtlandı, deneme sınavı başladı ve bitti (sonuç aralık olarak), satın alma ekranı görüntülendi, satın alma adımları', 'soru ya da cevap metinleri, sınav tarihi ya da sana ait veriler')},
+  notif={'tr': 'Bu, günlük çalışma hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî bir sınav değildir.'}),
+})
+APPS_NEW.update({
  'elsosegely-hu': dict(name='Elsősegély vizsga – Mentőlap', langs=['hu'], updated='2026-12-13', data={
   'hu': ('A Mentőlap nem kér hozzáférést a kamerához, mikrofonhoz, helyzethez, egészségadatokhoz, fényképekhez vagy névjegyekhez. Az egyetlen választható engedély az értesítés a napi felkészülési és a vizsga előtti emlékeztetőhöz, és csak akkor, ha te magad bekapcsolod. A válaszaid, haladásod, hibalistád, próbavizsga-eredményeid és a vizsga dátuma csak az eszközödön maradnak. A kérdések, a leckék és az ábrák az alkalmazással érkeznek és internet nélkül is működnek. A tapintásos 30:2 ütem csak gyakorlásra való, nem orvosi eszköz. Az alkalmazás független, és nem áll kapcsolatban hatósággal, a Vöröskereszttel vagy oktatásszervezővel.', 'kérdés megválaszolva, próbavizsga elindítva és befejezve (eredmény sávként), vásárlási képernyő megtekintve', 'kérdések vagy válaszok szövege, a vizsga dátuma vagy a te adataid')
   },
