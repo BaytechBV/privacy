@@ -1309,6 +1309,12 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
   notif={'de': 'Das betrifft die Frage des Tages und die Erinnerung vor dem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'fage-ch': dict(name={'de': 'FaGe QV Schweiz'}, langs=['de'], updated='2026-12-15', data={
+  'de': ('FaGe QV Schweiz fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Die einzige optionale Berechtigung sind Mitteilungen (eine Erinnerung pro Tag und der Countdown zu deinem QV-Termin), und nur, wenn du sie selbst einschaltest. Deine Antworten, Fortschritt, Fehlerliste, Prüfungssätze, Lehrjahr, QV-Termin und Arbeitsort bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Fragen, Fälle und Vitalzeichen-Beispiele sind in der App enthalten und funktionieren offline; es werden keine echten Gesundheitsdaten erfasst. Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde oder Organisation der Arbeitswelt verbunden.', 'Frage beantwortet (richtig/falsch), Prüfungssatz beendet (Punktebereich), Fall geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Lehrjahr, QV-Termin, Arbeitsort oder persönliche Daten')},
+  icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
+  notif={'de': 'Das betrifft die tägliche Erinnerung und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
