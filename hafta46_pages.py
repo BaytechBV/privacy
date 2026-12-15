@@ -1325,6 +1325,12 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'mtr-de': dict(name={'de': 'Blendenwert – MTR Staatsexamen'}, langs=['de'], updated='2026-12-15', data={
+  'de': ('Blendenwert fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Die einzige optionale Berechtigung sind Mitteilungen (die Erinnerung an deine Übungsrunde und die Wochen vor deiner Prüfung), und nur, wenn du sie selbst einschaltest. Deine Antworten, Fortschritt, Fehlerliste, Probeklausuren und dein Prüfungstermin bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Fragen, Fallaufgaben und Rechenaufgaben sind in der App enthalten und funktionieren offline; es werden keine echten Patientendaten erfasst. Das Widget zeigt nur Daten, die auf deinem iPhone liegen (Tagesaufgabe, Tage bis zur Prüfung). Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde oder Schule verbunden.', 'Frage beantwortet (richtig/falsch), Probeklausur beendet (Punktebereich), Fallaufgabe geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten')},
+  icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
+  notif={'de': 'Das betrifft die Erinnerung an deine Übungsrunde und die Wochen vor deiner Prüfung; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
