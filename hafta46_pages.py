@@ -1274,6 +1274,12 @@ APPS_NEW.update({
   'en': ('Įtampa does not ask for access to your camera, microphone, location, photos, contacts or health data. The only optional permission is notifications (one reminder before your qualification date), and only if you turn it on. Your answers, practice results, mistake list and qualification date stay on your iPhone. The questions ship with the app (in Lithuanian) and work offline. The app is independent, is not an official exam and is not affiliated with any authority.', 'practice test finished, purchase screen viewed, screen views and button taps', 'question or answer text, your qualification date or your own results')},
   notif={'en': 'This covers the one reminder before your qualification date; it is a local notification on your iPhone and can be turned off at any time.'}),
 })
+APPS_NEW.update({
+ 'polovnik-sk': dict(name={'sk': 'Poľovnícka skúška 2027'}, langs=['sk'], updated='2026-12-15', data={
+  'sk': ('Poľovnícka skúška nežiada o prístup k fotoaparátu, mikrofónu, polohe, fotkám, kontaktom ani zdraviu. Jediné voliteľné povolenie sú upozornenia (denná pripomienka a odpočet do dátumu skúšky), a len ak ich sám zapneš. Tvoje odpovede, skúšky nanečisto, zoznam chýb a dátum skúšky zostávajú v tvojom iPhone. Aplikácia je nezávislá, nie je oficiálnou skúškou ani ponukou žiadneho úradu.', 'téma otvorená, otázka zodpovedaná (správne/nesprávne), skúška nanečisto ukončená (pásmo skóre)', 'obsah odpovedí, dátum skúšky ani osobné údaje')},
+  icloud={'sk': 'Ak v Nastaveniach zapneš iCloud, tvoj postup (odpovede, chybové otázky, výsledky skúšok) sa synchronizuje cez iCloud od Apple (CloudKit, súkromná databáza) v tvojom vlastnom účte iCloud. Nemáme k nemu prístup. Keď je iCloud vypnutý, všetko zostáva len v tvojom iPhone.'},
+  notif={'sk': 'Týka sa to dennej pripomienky a odpočtu do dátumu skúšky; je to lokálne upozornenie v tvojom iPhone a môžeš ho kedykoľvek vypnúť.'}),
+})
 APPS.update(APPS_NEW)
 
 
