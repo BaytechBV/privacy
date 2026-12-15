@@ -1342,6 +1342,12 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Nachfüllliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'luftsicherheit-de': dict(name={'de': 'Luftsicherheit: Kontrollspur'}, langs=['de'], updated='2026-12-15', data={
+  'de': ('Luftsicherheit: Kontrollspur fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Die einzige optionale Berechtigung sind Mitteilungen (die Erinnerung an deine Übungsrunde und die Tage bis zu deiner Prüfung), und nur, wenn du sie selbst einschaltest. Deine Antworten, Fortschritt, Fehlerliste, Probeprüfungen, dein Prüfungstermin und dein Personaltyp bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Fragen, Röntgenbilder und Gegenstandskarten sind in der App enthalten und funktionieren offline; es werden keine echten Röntgen- oder Kontrolldaten erfasst. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen (Röntgenbild des Tages, Tage bis zur Prüfung). Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde, einem Flughafen oder einem Prüfungsträger verbunden.', 'Frage beantwortet (richtig/falsch), Probeprüfung beendet (Punktebereich), Röntgenbild geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin, Personaltyp oder persönliche Daten')},
+  icloud={'de': 'Wenn du iCloud einschaltest, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
+  notif={'de': 'Das betrifft die Erinnerung an deine Übungsrunde und die Tage bis zu deiner Prüfung; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
@@ -1371,6 +1377,23 @@ def _hrg(slug, htmls):
     out = []
     for h in htmls:
         for old, new in HRG_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
+LUFT_POST = [
+    ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App den Ablagetisch (Einstellungen) und tippe auf „Käufe wiederherstellen“."),
+    ("Einstellungen › Nutzungsstatistik senden.", "Ablagetisch › Nutzungsstatistik (anonym)."),
+]  # Luftsicherheit Settings = Ablagetisch (2026-12-15)
+
+
+def _luft(slug, htmls):
+    if slug != "luftsicherheit-de":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in LUFT_POST:
             h = h.replace(old, new)
         out.append(h)
     return out
@@ -1525,6 +1548,7 @@ for slug, a in APPS.items():
     secs, sups = _mnl(slug, secs), _mnl(slug, sups)
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
+    secs, sups = _luft(slug, secs), _luft(slug, sups)
     secs, sups = _rle(slug, secs), _rle(slug, sups)
     secs, sups = _elt(slug, secs), _elt(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
