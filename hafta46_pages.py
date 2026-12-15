@@ -1280,6 +1280,11 @@ APPS_NEW.update({
   icloud={'sk': 'Ak v Nastaveniach zapneš iCloud, tvoj postup (odpovede, chybové otázky, výsledky skúšok) sa synchronizuje cez iCloud od Apple (CloudKit, súkromná databáza) v tvojom vlastnom účte iCloud. Nemáme k nemu prístup. Keď je iCloud vypnutý, všetko zostáva len v tvojom iPhone.'},
   notif={'sk': 'Týka sa to dennej pripomienky a odpočtu do dátumu skúšky; je to lokálne upozornenie v tvojom iPhone a môžeš ho kedykoľvek vypnúť.'}),
 })
+APPS_NEW.update({
+ 'landwirt-dach': dict(name={'de': 'Landwirt Prüfung – Fruchtfolge'}, langs=['de'], updated='2026-12-15', data={
+  'de': ('Landwirt Prüfung – Fruchtfolge fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Die einzige optionale Berechtigung sind Mitteilungen (Erinnerung an die Tagesrechnung und vor deinem Prüfungstermin), und nur, wenn du sie selbst einschaltest. Deine Antworten, Übungsprüfungen, Fehlerliste, Schlag-Pläne und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server. Die Fragen und Rechenaufgaben sind in der App enthalten und funktionieren offline. Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde verbunden.', 'Thema geöffnet, Frage beantwortet (richtig/falsch), Übungsprüfung beendet (Punktebereich), Kaufbildschirm angesehen, Bildschirmaufrufe und Tipps auf Schaltflächen', 'Antwortinhalte, dein Prüfungstermin oder persönliche Daten')},
+  notif={'de': 'Das betrifft die Erinnerung an die Tagesrechnung und die Erinnerung vor dem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
