@@ -1008,6 +1008,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/de/drogist-efz-salvira/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/drogist-efz-salvira/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/drogist-efz-salvira/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/de/duelighedsbevis-bootsschein/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/duelighedsbevis-teori/"/>
