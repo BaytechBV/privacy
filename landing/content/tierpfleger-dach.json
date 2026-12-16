@@ -1,0 +1,24 @@
+{
+ "de-DE": {
+  "slug": "tierpfleger-pruefung-ueben-artenkunde",
+  "title": "Tierpfleger Prüfung üben – Fragen, Futterwaage & Artenkarten",
+  "description": "Tierpfleger Abschlussprüfung üben: 654 Fragen mit Quelle, 80 Futterrechnungen, 18 Simulationen, 240 Artenkarten und 40 Hunde-Szenarien. Offline, ohne Abo.",
+  "h1": "Tierpfleger Prüfung üben – Fragen, Futterwaage und Artenkarten",
+  "lead": "Bereite dich auf die schriftliche Abschlussprüfung zur Tierpflegerin oder zum Tierpfleger vor, in Deutschland für Zoo, Tierheim und Tierpension oder Forschung und Klinik, in Österreich für die Lehrabschlussprüfung Tierpflege. Die App funktioniert offline.",
+  "benefits": [
+   {"t": "654 Fragen mit Quelle", "d": "Zu jeder Antwort eine Begründung und die Quellenzeile."},
+   {"t": "Futterwaage", "d": "80 Futterrechnungen: Teile auf die Waage ziehen, Rechenweg Schritt für Schritt."},
+   {"t": "18 Prüfungssimulationen", "d": "Mit Zeitlimit, nach Prüfungsbereichen deiner Fachrichtung, angelehnt an das Prüfungsformat."},
+   {"t": "240 Artenkarten", "d": "Haltung, Futter und Gefahren, dazu 40 Hunde-Szenarien für Tierheim und Tierpension."},
+   {"t": "Krankenbox und Prüfungstermin", "d": "Falsche Fragen kommen wieder, bis sie sitzen. Der Countdown zählt bis zu deinem Termin."}
+  ],
+  "faq": [
+   {"q": "Für welche Prüfung ist die App?", "a": "Für die schriftliche Abschlussprüfung Tierpfleger/in in Deutschland (Zoo, Tierheim und Tierpension, Forschung und Klinik) und die Lehrabschlussprüfung Tierpflege in Österreich."},
+   {"q": "Sind die Fragen aus der echten Prüfung?", "a": "Nein. Alle Fragen, Karten und Merkblätter sind eigene Arbeit nach der Ausbildungsverordnung, nicht aus Prüfungsunterlagen. Die Prüfungssimulation ist an das Format angelehnt."},
+   {"q": "Wie funktioniert die Futterwaage?", "a": "Du bekommst ein Beispiel mit Tierzahl, Körpergewicht und Tagesration, ziehst die Futterteile auf die Waage und siehst danach die Rechnung Schritt für Schritt. Die Mengen sind Beispielwerte; es gilt der Futterplan deines Betriebs."},
+   {"q": "Funktioniert die App offline?", "a": "Ja. Ohne Konto, ohne Werbung, dein Fortschritt bleibt auf deinem Gerät."},
+   {"q": "Muss ich ein Abo abschließen?", "a": "Nein. Du kannst mit 50 Fragen, 5 Futterrechnungen, 1 Prüfung, 12 Artenkarten, 2 Hunde-Szenarien und 4 Merkblättern starten. Die Vollversion ist ein Einmalkauf, kein Abo."},
+   {"q": "Ersetzt die App Berufsschule und Ausbildungsbetrieb?", "a": "Nein. Sie ist ein unabhängiges Lernangebot ohne Verbindung zu Behörden, Kammern oder Schulen. Prüfe Termin und Ablauf bei deiner zuständigen Stelle."}
+  ]
+ }
+}
