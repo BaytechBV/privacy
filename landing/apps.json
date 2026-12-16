@@ -5085,5 +5085,29 @@
   "primary": "en-GB",
   "rating": 0,
   "ratings": 0
+ },
+ "avcilik-tr": {
+  "country": "tr",
+  "currency": "TRY",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847442904",
+  "locales": {
+   "tr": {
+    "description": "Abonelik yok. Avcı eğitim kursu sonundaki yazılı sınava 600 soru, 12 deneme ve 120 tür kartıyla hazırlan.\n\nSoruları fişeklikten çekersin: soru, dört şık, cevap verince neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi mevzuat maddesinden geldiği. Yanlış cevapların boş kovan olarak ertesi günün turuna geri döner.\n\nNeler var\n• 600 özgün soru, 9 konu: av mevzuatı, av dönemleri ve avlaklar, av hayvanları, av kuşları, koruma statüsü, av silahı ve fişek, av güvenliği, ilk yardım, av etiği\n• 12 deneme sınavı: her biri 50 soru, 100 puan; sonuçta konu konu hazırlık\n• 120 tür kartı: ayırt edici özellik, avlanabilir, koruma altında ya da av yasağı statüsü ve av dönemi satırı\n• 2026-27 av dönemi takvimi: tür ve bölge seçince tarihler, av günleri ve günlük limit bir arada\n• 60 güvenlik durumu: durumu oku; at, atma ya da bekle de\n• 36 ders özeti, her biri madde atıflı\n• Günlük 12 soruluk tur, sınav tarihi sayacı ve isteğe bağlı hatırlatma\n• Açık ve koyu görünüm, büyük yazı desteği, widget, Kısayollar\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, bu sorulardan oluşan 1 deneme, 12 tür kartı, 3 ders özeti ve 6 güvenlik durumu açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Aile Paylaşımı açıktır.\n\nAvbelge bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Av dönemi tarihleri her yıl yeniden belirlenir; avlanmadan önce yürürlükteki kararı ilinizden kontrol edin. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Bu uygulama avcılık eğitim kursunun yerini tutmaz.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/avcilik-tr/",
+    "name": "Avbelge – Avcılık Sınavı",
+    "promo": "Av dönemi tarihleri, 600 soru ve 12 deneme sınavı: avcı eğitim kursu sınavına fişeklikten tur çekerek hazırlan.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/VWwAIjH8ivNNO-u6JICFGg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/scMPOKfQgpiYvSRZsI9IEQ/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/TIH9Q8i-MlM1_X0qp4-raA/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "600 soru · 12 deneme"
+   }
+  },
+  "price": 0,
+  "primary": "tr",
+  "rating": 0,
+  "ratings": 0
  }
 }
