@@ -5133,5 +5133,25 @@
     ]
    }
   }
+ },
+ "mtr-de": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847646885",
+  "locales": {
+   "de-DE": {
+    "description": "Blendenwert bereitet dich auf die schriftliche Staatsprüfung als MT-Radiologie (MTR) vor: Fragen mit Quelle, Fallaufgaben im Stil der Aufsichtsarbeit, Probeklausuren mit Uhr und Einstell-Übungen, in denen du die Blende selbst setzt.\n\nEinmal kaufen, kein Abo. Bereite dich mit 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren auf beide Aufsichtsarbeiten im MTR-Staatsexamen vor.\n\n• Fragen: 750 Fragen zu Bildgebung, Strahlentherapie, Nuklearmedizin und Strahlenschutz, sortiert nach den Kompetenzbereichen I bis III. Jede Antwort hat eine Erklärung mit Quelle und Stand\n• Fallaufgaben: 60 Aufgaben mit Situation und mehreren Teilaufgaben, du schreibst deine Antwort selbst und vergleichst sie mit der Musterlösung und dem Punkteraster\n• Probeklausuren: 12 Klausuren mit Uhr, 6 mit 240 Minuten für die erste und 6 mit 120 Minuten für die zweite Aufsichtsarbeit\n• Rechenvorlagen: 20 Vorlagen, zum Beispiel Abstandsquadratgesetz, Halbwertszeit und Dosis-Längen-Produkt. Bei jedem Öffnen kommen neue Werte, der Rechenweg wird gezeigt\n• Einblenden: 60 Einstell-Übungen. Du ziehst die Blendenlamellen zu, setzt den Zentralstrahl und siehst sofort Feldgröße und Dosisflächenprodukt\n• 300 Lernkarten für Begriffe, Dosisgrößen, Grenzwerte und Radionuklide\n• Fehlerregal: Falsche Antworten kommen wieder, bis du sie sicher weißt\n• Prüfungstermin-Zähler und Erinnerung, die Prognose pro Bereich ist eine Schätzung\n• Arbeitet ohne Internet und ohne Konto, im Hell- und Dunkelmodus\n\nOhne Kauf kannst du 50 Fragen, 3 Fallaufgaben, 1 Probeklausur, 2 Rechenvorlagen, 4 Einstell-Übungen und 30 Lernkarten nutzen. Der Vollzugriff ist ein einmaliger Kauf, schaltet alles frei und lässt sich mit der Familienfreigabe teilen.\n\nAufgabenformat und Bewertung der Aufsichtsarbeiten legt deine Schule fest. Die Aufgaben hier sind typische Übungsaufgaben, keine Originalfragen.\n\nBlendenwert ist eine unabhängige Lern-App. Sie ist nicht mit einer Behörde, Schule oder Prüfungsstelle verbunden, ersetzt keine Ausbildung und ist nicht für die Patientenversorgung gedacht. Alle Fragen sind selbst geschrieben; Rechtsstand und Quellen stehen in der App.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/mtr-de/",
+    "name": "Blendenwert – MTR Staatsexamen",
+    "promo": "Staatsexamen 2027: 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren für beide Aufsichtsarbeiten. Dazu Einstell-Übungen, in denen du die Blende selbst setzt.",
+    "shots": [],
+    "subtitle": "MTRA Prüfung · Strahlenschutz"
+   }
+  },
+  "price": 0,
+  "primary": "de-DE",
+  "rating": 0,
+  "ratings": 0
  }
 }
