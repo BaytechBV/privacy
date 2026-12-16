@@ -5173,5 +5173,25 @@
   "primary": "de-DE",
   "rating": 0,
   "ratings": 0
+ },
+ "drogist-ch": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847690037",
+  "locales": {
+   "de-DE": {
+    "description": "Einmal kaufen, kein Abo. Übe für das Qualifikationsverfahren Drogist/in EFZ (CH) und die Abschlussprüfung Drogist/in (DE): am Ladentisch, Fall für Fall.\n\nRÜCKFRAGEN ZIEHEN\nEine Kundin kommt mit Halsweh. Du wählst die 3 wichtigsten von 6 Rückfragen, entscheidest zwischen Drogerie, Apotheke und sofort Arzt und erhältst Empfehlung, Zusatzverkauf, Begründung und Quelle. Jeder Fall nennt die roten Flaggen.\n\nLERNEN, WIE DIE PRÜFUNG FRAGT\n- 1100 Fragen mit Erklärung, Fehlerfalle und Quelle, geordnet nach den Bereichen der Bildungsverordnung\n- 150 Beratungsfälle (Selbstmedikation, Schönheit, Sachpflege)\n- 120 Drogen- und Wirkstoffkarten mit lateinischem Namen, Inhaltsstoffen und Abgabekategorie\n- 80 Rechenaufgaben: Verdünnung, Tinktur, Prozentgehalt, Kalkulation\n- 60 Fachgespräch-Karten für die mündliche Prüfung\n- 36 Kurzlektionen und 20 Prüfungssätze (CH: 2 x 90 Minuten, DE: drei Prüfungsteile)\n- Fehlerliste mit Wiederholung, Notenschätzung und Hinweis, was noch fehlt\n\nOFFEN OHNE KAUF\n50 Fragen, 5 Beratungsfälle, 10 Drogenkarten, 1 Prüfungssatz, 5 Rechenaufgaben, 3 Fachgespräche und 3 Lektionen. Mit Plus schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt nur auf deinem Gerät. Erinnerung bis zur Prüfung, Widget mit QV-Countdown.\n\nUnabhängige Lern-App. Nicht mit einer Berufsorganisation oder Prüfungsstelle verbunden. Alle Fragen, Fälle und Erklärungen sind eigene Texte, keine Prüfungsfragen. Prüfungswissen, ersetzt keine Fachberatung; Prozentwerte und Noten sind Übungsergebnisse und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Prüfungsdaten und Anforderungen immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/drogist-ch/",
+    "name": "Drogist EFZ – Salvira",
+    "promo": "1100 Fragen, 150 Beratungsfälle und 20 Prüfungssätze für die Drogist/in-Prüfung in CH und DE. Eigene Texte mit Quelle. Ohne Konto, offline nutzbar.",
+    "shots": [],
+    "subtitle": "QV-Fragen & Beratungsfälle"
+   }
+  },
+  "price": 0,
+  "primary": "de-DE",
+  "rating": 0,
+  "ratings": 0
  }
 }
