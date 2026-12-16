@@ -1385,12 +1385,18 @@ LUFT_POST = [
 ]  # Luftsicherheit Settings = Ablagetisch (2026-12-15)
 
 
+DROG_POST = [
+    ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App den Laborschrank (Einstellungen) und tippe auf „Käufe wiederherstellen“."),
+    ("Einstellungen › Nutzungsstatistik senden.", "Laborschrank › Nutzungsstatistik teilen."),
+]  # drogist-ch Settings = Laborschrank (2026-12-16 E)
+
+
 def _luft(slug, htmls):
-    if slug != "luftsicherheit-de":
+    if slug not in ("luftsicherheit-de", "drogist-ch"):
         return htmls
     out = []
     for h in htmls:
-        for old, new in LUFT_POST:
+        for old, new in (LUFT_POST if slug == "luftsicherheit-de" else DROG_POST):
             h = h.replace(old, new)
         out.append(h)
     return out
