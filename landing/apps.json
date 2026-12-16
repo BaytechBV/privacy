@@ -5153,5 +5153,25 @@
   "primary": "de-DE",
   "rating": 0,
   "ratings": 0
+ },
+ "luftsicherheit-de": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847697944",
+  "locales": {
+   "de-DE": {
+    "description": "Einmal kaufen, kein Abo. Übe für die Zertifizierungsprüfung zur Luftsicherheitskraft und die Rezertifizierung: Röntgenbild für Röntgenbild, Frage für Frage.\n\nRÖNTGENBILD MARKIEREN\n60 Sekunden pro Bild. Kreise den verdächtigen Bereich ein, wechsle den Materialfilter (organisch, anorganisch, Metall) und entscheide: Freigabe, Nachkontrolle oder verboten. Danach siehst du Treffer, Fehlalarme und den Gegenstand mit Quelle. Die Bilder sind eigene Übungsdiagramme, keine echten Kontrollbilder.\n\nSO PRÜFT DIE PRÜFUNG\n- 788 Übungsfragen mit Erklärung und Quelle, getrennt nach Basisteil und spezifischem Teil für die Einsatzbereiche 11.2.3.1 bis 11.2.3.4\n- 300 Röntgenbilder in 10 Sätzen à 30, dazu der 15er-Satz für die Rezertifizierung\n- 300 Gegenstandskarten: Kabine oder Koffer, Kategorie, Powerbank-Rechner in Wh\n- 60 Kontrollfälle zu Personen-, Handgepäck-, Fracht- und Fahrzeugkontrolle\n- 12 Prüfungssimulationen mit Uhr und zwei getrennten Wertungen\n- 36 Lektionen zu Recht, Verfahren und Röntgenbild\n- Fehlerliste mit Wiederholung und Prüfungsreife-Anzeige\n\nOFFEN OHNE KAUF\n50 Fragen, 15 Röntgenbilder, 20 Gegenstandskarten, 5 Kontrollfälle, 1 Prüfungssimulation und 3 Lektionen. Mit dem Voll-Zugang schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt bleibt auf deinem iPhone. Erinnerung bis zum Prüfungstermin, Widget für das Tagesbild.\n\nUnabhängige Lern-App. Nicht mit Behörden, Flughäfen, Unternehmen oder Prüfungsstellen verbunden. Alle Fragen, Bilder und Erklärungen sind eigene Übungsinhalte, keine Prüfungsaufgaben und keine echten Kontrollbilder. Ergebnisse und Prüfungsreife sind Übungswerte und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Vorschriften und Termine immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/luftsicherheit-de/\n",
+    "name": "Luftsicherheit: Kontrollspur",
+    "promo": "788 Fragen, 300 Röntgenbilder und 12 Prüfungssimulationen für Zertifizierung und Rezertifizierung. Eigene Übungsbilder mit Quelle. Offline.",
+    "shots": [],
+    "subtitle": "Röntgenbild & Prüfungsfragen"
+   }
+  },
+  "price": 0,
+  "primary": "de-DE",
+  "rating": 0,
+  "ratings": 0
  }
 }
