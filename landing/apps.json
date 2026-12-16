@@ -5109,5 +5109,29 @@
   "primary": "tr",
   "rating": 0,
   "ratings": 0
+ },
+ "tesisat-ustalik-tr": {
+  "country": "tr",
+  "currency": "TRY",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847642793",
+  "price": 0,
+  "primary": "tr",
+  "rating": 0,
+  "ratings": 0,
+  "locales": {
+   "tr": {
+    "description": "Abonelik yok. Tesisat kalfalık ve ustalık teorik sınavına her dalda 610 soru ve 12 deneme sınavıyla hazırlan.\n\nÖnce dalını seç: Isıtma ve Sıhhi Tesisat, Gaz Yakıcı Cihazlar ve Servis, Gaz Tesisat Sistemleri ya da İklimlendirme. Sorular o dalın derslerinden gelir; her sorunun altında neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi modülden geldiği yazar. Yanlışların Kaçaklar listene düşer, kendiliğinden tekrar karşına çıkar; listeyi PDF olarak dışa aktarabilirsin.\n\nNeler var\n• Her dalda 610 özgün soru, 12 deneme sınavı: her biri 50 soru, 45 dakika\n• Ders ve modül özet kartları: iş sağlığı ve güvenliği, boru ve kaynak, tesisat resmi, tesisat elektriği, kat kaloriferi, kombi bakımı, doğalgaz iç tesisat, klima ve soğutma ve daha fazlası\n• Hattı döşe: izometrik hatta parçaları yerleştir, basınç ver; yanlış yerleştirilen parçada kaçak gör ve nedenini oku\n• 36 hesap alıştırması: her açılışta yeni sayılarla; birim dönüşümü, radyatör, genleşme, doğalgaz debisi, aşırı kızdırma ve daha fazlası; adım adım çözümüyle\n• 220 sembol kartı: vanalar, pompa, genleşme tankı, pislik tutucu, sayaç, kompresör ve daha fazlası\n• Randevu sayacı: sınav tarihini gir, günlük hedefini gör; istersen günlük hatırlatma al\n• Ders ders hazırlık çubukları, hedef çizgisi; zayıf konular hemen görünür\n• Açık ve koyu görünüm, büyük yazı desteği\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, 1 deneme, 3 konu, 3 hesap, 4 hat görevi ve 20 sembol açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Çocuğun için mi alıyorsun? Aile Paylaşımı açıktır.\n\nTesisat Ustalık Sınavı bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Gaz ve elektrik işlerinde her zaman yetkili kişinin ve üretici talimatına uy; bu uygulama yetki belgesi vermez.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/tesisat-ustalik-tr/",
+    "name": "Tesisat Ustalık Sınavı 2027",
+    "promo": "Her dalda 610 soru, 12 deneme sınavı ve ders kartları. Hattı döşe, basınç ver; yanlışların kendiliğinden tekrar kuyruğuna girer.",
+    "subtitle": "Doğalgaz · Kombi · Kalorifer",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/3zx-z4PsKwdPQ7_Ya7dt8Q/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/Nkt2OqSSi9IObDXooBEjEQ/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/YecJ1SGVIZK02VOikT-J6g/{w}x{h}bb.{f}"
+    ]
+   }
+  }
  }
 }
