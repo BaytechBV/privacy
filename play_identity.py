@@ -290,6 +290,12 @@ APPS = {
     "maler-dach": dict(pkg="com.baytechbv.maler", backup=True, notif="reminder", extra=["share"],
         play={"de": "Maler Prüfung – Farbe & Fläche", "en": "Maler Prüfung: Painter Exam"},
         ios={"*": "Maler Prüfung"}),
+    # added 2026-12-20: tischler-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, mistakes PDF
+    # through the share sheet, one-time purchase tischler.full, no Play In-App Review library (review=False).
+    "tischler-dach": dict(pkg="com.baytechbv.tischler", backup=True, notif="reminder", extra=["share"], review=False,
+        play={"de": "Tischler Prüfung – Lernfelder", "en": "Tischler Prüfung: Carpentry"},
+        ios={"*": "Tischler Prüfung"}),
     # added 2026-12-20: galabau-dach android has no google-services.json (Firebase never starts), AD_ID removed,
     # POST_NOTIFICATIONS for the plant-of-the-day reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true,
     # mistakes PDF and result text through the share sheet, one-time purchase galabau.full, Play In-App Review (ErgebnisScreen).
