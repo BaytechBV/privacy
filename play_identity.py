@@ -314,6 +314,13 @@ APPS = {
     "metallbauer-dach": dict(pkg="com.baytechbv.funkenflug", backup=True, notif="reminder", extra=["share"],
         play={"de": "Metallbauer Prüfung Funkenflug", "en": "Metallbauer Prüfung Funkenflug"},
         ios={"*": "Metallbauer Prüfung Funkenflug"}),
+    # added 2026-12-20: kuehlkreis-eu android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the question of the day at 06:30 and the exam reminder 7 days before (+ RECEIVE_BOOT_COMPLETED
+    # to re-arm them), allowBackup=true, no share export, one-time purchase kuehlkreis.full, no Play In-App Review library.
+    "kuehlkreis-eu": dict(pkg="com.baytechbv.kuehlkreis", backup=True, notif="reminder", extra=[], review=False,
+        play={"de": "Kühlkreis: Kälteschein F-Gase", "sv": "Kühlkreis: Kylcertifikat", "da": "Kühlkreis: Kølecertifikat",
+              "fi": "Kühlkreis: F-kaasupätevyys", "en": "Kühlkreis: F-Gas Certificate"},
+        ios={"*": "Kühlkreis"}),
     # added 2026-12-20: medtest-eu android (Optagelsesklar) has no google-services.json (Firebase never starts), AD_ID
     # removed, POST_NOTIFICATIONS for the test-day / kvote 2 deadline reminders 7 days before (+ RECEIVE_BOOT_COMPLETED to
     # re-arm them), allowBackup=false, no share export, one-time purchase optagelsesklar.full, no Play In-App Review library.
