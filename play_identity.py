@@ -350,6 +350,12 @@ APPS = {
     "legetakst-eu": dict(pkg="com.baytechbv.takstklar", backup=False, notif="reminder", extra=[], review=True,
         play={"nb": "Takstklar – normaltariffen", "de": "Takstklar – Arzttarif Norwegen"},
         ios={"nb": "Takstklar – normaltariffen", "de": "Takstklar – Arzttarif Norwegen", "*": "Takstklar"}),
+    # added 2026-12-20: provisia-eu android (PR #8) has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, no share
+    # export, one-time purchase provisia.plus, Play In-App Review (review-ktx).
+    "provisia-eu": dict(pkg="com.baytechbv.provisia", backup=True, notif="reminder", extra=[], review=True,
+        play={"cs": "Provisia – zkouška makléře", "it": "Provisia – esame immobiliare", "en": "Provisia – Broker Exam CZ & IT"},
+        ios={"*": "Provisia"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
