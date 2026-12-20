@@ -314,6 +314,17 @@ APPS = {
     "thermalo-eu": dict(pkg="com.baytechbv.thermalo", backup=True, notif=None, extra=["share"], review=False,
         play={"de": "Thermalo: Heizlast berechnen", "nl": "Thermalo: Warmteverlies huis", "en": "Thermalo: Heat Load Calculator"},
         ios={"*": "Thermalo"}),
+    # added 2026-12-20: caseina-eu android (feat/android) has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the ageing reminders and the make-mode timer (+ RECEIVE_BOOT_COMPLETED), allowBackup=true,
+    # batch photos through the system photo picker (no camera/photo permission) kept in the app's files, PDF batch card
+    # through the share sheet, home-screen widget, one-time purchase caseina.plus, no Play In-App Review.
+    "caseina-eu": dict(pkg="com.baytechbv.caseina", backup=True, notif="reminder", extra=["media_caseina"], review=False,
+        play={"nl": "Caseina – kaas maken", "fr": "Caseina – fromage maison", "pl": "Caseina – domowy ser",
+              "cs": "Caseina – domácí sýr", "it": "Caseina – formaggio in casa", "de": "Caseina – Käse selber machen",
+              "en": "Caseina – cheese making"},
+        ios={"nl": "Caseina – kaas maken", "fr": "Caseina – fromage maison", "pl": "Caseina – domowy ser",
+             "cs": "Caseina – domácí sýr", "it": "Caseina – formaggio in casa", "de": "Caseina – Käse selber machen",
+             "en": "Caseina – cheese making", "*": "Caseina"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -525,6 +536,19 @@ MEDIA_BILBOK = {
 }
 for _l, _v in MEDIA_BILBOK.items():
     L[_l]["media_bilbok"] = _v
+
+# Caseina (2026-12-20): batch photos via the photo picker (no permission), PDF batch card via the share sheet, widget.
+MEDIA_CASEINA = {
+    "nl": "Foto's van een batch kies je in de fotokiezer van Android; de app heeft geen toestemming voor camera of foto's, en de kopie wordt alleen in de app op je telefoon bewaard. De batchkaart (pdf) verlaat de telefoon alleen als je hem zelf deelt via het deelmenu van Android. De widget op je startscherm toont je rijpende kazen uit de gegevens op de telefoon.",
+    "fr": "Les photos d’un lot se choisissent dans le sélecteur de photos d’Android ; l’app n’a aucune autorisation d’appareil photo ni de photos, et la copie reste uniquement dans l’app sur ton téléphone. La fiche de lot (PDF) ne quitte le téléphone que si tu la partages toi-même via le menu de partage d’Android. Le widget de l’écran d’accueil affiche tes fromages en affinage à partir des données du téléphone.",
+    "pl": "Zdjęcia partii wybierasz w selektorze zdjęć Androida; aplikacja nie ma uprawnień do aparatu ani zdjęć, a kopia jest przechowywana tylko w aplikacji na telefonie. Karta partii (PDF) opuszcza telefon tylko wtedy, gdy sam ją udostępnisz przez menu udostępniania Androida. Widżet na ekranie głównym pokazuje dojrzewające sery na podstawie danych w telefonie.",
+    "cs": "Fotky várky vybíráš ve výběru fotek Androidu; aplikace nemá oprávnění k fotoaparátu ani k fotkám a kopie zůstává jen v aplikaci v telefonu. Karta várky (PDF) opustí telefon jen tehdy, když ji sám sdílíš přes nabídku sdílení Androidu. Widget na ploše ukazuje tvé zrající sýry z dat v telefonu.",
+    "it": "Le foto di un lotto si scelgono nel selettore di foto di Android; l’app non ha permessi per fotocamera o foto e la copia resta solo nell’app sul telefono. La scheda del lotto (PDF) lascia il telefono solo se la condividi tu tramite il menu di condivisione di Android. Il widget della schermata Home mostra i formaggi in stagionatura dai dati sul telefono.",
+    "de": "Fotos einer Charge wählst du in der Fotoauswahl von Android; die App hat keine Kamera- oder Fotoberechtigung, und die Kopie wird nur in der App auf deinem Handy gespeichert. Die Chargenkarte (PDF) verlässt das Handy nur, wenn du sie selbst über das Teilen-Menü von Android teilst. Das Widget auf dem Startbildschirm zeigt deine reifenden Käse aus den Daten auf dem Handy.",
+    "en": "Photos of a batch are chosen in Android's photo picker; the app has no camera or photo permission, and the copy is kept only inside the app on your phone. The batch card (PDF) leaves the phone only if you share it yourself through Android's share menu. The home-screen widget shows your ripening cheeses from the data on the phone.",
+}
+for _l, _v in MEDIA_CASEINA.items():
+    L[_l]["media_caseina"] = _v
 
 
 
