@@ -308,6 +308,12 @@ APPS = {
               "nl": "Glattis – strooi- en sneeuwlog", "pl": "Glattis – dziennik odśnieżania", "de": "Glattis – Winterdienst-Beleg",
               "en": "Glattis – Snow & Grit Log"},
         ios={"*": "Glattis"}),
+    # added 2026-12-20: thermalo-eu android has no google-services.json and no Firebase SDK at all, AD_ID removed, no room
+    # scan (rooms are measured by hand), only INTERNET/ACCESS_NETWORK_STATE for Play Billing, allowBackup=true, no
+    # notifications, PDF report through the share sheet, one-time purchase thermalo.plus, no Play In-App Review library.
+    "thermalo-eu": dict(pkg="com.baytechbv.thermalo", backup=True, notif=None, extra=["share"], review=False,
+        play={"de": "Thermalo: Heizlast berechnen", "nl": "Thermalo: Warmteverlies huis", "en": "Thermalo: Heat Load Calculator"},
+        ios={"*": "Thermalo"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
