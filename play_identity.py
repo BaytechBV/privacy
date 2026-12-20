@@ -296,6 +296,12 @@ APPS = {
     "galabau-dach": dict(pkg="com.baytechbv.galabau", backup=True, notif="reminder", extra=["share"],
         play={"de": "GaLaBau Pflanzenkenntnis", "en": "GaLaBau Plants: Gardener Exam"},
         ios={"*": "GaLaBau Pflanzenkenntnis"}),
+    # added 2026-12-20: glidora-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily question at 18:30 (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true,
+    # no share export, one-time purchase glidora.full, no Play In-App Review library (review=False).
+    "glidora-dach": dict(pkg="com.baytechbv.glidora", backup=True, notif="reminder", extra=[], review=False,
+        play={"de": "Glidora: A-Schein Gleitschirm", "fr": "Glidora : théorie parapente", "en": "Glidora: Paragliding Theory"},
+        ios={"*": "Glidora"}),
     # added 2026-12-20: medtest-eu android (Optagelsesklar) has no google-services.json (Firebase never starts), AD_ID
     # removed, POST_NOTIFICATIONS for the test-day / kvote 2 deadline reminders 7 days before (+ RECEIVE_BOOT_COMPLETED to
     # re-arm them), allowBackup=false, no share export, one-time purchase optagelsesklar.full, no Play In-App Review library.
