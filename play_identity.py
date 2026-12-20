@@ -290,6 +290,13 @@ APPS = {
     "maler-dach": dict(pkg="com.baytechbv.maler", backup=True, notif="reminder", extra=["share"],
         play={"de": "Maler Prüfung – Farbe & Fläche", "en": "Maler Prüfung: Painter Exam"},
         ios={"*": "Maler Prüfung"}),
+    # added 2026-12-20: medtest-eu android (Optagelsesklar) has no google-services.json (Firebase never starts), AD_ID
+    # removed, POST_NOTIFICATIONS for the test-day / kvote 2 deadline reminders 7 days before (+ RECEIVE_BOOT_COMPLETED to
+    # re-arm them), allowBackup=false, no share export, one-time purchase optagelsesklar.full, no Play In-App Review library.
+    "medtest-eu": dict(pkg="com.baytechbv.optagelsesklar", backup=False, notif="reminder", extra=[], review=False,
+        play={"da": "Optagelsesklar – kvote 2 test", "de": "Medtestklar – EMS Training", "fi": "Optagelsesklar – valintakoe",
+              "en": "Optagelsesklar – entrance test"},
+        ios={"*": "Optagelsesklar", "de": "Medtestklar"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
