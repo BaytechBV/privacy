@@ -362,6 +362,18 @@ APPS = {
     "provisia-eu": dict(pkg="com.baytechbv.provisia", backup=True, notif="reminder", extra=[], review=True,
         play={"cs": "Provisia – zkouška makléře", "it": "Provisia – esame immobiliare", "en": "Provisia – Broker Exam CZ & IT"},
         ios={"*": "Provisia"}),
+    # added 2026-12-20: dachdecker-dach android (PR #6) has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, mistakes PDF
+    # and result text through the share sheet, one-time purchase dachdeckerazubi.voll, Play In-App Review (review-ktx).
+    "dachdecker-dach": dict(pkg="com.baytechbv.dachdeckerazubi", backup=True, notif="reminder", extra=["share"], review=True,
+        play={"de": "Dachdecker Azubi – Dachneigung", "en": "Dachdecker Azubi: Roofer Exam"},
+        ios={"*": "Dachdecker Azubi"}),
+    # added 2026-12-20: maurer-dach android (PR #7) has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, text
+    # share through the share sheet, one-time purchase maurer.full, Play In-App Review (review-ktx).
+    "maurer-dach": dict(pkg="com.baytechbv.maurer", backup=True, notif="reminder", extra=["share"], review=True,
+        play={"de": "Maurerlehre – Mauer & Beton", "en": "Maurerlehre: Bricklayer Exam"},
+        ios={"*": "Maurerlehre"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
