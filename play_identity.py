@@ -308,6 +308,12 @@ APPS = {
     "glidora-dach": dict(pkg="com.baytechbv.glidora", backup=True, notif="reminder", extra=[], review=False,
         play={"de": "Glidora: A-Schein Gleitschirm", "fr": "Glidora : théorie parapente", "en": "Glidora: Paragliding Theory"},
         ios={"*": "Glidora"}),
+    # added 2026-12-20: metallbauer-dach android (Funkenflug) has no google-services.json (Firebase never starts), AD_ID
+    # removed, POST_NOTIFICATIONS for the daily "Prüfkugel des Tages" reminder at 12:30 (+ RECEIVE_BOOT_COMPLETED to re-arm
+    # it), allowBackup=true, Fehler-Spind PDF through the share sheet, one-time purchase funkenflug.voll, Play In-App Review.
+    "metallbauer-dach": dict(pkg="com.baytechbv.funkenflug", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Metallbauer Prüfung Funkenflug", "en": "Metallbauer Prüfung Funkenflug"},
+        ios={"*": "Metallbauer Prüfung Funkenflug"}),
     # added 2026-12-20: medtest-eu android (Optagelsesklar) has no google-services.json (Firebase never starts), AD_ID
     # removed, POST_NOTIFICATIONS for the test-day / kvote 2 deadline reminders 7 days before (+ RECEIVE_BOOT_COMPLETED to
     # re-arm them), allowBackup=false, no share export, one-time purchase optagelsesklar.full, no Play In-App Review library.
