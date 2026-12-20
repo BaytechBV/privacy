@@ -284,6 +284,12 @@ APPS = {
         play={"it": "Dactyla – alfabeto manuale", "pl": "Dactyla – alfabet palcowy", "es": "Dactyla – dactilología",
               "de": "Dactyla – Fingeralphabet", "nl": "Dactyla – vingerspellen", "en": "Dactyla – Fingerspelling"},
         ios={"*": "Dactyla"}),
+    # added 2026-12-20: maler-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, mistakes PDF
+    # and result text through the share sheet, one-time purchase maler.full, Play In-App Review (review-ktx, ErgebnisScreen).
+    "maler-dach": dict(pkg="com.baytechbv.maler", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Maler Prüfung – Farbe & Fläche", "en": "Maler Prüfung: Painter Exam"},
+        ios={"*": "Maler Prüfung"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
