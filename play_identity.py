@@ -325,6 +325,13 @@ APPS = {
         ios={"nl": "Caseina – kaas maken", "fr": "Caseina – fromage maison", "pl": "Caseina – domowy ser",
              "cs": "Caseina – domácí sýr", "it": "Caseina – formaggio in casa", "de": "Caseina – Käse selber machen",
              "en": "Caseina – cheese making", "*": "Caseina"}),
+    # added 2026-12-20: legetakst-eu android (Takstklar) has no google-services.json (Firebase never starts), AD_ID
+    # removed, POST_NOTIFICATIONS for the new-tariff reminder on 1 July (+ RECEIVE_BOOT_COMPLETED to re-arm it),
+    # allowBackup=false, no share export, the tariff table is bundled (no network besides Play Billing), one-time purchase
+    # takstklar.full, Play In-App Review (review-ktx, after the third lookup).
+    "legetakst-eu": dict(pkg="com.baytechbv.takstklar", backup=False, notif="reminder", extra=[], review=True,
+        play={"nb": "Takstklar – normaltariffen", "de": "Takstklar – Arzttarif Norwegen"},
+        ios={"nb": "Takstklar – normaltariffen", "de": "Takstklar – Arzttarif Norwegen", "*": "Takstklar"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
