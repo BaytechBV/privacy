@@ -381,6 +381,14 @@ APPS = {
     "maurer-dach": dict(pkg="com.baytechbv.maurer", backup=True, notif="reminder", extra=["share"], review=True,
         play={"de": "Maurerlehre – Mauer & Beton", "en": "Maurerlehre: Bricklayer Exam"},
         ios={"*": "Maurerlehre"}),
+    # added 2026-12-20: probatio-eu android (PR #9) has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, region
+    # PDF through the share sheet (FileProvider), one-time purchase probatio.plus, no Play In-App Review.
+    "probatio-eu": dict(pkg="com.baytechbv.probatio", backup=True, notif="reminder", extra=["share"], review=False,
+        play={"de": "Probatio – Physio-Tests", "nl": "Probatio – Fysio testen", "fr": "Probatio – Tests kiné",
+              "pl": "Probatio – Testy fizjo", "it": "Probatio – Test fisioterapia", "es": "Probatio – Test fisioterapia",
+              "en": "Probatio – Physio Tests"},
+        ios={"*": "Probatio"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
