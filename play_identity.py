@@ -297,6 +297,17 @@ APPS = {
         play={"da": "Optagelsesklar – kvote 2 test", "de": "Medtestklar – EMS Training", "fi": "Optagelsesklar – valintakoe",
               "en": "Optagelsesklar – entrance test"},
         ios={"*": "Optagelsesklar", "de": "Medtestklar"}),
+    # added 2026-12-20: glattis-eu android has no google-services.json (Firebase never starts), AD_ID removed, precise
+    # location (ACCESS_FINE/COARSE_LOCATION) only while a tour runs and the app is on screen (no background location, no
+    # foreground service), photos through the system camera app or photo picker (no CAMERA permission) kept in the app's
+    # files, OpenStreetMap tiles (osmdroid) on the address page, address search through Android's Geocoder,
+    # POST_NOTIFICATIONS for the daily reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, PDF/CSV through the share
+    # sheet, one-time purchase glattis.plus, Play In-App Review (review-ktx, after the second tour).
+    "glattis-eu": dict(pkg="com.baytechbv.glattis", backup=False, notif="reminder", extra=["loc_glattis", "share"],
+        play={"nb": "Glattis – brøyte- og strølogg", "sv": "Glattis – logg för snöröjning", "fi": "Glattis – talvikunnossapito",
+              "nl": "Glattis – strooi- en sneeuwlog", "pl": "Glattis – dziennik odśnieżania", "de": "Glattis – Winterdienst-Beleg",
+              "en": "Glattis – Snow & Grit Log"},
+        ios={"*": "Glattis"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -896,6 +907,12 @@ def patch_old(slug):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(h)
     return langs
+
+
+# Glattis (2026-12-20): precise location only during a tour on screen, photos via camera app / picker, OSM tiles, geocoder.
+LOC_GLATTIS = {'nb': 'Den nøyaktige posisjonen brukes bare mens en runde pågår og Glattis er åpen på skjermen; appen har ingen bakgrunnsposisjon. Bilder tas med telefonens kameraapp eller velges i Androids bildevelger (appen har ingen kameratillatelse) og lagres bare i appen. Kartet på adressesiden lastes fra OpenStreetMap (tile.openstreetmap.org), som da ser IP-adressen din; når du søker etter en adresse, slår Androids geokodingstjeneste opp teksten du skrev. Posisjoner, bilder og loggen sendes ikke til oss.', 'sv': 'Den exakta positionen används bara medan en runda pågår och Glattis är öppen på skärmen; appen har ingen bakgrundsplats. Bilder tas med telefonens kameraapp eller väljs i Androids bildväljare (appen har ingen kamerabehörighet) och sparas bara i appen. Kartan på adressidan laddas från OpenStreetMap (tile.openstreetmap.org), som då ser din IP-adress; när du söker efter en adress slår Androids geokodningstjänst upp texten du skrev. Positioner, bilder och loggen skickas inte till oss.', 'fi': 'Tarkkaa sijaintia käytetään vain kierroksen aikana, kun Glattis on auki näytöllä; sovelluksella ei ole taustasijaintia. Kuvat otetaan puhelimen kamerasovelluksella tai valitaan Androidin kuvavalitsimella (sovelluksella ei ole kameralupaa), ja ne tallennetaan vain sovellukseen. Kohdesivun kartta ladataan OpenStreetMapista (tile.openstreetmap.org), joka näkee silloin IP-osoitteesi; kun haet osoitetta, Androidin geokoodauspalvelu hakee kirjoittamasi tekstin. Sijainteja, kuvia ja lokia ei lähetetä meille.', 'nl': "De precieze locatie wordt alleen gebruikt tijdens een ronde terwijl Glattis open op het scherm staat; de app heeft geen locatie op de achtergrond. Foto's maak je met de camera-app van je telefoon of kies je in de fotokiezer van Android (de app heeft geen cameratoestemming); ze worden alleen in de app bewaard. De kaart op de adrespagina wordt geladen van OpenStreetMap (tile.openstreetmap.org), dat daarbij je IP-adres ziet; zoek je een adres, dan zoekt de geocoderingsdienst van Android de tekst op die je typte. Posities, foto's en het logboek worden niet naar ons gestuurd.", 'pl': 'Dokładna lokalizacja jest używana tylko podczas objazdu, gdy Glattis jest otwarty na ekranie; aplikacja nie korzysta z lokalizacji w tle. Zdjęcia robisz aparatem telefonu lub wybierasz w selektorze zdjęć Androida (aplikacja nie ma uprawnienia do aparatu) i są zapisywane tylko w aplikacji. Mapa na stronie adresu jest pobierana z OpenStreetMap (tile.openstreetmap.org), który widzi wtedy Twój adres IP; gdy szukasz adresu, usługa geokodowania Androida wyszukuje wpisany tekst. Pozycje, zdjęcia i dziennik nie są do nas wysyłane.', 'de': 'Der genaue Standort wird nur während einer Tour genutzt, solange Glattis auf dem Bildschirm geöffnet ist; die App nutzt keinen Standort im Hintergrund. Fotos nimmst du mit der Kamera-App des Handys auf oder wählst sie in der Fotoauswahl von Android (die App hat keine Kameraberechtigung); sie werden nur in der App gespeichert. Die Karte auf der Objektseite wird von OpenStreetMap (tile.openstreetmap.org) geladen, das dabei deine IP-Adresse sieht; suchst du eine Adresse, schlägt der Geocoding-Dienst von Android den eingegebenen Text nach. Positionen, Fotos und das Protokoll werden nicht an uns gesendet.', 'en': "Precise location is used only while a tour runs and Glattis is open on screen; the app has no background location. Photos are taken with your phone's camera app or chosen in Android's photo picker (the app has no camera permission) and are kept only inside the app. The map on the address page is loaded from OpenStreetMap (tile.openstreetmap.org), which sees your IP address; when you search for an address, Android's geocoding service looks up the text you typed. Positions, photos and the log are not sent to us."}
+for _l, _v in LOC_GLATTIS.items():
+    L[_l]["loc_glattis"] = _v
 
 
 def main():
