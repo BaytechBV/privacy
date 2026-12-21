@@ -394,6 +394,30 @@
   "rating": 0,
   "ratings": 0
  },
+ "avcilik-tr": {
+  "country": "tr",
+  "currency": "TRY",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847442904",
+  "locales": {
+   "tr": {
+    "description": "Abonelik yok. Avcı eğitim kursu sonundaki yazılı sınava 600 soru, 12 deneme ve 120 tür kartıyla hazırlan.\n\nSoruları fişeklikten çekersin: soru, dört şık, cevap verince neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi mevzuat maddesinden geldiği. Yanlış cevapların boş kovan olarak ertesi günün turuna geri döner.\n\nNeler var\n• 600 özgün soru, 9 konu: av mevzuatı, av dönemleri ve avlaklar, av hayvanları, av kuşları, koruma statüsü, av silahı ve fişek, av güvenliği, ilk yardım, av etiği\n• 12 deneme sınavı: her biri 50 soru, 100 puan; sonuçta konu konu hazırlık\n• 120 tür kartı: ayırt edici özellik, avlanabilir, koruma altında ya da av yasağı statüsü ve av dönemi satırı\n• 2026-27 av dönemi takvimi: tür ve bölge seçince tarihler, av günleri ve günlük limit bir arada\n• 60 güvenlik durumu: durumu oku; at, atma ya da bekle de\n• 36 ders özeti, her biri madde atıflı\n• Günlük 12 soruluk tur, sınav tarihi sayacı ve isteğe bağlı hatırlatma\n• Açık ve koyu görünüm, büyük yazı desteği, widget, Kısayollar\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, bu sorulardan oluşan 1 deneme, 12 tür kartı, 3 ders özeti ve 6 güvenlik durumu açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Aile Paylaşımı açıktır.\n\nAvbelge bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Av dönemi tarihleri her yıl yeniden belirlenir; avlanmadan önce yürürlükteki kararı ilinizden kontrol edin. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Bu uygulama avcılık eğitim kursunun yerini tutmaz.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/avcilik-tr/",
+    "name": "Avbelge – Avcılık Sınavı",
+    "promo": "Av dönemi tarihleri, 600 soru ve 12 deneme sınavı: avcı eğitim kursu sınavına fişeklikten tur çekerek hazırlan.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/VWwAIjH8ivNNO-u6JICFGg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/scMPOKfQgpiYvSRZsI9IEQ/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/TIH9Q8i-MlM1_X0qp4-raA/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "600 soru · 12 deneme"
+   }
+  },
+  "price": 0,
+  "primary": "tr",
+  "rating": 0,
+  "ratings": 0
+ },
  "babytegn-nordic": {
   "country": "no",
   "currency": "NOK",
@@ -662,16 +686,39 @@
   "rating": 0,
   "ratings": 0
  },
+ "c-kategooria-baltic": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847034970",
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 600 questions, 30 vehicle-check points and 12 mock exams for the lorry (category C) theory test in Estonia, Lithuania and Latvia. Works offline, no account.\n\nPick your country and practise with its rules: Estonia (C-kategooria), Lithuania (C kategorija) and Latvia (C kategorija). Question text is in the exam language (Estonian, Lithuanian or Latvian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nBuilt for the lorry driver, not for cars:\n- Ringkaik: walk around a lorry and check 30 points, from tyre tread to air couplings. Tap Korras (fine) or Viga (fault) and see the rule behind it.\n- Rest and driving time: the Soiduaja riba bar shows how 4.5 hours of driving, a break and the daily limit fit together under EU rules.\n- Dimensions and masses: the Gabariit ruler for height, width, length and axle load, with calculation tasks.\n- Tachograph, load securing, brakes, tyres, mirrors and blind spots, and the basics of dangerous goods.\n- Timed mock exams (Estonia: 35 questions in 35 minutes; Lithuania and Latvia close to the national format), a list of your mistakes, readiness per topic (our own practice measure), an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n- Every question shows its legal source.\n\nIncluded without purchase: 50 questions, 3 vehicle-check points, 1 mock exam, 4 topic cards, 2 calculation tasks, 2 driving-time cases and 15 terms. The full version unlocks 600 questions, 30 check points, 12 mock exams, 48 topic cards, 24 calculation tasks, 24 driving-time cases and 160 terms with a single purchase, and it works with Family Sharing.\n\nRaskeveok is an independent practice app and is not affiliated with the Estonian Transport Administration (Transpordiamet), Regitra in Lithuania or CSDD in Latvia. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules change: check the current requirements with the authority in your country before you book your exam. The app does not replace a driving-school course or an ADR course.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
+    "name": "Raskeveok – C-kategooria",
+    "promo": "600 questions, 30 vehicle-check points and 12 mock exams for the lorry C theory test in Estonia, Lithuania and Latvia. One purchase, no subscription.",
+    "shots": [],
+    "subtitle": "Lorry C licence theory test"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 600 вопросов, 30 пунктов осмотра машины и 12 пробных экзаменов к теории на грузовик (категория C) в Эстонии, Литве и Латвии. Работает без интернета, без аккаунта.\n\nВыберите страну и тренируйтесь по её правилам: Эстония (C-kategooria), Литва (C kategorija), Латвия (C kategorija). Вопросы на языке экзамена (эстонский, литовский или латышский), пояснения и термины идут с русской строкой, так что готовиться можно на двух языках.\n\nСделано для водителя грузовика, не для легковой машины:\n- Ringkaik: обойдите грузовик и проверьте 30 точек, от протектора шин до пневморазъёмов. Нажмите Korras (исправно) или Viga (неисправно) и увидите правило.\n- Время вождения и отдыха: полоса Soiduaja riba показывает, как 4,5 часа за рулём, перерыв и суточный лимит сочетаются по правилам ЕС.\n- Габариты и массы: линейка Gabariit для высоты, ширины, длины и нагрузки на ось, с расчётными задачами.\n- Тахограф, крепление груза, тормоза, шины, зеркала и слепые зоны, основы перевозки опасных грузов.\n- Пробные экзамены на время (Эстония: 35 вопросов за 35 минут; Литва и Латвия — близко к национальному формату), список ошибок, готовность по темам (наш собственный показатель), отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n- У каждого вопроса указан правовой источник.\n\nБез покупки: 50 вопросов, 3 точки осмотра, 1 пробный экзамен, 4 карточки тем, 2 расчётные задачи, 2 случая по времени вождения и 15 терминов. Полная версия одной покупкой открывает 600 вопросов, 30 точек осмотра, 12 пробных экзаменов, 48 карточек тем, 24 расчётные задачи, 24 случая по времени вождения и 160 терминов; работает с семейным доступом.\n\nRaskeveok независимое приложение для тренировки и не связано с Транспортным департаментом Эстонии (Transpordiamet), Regitra в Литве и CSDD в Латвии. Все вопросы написаны нами, вопросы экзамена не копируются. Результат это тренировочный показатель, а не результат экзамена. Правила меняются: перед записью на экзамен уточните актуальные требования в ведомстве вашей страны. Приложение не заменяет курс автошколы или курс ADR.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
+    "name": "Raskeveok – теория категории C",
+    "promo": "600 вопросов, 30 точек осмотра и 12 пробных экзаменов к теории на грузовик C в Эстонии, Литве и Латвии. Одна покупка, без подписки.",
+    "shots": [],
+    "subtitle": "Эстония, Литва, Латвия"
+   }
+  },
+  "price": 0,
+  "primary": "en-GB",
+  "rating": 0,
+  "ratings": 0
+ },
  "cpz-kod95-cz": {
   "country": "cz",
   "currency": "CZK",
   "genre": "Education",
   "icon": "",
   "id": "6846682841",
-  "primary": "cs",
-  "price": 0,
-  "rating": 0,
-  "ratings": 0,
   "locales": {
    "cs": {
     "description": "Zaplatíte jednou – žádné předplatné. Připravte se na zkoušku profesní způsobilosti řidičů C, D a C+D (kód 95) s 860 vlastními otázkami, 12 kompletními zkouškami nanečisto, 40 výpočty doby řízení a odpočinku, 24 lekcemi a 180 pojmy.\n\nHlavní obrazovka je kamionové odpočívadlo z ptačí perspektivy. Každý z osmi okruhů je jedno parkovací stání a auto zaparkuje tam, kde už jste připraveni. Auto přetáhnete na stání a otevře se okruh. Tlačítko „Jet“ spustí Dnešní jízdu: 12 otázek a 1 výpočet, asi 8 minut.\n\nZkouška nanečisto drží pravidla zkoušky:\n- 80 otázek, 8 okruhů po 10, ke každé otázce 3 odpovědi, 90 minut.\n- Aby výsledek stačil, musíte mít v každém okruhu aspoň 7 správně. Součet bodů nestačí, a proto výsledek ukazuje stání po stání.\n- U každé otázky vysvětlení „Proč“ a odkaz na předpis, nebo na nařízení.\n\nVýpočty doby řízení: posunete konec jízdy po časové ose a aplikace hned ukáže, kde porušujete 4,5 h řízení, přestávku 45 min, denní dobu řízení a odpočinek.\n\nJeště:\n- Skupiny C, D a C+D: u každé otázky vidíte, ke komu patří.\n- Seznam chyb s filtrem okruhu a export do PDF, vlastní měřítko připravenosti, odpočet do zkoušky a připomínka. Datum zkoušky zadáváte vy.\n- Bez reklam a bez účtu, plně offline. Postup zůstává v telefonu. Světlý a tmavý režim, velké písmo.\n\nPřed nákupem si vyzkoušíte: 60 otázek, 1 zkoušku nanečisto, 3 výpočty, 2 lekce a 16 pojmů od prvního spuštění. Plná verze je jednorázový nákup, odemkne vše a funguje s Rodinným sdílením.\n\nNávěs je nezávislá cvičná aplikace. Nespojuje se s žádným úřadem ani školicím střediskem, nevydává osvědčení a nenahrazuje školení. Otázky, vysvětlení a lekce jsou naše vlastní práce, nepocházejí ze sady otázek zkoušky. Procento v aplikaci je cvičný výsledek, ne výsledek zkoušky. Aktuální průběh zkoušky vždy ověřte u úřadu, který zkoušku provádí.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSoukromí: https://apps.baytech.nl/cpz-kod95-cz/",
@@ -687,7 +734,11 @@
     "shots": [],
     "subtitle": "Testy a výpočty pre vodičov"
    }
-  }
+  },
+  "price": 0,
+  "primary": "cs",
+  "rating": 0,
+  "ratings": 0
  },
  "dosering-nordic": {
   "country": "dk",
@@ -776,6 +827,26 @@
   },
   "price": 0.0,
   "primary": "da",
+  "rating": 0,
+  "ratings": 0
+ },
+ "drogist-ch": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847690037",
+  "locales": {
+   "de-DE": {
+    "description": "Einmal kaufen, kein Abo. Übe für das Qualifikationsverfahren Drogist/in EFZ (CH) und die Abschlussprüfung Drogist/in (DE): am Ladentisch, Fall für Fall.\n\nRÜCKFRAGEN ZIEHEN\nEine Kundin kommt mit Halsweh. Du wählst die 3 wichtigsten von 6 Rückfragen, entscheidest zwischen Drogerie, Apotheke und sofort Arzt und erhältst Empfehlung, Zusatzverkauf, Begründung und Quelle. Jeder Fall nennt die roten Flaggen.\n\nLERNEN, WIE DIE PRÜFUNG FRAGT\n- 1100 Fragen mit Erklärung, Fehlerfalle und Quelle, geordnet nach den Bereichen der Bildungsverordnung\n- 150 Beratungsfälle (Selbstmedikation, Schönheit, Sachpflege)\n- 120 Drogen- und Wirkstoffkarten mit lateinischem Namen, Inhaltsstoffen und Abgabekategorie\n- 80 Rechenaufgaben: Verdünnung, Tinktur, Prozentgehalt, Kalkulation\n- 60 Fachgespräch-Karten für die mündliche Prüfung\n- 36 Kurzlektionen und 20 Prüfungssätze (CH: 2 x 90 Minuten, DE: drei Prüfungsteile)\n- Fehlerliste mit Wiederholung, Notenschätzung und Hinweis, was noch fehlt\n\nOFFEN OHNE KAUF\n50 Fragen, 5 Beratungsfälle, 10 Drogenkarten, 1 Prüfungssatz, 5 Rechenaufgaben, 3 Fachgespräche und 3 Lektionen. Mit Plus schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt nur auf deinem Gerät. Erinnerung bis zur Prüfung, Widget mit QV-Countdown.\n\nUnabhängige Lern-App. Nicht mit einer Berufsorganisation oder Prüfungsstelle verbunden. Alle Fragen, Fälle und Erklärungen sind eigene Texte, keine Prüfungsfragen. Prüfungswissen, ersetzt keine Fachberatung; Prozentwerte und Noten sind Übungsergebnisse und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Prüfungsdaten und Anforderungen immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/drogist-ch/",
+    "name": "Drogist EFZ – Salvira",
+    "promo": "1100 Fragen, 150 Beratungsfälle und 20 Prüfungssätze für die Drogist/in-Prüfung in CH und DE. Eigene Texte mit Quelle. Ohne Konto, offline nutzbar.",
+    "shots": [],
+    "subtitle": "QV-Fragen & Beratungsfälle"
+   }
+  },
+  "price": 0,
+  "primary": "de-DE",
   "rating": 0,
   "ratings": 0
  },
@@ -1677,6 +1748,35 @@
   "rating": 0,
   "ratings": 0
  },
+ "kodakondsus-baltic": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847038941",
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 550 questions, 24 mock exams and 130 constitution cards for the citizenship exam in Estonia, Latvia and Lithuania. Works offline, no account.\n\nPick your country and practise for the exam of that country: Estonia (kodakondsuse eksam), Latvia (pilsonības eksāmens) and Lithuania (pilietybės egzaminas). Question text is in the exam language (Estonian, Latvian or Lithuanian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nHow the practice works:\n- Mock exams follow the published format of each country: Estonia 24 questions in 45 minutes, at least 18 correct, with the constitution and citizenship act open on the desk; Latvia 10 history and culture questions (at least 7 correct), 8 Satversme questions (at least 5 correct) and the national anthem text; Lithuania 20 questions with three answers each, at least 14 correct.\n- Find the clause: for the Estonian open-book exam, practise finding the right paragraph in the constitution text, fast.\n- Every answer shows its legal source and the date the law text was checked.\n- Constitution cards in the local language with a Russian line, topic cards, a bilingual term list, anthem line-by-line practice, a list of your mistakes, an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n\nIncluded without purchase: 40 questions, 1 mock exam, 12 constitution cards, 6 clause searches, 3 topic cards and 15 terms. The full version unlocks 550 questions, 24 mock exams, 130 constitution cards, 80 clause searches, 36 topic cards, 160 terms and 12 anthem exercises with a single purchase, and it works with Family Sharing.\n\nKodanik is an independent practice app and is not affiliated with Harno, the Estonian Police and Border Guard Board, the Latvian Office of Citizenship and Migration Affairs (PMLP), the Lithuanian National Education Agency or the Migration Department. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules and dates change: check the current requirements with the authority in your country before you register.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/kodakondsus-baltic/",
+    "keywords": "pohiseaduse,pilsonibas,eksamens,pilietybes,egzaminas,naturalizacija,Satversme,Estonia,Latvia,Lietuva",
+    "name": "Kodanik – kodakondsuse eksam",
+    "promo": "550 questions and 24 mock exams for the citizenship exam in Estonia, Latvia and Lithuania, with Russian explanations. Works offline, no account.",
+    "shots": [],
+    "subtitle": "Citizenship test: EE, LV, LT"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 550 вопросов, 24 пробных экзамена и 130 карточек конституции к экзамену на гражданство в Эстонии, Латвии и Литве. Работает без интернета, без аккаунта.\n\nВыберите страну и готовьтесь по правилам её экзамена: Эстония (kodakondsuse eksam), Латвия (pilsonības eksāmens) и Литва (pilietybės egzaminas). Вопросы даны на языке экзамена (эстонский, латышский или литовский); объяснения и термины идут со строкой на русском, поэтому можно готовиться сразу на двух языках.\n\nКак устроена подготовка:\n- Пробные экзамены повторяют опубликованный формат каждой страны: Эстония 24 вопроса за 45 минут, не менее 18 верных, конституция и закон о гражданстве открыты на столе; Латвия 10 вопросов по истории и культуре (не менее 7 верных), 8 вопросов по Сатверсме (не менее 5 верных) и текст гимна; Литва 20 вопросов с тремя вариантами ответа, не менее 14 верных.\n- Найди параграф: для эстонского экзамена с открытыми материалами тренируйтесь быстро находить нужный параграф в тексте конституции.\n- У каждого ответа указан правовой источник и дата проверки текста закона.\n- Карточки конституции на местном языке со строкой на русском, карточки тем, двуязычный словарь, гимн по строкам, список ошибок, обратный отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n\nБез покупки доступны: 40 вопросов, 1 пробный экзамен, 12 карточек конституции, 6 поисков параграфа, 3 карточки тем и 15 терминов. Полная версия открывает 550 вопросов, 24 пробных экзамена, 130 карточек конституции, 80 поисков параграфа, 36 карточек тем, 160 терминов и 12 упражнений по гимну одной покупкой и работает с Family Sharing.\n\nKodanik это независимое тренировочное приложение, не связанное с Harno, Департаментом полиции и погранохраны Эстонии, Управлением по делам гражданства и миграции Латвии (PMLP), Национальным агентством образования Литвы и Департаментом миграции. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Правила и даты меняются: перед регистрацией уточните актуальные требования в ведомстве своей страны.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/kodakondsus-baltic/",
+    "keywords": "экзамен,натурализация,конституция,Satversme,pilsonibas,pilietybes",
+    "name": "Kodanik – тест на гражданство",
+    "promo": "550 вопросов и 24 пробных экзамена к экзамену на гражданство Эстонии, Латвии и Литвы, с объяснениями на русском. Работает без интернета, без аккаунта.",
+    "shots": [],
+    "subtitle": "Эстония, Латвия, Литва"
+   }
+  },
+  "price": 0,
+  "primary": "en-GB",
+  "rating": 0,
+  "ratings": 0
+ },
  "korkortsteori-sprak-nordic": {
   "country": "se",
   "currency": "SEK",
@@ -1993,6 +2093,33 @@
   "rating": 0,
   "ratings": 0
  },
+ "liiklusteooria-ee": {
+  "country": "ee",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846688686",
+  "locales": {
+   "en-GB": {
+    "description": "One purchase, no subscription. 800 questions and 12 mock exams for the Estonian B-category theory exam: 40 questions, 30 minutes, at most 5 mistakes. Works offline, no account.\n\nThe exam has 40 questions in 30 minutes. You pass with at most 5 mistakes in total and at most 1 mistake among the 10 road-safety questions. The mock exam in Vilkur follows exactly this rule and counts the two limits separately. Mistakes are shown only at the end of the mock exam.\n\nQuestion text and explanations are in Estonian and Russian (choose on first launch, change later in Settings). The interface also comes in English.\n\nHow you practise:\n- Käivita: one tap starts today's ride of 12 questions, about 8 minutes.\n- Vilkur & järjekord: a bird's-eye junction. Flick the indicator stalk for your own car, then tap the cars in the order they go and see the rule behind it.\n- 12 topics with a readiness bar. The 80 % line is our own practice measure.\n- Over 100 road signs as flip cards: meaning plus the trap people fall for.\n- A list of your mistakes to repeat, an exam-date countdown, a reminder, dark mode \"Öösõit\", large text and VoiceOver.\n\nIncluded without purchase: 50 questions, 1 full mock exam, 10 signs, 4 junction tasks, 2 topic summaries and 1 road-safety set of 10 questions. The full version unlocks 800 questions, 12 mock exams, over 100 signs, 48 junction tasks, 24 topic summaries and 12 road-safety sets with a single purchase, and it works with Family Sharing.\n\nVilkur is an independent practice app and is not affiliated with the Estonian Transport Administration or any exam body. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Check the current rules with the authority where you book your exam. Do not use the app while driving.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/liiklusteooria-ee/\n",
+    "name": "Vilkur – liiklusteooria B",
+    "promo": "800 questions, 12 mock exams and 48 junction tasks for the Estonian B theory exam: 40 questions, 30 minutes. Works offline, no account.",
+    "shots": [],
+    "subtitle": "Estonian B theory exam prep"
+   },
+   "ru": {
+    "description": "Одна покупка, без подписки. 800 вопросов и 12 пробных экзаменов к теоретическому экзамену категории B в Эстонии: 40 вопросов, 30 минут, не более 5 ошибок. Работает без интернета, без аккаунта.\n\nНа экзамене 40 вопросов за 30 минут. Сдать можно с не более чем 5 ошибками в сумме и не более чем 1 ошибкой среди 10 вопросов по безопасности движения. Пробный экзамен в Vilkur работает по тому же правилу и считает оба лимита отдельно. Ошибки показываются только в конце пробного экзамена.\n\nВопросы и объяснения доступны на эстонском и русском языках (выбор при первом запуске, потом в настройках). Интерфейс есть и на английском.\n\nКак заниматься:\n- Käivita: одно касание запускает сегодняшнюю поездку из 12 вопросов, около 8 минут.\n- Vilkur & järjekord: перекрёсток сверху. Включите поворотник своей машины, затем нажимайте на машины в порядке проезда и смотрите правило.\n- 12 тем с шкалой готовности. Отметка 80 % это наш собственный тренировочный показатель.\n- Более 100 дорожных знаков в виде карточек: значение и ошибка, на которой чаще всего попадаются.\n- Список ваших ошибок для повторения, обратный отсчёт до даты экзамена, напоминание, тёмная тема «Öösõit», крупный шрифт и VoiceOver.\n\nБез покупки доступно: 50 вопросов, 1 полный пробный экзамен, 10 знаков, 4 задачи на перекрёстки, 2 конспекта тем и 1 набор из 10 вопросов по безопасности. Полная версия открывает 800 вопросов, 12 пробных экзаменов, более 100 знаков, 48 задач на перекрёстки, 24 конспекта тем и 12 наборов по безопасности одной покупкой и работает с «Семейным доступом».\n\nVilkur независимое приложение для тренировки и не связано с Эстонским транспортным департаментом или другой экзаменационной организацией. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Актуальные правила уточняйте там, где записываетесь на экзамен. Не пользуйтесь приложением за рулём.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/liiklusteooria-ee/\n",
+    "name": "Vilkur – теория ПДД B",
+    "promo": "800 вопросов, 12 пробных экзаменов и 48 задач на перекрёстки к теории B в Эстонии: 40 вопросов, 30 минут. Работает офлайн, без аккаунта.",
+    "shots": [],
+    "subtitle": "Экзамен на права в Эстонии"
+   }
+  },
+  "price": 0,
+  "primary": "en-GB",
+  "rating": 0,
+  "ratings": 0
+ },
  "lkw-theorie-at": {
   "country": "at",
   "currency": "EUR",
@@ -2013,6 +2140,26 @@
    }
   },
   "price": 0.0,
+  "primary": "de-DE",
+  "rating": 0,
+  "ratings": 0
+ },
+ "luftsicherheit-de": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847697944",
+  "locales": {
+   "de-DE": {
+    "description": "Einmal kaufen, kein Abo. Übe für die Zertifizierungsprüfung zur Luftsicherheitskraft und die Rezertifizierung: Röntgenbild für Röntgenbild, Frage für Frage.\n\nRÖNTGENBILD MARKIEREN\n60 Sekunden pro Bild. Kreise den verdächtigen Bereich ein, wechsle den Materialfilter (organisch, anorganisch, Metall) und entscheide: Freigabe, Nachkontrolle oder verboten. Danach siehst du Treffer, Fehlalarme und den Gegenstand mit Quelle. Die Bilder sind eigene Übungsdiagramme, keine echten Kontrollbilder.\n\nSO PRÜFT DIE PRÜFUNG\n- 788 Übungsfragen mit Erklärung und Quelle, getrennt nach Basisteil und spezifischem Teil für die Einsatzbereiche 11.2.3.1 bis 11.2.3.4\n- 300 Röntgenbilder in 10 Sätzen à 30, dazu der 15er-Satz für die Rezertifizierung\n- 300 Gegenstandskarten: Kabine oder Koffer, Kategorie, Powerbank-Rechner in Wh\n- 60 Kontrollfälle zu Personen-, Handgepäck-, Fracht- und Fahrzeugkontrolle\n- 12 Prüfungssimulationen mit Uhr und zwei getrennten Wertungen\n- 36 Lektionen zu Recht, Verfahren und Röntgenbild\n- Fehlerliste mit Wiederholung und Prüfungsreife-Anzeige\n\nOFFEN OHNE KAUF\n50 Fragen, 15 Röntgenbilder, 20 Gegenstandskarten, 5 Kontrollfälle, 1 Prüfungssimulation und 3 Lektionen. Mit dem Voll-Zugang schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt bleibt auf deinem iPhone. Erinnerung bis zum Prüfungstermin, Widget für das Tagesbild.\n\nUnabhängige Lern-App. Nicht mit Behörden, Flughäfen, Unternehmen oder Prüfungsstellen verbunden. Alle Fragen, Bilder und Erklärungen sind eigene Übungsinhalte, keine Prüfungsaufgaben und keine echten Kontrollbilder. Ergebnisse und Prüfungsreife sind Übungswerte und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Vorschriften und Termine immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/luftsicherheit-de/\n",
+    "name": "Luftsicherheit: Kontrollspur",
+    "promo": "788 Fragen, 300 Röntgenbilder und 12 Prüfungssimulationen für Zertifizierung und Rezertifizierung. Eigene Übungsbilder mit Quelle. Offline.",
+    "shots": [],
+    "subtitle": "Röntgenbild & Prüfungsfragen"
+   }
+  },
+  "price": 0,
   "primary": "de-DE",
   "rating": 0,
   "ratings": 0
@@ -2102,22 +2249,22 @@
   "country": "dk",
   "currency": "DKK",
   "genre": "Education",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/db/fb/e5dbfb0a-62de-7153-d398-c5ee939d9ddd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/6f/57/346f5725-2549-49fc-cf6e-7d18f4e4b60e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "id": "6824960240",
   "locales": {
    "da": {
-    "description": "AM-Klar hjælper dig med at øve teorien til knallertkørekortet – med knallertregler, ikke bilregler.\n\n• Spørgsmål pr. emne med forklaring til hvert svar\n• Prøveeksamen med tid og resultat pr. emne\n• Lille og stor knallert: alder, bevis, fart og cykelsti side om side\n• Prøvedag: nedtælling, tjekliste og påmindelse\n• Øv dine fejl og se fremskridt pr. emne\n• Ordliste med de vigtigste begreber\n• Virker uden internet\n\nDu kan øve 20 spørgsmål, tage én prøveeksamen og bruge ordlisten og tjeklisten uden køb. Den fulde version er et engangskøb, der låser alle spørgsmål, prøveeksamener og statistik op. Intet abonnement. Familiedeling er slået til: køber en voksen i familien appen, får du også den fulde version.\n\nAM-Klar er uafhængig og ikke tilknyttet Færdselsstyrelsen eller politiet. AM-Klar holder ikke prøver og udsteder ikke kørekort.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar hjælper dig med at øve teorien til knallertkørekortet – med knallertregler, ikke bilregler.\n\n• Spørgsmål pr. emne med forklaring til hvert svar\n• Prøveeksamen med tid og resultat pr. emne\n• Lille og stor knallert: alder, bevis, fart og cykelsti side om side\n• Prøvedag: nedtælling, tjekliste og påmindelse\n• Øv dine fejl og se fremskridt pr. emne\n• Ordliste med de vigtigste begreber\n• Virker uden internet\n\nDu kan øve 20 spørgsmål, tage én prøveeksamen og bruge ordlisten og tjeklisten uden køb. Den fulde version er et engangskøb, der låser alle spørgsmål, prøveeksamener og statistik op. Intet abonnement. Familiedeling er slået til: køber en voksen i familien appen, får du også den fulde version.\n\nAM-Klar er uafhængig og ikke tilknyttet Færdselsstyrelsen eller politiet. AM-Klar holder ikke prøver og udsteder ikke kørekort.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – knallertkørekort",
-    "promo": "Øv teorien til knallertkørekort: spørgsmål med forklaring, prøveeksamen og dine fejl samlet – på dansk og uden internet.",
+    "promo": "Øv knallertbevis-teorien til knallert 30 og 45: spørgsmål med forklaring, prøveeksamen på tid og færdselsregler. Virker uden internet – også en god julegave.",
     "shots": [
      "https://is1-ssl.mzstatic.com/image/thumb/lXQywdIk4Sf5sd73bo95XQ/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/rs1eaPYuY8LAnysGPFo-JQ/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/ap6VGxMWQQfQQuP8rTGCVw/{w}x{h}bb.{f}"
     ],
-    "subtitle": "Teori til knallert 30 og 45"
+    "subtitle": "Teoriprøve til knallert 30/45"
    },
    "de-DE": {
-    "description": "AM-Klar hilft dir, die Theorie für den Mopedausweis (Klasse AM) in Österreich zu üben – mit Mopedregeln, nicht mit Autoregeln.\n\n• Fragen nach Thema mit Erklärung zu jeder Antwort\n• Prüfungssimulation mit Zeit und Ergebnis pro Thema\n• Moped und Motorfahrrad: Alter, Tempo und Platz auf der Straße im Vergleich\n• Prüfungstag: Countdown, Checkliste und Erinnerung\n• Fehler üben und Fortschritt nach Thema\n• Begriffe mit den wichtigsten Fachwörtern\n• Funktioniert ohne Internet\n\n20 Fragen, eine Prüfungssimulation, die Begriffe und die Checkliste kannst du ohne Kauf nutzen. Die Vollversion ist ein Einmalkauf und schaltet alle Fragen, Simulationen und die Statistik frei. Kein Abo. Familienfreigabe ist aktiv: Kauft ein Erwachsener in deiner Familie die App, bekommst du die Vollversion auch.\n\nAM-Klar ist unabhängig und nicht mit Behörden oder Fahrschulen verbunden. AM-Klar nimmt keine Prüfungen ab und stellt keine Führerscheine aus.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar hilft dir, die Theorie für den Mopedausweis (Klasse AM) in Österreich zu üben – mit Mopedregeln, nicht mit Autoregeln.\n\n• Fragen nach Thema mit Erklärung zu jeder Antwort\n• Prüfungssimulation mit Zeit und Ergebnis pro Thema\n• Moped und Motorfahrrad: Alter, Tempo und Platz auf der Straße im Vergleich\n• Prüfungstag: Countdown, Checkliste und Erinnerung\n• Fehler üben und Fortschritt nach Thema\n• Begriffe mit den wichtigsten Fachwörtern\n• Funktioniert ohne Internet\n\n20 Fragen, eine Prüfungssimulation, die Begriffe und die Checkliste kannst du ohne Kauf nutzen. Die Vollversion ist ein Einmalkauf und schaltet alle Fragen, Simulationen und die Statistik frei. Kein Abo. Familienfreigabe ist aktiv: Kauft ein Erwachsener in deiner Familie die App, bekommst du die Vollversion auch.\n\nAM-Klar ist unabhängig und nicht mit Behörden oder Fahrschulen verbunden. AM-Klar nimmt keine Prüfungen ab und stellt keine Führerscheine aus.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – Mopedausweis",
     "promo": "Übe die Theorie für den Mopedausweis: Fragen mit Erklärung, Prüfungssimulation und deine Fehler an einem Ort – auf Deutsch und offline.",
     "shots": [
@@ -2128,7 +2275,7 @@
     "subtitle": "Theorie für Moped und AM"
    },
    "en-GB": {
-    "description": "AM-Klar helps you practise the theory for a moped licence (category AM) – with moped rules, not car rules. Questions are written for Denmark (knallert), Sweden (moped klass I and II), Norway (moped AM146), Finland (AM120), the Netherlands and Austria, in each country's language.\n\n• Questions per topic with an explanation for every answer\n• Timed mock exam with results per topic\n• Small and large moped side by side: age, licence, speed and where to ride\n• Test day: countdown, checklist and reminder\n• Practise your mistakes and see progress per topic\n• Glossary of key terms\n• Works offline\n\nYou can practise 20 questions, take one mock exam and use the glossary and checklist without buying. The full version is a one-time purchase that unlocks all questions, mock exams and statistics. No subscription. Family Sharing is on: if an adult in your family buys the app, you get the full version too.\n\nAM-Klar is independent and not affiliated with any road or licensing authority. AM-Klar holds no tests and issues no licences.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar helps you practise the theory for a moped licence (category AM) – with moped rules, not car rules. Questions are written for Denmark (knallert), Sweden (moped klass I and II), Norway (moped AM146), Finland (AM120), the Netherlands and Austria, in each country's language.\n\n• Questions per topic with an explanation for every answer\n• Timed mock exam with results per topic\n• Small and large moped side by side: age, licence, speed and where to ride\n• Test day: countdown, checklist and reminder\n• Practise your mistakes and see progress per topic\n• Glossary of key terms\n• Works offline\n\nYou can practise 20 questions, take one mock exam and use the glossary and checklist without buying. The full version is a one-time purchase that unlocks all questions, mock exams and statistics. No subscription. Family Sharing is on: if an adult in your family buys the app, you get the full version too.\n\nAM-Klar is independent and not affiliated with any road or licensing authority. AM-Klar holds no tests and issues no licences.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – Moped AM theory",
     "promo": "Practise moped theory for Denmark, Sweden, Norway, Finland, the Netherlands and Austria – questions with explanations, mock exams, offline.",
     "shots": [
@@ -2139,7 +2286,7 @@
     "subtitle": "Moped licence test practice"
    },
    "fi": {
-    "description": "AM-Klar auttaa harjoittelemaan AM120-mopokortin teoriaa – mopon säännöillä, ei henkilöauton.\n\n• Kysymykset aiheittain, selitys jokaiseen vastaukseen\n• Harjoituskoe ajan kanssa ja tulos aiheittain\n• Mopo ja mopoauto: ikä, nopeus ja paikka tiellä rinnakkain\n• Koepäivä: laskuri, tarkistuslista ja muistutus\n• Virheiden kertaus ja edistyminen aiheittain\n• Sanasto tärkeimmistä käsitteistä\n• Toimii ilman nettiä\n\nVoit harjoitella 20 kysymystä, tehdä yhden harjoituskokeen ja käyttää sanastoa ja tarkistuslistaa ilman ostoa. Täysi versio on kertaosto, joka avaa kaikki kysymykset, koeharjoitukset ja tilastot. Ei tilausta. Perhejako on käytössä: kun perheen aikuinen ostaa sovelluksen, saat myös täyden version.\n\nAM-Klar on itsenäinen eikä liity Traficomiin tai Ajovarmaan. AM-Klar ei järjestä kokeita eikä myönnä ajokortteja.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar auttaa harjoittelemaan AM120-mopokortin teoriaa – mopon säännöillä, ei henkilöauton.\n\n• Kysymykset aiheittain, selitys jokaiseen vastaukseen\n• Harjoituskoe ajan kanssa ja tulos aiheittain\n• Mopo ja mopoauto: ikä, nopeus ja paikka tiellä rinnakkain\n• Koepäivä: laskuri, tarkistuslista ja muistutus\n• Virheiden kertaus ja edistyminen aiheittain\n• Sanasto tärkeimmistä käsitteistä\n• Toimii ilman nettiä\n\nVoit harjoitella 20 kysymystä, tehdä yhden harjoituskokeen ja käyttää sanastoa ja tarkistuslistaa ilman ostoa. Täysi versio on kertaosto, joka avaa kaikki kysymykset, koeharjoitukset ja tilastot. Ei tilausta. Perhejako on käytössä: kun perheen aikuinen ostaa sovelluksen, saat myös täyden version.\n\nAM-Klar on itsenäinen eikä liity Traficomiin tai Ajovarmaan. AM-Klar ei järjestä kokeita eikä myönnä ajokortteja.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – mopokortti AM120",
     "promo": "Harjoittele mopokortin teoriaa: kysymykset selityksineen, koeharjoitus ja virheiden kertaus – suomeksi ja ilman nettiä.",
     "shots": [
@@ -2150,7 +2297,7 @@
     "subtitle": "Mopon teoriakoe suomeksi"
    },
    "nl-NL": {
-    "description": "AM-Klar helpt je oefenen voor het theorie-examen voor bromfiets en scooter (AM) – met bromfietsregels, niet met autoregels.\n\n• Vragen per onderwerp met uitleg bij elk antwoord\n• Proefexamen met tijd en resultaat per onderwerp\n• Snorfiets en bromfiets: snelheid, plek op de weg en helm naast elkaar\n• Examendag: aftellen, checklist en herinnering\n• Oefen je fouten en zie je voortgang per onderwerp\n• Begrippenlijst met de belangrijkste termen\n• Werkt zonder internet\n\nJe kunt 20 vragen, één proefexamen, de begrippenlijst en de checklist zonder aankoop gebruiken. De volledige versie is een eenmalige aankoop die alle vragen, proefexamens en statistiek ontgrendelt. Geen abonnement. Delen met gezin staat aan: koopt een volwassene in je gezin de app, dan krijg jij de volledige versie ook.\n\nAM-Klar is onafhankelijk en niet verbonden aan het CBR. Je examen doe je bij het CBR.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar helpt je oefenen voor het theorie-examen voor bromfiets en scooter (AM) – met bromfietsregels, niet met autoregels.\n\n• Vragen per onderwerp met uitleg bij elk antwoord\n• Proefexamen met tijd en resultaat per onderwerp\n• Snorfiets en bromfiets: snelheid, plek op de weg en helm naast elkaar\n• Examendag: aftellen, checklist en herinnering\n• Oefen je fouten en zie je voortgang per onderwerp\n• Begrippenlijst met de belangrijkste termen\n• Werkt zonder internet\n\nJe kunt 20 vragen, één proefexamen, de begrippenlijst en de checklist zonder aankoop gebruiken. De volledige versie is een eenmalige aankoop die alle vragen, proefexamens en statistiek ontgrendelt. Geen abonnement. Delen met gezin staat aan: koopt een volwassene in je gezin de app, dan krijg jij de volledige versie ook.\n\nAM-Klar is onafhankelijk en niet verbonden aan het CBR. Je examen doe je bij het CBR.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – bromfiets theorie",
     "promo": "Oefen het bromfietstheorie-examen: vragen met uitleg, proefexamens en je fouten op één plek – in het Nederlands en zonder internet.",
     "shots": [
@@ -2161,7 +2308,7 @@
     "subtitle": "Oefen voor je AM-rijbewijs"
    },
    "no": {
-    "description": "AM-Klar hjelper deg å øve teorien til mopedlappen (klasse AM146) – med mopedregler, ikke bilregler.\n\n• Spørsmål per emne med forklaring til hvert svar\n• Prøveeksamen med tid og resultat per tema\n• Moped og lett moped: alder, fart og plass i veien side om side\n• Prøvedag: nedtelling, sjekkliste og påminnelse\n• Øv på feilene og se fremgang per emne\n• Ordliste med de viktigste begrepene\n• Fungerer uten internett\n\nDu kan øve på 20 spørsmål, ta én prøvetest og bruke ordlisten og sjekklisten uten kjøp. Fullversjonen er et engangskjøp som låser opp alle spørsmål, prøvetester og statistikk. Ingen abonnement. Familiedeling er slått på: kjøper en voksen i familien appen, får du også fullversjonen.\n\nAM-Klar er uavhengig og ikke tilknyttet Statens vegvesen. Prøven tar du hos Statens vegvesen.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar hjelper deg å øve teorien til mopedlappen (klasse AM146) – med mopedregler, ikke bilregler.\n\n• Spørsmål per emne med forklaring til hvert svar\n• Prøveeksamen med tid og resultat per tema\n• Moped og lett moped: alder, fart og plass i veien side om side\n• Prøvedag: nedtelling, sjekkliste og påminnelse\n• Øv på feilene og se fremgang per emne\n• Ordliste med de viktigste begrepene\n• Fungerer uten internett\n\nDu kan øve på 20 spørsmål, ta én prøvetest og bruke ordlisten og sjekklisten uten kjøp. Fullversjonen er et engangskjøp som låser opp alle spørsmål, prøvetester og statistikk. Ingen abonnement. Familiedeling er slått på: kjøper en voksen i familien appen, får du også fullversjonen.\n\nAM-Klar er uavhengig og ikke tilknyttet Statens vegvesen. Prøven tar du hos Statens vegvesen.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – mopedlappen",
     "promo": "Øv teorien til mopedlappen: spørsmål med forklaring, prøvetester og feilene dine samlet – på norsk og uten nett.",
     "shots": [
@@ -2172,7 +2319,7 @@
     "subtitle": "Teori for moped klasse AM"
    },
    "sv": {
-    "description": "AM-Klar hjälper dig att öva teorin för AM-körkort (moped klass I) – med mopedregler, inte bilregler.\n\n• Frågor per ämne med förklaring till varje svar\n• Övningsprov med tid och resultat per ämne\n• Moped klass I och II: ålder, fart och plats på vägen sida vid sida\n• Provdag: nedräkning, checklista och påminnelse\n• Öva på dina fel och se framsteg per ämne\n• Ordlista med de viktigaste begreppen\n• Fungerar utan internet\n\nDu kan öva 20 frågor, göra ett övningsprov och använda ordlistan och checklistan utan köp. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration. Familjedelning är på: köper en vuxen i familjen appen får du också fullversionen.\n\nAM-Klar är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. AM-Klar håller inga prov och utfärdar inga körkort.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/moped-am-eu/",
+    "description": "AM-Klar hjälper dig att öva teorin för AM-körkort (moped klass I) – med mopedregler, inte bilregler.\n\n• Frågor per ämne med förklaring till varje svar\n• Övningsprov med tid och resultat per ämne\n• Moped klass I och II: ålder, fart och plats på vägen sida vid sida\n• Provdag: nedräkning, checklista och påminnelse\n• Öva på dina fel och se framsteg per ämne\n• Ordlista med de viktigaste begreppen\n• Fungerar utan internet\n\nDu kan öva 20 frågor, göra ett övningsprov och använda ordlistan och checklistan utan köp. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration. Familjedelning är på: köper en vuxen i familjen appen får du också fullversionen.\n\nAM-Klar är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. AM-Klar håller inga prov och utfärdar inga körkort.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/moped-am-eu/",
     "name": "AM-Klar – mopedkörkort",
     "promo": "Öva teorin för mopedkörkort: frågor med förklaring, övningsprov och dina fel samlade – på svenska och utan internet.",
     "shots": [
@@ -2185,8 +2332,9 @@
   },
   "price": 0.0,
   "primary": "da",
-  "rating": 0,
-  "ratings": 0
+  "rating": 5,
+  "ratings": 1,
+  "version": "1.0.10"
  },
  "motorsaege-dach": {
   "country": "de",
@@ -2244,6 +2392,26 @@
   },
   "price": 0.0,
   "primary": "sv",
+  "rating": 0,
+  "ratings": 0
+ },
+ "mtr-de": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847646885",
+  "locales": {
+   "de-DE": {
+    "description": "Blendenwert bereitet dich auf die schriftliche Staatsprüfung als MT-Radiologie (MTR) vor: Fragen mit Quelle, Fallaufgaben im Stil der Aufsichtsarbeit, Probeklausuren mit Uhr und Einstell-Übungen, in denen du die Blende selbst setzt.\n\nEinmal kaufen, kein Abo. Bereite dich mit 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren auf beide Aufsichtsarbeiten im MTR-Staatsexamen vor.\n\n• Fragen: 750 Fragen zu Bildgebung, Strahlentherapie, Nuklearmedizin und Strahlenschutz, sortiert nach den Kompetenzbereichen I bis III. Jede Antwort hat eine Erklärung mit Quelle und Stand\n• Fallaufgaben: 60 Aufgaben mit Situation und mehreren Teilaufgaben, du schreibst deine Antwort selbst und vergleichst sie mit der Musterlösung und dem Punkteraster\n• Probeklausuren: 12 Klausuren mit Uhr, 6 mit 240 Minuten für die erste und 6 mit 120 Minuten für die zweite Aufsichtsarbeit\n• Rechenvorlagen: 20 Vorlagen, zum Beispiel Abstandsquadratgesetz, Halbwertszeit und Dosis-Längen-Produkt. Bei jedem Öffnen kommen neue Werte, der Rechenweg wird gezeigt\n• Einblenden: 60 Einstell-Übungen. Du ziehst die Blendenlamellen zu, setzt den Zentralstrahl und siehst sofort Feldgröße und Dosisflächenprodukt\n• 300 Lernkarten für Begriffe, Dosisgrößen, Grenzwerte und Radionuklide\n• Fehlerregal: Falsche Antworten kommen wieder, bis du sie sicher weißt\n• Prüfungstermin-Zähler und Erinnerung, die Prognose pro Bereich ist eine Schätzung\n• Arbeitet ohne Internet und ohne Konto, im Hell- und Dunkelmodus\n\nOhne Kauf kannst du 50 Fragen, 3 Fallaufgaben, 1 Probeklausur, 2 Rechenvorlagen, 4 Einstell-Übungen und 30 Lernkarten nutzen. Der Vollzugriff ist ein einmaliger Kauf, schaltet alles frei und lässt sich mit der Familienfreigabe teilen.\n\nAufgabenformat und Bewertung der Aufsichtsarbeiten legt deine Schule fest. Die Aufgaben hier sind typische Übungsaufgaben, keine Originalfragen.\n\nBlendenwert ist eine unabhängige Lern-App. Sie ist nicht mit einer Behörde, Schule oder Prüfungsstelle verbunden, ersetzt keine Ausbildung und ist nicht für die Patientenversorgung gedacht. Alle Fragen sind selbst geschrieben; Rechtsstand und Quellen stehen in der App.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/mtr-de/",
+    "name": "Blendenwert – MTR Staatsexamen",
+    "promo": "Staatsexamen 2027: 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren für beide Aufsichtsarbeiten. Dazu Einstell-Übungen, in denen du die Blende selbst setzt.",
+    "shots": [],
+    "subtitle": "MTRA Prüfung · Strahlenschutz"
+   }
+  },
+  "price": 0,
+  "primary": "de-DE",
   "rating": 0,
   "ratings": 0
  },
@@ -3657,6 +3825,33 @@
   "rating": 5,
   "ratings": 2
  },
+ "stuurbrevet-be": {
+  "country": "be",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846690186",
+  "locales": {
+   "fr-FR": {
+    "description": "Exercez l’éclusage pas à pas. Préparez l'examen théorique du brevet de conduite limité et le complément du brevet général avec 750 questions originales en néerlandais et en français, 15 examens blancs, 150 fiches de signaux, feux et bouées, 32 fiches de cours et 20 éclusages.\n\nL'écran d'accueil est une échelle d'écluses en coupe. Chaque sas est une partie de l'examen : règlements, navigation, sécurité et manœuvres. Le niveau de l'eau dans le sas est votre niveau, avec le repère des 50 % tracé sur le mur. Vous voyez tout de suite où vous êtes encore sous le seuil. Le mode Éclusage pose une situation : quels feux montre l'écluse, où allez-vous, où vous amarrez-vous ? Vous faites glisser le bateau au bon endroit et vous recevez la raison avec l'article.\n\nL'examen blanc suit la structure de l'examen :\n- Brevet limité : 30 questions à choix multiple, 12 sur les règlements, 10 sur la navigation, 8 sur la sécurité et les manœuvres.\n- Complément du brevet général : 30 questions, 10 par partie, avec notamment l'Escaut maritime.\n- Il faut au moins 50 % dans chaque partie et au moins 60 % au total. Un bon total avec une partie insuffisante ne suffit donc pas, et le résultat l'affiche sas par sas.\n- Chaque question a son explication avec la référence à l'arrêté royal ou au règlement.\n\nEt aussi :\n- Signaux et feux : séries de panneaux, feux de navigation, marques de jour, signaux sonores et balisage en fiches.\n- Liste des erreurs par partie, exportable en PDF.\n- Compte à rebours jusqu'à la date de l'examen et rappel. La date, c'est vous qui la saisissez.\n- Néerlandais et français, y compris pour les explications. Sans publicité et sans compte, entièrement hors ligne. Votre progression reste sur votre appareil. Mode clair et sombre, grande police.\n\nEssayez d'abord 50 questions, 1 examen blanc, 15 fiches, 3 fiches de cours et 2 éclusages dès le premier lancement. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.\n\nRoerganger est une application d'entraînement indépendante. Elle n'est liée à aucun service public ni centre d'examen, ne délivre pas de brevet et ne remplace pas une formation. Les questions, explications et fiches sont notre propre travail et ne proviennent pas d'une liste de questions d'examen. Le pourcentage dans l'application est un résultat d'entraînement, pas un résultat d'examen. Vérifiez toujours les règles d'examen en vigueur auprès du service compétent.\n\nConditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidentialité : https://apps.baytech.nl/stuurbrevet-be/",
+    "name": "Brevet bateau BE – Roerganger",
+    "promo": "750 questions, 15 examens blancs et 150 fiches de signaux, feux et bouées. Exercez l’éclusage pas à pas.",
+    "shots": [],
+    "subtitle": "Théorie limité et général"
+   },
+   "nl-NL": {
+    "description": "Oefen het schutten stap voor stap. Oefen voor het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet met 750 eigen vragen in het Nederlands en het Frans, 15 proefexamens, 150 kaarten met tekens, lichten en boeien, 32 lesfiches en 20 schuttingen.\n\nHet beginscherm is een sluizentrap in doorsnede. Elke kamer is een onderdeel van het examen: reglementen, navigatie, veiligheid en manoeuvres. Het waterpeil in de kamer is jouw niveau, met het streepje voor 50 % op de muur. Zo zie je meteen waar je nog onder de grens zit. Het keuzeblokje Schutten legt een situatie voor: welke lichten brandt de sluis, waar vaar je heen, waar leg je aan? Je sleept de boot naar de juiste plek en krijgt de reden met het artikel erbij.\n\nHet proefexamen volgt de opbouw van het examen:\n- Beperkt stuurbrevet: 30 meerkeuzevragen, 12 over reglementen, 10 over navigatie, 8 over veiligheid en manoeuvres.\n- Aanvulling algemeen stuurbrevet: 30 vragen, 10 per onderdeel, met onder meer de Beneden-Zeeschelde.\n- Je moet in elk onderdeel minstens 50 % halen en in totaal minstens 60 %. Een goed totaal met één onvoldoende onderdeel is dus niet genoeg, en de uitslag laat dat per kamer zien.\n- Bij elke vraag staat de uitleg met verwijzing naar het koninklijk besluit of reglement.\n\nVerder:\n- Tekens en lichten: bordenserie, navigatielichten, dagtekens, geluidsseinen en betonning als kaarten.\n- Lijst met fouten per onderdeel, uitgebreid naar PDF.\n- Aftelling naar je examendatum en een herinnering. De datum vul je zelf in.\n- Nederlands en Frans, ook voor de uitleg. Zonder reclame en zonder account, volledig offline. Je voortgang blijft op je toestel. Licht en donker, groot lettertype.\n\nProbeer eerst 50 vragen, 1 proefexamen, 15 kaarten, 3 lesfiches en 2 schuttingen vanaf de eerste start. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.\n\nRoerganger is een onafhankelijke oefenapp. De app is niet verbonden met een overheidsdienst of een examencentrum, geeft geen brevet af en vervangt geen opleiding. Alle vragen, uitleg en lesfiches zijn eigen werk en komen niet uit een officiële vragenlijst. Het percentage in de app is een oefenresultaat, geen examenuitslag. Controleer de actuele examenregels altijd bij de bevoegde overheidsdienst.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/stuurbrevet-be/",
+    "name": "Stuurbrevet – Roerganger",
+    "promo": "750 vragen, 15 proefexamens en 150 kaarten met tekens, lichten en boeien. Oefen het schutten stap voor stap.",
+    "shots": [],
+    "subtitle": "Beperkt & algemeen, theorie"
+   }
+  },
+  "price": 0,
+  "primary": "nl-NL",
+  "rating": 0,
+  "ratings": 0
+ },
  "targhe-it": {
   "country": "it",
   "currency": "EUR",
@@ -3801,6 +3996,30 @@
   },
   "price": 0.0,
   "primary": "sv",
+  "rating": 0,
+  "ratings": 0
+ },
+ "tesisat-ustalik-tr": {
+  "country": "tr",
+  "currency": "TRY",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847642793",
+  "locales": {
+   "tr": {
+    "description": "Abonelik yok. Tesisat kalfalık ve ustalık teorik sınavına her dalda 610 soru ve 12 deneme sınavıyla hazırlan.\n\nÖnce dalını seç: Isıtma ve Sıhhi Tesisat, Gaz Yakıcı Cihazlar ve Servis, Gaz Tesisat Sistemleri ya da İklimlendirme. Sorular o dalın derslerinden gelir; her sorunun altında neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi modülden geldiği yazar. Yanlışların Kaçaklar listene düşer, kendiliğinden tekrar karşına çıkar; listeyi PDF olarak dışa aktarabilirsin.\n\nNeler var\n• Her dalda 610 özgün soru, 12 deneme sınavı: her biri 50 soru, 45 dakika\n• Ders ve modül özet kartları: iş sağlığı ve güvenliği, boru ve kaynak, tesisat resmi, tesisat elektriği, kat kaloriferi, kombi bakımı, doğalgaz iç tesisat, klima ve soğutma ve daha fazlası\n• Hattı döşe: izometrik hatta parçaları yerleştir, basınç ver; yanlış yerleştirilen parçada kaçak gör ve nedenini oku\n• 36 hesap alıştırması: her açılışta yeni sayılarla; birim dönüşümü, radyatör, genleşme, doğalgaz debisi, aşırı kızdırma ve daha fazlası; adım adım çözümüyle\n• 220 sembol kartı: vanalar, pompa, genleşme tankı, pislik tutucu, sayaç, kompresör ve daha fazlası\n• Randevu sayacı: sınav tarihini gir, günlük hedefini gör; istersen günlük hatırlatma al\n• Ders ders hazırlık çubukları, hedef çizgisi; zayıf konular hemen görünür\n• Açık ve koyu görünüm, büyük yazı desteği\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, 1 deneme, 3 konu, 3 hesap, 4 hat görevi ve 20 sembol açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Çocuğun için mi alıyorsun? Aile Paylaşımı açıktır.\n\nTesisat Ustalık Sınavı bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Gaz ve elektrik işlerinde her zaman yetkili kişinin ve üretici talimatına uy; bu uygulama yetki belgesi vermez.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/tesisat-ustalik-tr/",
+    "name": "Tesisat Ustalık Sınavı 2027",
+    "promo": "Her dalda 610 soru, 12 deneme sınavı ve ders kartları. Hattı döşe, basınç ver; yanlışların kendiliğinden tekrar kuyruğuna girer.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/3zx-z4PsKwdPQ7_Ya7dt8Q/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/Nkt2OqSSi9IObDXooBEjEQ/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/YecJ1SGVIZK02VOikT-J6g/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Doğalgaz · Kombi · Kalorifer"
+   }
+  },
+  "price": 0,
+  "primary": "tr",
   "rating": 0,
   "ratings": 0
  },
@@ -4793,6 +5012,55 @@
   "rating": 0,
   "ratings": 0
  },
+ "vrachtwagen-theorie-nl": {
+  "country": "nl",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6846821055",
+  "locales": {
+   "nl-NL": {
+    "description": "Eén keer betalen – geen abonnement. Oefen voor het theorie-examen van rijbewijs C (vrachtwagen) en D (bus) met 700 eigen vragen, 10 proefexamens, 36 rekenopgaven voor rij- en rusttijden, 24 laadopgaven, 28 lessen, 90 borden en 192 begrippen. Voor Nederland en voor Vlaanderen, in het Nederlands, zonder internet en zonder account.\n\nHet examen in Nederland (RVM1-C en RVM1-D bij het CBR) heeft 65 vragen en je slaagt met 52 goed. Het proefexamen werkt precies zo: zelfde aantal vragen, zelfde grens, met de tijd die het examen geeft, met je score per onderwerp. Kies Vlaanderen en de app schakelt over: 560 vragen met de Wegcode, 11 proefexamens van 50 vragen en een grens van 41 goed.\n\nZo oefen je:\n- De weegbrug: op het beginscherm is elk onderwerp een as van je voertuig. Hoe beter je een onderwerp kent, hoe zwaarder die as beladen is. Zijn alle vijf assen klaar, dan ben je klaar voor het examen.\n- Pallets schuiven: laad een oplegger, verschuif de pallets en zie live hoe de aslasten verschuiven. Daarna een vraag over het zekeren van de lading.\n- Rekenopgaven: plan een rit met de rij- en rusttijden van Verordening 561/2006 en kijk hoe laat je uiterlijk moet stoppen.\n- Vragen met uitleg en wetsverwijzing bij elk antwoord, voor vrachtwagen (C), bus (D) of beide.\n- Fouten oefenen, je fouten als PDF bewaren, een herinnering en een aftelling naar je examendatum.\n- Donkere stand, grote letters, VoiceOver.\n\nZonder aankoop open: 65 vragen (Vlaanderen: 50), 1 volledig proefexamen, 3 rekenopgaven, 2 laadopgaven, 2 lessen, 8 borden en 15 begrippen. De volledige versie ontgrendelt alles met één aankoop en werkt ook met Delen met gezin.\n\nAsdruk is een onafhankelijke oefenapp en niet verbonden aan het CBR of een andere examenorganisatie. Alle vragen zijn zelf geschreven; er zijn geen officiële examenvragen gebruikt. Je score in de app is een oefenresultaat en geen examenuitslag. Controleer de actuele examenregels altijd bij de organisatie waar je je examen boekt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/vrachtwagen-theorie-nl/\n",
+    "name": "Asdruk – theorie C & D",
+    "promo": "Voor Nederland en Vlaanderen: 700 of 560 vragen, proefexamens en 36 rekenopgaven voor het theorie-examen C en D, in één app.",
+    "shots": [],
+    "subtitle": "Rijbewijs C/D · proefexamen"
+   }
+  },
+  "price": 0,
+  "primary": "nl-NL",
+  "rating": 0,
+  "ratings": 0
+ },
+ "wapenwet-be": {
+  "country": "be",
+  "currency": "EUR",
+  "genre": "Education",
+  "icon": "",
+  "id": "6847018956",
+  "locales": {
+   "fr-FR": {
+    "description": "Achat unique, sans abonnement. Préparez l'épreuve théorique de la loi belge sur les armes (autorisation et licence de tireur sportif) avec 550 questions originales en néerlandais et en français, 12 examens blancs, 24 questions ouvertes sur la légitime défense, 120 fiches de catégories d'armes, 30 scénarios de valise et 30 fiches de cours.\n\nL'écran d'accueil est un mur de casiers de club : chaque casier a sa plaque numérotée et un cadran à code qui montre votre progression par thème. Derrière la série du jour est accrochée votre dernière cible : dix impacts, et au centre la question ouverte sur la légitime défense. À la fin d'une série, vous tirez la cible vers vous. Vous touchez un trou et vous recevez la question, votre réponse, l'explication et la source.\n\nL'examen blanc suit la structure généralement utilisée :\n- 10 questions : 9 à choix multiple et 1 question ouverte sur la légitime défense.\n- Il faut en règle générale au moins 7 bonnes réponses, et la question ouverte doit être juste. Le résultat montre votre cible et ce qui manque encore.\n- Le résultat n'apparaît qu'à la fin, à votre rythme. Chaque question a son explication avec la source.\n\nThèmes : loi sur les armes et catégories, autorisation et documents, transport et conservation, sécurité et manipulation, légitime défense et motif légitime, tireur sportif et tir récréatif. La légitime défense est travaillée d'après l'article 14 du Code pénal de 2024 : attaque injustifiée, grave et actuelle, impossible à éviter, réponse proportionnée.\n\nEt aussi :\n- Faire sa valise : glissez arme, munition, cadenas et documents au bon endroit, selon les règles de transport.\n- Fiches de catégories décrites en mots : interdites, soumises à autorisation, en vente libre.\n- Liste des erreurs par thème, exportable en PDF.\n- Compte à rebours jusqu'à la date de l'épreuve et rappel. La date, c'est vous qui la saisissez.\n- Néerlandais et français, y compris pour les explications. Sans publicité et sans compte, entièrement hors ligne. Votre progression reste sur votre appareil et dans votre iCloud privé. Mode clair et sombre, grande police, widget.\n\nEssayez d'abord 50 questions, 1 examen blanc, 2 questions ouvertes, 12 fiches, 3 scénarios de valise et 3 fiches de cours dès le premier lancement. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.\n\nCette application est éducative. Elle ne contient aucune image d'arme, ne vend pas d'armes et ne donne aucun conseil d'achat ou d'utilisation. C'est une application d'entraînement indépendante, sans lien avec un service public ou une zone de police. Elle ne délivre ni autorisation ni attestation, ne constitue pas un avis juridique et ne remplace ni formation ni cours au stand de tir. Les questions, explications et fiches sont notre propre travail et ne proviennent pas d'une liste des autorités. Le pourcentage dans l'application est un résultat d'entraînement, pas un résultat d'examen. L'épreuve peut varier selon la zone de police : vérifiez toujours les règles en vigueur auprès du service compétent. Date des sources : décembre 2026.\n\nConditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidentialité : https://apps.baytech.nl/wapenwet-be/",
+    "keywords": "licence,tireur,feu,examen,questions,qcm,legitime defense,transport,munitions,modele 4,entrainement",
+    "name": "Loi armes – Épreuve théorique",
+    "promo": "550 questions, 12 examens blancs et 120 fiches sur la loi armes, en français et en néerlandais. Application indépendante, sans photo d'arme.",
+    "shots": [],
+    "subtitle": "Autorisation & tir sportif"
+   },
+   "nl-NL": {
+    "description": "Eenmalige aankoop, geen abonnement. Oefen voor de theoretische proef van de Belgische wapenwet (vergunning en sportschutterslicentie) met 550 eigen vragen in het Nederlands en het Frans, 12 proefexamens, 24 open vragen over wettige verdediging, 120 wapencategoriekaarten, 30 koffer-scenario's en 30 lesfiches.\n\nHet beginscherm is een kluizenwand: een muur van clubkastjes, elk met een nummerplaatje en een draaislot dat je voortgang per thema toont. Achter de dagserie hangt je laatste schietschijf: tien treffers, in het midden de open vraag over wettige verdediging. Aan het eind van een serie trek je de schijf naar je toe. Je tikt op een gat en krijgt de vraag, je antwoord, de uitleg en de bron.\n\nHet proefexamen volgt de opbouw die meestal wordt gebruikt:\n- 10 vragen: 9 meerkeuzevragen en 1 open vraag over wettige verdediging.\n- Je hebt in de regel minstens 7 juiste antwoorden nodig, en de open vraag moet kloppen. De uitslag toont je schijf en wat nog ontbreekt.\n- Je ziet je uitslag pas aan het einde, in je eigen tempo. Elke vraag heeft uitleg met de bron.\n\nThema's: wapenwet en categorieën, vergunning en documenten, vervoer en bewaring, veiligheid en hantering, wettige verdediging en wettige reden, sportschutter en recreatief schieten. Wettige verdediging wordt geoefend volgens artikel 14 van het Strafwetboek van 2024: onrechtmatige, ernstige en ogenblikkelijke aanval, niet te ontwijken, evenredig.\n\nVerder:\n- Koffer inpakken: sleep wapen, munitie, slot en documenten naar de juiste plek, volgens de vervoerregels.\n- Wapencategoriekaarten met een omschrijving in woorden: verboden, vergunningsplichtig, vrij verkrijgbaar.\n- Lijst met fouten per thema, uitgebreid naar PDF.\n- Aftelling naar je proefdatum en een herinnering. De datum vul je zelf in.\n- Nederlands en Frans, ook voor de uitleg. Zonder reclame en zonder account, volledig offline. Je voortgang blijft op je toestel en in je privé-iCloud. Licht en donker, groot lettertype, widget.\n\nProbeer eerst 50 vragen, 1 proefexamen, 2 open vragen, 12 kaarten, 3 koffer-scenario's en 3 lesfiches vanaf de eerste start. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.\n\nDeze app is educatief. Ze bevat geen afbeeldingen van wapens, verkoopt geen wapens en geeft geen raad over aankoop of gebruik. Het is een onafhankelijke oefenapp, niet verbonden met een overheidsdienst of politiezone. Ze geeft geen vergunning of attest af, is geen juridisch advies en vervangt geen opleiding of lessen op de schietstand. Alle vragen, uitleg en lesfiches zijn eigen werk en komen niet uit een lijst van de overheid. Het percentage in de app is een oefenresultaat, geen examenuitslag. De proef kan per politiezone verschillen: controleer de actuele regels altijd bij de bevoegde dienst. Brondatum: december 2026.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/wapenwet-be/",
+    "keywords": "schietlicentie,vuurwapen,examen,proefexamen,wettige verdediging,model 4,koffer,munitie,oefenen,wet",
+    "name": "Wapenwet – Theoretische proef",
+    "promo": "550 vragen, 12 proefexamens en 120 kaarten over de wapenwet, in het Nederlands en het Frans. Onafhankelijke oefenapp, zonder wapenfoto's.",
+    "shots": [],
+    "subtitle": "Vergunning & sportschutter"
+   }
+  },
+  "price": 0,
+  "primary": "nl-NL",
+  "rating": 0,
+  "ratings": 0
+ },
  "zoemwoord-nl": {
   "country": "nl",
   "currency": "EUR",
@@ -4924,273 +5192,6 @@
   },
   "price": 0.0,
   "primary": "nl-NL",
-  "rating": 0,
-  "ratings": 0
- },
- "liiklusteooria-ee": {
-  "country": "ee",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6846688686",
-  "primary": "en-GB",
-  "price": 0,
-  "rating": 0,
-  "ratings": 0,
-  "locales": {
-   "en-GB": {
-    "description": "One purchase, no subscription. 800 questions and 12 mock exams for the Estonian B-category theory exam: 40 questions, 30 minutes, at most 5 mistakes. Works offline, no account.\n\nThe exam has 40 questions in 30 minutes. You pass with at most 5 mistakes in total and at most 1 mistake among the 10 road-safety questions. The mock exam in Vilkur follows exactly this rule and counts the two limits separately. Mistakes are shown only at the end of the mock exam.\n\nQuestion text and explanations are in Estonian and Russian (choose on first launch, change later in Settings). The interface also comes in English.\n\nHow you practise:\n- Käivita: one tap starts today's ride of 12 questions, about 8 minutes.\n- Vilkur & järjekord: a bird's-eye junction. Flick the indicator stalk for your own car, then tap the cars in the order they go and see the rule behind it.\n- 12 topics with a readiness bar. The 80 % line is our own practice measure.\n- Over 100 road signs as flip cards: meaning plus the trap people fall for.\n- A list of your mistakes to repeat, an exam-date countdown, a reminder, dark mode \"Öösõit\", large text and VoiceOver.\n\nIncluded without purchase: 50 questions, 1 full mock exam, 10 signs, 4 junction tasks, 2 topic summaries and 1 road-safety set of 10 questions. The full version unlocks 800 questions, 12 mock exams, over 100 signs, 48 junction tasks, 24 topic summaries and 12 road-safety sets with a single purchase, and it works with Family Sharing.\n\nVilkur is an independent practice app and is not affiliated with the Estonian Transport Administration or any exam body. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Check the current rules with the authority where you book your exam. Do not use the app while driving.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/liiklusteooria-ee/\n",
-    "name": "Vilkur – liiklusteooria B",
-    "promo": "800 questions, 12 mock exams and 48 junction tasks for the Estonian B theory exam: 40 questions, 30 minutes. Works offline, no account.",
-    "shots": [],
-    "subtitle": "Estonian B theory exam prep"
-   },
-   "ru": {
-    "description": "Одна покупка, без подписки. 800 вопросов и 12 пробных экзаменов к теоретическому экзамену категории B в Эстонии: 40 вопросов, 30 минут, не более 5 ошибок. Работает без интернета, без аккаунта.\n\nНа экзамене 40 вопросов за 30 минут. Сдать можно с не более чем 5 ошибками в сумме и не более чем 1 ошибкой среди 10 вопросов по безопасности движения. Пробный экзамен в Vilkur работает по тому же правилу и считает оба лимита отдельно. Ошибки показываются только в конце пробного экзамена.\n\nВопросы и объяснения доступны на эстонском и русском языках (выбор при первом запуске, потом в настройках). Интерфейс есть и на английском.\n\nКак заниматься:\n- Käivita: одно касание запускает сегодняшнюю поездку из 12 вопросов, около 8 минут.\n- Vilkur & järjekord: перекрёсток сверху. Включите поворотник своей машины, затем нажимайте на машины в порядке проезда и смотрите правило.\n- 12 тем с шкалой готовности. Отметка 80 % это наш собственный тренировочный показатель.\n- Более 100 дорожных знаков в виде карточек: значение и ошибка, на которой чаще всего попадаются.\n- Список ваших ошибок для повторения, обратный отсчёт до даты экзамена, напоминание, тёмная тема «Öösõit», крупный шрифт и VoiceOver.\n\nБез покупки доступно: 50 вопросов, 1 полный пробный экзамен, 10 знаков, 4 задачи на перекрёстки, 2 конспекта тем и 1 набор из 10 вопросов по безопасности. Полная версия открывает 800 вопросов, 12 пробных экзаменов, более 100 знаков, 48 задач на перекрёстки, 24 конспекта тем и 12 наборов по безопасности одной покупкой и работает с «Семейным доступом».\n\nVilkur независимое приложение для тренировки и не связано с Эстонским транспортным департаментом или другой экзаменационной организацией. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Актуальные правила уточняйте там, где записываетесь на экзамен. Не пользуйтесь приложением за рулём.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/liiklusteooria-ee/\n",
-    "name": "Vilkur – теория ПДД B",
-    "promo": "800 вопросов, 12 пробных экзаменов и 48 задач на перекрёстки к теории B в Эстонии: 40 вопросов, 30 минут. Работает офлайн, без аккаунта.",
-    "shots": [],
-    "subtitle": "Экзамен на права в Эстонии"
-   }
-  }
- },
- "stuurbrevet-be": {
-  "country": "be",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6846690186",
-  "locales": {
-   "nl-NL": {
-    "description": "Oefen het schutten stap voor stap. Oefen voor het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet met 750 eigen vragen in het Nederlands en het Frans, 15 proefexamens, 150 kaarten met tekens, lichten en boeien, 32 lesfiches en 20 schuttingen.\n\nHet beginscherm is een sluizentrap in doorsnede. Elke kamer is een onderdeel van het examen: reglementen, navigatie, veiligheid en manoeuvres. Het waterpeil in de kamer is jouw niveau, met het streepje voor 50 % op de muur. Zo zie je meteen waar je nog onder de grens zit. Het keuzeblokje Schutten legt een situatie voor: welke lichten brandt de sluis, waar vaar je heen, waar leg je aan? Je sleept de boot naar de juiste plek en krijgt de reden met het artikel erbij.\n\nHet proefexamen volgt de opbouw van het examen:\n- Beperkt stuurbrevet: 30 meerkeuzevragen, 12 over reglementen, 10 over navigatie, 8 over veiligheid en manoeuvres.\n- Aanvulling algemeen stuurbrevet: 30 vragen, 10 per onderdeel, met onder meer de Beneden-Zeeschelde.\n- Je moet in elk onderdeel minstens 50 % halen en in totaal minstens 60 %. Een goed totaal met één onvoldoende onderdeel is dus niet genoeg, en de uitslag laat dat per kamer zien.\n- Bij elke vraag staat de uitleg met verwijzing naar het koninklijk besluit of reglement.\n\nVerder:\n- Tekens en lichten: bordenserie, navigatielichten, dagtekens, geluidsseinen en betonning als kaarten.\n- Lijst met fouten per onderdeel, uitgebreid naar PDF.\n- Aftelling naar je examendatum en een herinnering. De datum vul je zelf in.\n- Nederlands en Frans, ook voor de uitleg. Zonder reclame en zonder account, volledig offline. Je voortgang blijft op je toestel. Licht en donker, groot lettertype.\n\nProbeer eerst 50 vragen, 1 proefexamen, 15 kaarten, 3 lesfiches en 2 schuttingen vanaf de eerste start. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.\n\nRoerganger is een onafhankelijke oefenapp. De app is niet verbonden met een overheidsdienst of een examencentrum, geeft geen brevet af en vervangt geen opleiding. Alle vragen, uitleg en lesfiches zijn eigen werk en komen niet uit een officiële vragenlijst. Het percentage in de app is een oefenresultaat, geen examenuitslag. Controleer de actuele examenregels altijd bij de bevoegde overheidsdienst.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/stuurbrevet-be/",
-    "name": "Stuurbrevet – Roerganger",
-    "promo": "750 vragen, 15 proefexamens en 150 kaarten met tekens, lichten en boeien. Oefen het schutten stap voor stap.",
-    "shots": [],
-    "subtitle": "Beperkt & algemeen, theorie"
-   },
-   "fr-FR": {
-    "description": "Exercez l’éclusage pas à pas. Préparez l'examen théorique du brevet de conduite limité et le complément du brevet général avec 750 questions originales en néerlandais et en français, 15 examens blancs, 150 fiches de signaux, feux et bouées, 32 fiches de cours et 20 éclusages.\n\nL'écran d'accueil est une échelle d'écluses en coupe. Chaque sas est une partie de l'examen : règlements, navigation, sécurité et manœuvres. Le niveau de l'eau dans le sas est votre niveau, avec le repère des 50 % tracé sur le mur. Vous voyez tout de suite où vous êtes encore sous le seuil. Le mode Éclusage pose une situation : quels feux montre l'écluse, où allez-vous, où vous amarrez-vous ? Vous faites glisser le bateau au bon endroit et vous recevez la raison avec l'article.\n\nL'examen blanc suit la structure de l'examen :\n- Brevet limité : 30 questions à choix multiple, 12 sur les règlements, 10 sur la navigation, 8 sur la sécurité et les manœuvres.\n- Complément du brevet général : 30 questions, 10 par partie, avec notamment l'Escaut maritime.\n- Il faut au moins 50 % dans chaque partie et au moins 60 % au total. Un bon total avec une partie insuffisante ne suffit donc pas, et le résultat l'affiche sas par sas.\n- Chaque question a son explication avec la référence à l'arrêté royal ou au règlement.\n\nEt aussi :\n- Signaux et feux : séries de panneaux, feux de navigation, marques de jour, signaux sonores et balisage en fiches.\n- Liste des erreurs par partie, exportable en PDF.\n- Compte à rebours jusqu'à la date de l'examen et rappel. La date, c'est vous qui la saisissez.\n- Néerlandais et français, y compris pour les explications. Sans publicité et sans compte, entièrement hors ligne. Votre progression reste sur votre appareil. Mode clair et sombre, grande police.\n\nEssayez d'abord 50 questions, 1 examen blanc, 15 fiches, 3 fiches de cours et 2 éclusages dès le premier lancement. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.\n\nRoerganger est une application d'entraînement indépendante. Elle n'est liée à aucun service public ni centre d'examen, ne délivre pas de brevet et ne remplace pas une formation. Les questions, explications et fiches sont notre propre travail et ne proviennent pas d'une liste de questions d'examen. Le pourcentage dans l'application est un résultat d'entraînement, pas un résultat d'examen. Vérifiez toujours les règles d'examen en vigueur auprès du service compétent.\n\nConditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidentialité : https://apps.baytech.nl/stuurbrevet-be/",
-    "name": "Brevet bateau BE – Roerganger",
-    "promo": "750 questions, 15 examens blancs et 150 fiches de signaux, feux et bouées. Exercez l’éclusage pas à pas.",
-    "shots": [],
-    "subtitle": "Théorie limité et général"
-   }
-  },
-  "price": 0,
-  "primary": "nl-NL",
-  "rating": 0,
-  "ratings": 0
- },
- "vrachtwagen-theorie-nl": {
-  "country": "nl",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6846821055",
-  "locales": {
-   "nl-NL": {
-    "description": "Eén keer betalen – geen abonnement. Oefen voor het theorie-examen van rijbewijs C (vrachtwagen) en D (bus) met 700 eigen vragen, 10 proefexamens, 36 rekenopgaven voor rij- en rusttijden, 24 laadopgaven, 28 lessen, 90 borden en 192 begrippen. Voor Nederland en voor Vlaanderen, in het Nederlands, zonder internet en zonder account.\n\nHet examen in Nederland (RVM1-C en RVM1-D bij het CBR) heeft 65 vragen en je slaagt met 52 goed. Het proefexamen werkt precies zo: zelfde aantal vragen, zelfde grens, met de tijd die het examen geeft, met je score per onderwerp. Kies Vlaanderen en de app schakelt over: 560 vragen met de Wegcode, 11 proefexamens van 50 vragen en een grens van 41 goed.\n\nZo oefen je:\n- De weegbrug: op het beginscherm is elk onderwerp een as van je voertuig. Hoe beter je een onderwerp kent, hoe zwaarder die as beladen is. Zijn alle vijf assen klaar, dan ben je klaar voor het examen.\n- Pallets schuiven: laad een oplegger, verschuif de pallets en zie live hoe de aslasten verschuiven. Daarna een vraag over het zekeren van de lading.\n- Rekenopgaven: plan een rit met de rij- en rusttijden van Verordening 561/2006 en kijk hoe laat je uiterlijk moet stoppen.\n- Vragen met uitleg en wetsverwijzing bij elk antwoord, voor vrachtwagen (C), bus (D) of beide.\n- Fouten oefenen, je fouten als PDF bewaren, een herinnering en een aftelling naar je examendatum.\n- Donkere stand, grote letters, VoiceOver.\n\nZonder aankoop open: 65 vragen (Vlaanderen: 50), 1 volledig proefexamen, 3 rekenopgaven, 2 laadopgaven, 2 lessen, 8 borden en 15 begrippen. De volledige versie ontgrendelt alles met één aankoop en werkt ook met Delen met gezin.\n\nAsdruk is een onafhankelijke oefenapp en niet verbonden aan het CBR of een andere examenorganisatie. Alle vragen zijn zelf geschreven; er zijn geen officiële examenvragen gebruikt. Je score in de app is een oefenresultaat en geen examenuitslag. Controleer de actuele examenregels altijd bij de organisatie waar je je examen boekt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/vrachtwagen-theorie-nl/\n",
-    "name": "Asdruk – theorie C & D",
-    "promo": "Voor Nederland en Vlaanderen: 700 of 560 vragen, proefexamens en 36 rekenopgaven voor het theorie-examen C en D, in één app.",
-    "shots": [],
-    "subtitle": "Rijbewijs C/D · proefexamen"
-   }
-  },
-  "price": 0,
-  "primary": "nl-NL",
-  "rating": 0,
-  "ratings": 0
- },
- "c-kategooria-baltic": {
-  "country": "ee",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847034970",
-  "primary": "en-GB",
-  "price": 0,
-  "rating": 0,
-  "ratings": 0,
-  "locales": {
-   "en-GB": {
-    "description": "One purchase, no subscription. 600 questions, 30 vehicle-check points and 12 mock exams for the lorry (category C) theory test in Estonia, Lithuania and Latvia. Works offline, no account.\n\nPick your country and practise with its rules: Estonia (C-kategooria), Lithuania (C kategorija) and Latvia (C kategorija). Question text is in the exam language (Estonian, Lithuanian or Latvian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nBuilt for the lorry driver, not for cars:\n- Ringkaik: walk around a lorry and check 30 points, from tyre tread to air couplings. Tap Korras (fine) or Viga (fault) and see the rule behind it.\n- Rest and driving time: the Soiduaja riba bar shows how 4.5 hours of driving, a break and the daily limit fit together under EU rules.\n- Dimensions and masses: the Gabariit ruler for height, width, length and axle load, with calculation tasks.\n- Tachograph, load securing, brakes, tyres, mirrors and blind spots, and the basics of dangerous goods.\n- Timed mock exams (Estonia: 35 questions in 35 minutes; Lithuania and Latvia close to the national format), a list of your mistakes, readiness per topic (our own practice measure), an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n- Every question shows its legal source.\n\nIncluded without purchase: 50 questions, 3 vehicle-check points, 1 mock exam, 4 topic cards, 2 calculation tasks, 2 driving-time cases and 15 terms. The full version unlocks 600 questions, 30 check points, 12 mock exams, 48 topic cards, 24 calculation tasks, 24 driving-time cases and 160 terms with a single purchase, and it works with Family Sharing.\n\nRaskeveok is an independent practice app and is not affiliated with the Estonian Transport Administration (Transpordiamet), Regitra in Lithuania or CSDD in Latvia. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules change: check the current requirements with the authority in your country before you book your exam. The app does not replace a driving-school course or an ADR course.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
-    "name": "Raskeveok – C-kategooria",
-    "promo": "600 questions, 30 vehicle-check points and 12 mock exams for the lorry C theory test in Estonia, Lithuania and Latvia. One purchase, no subscription.",
-    "shots": [],
-    "subtitle": "Lorry C licence theory test"
-   },
-   "ru": {
-    "description": "Одна покупка, без подписки. 600 вопросов, 30 пунктов осмотра машины и 12 пробных экзаменов к теории на грузовик (категория C) в Эстонии, Литве и Латвии. Работает без интернета, без аккаунта.\n\nВыберите страну и тренируйтесь по её правилам: Эстония (C-kategooria), Литва (C kategorija), Латвия (C kategorija). Вопросы на языке экзамена (эстонский, литовский или латышский), пояснения и термины идут с русской строкой, так что готовиться можно на двух языках.\n\nСделано для водителя грузовика, не для легковой машины:\n- Ringkaik: обойдите грузовик и проверьте 30 точек, от протектора шин до пневморазъёмов. Нажмите Korras (исправно) или Viga (неисправно) и увидите правило.\n- Время вождения и отдыха: полоса Soiduaja riba показывает, как 4,5 часа за рулём, перерыв и суточный лимит сочетаются по правилам ЕС.\n- Габариты и массы: линейка Gabariit для высоты, ширины, длины и нагрузки на ось, с расчётными задачами.\n- Тахограф, крепление груза, тормоза, шины, зеркала и слепые зоны, основы перевозки опасных грузов.\n- Пробные экзамены на время (Эстония: 35 вопросов за 35 минут; Литва и Латвия — близко к национальному формату), список ошибок, готовность по темам (наш собственный показатель), отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n- У каждого вопроса указан правовой источник.\n\nБез покупки: 50 вопросов, 3 точки осмотра, 1 пробный экзамен, 4 карточки тем, 2 расчётные задачи, 2 случая по времени вождения и 15 терминов. Полная версия одной покупкой открывает 600 вопросов, 30 точек осмотра, 12 пробных экзаменов, 48 карточек тем, 24 расчётные задачи, 24 случая по времени вождения и 160 терминов; работает с семейным доступом.\n\nRaskeveok независимое приложение для тренировки и не связано с Транспортным департаментом Эстонии (Transpordiamet), Regitra в Литве и CSDD в Латвии. Все вопросы написаны нами, вопросы экзамена не копируются. Результат это тренировочный показатель, а не результат экзамена. Правила меняются: перед записью на экзамен уточните актуальные требования в ведомстве вашей страны. Приложение не заменяет курс автошколы или курс ADR.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/c-kategooria-baltic/",
-    "name": "Raskeveok – теория категории C",
-    "promo": "600 вопросов, 30 точек осмотра и 12 пробных экзаменов к теории на грузовик C в Эстонии, Литве и Латвии. Одна покупка, без подписки.",
-    "shots": [],
-    "subtitle": "Эстония, Литва, Латвия"
-   }
-  }
- },
- "wapenwet-be": {
-  "country": "be",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847018956",
-  "primary": "nl-NL",
-  "price": 0,
-  "rating": 0,
-  "ratings": 0,
-  "locales": {
-   "nl-NL": {
-    "description": "Eenmalige aankoop, geen abonnement. Oefen voor de theoretische proef van de Belgische wapenwet (vergunning en sportschutterslicentie) met 550 eigen vragen in het Nederlands en het Frans, 12 proefexamens, 24 open vragen over wettige verdediging, 120 wapencategoriekaarten, 30 koffer-scenario's en 30 lesfiches.\n\nHet beginscherm is een kluizenwand: een muur van clubkastjes, elk met een nummerplaatje en een draaislot dat je voortgang per thema toont. Achter de dagserie hangt je laatste schietschijf: tien treffers, in het midden de open vraag over wettige verdediging. Aan het eind van een serie trek je de schijf naar je toe. Je tikt op een gat en krijgt de vraag, je antwoord, de uitleg en de bron.\n\nHet proefexamen volgt de opbouw die meestal wordt gebruikt:\n- 10 vragen: 9 meerkeuzevragen en 1 open vraag over wettige verdediging.\n- Je hebt in de regel minstens 7 juiste antwoorden nodig, en de open vraag moet kloppen. De uitslag toont je schijf en wat nog ontbreekt.\n- Je ziet je uitslag pas aan het einde, in je eigen tempo. Elke vraag heeft uitleg met de bron.\n\nThema's: wapenwet en categorieën, vergunning en documenten, vervoer en bewaring, veiligheid en hantering, wettige verdediging en wettige reden, sportschutter en recreatief schieten. Wettige verdediging wordt geoefend volgens artikel 14 van het Strafwetboek van 2024: onrechtmatige, ernstige en ogenblikkelijke aanval, niet te ontwijken, evenredig.\n\nVerder:\n- Koffer inpakken: sleep wapen, munitie, slot en documenten naar de juiste plek, volgens de vervoerregels.\n- Wapencategoriekaarten met een omschrijving in woorden: verboden, vergunningsplichtig, vrij verkrijgbaar.\n- Lijst met fouten per thema, uitgebreid naar PDF.\n- Aftelling naar je proefdatum en een herinnering. De datum vul je zelf in.\n- Nederlands en Frans, ook voor de uitleg. Zonder reclame en zonder account, volledig offline. Je voortgang blijft op je toestel en in je privé-iCloud. Licht en donker, groot lettertype, widget.\n\nProbeer eerst 50 vragen, 1 proefexamen, 2 open vragen, 12 kaarten, 3 koffer-scenario's en 3 lesfiches vanaf de eerste start. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.\n\nDeze app is educatief. Ze bevat geen afbeeldingen van wapens, verkoopt geen wapens en geeft geen raad over aankoop of gebruik. Het is een onafhankelijke oefenapp, niet verbonden met een overheidsdienst of politiezone. Ze geeft geen vergunning of attest af, is geen juridisch advies en vervangt geen opleiding of lessen op de schietstand. Alle vragen, uitleg en lesfiches zijn eigen werk en komen niet uit een lijst van de overheid. Het percentage in de app is een oefenresultaat, geen examenuitslag. De proef kan per politiezone verschillen: controleer de actuele regels altijd bij de bevoegde dienst. Brondatum: december 2026.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/wapenwet-be/",
-    "name": "Wapenwet – Theoretische proef",
-    "promo": "550 vragen, 12 proefexamens en 120 kaarten over de wapenwet, in het Nederlands en het Frans. Onafhankelijke oefenapp, zonder wapenfoto's.",
-    "shots": [],
-    "subtitle": "Vergunning & sportschutter",
-    "keywords": "schietlicentie,vuurwapen,examen,proefexamen,wettige verdediging,model 4,koffer,munitie,oefenen,wet"
-   },
-   "fr-FR": {
-    "description": "Achat unique, sans abonnement. Préparez l'épreuve théorique de la loi belge sur les armes (autorisation et licence de tireur sportif) avec 550 questions originales en néerlandais et en français, 12 examens blancs, 24 questions ouvertes sur la légitime défense, 120 fiches de catégories d'armes, 30 scénarios de valise et 30 fiches de cours.\n\nL'écran d'accueil est un mur de casiers de club : chaque casier a sa plaque numérotée et un cadran à code qui montre votre progression par thème. Derrière la série du jour est accrochée votre dernière cible : dix impacts, et au centre la question ouverte sur la légitime défense. À la fin d'une série, vous tirez la cible vers vous. Vous touchez un trou et vous recevez la question, votre réponse, l'explication et la source.\n\nL'examen blanc suit la structure généralement utilisée :\n- 10 questions : 9 à choix multiple et 1 question ouverte sur la légitime défense.\n- Il faut en règle générale au moins 7 bonnes réponses, et la question ouverte doit être juste. Le résultat montre votre cible et ce qui manque encore.\n- Le résultat n'apparaît qu'à la fin, à votre rythme. Chaque question a son explication avec la source.\n\nThèmes : loi sur les armes et catégories, autorisation et documents, transport et conservation, sécurité et manipulation, légitime défense et motif légitime, tireur sportif et tir récréatif. La légitime défense est travaillée d'après l'article 14 du Code pénal de 2024 : attaque injustifiée, grave et actuelle, impossible à éviter, réponse proportionnée.\n\nEt aussi :\n- Faire sa valise : glissez arme, munition, cadenas et documents au bon endroit, selon les règles de transport.\n- Fiches de catégories décrites en mots : interdites, soumises à autorisation, en vente libre.\n- Liste des erreurs par thème, exportable en PDF.\n- Compte à rebours jusqu'à la date de l'épreuve et rappel. La date, c'est vous qui la saisissez.\n- Néerlandais et français, y compris pour les explications. Sans publicité et sans compte, entièrement hors ligne. Votre progression reste sur votre appareil et dans votre iCloud privé. Mode clair et sombre, grande police, widget.\n\nEssayez d'abord 50 questions, 1 examen blanc, 2 questions ouvertes, 12 fiches, 3 scénarios de valise et 3 fiches de cours dès le premier lancement. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.\n\nCette application est éducative. Elle ne contient aucune image d'arme, ne vend pas d'armes et ne donne aucun conseil d'achat ou d'utilisation. C'est une application d'entraînement indépendante, sans lien avec un service public ou une zone de police. Elle ne délivre ni autorisation ni attestation, ne constitue pas un avis juridique et ne remplace ni formation ni cours au stand de tir. Les questions, explications et fiches sont notre propre travail et ne proviennent pas d'une liste des autorités. Le pourcentage dans l'application est un résultat d'entraînement, pas un résultat d'examen. L'épreuve peut varier selon la zone de police : vérifiez toujours les règles en vigueur auprès du service compétent. Date des sources : décembre 2026.\n\nConditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nConfidentialité : https://apps.baytech.nl/wapenwet-be/",
-    "name": "Loi armes – Épreuve théorique",
-    "promo": "550 questions, 12 examens blancs et 120 fiches sur la loi armes, en français et en néerlandais. Application indépendante, sans photo d'arme.",
-    "shots": [],
-    "subtitle": "Autorisation & tir sportif",
-    "keywords": "licence,tireur,feu,examen,questions,qcm,legitime defense,transport,munitions,modele 4,entrainement"
-   }
-  }
- },
- "kodakondsus-baltic": {
-  "country": "ee",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847038941",
-  "locales": {
-   "en-GB": {
-    "description": "One purchase, no subscription. 550 questions, 24 mock exams and 130 constitution cards for the citizenship exam in Estonia, Latvia and Lithuania. Works offline, no account.\n\nPick your country and practise for the exam of that country: Estonia (kodakondsuse eksam), Latvia (pilsonības eksāmens) and Lithuania (pilietybės egzaminas). Question text is in the exam language (Estonian, Latvian or Lithuanian); explanations and terms come with a Russian line, so Russian speakers can prepare in both languages.\n\nHow the practice works:\n- Mock exams follow the published format of each country: Estonia 24 questions in 45 minutes, at least 18 correct, with the constitution and citizenship act open on the desk; Latvia 10 history and culture questions (at least 7 correct), 8 Satversme questions (at least 5 correct) and the national anthem text; Lithuania 20 questions with three answers each, at least 14 correct.\n- Find the clause: for the Estonian open-book exam, practise finding the right paragraph in the constitution text, fast.\n- Every answer shows its legal source and the date the law text was checked.\n- Constitution cards in the local language with a Russian line, topic cards, a bilingual term list, anthem line-by-line practice, a list of your mistakes, an exam-date countdown, a reminder, dark mode, large text and VoiceOver.\n\nIncluded without purchase: 40 questions, 1 mock exam, 12 constitution cards, 6 clause searches, 3 topic cards and 15 terms. The full version unlocks 550 questions, 24 mock exams, 130 constitution cards, 80 clause searches, 36 topic cards, 160 terms and 12 anthem exercises with a single purchase, and it works with Family Sharing.\n\nKodanik is an independent practice app and is not affiliated with Harno, the Estonian Police and Border Guard Board, the Latvian Office of Citizenship and Migration Affairs (PMLP), the Lithuanian National Education Agency or the Migration Department. All questions are written by us; no exam questions are copied. Your score is a practice measure, not an exam result. Rules and dates change: check the current requirements with the authority in your country before you register.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/kodakondsus-baltic/",
-    "keywords": "pohiseaduse,pilsonibas,eksamens,pilietybes,egzaminas,naturalizacija,Satversme,Estonia,Latvia,Lietuva",
-    "name": "Kodanik – kodakondsuse eksam",
-    "promo": "550 questions and 24 mock exams for the citizenship exam in Estonia, Latvia and Lithuania, with Russian explanations. Works offline, no account.",
-    "shots": [],
-    "subtitle": "Citizenship test: EE, LV, LT"
-   },
-   "ru": {
-    "description": "Одна покупка, без подписки. 550 вопросов, 24 пробных экзамена и 130 карточек конституции к экзамену на гражданство в Эстонии, Латвии и Литве. Работает без интернета, без аккаунта.\n\nВыберите страну и готовьтесь по правилам её экзамена: Эстония (kodakondsuse eksam), Латвия (pilsonības eksāmens) и Литва (pilietybės egzaminas). Вопросы даны на языке экзамена (эстонский, латышский или литовский); объяснения и термины идут со строкой на русском, поэтому можно готовиться сразу на двух языках.\n\nКак устроена подготовка:\n- Пробные экзамены повторяют опубликованный формат каждой страны: Эстония 24 вопроса за 45 минут, не менее 18 верных, конституция и закон о гражданстве открыты на столе; Латвия 10 вопросов по истории и культуре (не менее 7 верных), 8 вопросов по Сатверсме (не менее 5 верных) и текст гимна; Литва 20 вопросов с тремя вариантами ответа, не менее 14 верных.\n- Найди параграф: для эстонского экзамена с открытыми материалами тренируйтесь быстро находить нужный параграф в тексте конституции.\n- У каждого ответа указан правовой источник и дата проверки текста закона.\n- Карточки конституции на местном языке со строкой на русском, карточки тем, двуязычный словарь, гимн по строкам, список ошибок, обратный отсчёт до экзамена, напоминание, тёмная тема, крупный шрифт и VoiceOver.\n\nБез покупки доступны: 40 вопросов, 1 пробный экзамен, 12 карточек конституции, 6 поисков параграфа, 3 карточки тем и 15 терминов. Полная версия открывает 550 вопросов, 24 пробных экзамена, 130 карточек конституции, 80 поисков параграфа, 36 карточек тем, 160 терминов и 12 упражнений по гимну одной покупкой и работает с Family Sharing.\n\nKodanik это независимое тренировочное приложение, не связанное с Harno, Департаментом полиции и погранохраны Эстонии, Управлением по делам гражданства и миграции Латвии (PMLP), Национальным агентством образования Литвы и Департаментом миграции. Все вопросы написаны нами, вопросы экзамена не копируются. Результат в приложении это тренировочный показатель, а не результат экзамена. Правила и даты меняются: перед регистрацией уточните актуальные требования в ведомстве своей страны.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nКонфиденциальность: https://apps.baytech.nl/kodakondsus-baltic/",
-    "keywords": "экзамен,натурализация,конституция,Satversme,pilsonibas,pilietybes",
-    "name": "Kodanik – тест на гражданство",
-    "promo": "550 вопросов и 24 пробных экзамена к экзамену на гражданство Эстонии, Латвии и Литвы, с объяснениями на русском. Работает без интернета, без аккаунта.",
-    "shots": [],
-    "subtitle": "Эстония, Латвия, Литва"
-   }
-  },
-  "price": 0,
-  "primary": "en-GB",
-  "rating": 0,
-  "ratings": 0
- },
- "avcilik-tr": {
-  "country": "tr",
-  "currency": "TRY",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847442904",
-  "locales": {
-   "tr": {
-    "description": "Abonelik yok. Avcı eğitim kursu sonundaki yazılı sınava 600 soru, 12 deneme ve 120 tür kartıyla hazırlan.\n\nSoruları fişeklikten çekersin: soru, dört şık, cevap verince neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi mevzuat maddesinden geldiği. Yanlış cevapların boş kovan olarak ertesi günün turuna geri döner.\n\nNeler var\n• 600 özgün soru, 9 konu: av mevzuatı, av dönemleri ve avlaklar, av hayvanları, av kuşları, koruma statüsü, av silahı ve fişek, av güvenliği, ilk yardım, av etiği\n• 12 deneme sınavı: her biri 50 soru, 100 puan; sonuçta konu konu hazırlık\n• 120 tür kartı: ayırt edici özellik, avlanabilir, koruma altında ya da av yasağı statüsü ve av dönemi satırı\n• 2026-27 av dönemi takvimi: tür ve bölge seçince tarihler, av günleri ve günlük limit bir arada\n• 60 güvenlik durumu: durumu oku; at, atma ya da bekle de\n• 36 ders özeti, her biri madde atıflı\n• Günlük 12 soruluk tur, sınav tarihi sayacı ve isteğe bağlı hatırlatma\n• Açık ve koyu görünüm, büyük yazı desteği, widget, Kısayollar\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, bu sorulardan oluşan 1 deneme, 12 tür kartı, 3 ders özeti ve 6 güvenlik durumu açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Aile Paylaşımı açıktır.\n\nAvbelge bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Av dönemi tarihleri her yıl yeniden belirlenir; avlanmadan önce yürürlükteki kararı ilinizden kontrol edin. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Bu uygulama avcılık eğitim kursunun yerini tutmaz.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/avcilik-tr/",
-    "name": "Avbelge – Avcılık Sınavı",
-    "promo": "Av dönemi tarihleri, 600 soru ve 12 deneme sınavı: avcı eğitim kursu sınavına fişeklikten tur çekerek hazırlan.",
-    "shots": [
-     "https://is1-ssl.mzstatic.com/image/thumb/VWwAIjH8ivNNO-u6JICFGg/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/scMPOKfQgpiYvSRZsI9IEQ/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/TIH9Q8i-MlM1_X0qp4-raA/{w}x{h}bb.{f}"
-    ],
-    "subtitle": "600 soru · 12 deneme"
-   }
-  },
-  "price": 0,
-  "primary": "tr",
-  "rating": 0,
-  "ratings": 0
- },
- "tesisat-ustalik-tr": {
-  "country": "tr",
-  "currency": "TRY",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847642793",
-  "price": 0,
-  "primary": "tr",
-  "rating": 0,
-  "ratings": 0,
-  "locales": {
-   "tr": {
-    "description": "Abonelik yok. Tesisat kalfalık ve ustalık teorik sınavına her dalda 610 soru ve 12 deneme sınavıyla hazırlan.\n\nÖnce dalını seç: Isıtma ve Sıhhi Tesisat, Gaz Yakıcı Cihazlar ve Servis, Gaz Tesisat Sistemleri ya da İklimlendirme. Sorular o dalın derslerinden gelir; her sorunun altında neden doğru ya da yanlış olduğunu anlatan açıklama ve hangi modülden geldiği yazar. Yanlışların Kaçaklar listene düşer, kendiliğinden tekrar karşına çıkar; listeyi PDF olarak dışa aktarabilirsin.\n\nNeler var\n• Her dalda 610 özgün soru, 12 deneme sınavı: her biri 50 soru, 45 dakika\n• Ders ve modül özet kartları: iş sağlığı ve güvenliği, boru ve kaynak, tesisat resmi, tesisat elektriği, kat kaloriferi, kombi bakımı, doğalgaz iç tesisat, klima ve soğutma ve daha fazlası\n• Hattı döşe: izometrik hatta parçaları yerleştir, basınç ver; yanlış yerleştirilen parçada kaçak gör ve nedenini oku\n• 36 hesap alıştırması: her açılışta yeni sayılarla; birim dönüşümü, radyatör, genleşme, doğalgaz debisi, aşırı kızdırma ve daha fazlası; adım adım çözümüyle\n• 220 sembol kartı: vanalar, pompa, genleşme tankı, pislik tutucu, sayaç, kompresör ve daha fazlası\n• Randevu sayacı: sınav tarihini gir, günlük hedefini gör; istersen günlük hatırlatma al\n• Ders ders hazırlık çubukları, hedef çizgisi; zayıf konular hemen görünür\n• Açık ve koyu görünüm, büyük yazı desteği\n• Reklam yok, hesap yok, internet gerekmez\n\nBaşlangıçta 50 soru, 1 deneme, 3 konu, 3 hesap, 4 hat görevi ve 20 sembol açıktır. Tam sürüm tek seferlik satın alınır, hepsini açar. Çocuğun için mi alıyorsun? Aile Paylaşımı açıktır.\n\nTesisat Ustalık Sınavı bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir. Tüm sorular bize aittir. Deneme sınavı bir alıştırmadır, gerçek sınavın biçimi değişebilir ve sonucu sınav başarısı anlamına gelmez. Gaz ve elektrik işlerinde her zaman yetkili kişinin ve üretici talimatına uy; bu uygulama yetki belgesi vermez.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik: https://apps.baytech.nl/tesisat-ustalik-tr/",
-    "name": "Tesisat Ustalık Sınavı 2027",
-    "promo": "Her dalda 610 soru, 12 deneme sınavı ve ders kartları. Hattı döşe, basınç ver; yanlışların kendiliğinden tekrar kuyruğuna girer.",
-    "subtitle": "Doğalgaz · Kombi · Kalorifer",
-    "shots": [
-     "https://is1-ssl.mzstatic.com/image/thumb/3zx-z4PsKwdPQ7_Ya7dt8Q/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/Nkt2OqSSi9IObDXooBEjEQ/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/YecJ1SGVIZK02VOikT-J6g/{w}x{h}bb.{f}"
-    ]
-   }
-  }
- },
- "mtr-de": {
-  "country": "de",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847646885",
-  "locales": {
-   "de-DE": {
-    "description": "Blendenwert bereitet dich auf die schriftliche Staatsprüfung als MT-Radiologie (MTR) vor: Fragen mit Quelle, Fallaufgaben im Stil der Aufsichtsarbeit, Probeklausuren mit Uhr und Einstell-Übungen, in denen du die Blende selbst setzt.\n\nEinmal kaufen, kein Abo. Bereite dich mit 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren auf beide Aufsichtsarbeiten im MTR-Staatsexamen vor.\n\n• Fragen: 750 Fragen zu Bildgebung, Strahlentherapie, Nuklearmedizin und Strahlenschutz, sortiert nach den Kompetenzbereichen I bis III. Jede Antwort hat eine Erklärung mit Quelle und Stand\n• Fallaufgaben: 60 Aufgaben mit Situation und mehreren Teilaufgaben, du schreibst deine Antwort selbst und vergleichst sie mit der Musterlösung und dem Punkteraster\n• Probeklausuren: 12 Klausuren mit Uhr, 6 mit 240 Minuten für die erste und 6 mit 120 Minuten für die zweite Aufsichtsarbeit\n• Rechenvorlagen: 20 Vorlagen, zum Beispiel Abstandsquadratgesetz, Halbwertszeit und Dosis-Längen-Produkt. Bei jedem Öffnen kommen neue Werte, der Rechenweg wird gezeigt\n• Einblenden: 60 Einstell-Übungen. Du ziehst die Blendenlamellen zu, setzt den Zentralstrahl und siehst sofort Feldgröße und Dosisflächenprodukt\n• 300 Lernkarten für Begriffe, Dosisgrößen, Grenzwerte und Radionuklide\n• Fehlerregal: Falsche Antworten kommen wieder, bis du sie sicher weißt\n• Prüfungstermin-Zähler und Erinnerung, die Prognose pro Bereich ist eine Schätzung\n• Arbeitet ohne Internet und ohne Konto, im Hell- und Dunkelmodus\n\nOhne Kauf kannst du 50 Fragen, 3 Fallaufgaben, 1 Probeklausur, 2 Rechenvorlagen, 4 Einstell-Übungen und 30 Lernkarten nutzen. Der Vollzugriff ist ein einmaliger Kauf, schaltet alles frei und lässt sich mit der Familienfreigabe teilen.\n\nAufgabenformat und Bewertung der Aufsichtsarbeiten legt deine Schule fest. Die Aufgaben hier sind typische Übungsaufgaben, keine Originalfragen.\n\nBlendenwert ist eine unabhängige Lern-App. Sie ist nicht mit einer Behörde, Schule oder Prüfungsstelle verbunden, ersetzt keine Ausbildung und ist nicht für die Patientenversorgung gedacht. Alle Fragen sind selbst geschrieben; Rechtsstand und Quellen stehen in der App.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/mtr-de/",
-    "name": "Blendenwert – MTR Staatsexamen",
-    "promo": "Staatsexamen 2027: 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren für beide Aufsichtsarbeiten. Dazu Einstell-Übungen, in denen du die Blende selbst setzt.",
-    "shots": [],
-    "subtitle": "MTRA Prüfung · Strahlenschutz"
-   }
-  },
-  "price": 0,
-  "primary": "de-DE",
-  "rating": 0,
-  "ratings": 0
- },
- "luftsicherheit-de": {
-  "country": "de",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847697944",
-  "locales": {
-   "de-DE": {
-    "description": "Einmal kaufen, kein Abo. Übe für die Zertifizierungsprüfung zur Luftsicherheitskraft und die Rezertifizierung: Röntgenbild für Röntgenbild, Frage für Frage.\n\nRÖNTGENBILD MARKIEREN\n60 Sekunden pro Bild. Kreise den verdächtigen Bereich ein, wechsle den Materialfilter (organisch, anorganisch, Metall) und entscheide: Freigabe, Nachkontrolle oder verboten. Danach siehst du Treffer, Fehlalarme und den Gegenstand mit Quelle. Die Bilder sind eigene Übungsdiagramme, keine echten Kontrollbilder.\n\nSO PRÜFT DIE PRÜFUNG\n- 788 Übungsfragen mit Erklärung und Quelle, getrennt nach Basisteil und spezifischem Teil für die Einsatzbereiche 11.2.3.1 bis 11.2.3.4\n- 300 Röntgenbilder in 10 Sätzen à 30, dazu der 15er-Satz für die Rezertifizierung\n- 300 Gegenstandskarten: Kabine oder Koffer, Kategorie, Powerbank-Rechner in Wh\n- 60 Kontrollfälle zu Personen-, Handgepäck-, Fracht- und Fahrzeugkontrolle\n- 12 Prüfungssimulationen mit Uhr und zwei getrennten Wertungen\n- 36 Lektionen zu Recht, Verfahren und Röntgenbild\n- Fehlerliste mit Wiederholung und Prüfungsreife-Anzeige\n\nOFFEN OHNE KAUF\n50 Fragen, 15 Röntgenbilder, 20 Gegenstandskarten, 5 Kontrollfälle, 1 Prüfungssimulation und 3 Lektionen. Mit dem Voll-Zugang schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt bleibt auf deinem iPhone. Erinnerung bis zum Prüfungstermin, Widget für das Tagesbild.\n\nUnabhängige Lern-App. Nicht mit Behörden, Flughäfen, Unternehmen oder Prüfungsstellen verbunden. Alle Fragen, Bilder und Erklärungen sind eigene Übungsinhalte, keine Prüfungsaufgaben und keine echten Kontrollbilder. Ergebnisse und Prüfungsreife sind Übungswerte und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Vorschriften und Termine immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/luftsicherheit-de/\n",
-    "name": "Luftsicherheit: Kontrollspur",
-    "promo": "788 Fragen, 300 Röntgenbilder und 12 Prüfungssimulationen für Zertifizierung und Rezertifizierung. Eigene Übungsbilder mit Quelle. Offline.",
-    "shots": [],
-    "subtitle": "Röntgenbild & Prüfungsfragen"
-   }
-  },
-  "price": 0,
-  "primary": "de-DE",
-  "rating": 0,
-  "ratings": 0
- },
- "drogist-ch": {
-  "country": "de",
-  "currency": "EUR",
-  "genre": "Education",
-  "icon": "",
-  "id": "6847690037",
-  "locales": {
-   "de-DE": {
-    "description": "Einmal kaufen, kein Abo. Übe für das Qualifikationsverfahren Drogist/in EFZ (CH) und die Abschlussprüfung Drogist/in (DE): am Ladentisch, Fall für Fall.\n\nRÜCKFRAGEN ZIEHEN\nEine Kundin kommt mit Halsweh. Du wählst die 3 wichtigsten von 6 Rückfragen, entscheidest zwischen Drogerie, Apotheke und sofort Arzt und erhältst Empfehlung, Zusatzverkauf, Begründung und Quelle. Jeder Fall nennt die roten Flaggen.\n\nLERNEN, WIE DIE PRÜFUNG FRAGT\n- 1100 Fragen mit Erklärung, Fehlerfalle und Quelle, geordnet nach den Bereichen der Bildungsverordnung\n- 150 Beratungsfälle (Selbstmedikation, Schönheit, Sachpflege)\n- 120 Drogen- und Wirkstoffkarten mit lateinischem Namen, Inhaltsstoffen und Abgabekategorie\n- 80 Rechenaufgaben: Verdünnung, Tinktur, Prozentgehalt, Kalkulation\n- 60 Fachgespräch-Karten für die mündliche Prüfung\n- 36 Kurzlektionen und 20 Prüfungssätze (CH: 2 x 90 Minuten, DE: drei Prüfungsteile)\n- Fehlerliste mit Wiederholung, Notenschätzung und Hinweis, was noch fehlt\n\nOFFEN OHNE KAUF\n50 Fragen, 5 Beratungsfälle, 10 Drogenkarten, 1 Prüfungssatz, 5 Rechenaufgaben, 3 Fachgespräche und 3 Lektionen. Mit Plus schaltest du alles frei, einmalig, ohne Abo. Familienfreigabe ist aktiv.\n\nOHNE KONTO, OFFLINE\nKein Konto, keine Werbung. Fortschritt nur auf deinem Gerät. Erinnerung bis zur Prüfung, Widget mit QV-Countdown.\n\nUnabhängige Lern-App. Nicht mit einer Berufsorganisation oder Prüfungsstelle verbunden. Alle Fragen, Fälle und Erklärungen sind eigene Texte, keine Prüfungsfragen. Prüfungswissen, ersetzt keine Fachberatung; Prozentwerte und Noten sind Übungsergebnisse und Schätzungen, keine Prüfungsergebnisse. Rechtsstand: siehe Datum in den Lektionen. Prüfungsdaten und Anforderungen immer bei der zuständigen Stelle prüfen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://apps.baytech.nl/drogist-ch/",
-    "name": "Drogist EFZ – Salvira",
-    "promo": "1100 Fragen, 150 Beratungsfälle und 20 Prüfungssätze für die Drogist/in-Prüfung in CH und DE. Eigene Texte mit Quelle. Ohne Konto, offline nutzbar.",
-    "shots": [],
-    "subtitle": "QV-Fragen & Beratungsfälle"
-   }
-  },
-  "price": 0,
-  "primary": "de-DE",
   "rating": 0,
   "ratings": 0
  }

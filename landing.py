@@ -130,9 +130,15 @@ def fetch(src, ids=None):
     sys.path.insert(0, f"{src}/tools")
     import asc_pub
     apps = json.load(open("landing/apps.json")) if ids else {}
-    for a in asc_pub.get("/apps?limit=200&fields[apps]=name,primaryLocale")["data"]:
-        if ids and a["id"] not in ids:
-            continue
+    # Given ids are asked one by one: the list stops at 200 of 340+ apps, and the key has 3600 calls an hour for everything.
+    if ids:
+        listed = (asc_pub.get(f"/apps/{i}?fields[apps]=name,primaryLocale")["data"] for i in sorted(ids))
+    else:
+        listed, u = [], "/apps?limit=200&fields[apps]=name,primaryLocale"
+        while u:
+            r = asc_pub.get(u)
+            listed, u = listed + r["data"], r.get("links", {}).get("next")
+    for a in listed:
         v = asc_pub.get(f"/apps/{a['id']}/appStoreVersions?filter[platform]=IOS&filter[appStoreState]=READY_FOR_SALE&limit=1")["data"]
         if not v:
             continue
@@ -161,7 +167,8 @@ def fetch(src, ids=None):
         country = COUNTRY.get(slug, LOC.get(pl, LOC["en-GB"])[2])
         r = json.loads(get(f"https://itunes.apple.com/lookup?id={a['id']}&country={country}"))["results"]
         r = r[0] if r else {}
-        apps[slug] = {"id": a["id"], "primary": pl, "country": country, "genre": r.get("primaryGenreName", ""),
+        apps[slug] = {"id": a["id"], "version": v[0]["attributes"]["versionString"],  # tools/web_sayfa.py: page is stale when the live one differs
+                      "primary": pl, "country": country, "genre": r.get("primaryGenreName", ""),
                       "price": r.get("price", 0), "currency": r.get("currency", ""), "icon": r.get("artworkUrl512", ""),
                       "rating": round(r.get("averageUserRating", 0), 2), "ratings": r.get("userRatingCount", 0), "locales": locs}
         if a["id"] in OWN:
