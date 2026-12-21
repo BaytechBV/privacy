@@ -201,8 +201,8 @@ def bullets(text):
     return [x[2:].strip() for x in text.split("\n") if x[:2] in ("- ", "• ", "– ")][:5]
 
 
-def save_img(url, path, w, h):
-    if not os.path.exists(path):
+def save_img(url, path, w, h, fresh=False):
+    if fresh or not os.path.exists(path):
         open(path, "wb").write(get(url.replace("{w}", str(w)).replace("{h}", str(h)).replace("{f}", "jpg")))
 
 
@@ -243,9 +243,9 @@ def build(only=None):
             play = android_privacy.play_url(rs) if rs in android_privacy.PLAY else None  # live on Google Play too
             shots = m["shots"] or a["locales"].get(a["primary"], {}).get("shots", [])
             for i, url in enumerate(shots, 1):
-                save_img(url, f"{out}{i}.jpg", 450, 978)
+                save_img(url, f"{out}{i}.jpg", 450, 978, only)  # one app = refresh: the store may have new screenshots
             if a["icon"]:
-                save_img(re.sub(r"/\d+x\d+bb\.\w+$", "/{w}x{h}bb.{f}", a["icon"]), f"{out}icon.jpg", 128, 128)
+                save_img(re.sub(r"/\d+x\d+bb\.\w+$", "/{w}x{h}bb.{f}", a["icon"]), f"{out}icon.jpg", 128, 128, only)
             h1 = c.get("h1") or m["name"]
             lead = c.get("lead") or " ".join(x if x[-1:] in ".!?" else x + "." for x in (m["subtitle"], m["promo"]) if x)
             title = c.get("title") or (f"{m['name']} – {m['subtitle']}" if m["subtitle"] else m["name"])
