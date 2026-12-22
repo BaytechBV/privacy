@@ -31,7 +31,8 @@ RTL = {"ar", "he", "ur"}
 OWN = {"6816174717": ("tingir", "https://utque.github.io/tingir/privacy.html", "https://utque.github.io/tingir/"),
        "6804053550": ("sohbet", "https://sohbet-trainer.web.app/privacy.html", "https://sohbet-trainer.web.app/support.html")}
 KIDS = {"tingir", "lesestart-nordic"}  # Kids category: no script at all on the page
-COUNTRY = {"fischerpruefung-at": "at", "jagdpruefung-at": "at", "lkw-theorie-at": "at"}  # home store differs from locale
+COUNTRY = {"fischerpruefung-at": "at", "jagdpruefung-at": "at", "lkw-theorie-at": "at",
+           "basistheorie-ch": "ch", "kv-ch": "ch", "elektrosauga-lt": "lt", "relvaluba-baltic": "ee", "mednieku-eksamens-lv": "lv", "abonnement-nordic": "se"}  # home store differs from locale
 # Exam apps with a web practice test (quiztest.py): repo slug → path from site root.
 TESTS = {"indfodsretsprove-dk": "da/indfodsretsprove-gratis-test/", "statsborgerprove-no": "nb/statsborgerproven-gratis-test/",
          "klein-vaarbewijs-nl": "nl/vaarbewijs-oefenen-gratis/"}

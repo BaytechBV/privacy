@@ -160,19 +160,19 @@ A: Yes, a home screen and lock screen widget shows your monthly total and the ne
 
 https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/
 
-Muistutus ennen uusiutumista. Näet, mitä maksat joka kuukausi, saat muistutuksen ennen uusiutumista ja irtisanot valmiilla kirjeellä. Ei pankkitunnuksia – kaikki pysyy iPhonessasi
+Muistutus ennen uusiutumista. Joulutarjoukset ja kokeilut uusiutuvat tammikuussa. Kokoa ne, saat muistutuksen ennen jokaista uusiutumista ja irtisanot valmiilla kirjeellä. Ei pankkitunnuksia
 
 ### Abonnementer – si opp (nb)
 
 https://apps.baytech.nl/nb/abonnementer-si-opp/
 
-Varsel før trekk og frister. Se hva du betaler hver måned, få varsel før hvert trekk og si opp med et ferdig brev. Ingen bankinnlogging – alt blir på iPhonen din
+Varsel før trekk og utgifter. Julekampanjer og prøveperioder fornyes i januar. Samle dem, få varsel før hvert trekk og si opp med et ferdig brev. Ingen bankinnlogging – alt på iPhonen din
 
 ### Prenumerationer – säg upp (sv)
 
 https://apps.baytech.nl/sv/prenumerationer-sag-upp/
 
-Påminnelse före förnyelse. Se vad du betalar varje månad, få en påminnelse före varje förnyelse och säg upp med ett färdigt brev. Ingen bankinloggning – allt stannar på din iPhone
+Koll på abonnemang & avgifter. Julerbjudanden och provperioder förnyas i januari. Samla dem, få en påminnelse före varje förnyelse och säg upp med ett färdigt brev. Ingen bankinloggning
 
 ## Ajokortti – Driving Theory B
 
@@ -183,7 +183,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.ajokort
 
 https://apps.baytech.nl/en/ajokortti-driving-theory-b/
 
-Finnish road signs, mock tests. Practise the Finnish theory test in Traficom's three-part format: 15 text questions, 50 picture tasks, 5 risk tasks. 300+ questions, each explained in English
+Finnish road signs, mock tests. Theory test 2027: an oral-test requirement set before the reform ends on 31 Dec 2026. See the changes and practise
 
 ### Ajokortti teoria – teoriakoe B (fi)
 
@@ -191,7 +191,7 @@ https://apps.baytech.nl/fi/ajokortti-teoria-harjoituskoe/
 
 Harjoittele B-ajokortin teoriakoetta kolmiosaisessa muodossa: 15 sanallista, 50 kuvatehtävää ja 5 riskitehtävää. Jokaiseen kysymykseen on selitys ja lakiviite.
 
-- Yli 300 kysymystä: 12 aihetta liikennemerkeistä ensiapuun ja vaaranhavaitsemiseen.
+- Yli 300 kysymystä: 13 aihetta liikennemerkeistä ensiapuun ja vaaranhavaitsemiseen.
 - Täysi harjoituskoe: 15 + 50 + 5 tehtävää 30 minuutin ajastimella.
 - Kuvatehtävät: Risteystilanteet ja vaaratilanteet kuvina, myös liikennemerkkihakemisto.
 - Virheet kertaukseen: Väärin menneet kysymykset palaavat, kunnes osaat ne kaksi kertaa peräkkäin.
@@ -201,7 +201,7 @@ Q: Mitä ajokortti teoriakoe B sisältää?
 A: Sovelluksen täysi harjoituskoe noudattaa Traficomin teoriakoemääräyksen rakennetta: 15 sanallista kysymystä, 50 kuvatehtävää ja 5 riskitehtävää, aikaa 30 minuuttia.
 
 Q: Kuinka monta kysymystä sovelluksessa on?
-A: Yli 300 kysymystä 12 aiheesta. Jokaiseen on selitys ja lakiviite.
+A: Yli 300 kysymystä 13 aiheesta. Jokaiseen on selitys ja lakiviite.
 
 Q: Ovatko kysymykset virallisia koekysymyksiä?
 A: Eivät ole. Kysymykset ja kuvat ovat sovelluksen omia ja perustuvat tieliikennelakiin 729/2018, joten tulos on suuntaa antava. Sovellus ei liity Traficomiin tai muihin viranomaisiin.
@@ -222,9 +222,9 @@ A: Kyllä. Liikennemerkit, etuajo-oikeus, merkkihakemisto, risteys- ja vaaraharj
 
 https://apps.baytech.nl/sv/korkortsteori-finland/
 
-Teoriprov B – på svenska. Öva teoriprovet i Traficoms tredelade format: 15 textfrågor, 50 bilduppgifter och 5 riskuppgifter. Över 300 frågor med förklaring och lagrum
+Teoriprov B – på svenska. Teoriprovet 2027: ett krav på muntligt prov som ställts före reformen gäller till 31.12.2026. Se ändringarna och öva
 
-## Anhukerklar – anhuker G11
+## Anhukerklar – anhukerkurs G11
 
 App Store: https://apps.apple.com/app/id6825875056
 Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.anhukerklar
@@ -233,21 +233,21 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.anhuker
 
 https://apps.baytech.nl/da/lyftklar-anhuggerkursus/
 
-Teori til anhugning og kran. Øv teorien til anhuggerkurset: spørgsmål med forklaring, prøver og dine fejl samlet – på dansk og uden internet
+Teori til anhugning og kran. Nyt i vinter: 25 spørgsmål om løft i kulde, is og vind – stropper i frost, sne som ekstra vægt og vindstød. Plus 196 spørgsmål til anhugger og kran. Uden internet
 
 ### Lyftklar – Anschläger & Kran (de)
 
 https://apps.baytech.nl/de/lyftklar-anschlager-kran/
 
-Kranschein-Theorie üben. Übe die Theorie für Anschläger und Kranführer: Fragen mit Erklärung, Prüfungssimulation und deine Fehler an einem Ort – offline
+Kranschein-Theorie üben. Neu im Winter: 25 Fragen zum Heben bei Kälte, Eis und Wind – Anschlagmittel bei Frost, Schnee als Zusatzgewicht, Böen. Dazu 196 Fragen für Anschläger und Kran
 
 ### Lyftklar – taakankiinnitys (fi)
 
 https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/
 
-Taakankiinnitys ja nosturit. Harjoittele taakankiinnityksen teoriaa: kysymykset selityksineen, koeharjoitukset ja virheiden kertaus – suomeksi ja ilman nettiä
+Taakankiinnitys ja nosturit. Uutta talveksi: 25 kysymystä nostoista pakkasessa, jäässä ja tuulessa – liinat pakkasessa, lumi lisäpainona ja puuskat. Lisäksi 196 kysymystä. Ilman nettiä
 
-### Anhukerklar – anhuker G11 (nb)
+### Anhukerklar – anhukerkurs G11 (nb)
 
 https://apps.baytech.nl/nb/anhuker-teori/
 
@@ -280,22 +280,22 @@ A: Nei. Appen er uavhengig og ikke tilknyttet Arbeidstilsynet eller noen kurslev
 Q: Finnes det en ordliste?
 A: Ja, en ordliste med de viktigste begrepene følger med.
 
-### Lyftklar – lyftkort teori (sv)
+### Lyftklar – anhuggare & kran (sv)
 
 https://apps.baytech.nl/sv/lyftklar-lyftkort-teori/
 
-Stroppning, lyft och kran. Öva teorin för lyftkort och stroppning: frågor med förklaring, övningsprov och dina fel samlade – på svenska och utan internet
+Lyftkort: stroppning och prov. Nytt i vinter: 27 frågor om lyft i kyla, is och vind – stroppar i frost, snö som extra vikt och vindbyar. Plus 196 frågor för anhuggare och kran. Utan internet
 
-## Antincendio Pronto – Quiz
+## Antincendio Pronto – livello 2
 
 App Store: https://apps.apple.com/app/id6825875073
 Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.antincendiopronto
 
-### Antincendio Pronto – Quiz (en)
+### Antincendio Pronto – livello 2 (en)
 
 https://apps.baytech.nl/en/antincendio-pronto-quiz/
 
-Italian fire warden exam prep. Practise for the Italian fire warden exam (idoneità tecnica antincendio): 300+ questions with explanations, timed mock tests and a mistakes review. In Italian, offline
+Simulazione prova scritta VVF. Practise for the Italian fire warden exam (idoneità tecnica antincendio): 300+ questions with explanations, timed mock tests and a mistakes review. In Italian, offline
 
 ### Antincendio Pronto – livello 3 (it)
 
@@ -333,6 +333,47 @@ A: No. La versione completa è un acquisto unico che sblocca tutte le domande, l
 Q: L'app è collegata ai Vigili del Fuoco?
 A: No, è indipendente e non è collegata ai Vigili del Fuoco né ad enti di formazione. L'esame si sostiene presso il Comando VVF.
 
+## Asdruk – theorie C & D
+
+App Store: https://apps.apple.com/app/id6846821055
+
+### Asdruk – theorie C & D (nl)
+
+https://apps.baytech.nl/nl/theorie-vrachtwagen-bus-oefenen/
+
+Asdruk bereidt je voor op het theorie-examen voor vrachtwagen (C) en bus (D). Op het beginscherm is elk onderwerp een as van je voertuig: hoe beter je het kent, hoe zwaarder die as beladen is. Voor Nederland en Vlaanderen, zonder account en volledig offline.
+
+- 700 eigen vragen: Met uitleg en wetsverwijzing bij elk antwoord, voor vrachtwagen (C), bus (D) of beide. Voor Vlaanderen 560 vragen met de Wegcode.
+- 10 proefexamens: Zelfde opzet als het examen in Nederland: 65 vragen, 52 goed, met de tijd die het examen geeft. De uitslag toont je score per onderwerp.
+- 36 rekenopgaven voor rij- en rusttijden: Plan een rit volgens Verordening 561/2006 en zie hoe laat je uiterlijk moet stoppen.
+- Laden en aslasten: 24 laadopgaven: schuif de pallets op de oplegger en zie live hoe de aslasten verschuiven.
+- Lessen, borden en begrippen: 28 lessen, 90 borden en 192 begrippen, plus je fouten als PDF en een aftelling naar je examendatum.
+
+Q: Voor welk examen is de app?
+A: Voor het theorie-examen van rijbewijs C (vrachtwagen) en D (bus), in Nederland en in Vlaanderen. Het is een onafhankelijke oefenapp: niet verbonden aan het CBR of een andere examenorganisatie, en alle vragen zijn zelf geschreven.
+
+Q: Hoeveel inhoud zit erin?
+A: 700 vragen voor Nederland (560 voor Vlaanderen), 10 proefexamens, 36 rekenopgaven, 24 laadopgaven, 28 lessen, 90 borden en 192 begrippen.
+
+Q: Is er een abonnement?
+A: Nee. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.
+
+Q: Wat kan ik zonder aankoop proberen?
+A: 65 vragen, 1 volledig proefexamen, 3 rekenopgaven, 2 laadopgaven, 2 lessen, 8 borden en 15 begrippen.
+
+Q: Is mijn score in de app mijn examenuitslag?
+A: Nee, het is een oefenresultaat. Controleer de actuele examenregels altijd bij de organisatie waar je je examen boekt.
+
+## Avbelge – Avcılık Sınavı
+
+App Store: https://apps.apple.com/app/id6847442904
+
+### Avbelge – Avcılık Sınavı (tr)
+
+https://apps.baytech.nl/tr/avbelge-avcilik-sinavi/
+
+600 soru · 12 deneme. Av dönemi tarihleri, 600 soru ve 12 deneme sınavı: avcı eğitim kursu sınavına fişeklikten tur çekerek hazırlan
+
 ## BHV Klaar – Herhaling en toets
 
 App Store: https://apps.apple.com/app/id6824971613
@@ -342,7 +383,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.bhvklaa
 
 https://apps.baytech.nl/en/bhv-klaar-herhaling-en-toets/
 
-Eerste hulp en ploegleider. Practise the Dutch BHV exam and your refresher: questions with explanations, mock exams, fire classes and a certificate reminder – offline
+Eerste hulp en ploegleider. Dutch BHV exam or refresher? New: Christmas & New Year topic with 15 questions on candles, the tree and the fireworks ban. Over 170 questions, offline
 
 ### BHV Klaar – BHV examen oefenen (nl)
 
@@ -386,31 +427,31 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.babyhen
 
 https://apps.baytech.nl/da/tegnbaby-babytegn/
 
-Tegn med din baby før ordene. Lær babytegn sammen med din baby: 150 tegn med tegning og trin, en ugeplan med fem tegn og en dagbog over de første tegn – uden internet
+Tegn til tale med din baby. Nyt til jul: 10 juletegn som juletræ, gave og lys. 160 tegn med tegning og trin, en ugeplan med fem tegn og en dagbog – uden net
 
 ### Babyhender – Babyzeichen (de)
 
 https://apps.baytech.nl/de/babyhender-babyzeichen/
 
-Gebärden für dein Baby. Gebärden mit deinem Baby: 150 Zeichen mit Zeichnung und Schritten, ein Wochenplan mit fünf Gebärden und ein Tagebuch für die ersten Zeichen – offline
+Gebärden für dein Baby. Gebärden mit deinem Baby: 160 Zeichen mit Zeichnung und Schritten, ein Wochenplan mit fünf Gebärden und ein Tagebuch für die ersten Zeichen – offline
 
 ### Babyhender: Baby Sign Language (en)
 
 https://apps.baytech.nl/en/babyhender-baby-sign-language/
 
-Signs before your baby talks. Sign with your baby: 150 signs with drawings and simple steps, a week plan with five signs and a diary for the first signs – works offline
+Signs before your baby talks. Sign with your baby: 160 signs with drawings and simple steps, a week plan with five signs and a diary for the first signs – works offline
 
 ### Babyhender – vauvaviittomat (fi)
 
 https://apps.baytech.nl/fi/babyhender-vauvaviittomat/
 
-Viittomia ennen sanoja. Viito vauvan kanssa: 150 viittomaa piirroksin ja vaihein, viikko-ohjelma viidellä viittomalla ja päiväkirja ensimmäisille viittomille – ilman nettiä
+Tukiviittomat vauvalle. Viito vauvan kanssa: 160 viittomaa piirroksin ja vaihein, viikko-ohjelma viidellä viittomalla ja päiväkirja ensimmäisille viittomille – ilman nettiä
 
 ### Babyhender – babygebaren (nl)
 
 https://apps.baytech.nl/nl/babyhender-babygebaren/
 
-Gebaren voordat je baby praat. Gebaar samen met je baby: 150 gebaren met tekening en stappen, een weekplan met vijf gebaren en een dagboek voor de eerste gebaren – zonder internet
+Gebaren voordat je baby praat. Gebaar samen met je baby: 160 gebaren met tekening en stappen, een weekplan met vijf gebaren en een dagboek voor de eerste gebaren – zonder internet
 
 ### Babyhender – babytegn (nb)
 
@@ -428,7 +469,7 @@ Q: Hva er babytegn?
 A: Babytegn er enkle hverdagsgester du bruker sammen med babyen før ordene kommer. Babyhender viser hvert tegn som en tegning med tre enkle trinn.
 
 Q: Hvor mange tegn er det i appen?
-A: Det er 150 babytegn fordelt på 9 kategorier, blant annet mat, søvn, følelser og dyr.
+A: Det er 160 tegn: 150 babytegn i 9 kategorier, blant annet mat, søvn, følelser og dyr, og 10 juletegn.
 
 Q: Fra hvilken alder passer appen?
 A: Tegnene er ordnet etter alder, fra 6 til 24 måneder. Appen har også tips til foreldre om når og hvordan dere kan starte.
@@ -440,7 +481,7 @@ Q: Hva kan jeg bruke uten kjøp?
 A: 30 tegn i 3 kategorier, den første ukeplanen, dagboken og tipsene kan brukes uten kjøp.
 
 Q: Er det abonnement?
-A: Nei. Fullversjonen er et engangskjøp som låser opp alle 150 tegn, nye ukeplaner, sanger, lek og fremgang.
+A: Nei. Fullversjonen er et engangskjøp som låser opp alle tegn, nye ukeplaner, sanger, lek og fremgang.
 
 Q: Virker appen uten nett?
 A: Ja, appen virker uten nett og du trenger ingen konto.
@@ -449,7 +490,161 @@ A: Ja, appen virker uten nett og du trenger ingen konto.
 
 https://apps.baytech.nl/sv/babyhender-babytecken/
 
-Tecken med bebisen före orden. Teckna med din bebis: 150 tecken med teckning och steg, en veckoplan med fem tecken och en dagbok för de första tecknen – utan internet
+Tecken som stöd för bebisen. Nytt till jul: 10 jultecken som julgran, julklapp och ljus. 160 tecken med ritning och steg, en veckoplan med fem tecken och en dagbok – utan internet
+
+## Basistheorie 2027 Schweiz
+
+App Store: https://apps.apple.com/app/id6847526447
+
+### Basistheorie 2027 Schweiz (de)
+
+https://apps.baytech.nl/de/basistheorie-lernen/
+
+Übe die Basistheorie für die Kategorien B, A1 und A im Format 2027, auf Deutsch oder Französisch. Ein Sprachregler zeigt dir die Fachwörter auf Albanisch, Portugiesisch, Türkisch oder BKS.
+
+- 12 Prüfungssimulationen: Je 55 Fragen und ohne Sprachhilfe. Danach siehst du, welches Thema noch schwach ist.
+- Sprachregler: Schiebe die Frage Begriff für Begriff von deiner Sprache zur Prüfungssprache: Albanisch, Portugiesisch, Türkisch oder Bosnisch/Kroatisch/Serbisch.
+- 600 Fragen in 14 Themen: Dazu 42 Lektionen und 220 Signale und Markierungen, auch zu neuen Themen 2027 wie Fahrassistenz.
+- Ohne Konto, ohne Internet: Keine Werbung, und dein Fortschritt bleibt auf deinem Gerät.
+- Einmal zahlen, kein Abo: Der Einmalkauf öffnet alles und funktioniert mit Familienfreigabe.
+
+Q: Was ist in der App drin?
+A: 600 Fragen, 12 Prüfungssimulationen, 42 Lektionen, 220 Signale und Markierungen und 1000 Wörter mit Beispielsatz.
+
+Q: Wie läuft die Prüfungssimulation ab?
+A: Du beantwortest 55 Fragen ohne Sprachregler. Das Ergebnis ist ein Übungsergebnis; Ablauf und Prüfungssprachen können je nach Kanton abweichen.
+
+Q: Benötige ich für die Nutzung eine Internetverbindung?
+A: Nein, die App funktioniert vollständig offline und benötigt weder ein Benutzerkonto noch eine Internetverbindung.
+
+Q: Ist die App ein Abo?
+A: Nein. Du zahlst einmal, der Kauf öffnet alles und funktioniert mit Familienfreigabe.
+
+Q: Sind das die offiziellen Prüfungsfragen?
+A: Nein. Die App ist unabhängig und mit keiner Behörde verbunden. Alle Fragen sind eigene Arbeit und stammen nicht aus dem Prüfungskatalog.
+
+Q: Welche Inhalte sind ohne Kauf nutzbar?
+A: Zu Beginn stehen 55 Fragen, 1 Prüfungssimulation, 4 Lektionen, 20 Signale sowie 100 Wörter ohne Kauf zur Verfügung.
+
+### Théorie CH 2027 (fr)
+
+https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/
+
+Préparez la théorie de base du permis d'élève (catégories B, A1 et A) au format 2027. 600 questions rédigées par nos soins, en français ou en allemand, et 12 examens blancs de 55 questions.
+
+- 600 questions en 14 thèmes: Des règles de base aux aides à la conduite. Chaque question a sa source et sa date de contrôle.
+- 12 examens blancs: 55 questions chacun, sans curseur de langue. Ensuite, vous voyez quel thème reste faible.
+- Curseur de langue: Les termes techniques s'affichent en albanais, portugais, turc ou bosniaque/croate/serbe, puis passent peu à peu à la langue de l'examen.
+- Leçons, signaux et vocabulaire: 42 leçons, 220 signaux et marquages dessinés et 1000 mots avec exemple de phrase.
+- Sans compte, sans connexion: Pas de publicité, et votre progression reste sur votre appareil.
+
+Q: Que contient l'application ?
+A: 600 questions, 12 examens blancs de 55 questions, 42 leçons, 220 signaux et marquages et 1000 mots de vocabulaire.
+
+Q: Comment se passent les examens blancs ?
+A: Vous répondez à 55 questions sans le curseur de langue. C'est un résultat d'entraînement ; le déroulement de l'examen peut varier selon le canton.
+
+Q: L'application fonctionne-t-elle sans internet ?
+A: Oui, sans connexion et sans compte. Votre progression reste sur votre appareil.
+
+Q: Quel est le modèle de paiement pour accéder à tout le contenu ?
+A: L'accès complet s'obtient via un achat unique, sans abonnement, qui débloque tout le contenu et fonctionne avec le Partage familial.
+
+Q: Est-ce une application officielle ?
+A: Non, c'est une app d'entraînement indépendante, liée à aucune autorité. Les questions ne viennent pas du catalogue d'examen et l'app ne remplace pas l'auto-école.
+
+Q: Que puis-je tester avant de procéder à l'achat complet ?
+A: Vous pouvez commencer sans achat avec 55 questions, 1 examen blanc, 4 leçons, 20 signaux et 100 mots de vocabulaire.
+
+### Basistheorie 2027 Švicarska (hr)
+
+https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/
+
+Pripremite se za Basistheorie (kategorije B, A1 i A) u formatu 2027. Pitanja su na njemačkom ili francuskom, a stručne izraze vidite na bosanskom/hrvatskom/srpskom.
+
+- Klizač jezika: Pitanje se mijenja pojam po pojam s vašeg jezika na jezik ispita, od jednostavnih riječi do stručnih izraza.
+- 600 vlastitih pitanja: 14 tema: pravila, znakovi, prednost prolaska, brzina i nove teme 2027. poput sustava za pomoć vozaču.
+- 12 probnih ispita: Svaki ima 55 pitanja, bez klizača jezika. Nakon ispita vidite koja je tema još slaba.
+- 42 lekcije i 1000 riječi: Kratke kartice, 220 znakova i oznaka te rječnik s primjerima rečenica na vašem jeziku.
+- Bez interneta i računa: Nema reklama, a napredak ostaje na vašem uređaju.
+
+Q: Što aplikacija sadrži?
+A: 600 pitanja u 14 tema, 12 probnih ispita, 42 lekcije, 220 znakova i oznaka te 1000 riječi.
+
+Q: Kako izgleda probni ispit?
+A: Odgovarate na 55 pitanja bez klizača jezika. Rezultat je rezultat vježbe; tijek ispita može se razlikovati po kantonima.
+
+Q: Radi li aplikacija bez interneta?
+A: Da, bez interneta i bez računa. Napredak ostaje na vašem uređaju.
+
+Q: Je li potrebna pretplata?
+A: Ne. Cijeli sadržaj otključava jednokratna kupnja, koja radi i uz Obiteljsko dijeljenje.
+
+Q: Je li ovo službena aplikacija?
+A: Ne, aplikacija je neovisna i nije povezana ni s jednom institucijom. Pitanja su naš rad i ne potječu iz ispitnog kataloga.
+
+Q: Što mogu isprobati bez kupnje?
+A: 55 pitanja, 1 ispit, 4 lekcije, 20 znakova i 100 riječi.
+
+### Basistheorie 2027 Suíça (pt)
+
+https://apps.baytech.nl/pt/teoria-carta-conducao-suica/
+
+Prepare-se para o exame teórico de base da carta de aprendizagem (Lernfahrausweis), categorias B, A1 e A, no formato de 2027. As perguntas estão em alemão ou francês, com os termos técnicos em português.
+
+- 12 exames simulados: 55 perguntas cada, sem o seletor de língua. No fim vê que tema ainda está fraco.
+- Seletor de língua: A pergunta muda termo a termo do português para a língua do exame, primeiro as palavras simples, por fim os termos técnicos.
+- 600 perguntas em 14 temas: Mais 42 lições, 220 sinais e marcas rodoviárias e 1000 palavras com frase de exemplo.
+- Lista de erros: Mostra se não sabe a regra ou se só não percebeu a língua. As perguntas voltam ao fim de 1, 3, 7 e 14 dias.
+- Sem conta e sem internet: Sem publicidade, e o seu progresso fica no aparelho.
+
+Q: O que inclui a aplicação?
+A: Inclui 600 perguntas organizadas em 14 temas, 12 exames simulados, 42 lições, 220 sinais rodoviários e 1000 palavras de vocabulário.
+
+Q: Como funciona o exame simulado?
+A: Responde a 55 perguntas sem o seletor de língua. É um resultado de treino; o exame pode variar conforme o cantão.
+
+Q: Preciso de internet para estudar?
+A: Não. A app funciona sem internet e sem conta, e o progresso fica no aparelho.
+
+Q: É preciso uma subscrição?
+A: Não. Pode começar sem compra com 55 perguntas e 1 exame; o percurso completo é uma compra única.
+
+Q: Esta aplicação é oficial?
+A: Não, é uma ferramenta de treino independente. Não está ligada a autoridades, não realiza exames e não substitui a escola de condução.
+
+Q: As perguntas são as mesmas do exame oficial?
+A: Não, todas as perguntas, lições e explicações são trabalho próprio da aplicação e não provêm do catálogo oficial do exame.
+
+### Basistheorie 2027 İsviçre (tr)
+
+https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/
+
+İsviçre öğrenci ehliyeti (Lernfahrausweis) temel teori sınavına 2027 biçiminde hazırlanın. Sorular Almanca ya da Fransızca, teknik terimler Türkçe.
+
+- 600 özgün soru: 14 konuda, her sorunun kaynağı ve kontrol tarihiyle.
+- 12 deneme sınavı: Her biri 55 soru. Denemeden sonra hangi konunun zayıf kaldığını görürsünüz.
+- 42 ders ve 220 işaret: Kısa kartlarla dersler, temiz çizimlerle işaretler ve yer işaretleri.
+- Dil sürgüsü: Soru, Türkçeden sınav diline terim terim değişir: önce basit kelimeler, en sonda teknik terimler.
+- Tek ödeme, abonelik yok: Reklam ve hesap yok, internet gerekmez. Aile Paylaşımı ile çalışır.
+
+Q: Uygulama hangi sınava hazırlıyor?
+A: İsviçre öğrenci ehliyeti (Lernfahrausweis) için temel teori sınavına, B, A1 ve A kategorilerinde.
+
+Q: İçinde neler var?
+A: 600 soru, 55 soruluk 12 deneme, 42 ders, 220 işaret ve yer işareti ve 1000 kelimelik sözlük.
+
+Q: Sorular Türkçe mi?
+A: Sorular Almanca ya da Fransızca. Sorulardaki teknik terimleri Türkçe görürsünüz.
+
+Q: İnternet gerekiyor mu?
+A: Hayır. İnternet ve hesap gerekmez, ilerlemeniz cihazınızda kalır.
+
+Q: Abonelik var mı?
+A: Hayır. 55 soru, 1 deneme ve 4 dersle satın almadan başlarsınız; tam sürüm tek seferlik satın alımdır.
+
+Q: Uygulama resmî mi?
+A: Hayır, bağımsız bir alıştırma uygulamasıdır ve hiçbir kurumla bağlantısı yoktur. Sorular sınav kataloğundan alınmamıştır.
 
 ## Bilboka – Car Service Log
 
@@ -459,19 +654,19 @@ App Store: https://apps.apple.com/app/id6824187117
 
 https://apps.baytech.nl/da/bilbogen-syn-og-service/
 
-Servicebog, dæk og opladning. Pigdæk er tilladt fra 1. november. Bilbogen viser næste syn, hvornår dækskiftet passer, og hvad bilen koster – uden konto, alt på telefonen
+Servicebog, dæk og opladning. Næste syn, dækskift og hvad bilen har kostet samlet ét sted. Bilbogen minder dig om fristen i god tid – styr på bilregnskabet til nytår
 
 ### Bilboka – Car Service Log (en)
 
 https://apps.baytech.nl/en/bilboka-car-service-log/
 
-Inspection, tyres, fuel & EV. Your next periodic inspection from the official Nordic rule, tyre changes in the right season and a service history for the buyer as a PDF. No account, all on your phone
+Inspection, tyres, fuel & EV. Next inspection, tyre hotel and what the car has cost in one place. Bilboka reminds you before each deadline – tidy car accounts for the New Year
 
 ### Autokirja – katsastus (fi)
 
 https://apps.baytech.nl/fi/autokirja-katsastus/
 
-Huollot, tankkaus ja renkaat. Talvirenkaat vaaditaan 1.11.–31.3. kelin niin vaatiessa. Autokirja näyttää, milloin renkaanvaihto koskee sinua, seuraavan katsastuksen ja auton kulut
+Huollot, tankkaus ja renkaat. Seuraava katsastus, renkaanvaihto ja auton kulut yhdessä paikassa. Autokirja muistuttaa ennen määräpäivää – autokulut järjestyksessä vuodenvaihteeseen
 
 ### Bilboka – EU-kontroll og dekk (nb)
 
@@ -507,7 +702,17 @@ A: Én bil, logg, kvitteringer, EU-kontroll, dekkvarsel og sikkerhetskopi kan br
 
 https://apps.baytech.nl/sv/bilboken-besiktning-dack/
 
-Servicebok, tankning, laddning. Vinterdäck krävs från 1 december vid vinterväglag. Bilboken visar när däckbytet gäller dig, nästa besiktning och vad bilen kostar
+Servicebok, tankning, laddning. Nästa besiktning, däckbyte och vad bilen har kostat på ett ställe. Bilboken påminner innan fristen går ut – ordning på bilen inför nya året
+
+## Blendenwert – MTR Staatsexamen
+
+App Store: https://apps.apple.com/app/id6847646885
+
+### Blendenwert – MTR Staatsexamen (de)
+
+https://apps.baytech.nl/de/blendenwert-mtr-staatsexamen/
+
+MTRA Prüfung · Strahlenschutz. Staatsexamen 2027: 750 Fragen, 60 Fallaufgaben und 12 Probeklausuren für beide Aufsichtsarbeiten. Dazu Einstell-Übungen, in denen du die Blende selbst setzt
 
 ## Bloedmaatje – donorlogboek
 
@@ -518,19 +723,19 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.bloedma
 
 https://apps.baytech.nl/da/bloedmaatje-bloddonor/
 
-Log dine bloddonationer
+Hvornår må jeg give blod igen?. Jul og nytår: se om 24.–26. og 31. december og 1. januar falder i din ventetid. Med nedtælling, påmindelse og alle dine donationer i én liste
 
 ### Bloedmaatje – donorlogboek (en)
 
 https://apps.baytech.nl/en/bloedmaatje-donorlogboek/
 
-Blood donation tracker
+Blood donation tracker. Christmas and New Year: see if 24–26 and 31 December and 1 January fall inside your waiting time. With a countdown, reminder and your donation history
 
 ### Bloedmaatje – verenluovutus (fi)
 
 https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/
 
-Seuraa luovutuksiasi
+Seuraa luovutuksiasi. Joulu ja uusivuosi: näe, osuvatko 24.–26.12., 31.12. ja 1.1. odotusaikaasi. Mukana lähtölaskenta, muistutus ja kaikki luovutuksesi listana
 
 ### Bloedmaatje – donorlogboek (nl)
 
@@ -572,13 +777,13 @@ A: Nee, de app is onafhankelijk en niet verbonden aan Sanquin. Hij maakt ook gee
 
 https://apps.baytech.nl/nb/bloedmaatje-blodgiver/
 
-Logg blodgivningene dine
+Når kan jeg gi blod igjen?. Jul og nyttår: se om 24.–26. og 31. desember og 1. januar faller i ventetiden din. Med nedtelling, påminnelse og alle givningene dine i én liste
 
 ### Bloedmaatje – blodgivning (sv)
 
 https://apps.baytech.nl/sv/bloedmaatje-blodgivning/
 
-Logga dina blodgivningar
+När får jag ge blod igen?. Jul och nyår: se om 24–26 och 31 december och 1 januari hamnar i din väntetid. Med nedräkning, påminnelse och alla dina givningar i en lista
 
 ## Brummiklar – Lkw-Führerschein
 
@@ -626,9 +831,9 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.forarin
 
 https://apps.baytech.nl/en/baatkorkort-boat-licence-se/
 
-Swedish boating theory & test. Study this winter, go boating in spring: 612 explained questions and 96 chart tasks
+Swedish boating theory & test. Study this winter, go boating in spring: 612 explained questions and 96 chart tasks. Try a sample first; one purchase unlocks everything
 
-### Båtkörkort – Förarintyg 2026 (sv)
+### Båtkörkort – Förarintyg 2027 (sv)
 
 https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/
 
@@ -664,69 +869,73 @@ A: Nej, frågorna är skrivna av oss och appen har ingen koppling till Nämnden 
 Q: Vilka språk finns?
 A: Allt innehåll finns på svenska och engelska.
 
-## Caccia alle Targhe
+## CAP Boulanger – Fournil
 
-App Store: https://apps.apple.com/app/id6824629769
+App Store: https://apps.apple.com/app/id6841048274
 
-### Caccia alle Targhe (de)
+### CAP Boulanger – Fournil (fr)
 
-https://apps.baytech.nl/de/caccia-alle-targhe/
+https://apps.baytech.nl/fr/cap-boulanger-revision/
 
-Kennzeichen-Spiel für Reisen. Das Spiel für die Autofahrt: Kennzeichen sammeln – italienische Provinzen, Schweizer Kantone, französische Départements und Länder – und die Familie herausfordern
+Révise le CAP Boulanger en candidat libre, en reconversion ou en apprentissage : 1 000 QCM expliqués et 40 sujets types chronométrés. Tout le programme y est, des matières premières à la gestion.
 
-### Caccia alle Targhe (en)
+- 1 000 QCM expliqués: Des questions rédigées par nos soins, réparties en 10 thèmes, chacune avec son explication.
+- 60 fiches techniques: Ingrédients en pourcentages boulanger, pesées, diagramme de panification et points critiques.
+- 120 calculs de boulanger: Température de base, hydratation, pesée, levure, coût matière et mise à l'échelle d'une commande.
+- 40 sujets types: L'écrit de l'EP1 en 2 heures et l'écrit de 30 minutes de l'EP2, chronométrés.
+- Hors ligne, sans compte: Pas de publicité, et des explications à écouter avant ta nuit de fournil.
 
-https://apps.baytech.nl/en/caccia-alle-targhe/
+Q: Quels thèmes sont abordés dans l'application ?
+A: L'application couvre tout le programme : matières premières, pétrissage, fermentation, façonnage, cuisson, viennoiserie, sciences appliquées, gestion et prévention santé environnement.
 
-Licence plate road trip game. The car-trip game: spot Italian province codes, special plates and foreign countries, fill in the map and challenge the family
+Q: Puis-je m'entraîner en conditions chronométrées ?
+A: Oui, avec 40 sujets types : l'écrit de l'EP1 en 2 heures et l'écrit de 30 minutes de l'EP2.
 
-### Caccia alle Targhe (fr)
+Q: L'application fonctionne-t-elle sans connexion internet ?
+A: Oui, elle fonctionne hors ligne, sans compte et sans publicité.
 
-https://apps.baytech.nl/fr/caccia-alle-targhe/
+Q: Y a-t-il un abonnement ?
+A: Non, la version complète est un achat unique. Sans achat, tu as 80 questions, 5 fiches techniques, 10 calculs et 2 sujets.
 
-Jeu de plaques en voyage. Le jeu des trajets en voiture : repérez les départements, les cantons suisses, les provinces italiennes et les pays étrangers, puis défiez la famille
+Q: L'application est-elle officielle ?
+A: Non, elle est indépendante et non affiliée à l'Éducation nationale. Le déroulement et la notation de l'examen sont fixés par les textes et le jury de ton académie.
 
-### Caccia alle Targhe (it)
+Q: Les valeurs des calculs sont-elles à appliquer telles quelles ?
+A: Non. Les valeurs de base, comme la température de base, sont des repères à ajuster selon ton matériel et ton formateur.
 
-https://apps.baytech.nl/it/gioco-targhe-auto-viaggio/
+## CAP MV – Maintenance véhicules
 
-Caccia alle Targhe è il gioco per i passeggeri durante i viaggi in auto: raccogli le province italiane, le targhe speciali e i paesi stranieri.
+App Store: https://apps.apple.com/app/id6842477946
 
-- Province e mappa: Tutte le sigle per regione, con una mappa che si colora.
-- Targhe speciali ed estere: CD, EE, VF, Polizia, Carabinieri e le sigle dei paesi.
-- Sfida in famiglia: Più giocatori, punti e classifica; le targhe rare valgono di più.
-- Medaglie e quiz: Medaglie per regioni, province e paesi, e quiz delle sigle.
-- Offline, senza pubblicità: Senza account; si salvano solo le sigle, mai numeri di targa completi.
+### CAP MV – Maintenance véhicules (fr)
 
-Q: Come si gioca?
-A: Durante il viaggio digiti o scegli la sigla della targa che vedi e confermi con «Trovata!» in un tocco.
+https://apps.baytech.nl/fr/cap-maintenance-vehicules/
 
-Q: Quali targhe posso raccogliere?
-A: Le province italiane, le targhe speciali come CD, EE, VF, CRI, Polizia, Carabinieri ed Esercito e le sigle dei paesi esteri.
+Révise ton CAP Maintenance des véhicules, option véhicules légers, thème par thème. Pour le candidat libre, l'apprenti ou le lycéen pro.
 
-Q: Si può giocare in più persone?
-A: Sì, con punti e classifica. Senza acquisto si può giocare in due; con l'acquisto fino a sei giocatori.
+- 950 QCM expliqués: Dix thèmes, du moteur au freinage en passant par les véhicules électriques et hybrides.
+- 100 gammes d'entretien (EP1): Préparation, étapes, points de contrôle, valeurs usuelles et conseil au client.
+- 80 cas de diagnostic (EP2): Place les pointes du multimètre sur le schéma, lis la tension et trouve la panne.
+- 24 sujets blancs: Pour l'EP1, l'EP2, la PSE et les maths-sciences.
+- Suivi jusqu'à l'épreuve: Un voyant par thème : allumé, à revoir ; éteint, prêt. Avec rappel et décompte.
 
-Q: Chi deve giocare?
-A: Il gioco è per i passeggeri, non per chi guida.
+Q: Que contient l'application ?
+A: Avec CAP MV Plus : 950 QCM, 100 gammes d'entretien, 80 diagnostics, 300 questions d'oral, 120 fiches, 120 exercices et 24 sujets blancs.
 
-Q: Salva le targhe complete?
-A: No, si salvano solo sigle (provincia, paese, categoria), mai numeri di targa completi.
+Q: Y a-t-il des sujets blancs ?
+A: Oui, 24 sujets blancs pour l'EP1, l'EP2, la PSE et les maths-sciences. Le déroulement réel dépend des textes en vigueur et de ton jury.
 
-Q: Funziona offline?
-A: Sì, funziona offline, senza account e senza pubblicità.
+Q: L'application fonctionne-t-elle sans internet ?
+A: Oui, hors ligne et sans compte. Ta progression reste sur ton iPhone.
 
-Q: Cosa posso usare senza acquisto?
-A: Le province italiane, un viaggio e due giocatori.
+Q: Comment fonctionne l'accès au contenu ?
+A: 70 QCM, 8 gammes, 6 diagnostics et 2 sujets blancs sont inclus sans abonnement. CAP MV Plus, annuel ou mensuel, ouvre tout le reste.
 
-Q: Serve un abbonamento?
-A: No. Un acquisto unico sblocca targhe speciali, paesi esteri, viaggi illimitati, il quiz e i pacchetti con i cantoni svizzeri e i dipartimenti francesi. Nessun abbonamento.
+Q: L'application est-elle officielle ?
+A: Non, CAP MV est une application indépendante sans lien avec un organisme certificateur ; les contenus sont rédigés par nos soins.
 
-### Caccia alle Targhe (pl)
-
-https://apps.baytech.nl/pl/caccia-alle-targhe/
-
-Gra w tablice w podróży. Gra na podróż samochodem: zbieraj włoskie prowincje, kantony Szwajcarii, departamenty Francji i kody krajów, wypełniaj regiony i rywalizuj z rodziną
+Q: Comment résilier l'abonnement ?
+A: Il se renouvelle automatiquement et se résilie à tout moment dans les réglages de ton compte App Store.
 
 ## Danish Citizenship Test Prep
 
@@ -737,15 +946,15 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.indfods
 
 https://apps.baytech.nl/ar/indfodsretsprove-dk/
 
-Indfødsretsprøven والإقامة. 244 سؤالًا تدريبيًا للاختبارين الدنماركيين. الأسئلة بالدنماركية والشرح بالعربية. امتحانات تجريبية بوقت محدد وقاعدة 4 من 5 لأسئلة القيم
+Indfødsretsprøven والإقامة. 269 سؤالًا تدريبيًا للاختبارين الدنماركيين. الأسئلة بالدنماركية والشرح بالعربية. امتحانات تجريبية بوقت محدد وقاعدة 4 من 5 لأسئلة القيم
 
 ### Indfødsretsprøven 2026/2027 (da)
 
 https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/
 
-Indfødsretsprøven 2026/2027 er en uafhængig app til iPhone, iPad og Android fra Baytech BV til at øve indfødsretsprøven og medborgerskabsprøven. Den har 244 spørgsmål (148 plus 22 værdispørgsmål til indfødsretsprøven, 74 til medborgerskabsprøven), øveprøver med tid i samme format som de rigtige prøver og forklaringer på dansk, engelsk, tysk, polsk, tyrkisk og arabisk. Den virker uden internet, og alt låses op med ét køb på 129 kr uden abonnement.
+Indfødsretsprøven 2026/2027 er en uafhængig app til iPhone, iPad og Android fra Baytech BV til at øve indfødsretsprøven og medborgerskabsprøven. Den har 269 spørgsmål (148 plus 22 værdispørgsmål til indfødsretsprøven, 74 til medborgerskabsprøven, 25 om nyere begivenheder), øveprøver med tid i samme format som de rigtige prøver og forklaringer på dansk, engelsk, tysk, polsk, tyrkisk og arabisk. Den virker uden internet, og alt låses op med ét køb på 129 kr uden abonnement.
 
-- 244 spørgsmål til begge prøver: 148 plus 22 værdispørgsmål til indfødsretsprøven og 74 til medborgerskabsprøven.
+- 269 spørgsmål til begge prøver: 148 plus 22 værdispørgsmål til indfødsretsprøven, 74 til medborgerskabsprøven og 25 om nyere begivenheder.
 - Øveprøver med tid: Samme format som de rigtige prøver: 45 spørgsmål på 45 minutter og 25 på 30 minutter.
 - Forklaring på 6 sprog: Spørgsmålene er på dansk, forklaringen kan læses på dit eget sprog.
 - Dine fejl kommer igen: Til du har svaret rigtigt 2 gange i træk.
@@ -776,7 +985,7 @@ Sammenligning med andre måder at øve på
 
 |  | Spørgsmål | Sprog | Uden internet | Pris |
 |---|---|---|---|---|
-| Denne app | 244 | Dansk; forklaring på 6 sprog | Ja | 129 kr, ét køb |
+| Denne app | 269 | Dansk; forklaring på 6 sprog | Ja | 129 kr, ét køb |
 | SIRI: læremateriale og tidligere prøver (danskogproever.dk) | Tidligere prøver + læremateriale | Dansk, også som lyd | PDF kan hentes | 0 kr |
 | Bliv Klar | 1.700+ | Dansk og engelsk | Ja | 149 kr, ét køb |
 | Nyborger | Ikke oplyst | Kun dansk | Ikke oplyst | Abonnement 149 kr/md., 499 kr/år |
@@ -788,13 +997,13 @@ Kilde: appbeskrivelser og priser i den danske App Store, tjekket 2. november 202
 
 https://apps.baytech.nl/de/danischer-einburgerungstest/
 
-Indfødsret & Daueraufenthalt. 244 Übungsfragen für beide dänischen Tests. Fragen auf Dänisch, Erklärungen auf Deutsch. Probeprüfungen mit Zeit und der 4-von-5-Werte-Regel
+Indfødsret & Daueraufenthalt. 269 Übungsfragen für beide dänischen Tests. Fragen auf Dänisch, Erklärungen auf Deutsch. Probeprüfungen mit Zeit und der 4-von-5-Werte-Regel
 
 ### Danish Citizenship Test Prep (en)
 
 https://apps.baytech.nl/en/danish-citizenship-test-prep/
 
-Danish Citizenship Test Prep is an independent app for iPhone, iPad and Android by Baytech BV for the Danish citizenship test (indfødsretsprøven) and the permanent residence test (medborgerskabsprøven). It has 244 questions (148 plus 22 values questions for the citizenship test, 74 for the residence test), timed mock tests in the real format, and explanations in English, Danish, German, Polish, Turkish and Arabic. It works offline, and one purchase of 129 DKK unlocks everything, with no subscription.
+Danish Citizenship Test Prep is an independent app for iPhone, iPad and Android by Baytech BV for the Danish citizenship test (indfødsretsprøven) and the permanent residence test (medborgerskabsprøven). It has 269 questions (148 plus 22 values questions for the citizenship test, 74 for the residence test, 25 on recent events), timed mock tests in the real format, and explanations in English, Danish, German, Polish, Turkish and Arabic. It works offline, and one purchase of 129 DKK unlocks everything, with no subscription.
 
 Q: Which tests does the app cover?
 A: Both: indfødsretsprøven (citizenship, 45 questions in 45 minutes, pass with 36 correct and at least 4 of 5 values questions) and medborgerskabsprøven (permanent residence, 25 questions in 30 minutes, pass with 20 correct).
@@ -815,7 +1024,7 @@ How it compares
 
 |  | Questions | Languages | Offline | Price |
 |---|---|---|---|---|
-| This app | 244 | Questions in Danish; explanations in 6 languages | Yes | 129 DKK, one purchase |
+| This app | 269 | Questions in Danish; explanations in 6 languages | Yes | 129 DKK, one purchase |
 | SIRI official learning material and past tests (danskogproever.dk) | Past tests + learning material | Danish, also as audio | PDF download | 0 DKK |
 | Bliv Klar | 1,700+ | Danish and English | Yes | 149 DKK, one purchase |
 | Nyborger | Not stated | Danish only | Not stated | Subscription 149 DKK/month, 499 DKK/year |
@@ -827,13 +1036,13 @@ Source: app descriptions and prices on the Danish App Store, checked 2 November 
 
 https://apps.baytech.nl/pl/test-na-obywatelstwo-danii/
 
-Indfødsret i stały pobyt. 244 pytań do obu duńskich testów. Pytania po duńsku, wyjaśnienia po polsku. Egzaminy próbne na czas z zasadą 4 z 5 pytań o wartości
+Indfødsret i stały pobyt. 269 pytań do obu duńskich testów. Pytania po duńsku, wyjaśnienia po polsku. Egzaminy próbne na czas z zasadą 4 z 5 pytań o wartości
 
 ### Danimarka Vatandaşlık Testi (tr)
 
 https://apps.baytech.nl/tr/danimarka-vatandaslik-testi/
 
-Indfødsret ve oturum sınavı. İki Danimarka sınavı için 244 alıştırma sorusu. Sorular Danca, açıklamalar Türkçe. Süreli deneme sınavları ve 5 değer sorusundan 4 kuralı
+Indfødsret ve oturum sınavı. İki Danimarka sınavı için 269 alıştırma sorusu. Sorular Danca, açıklamalar Türkçe. Süreli deneme sınavları ve 5 değer sorusundan 4 kuralı
 
 ## Delt – Split Group Expenses
 
@@ -843,19 +1052,19 @@ App Store: https://apps.apple.com/app/id6824083931
 
 https://apps.baytech.nl/da/delt-dele-udgifter-regning/
 
-Rejse, sommerhus, bofællesskab. Hvem betalte hvad, og hvem skylder hvem? Skriv udgifterne på turen eller i bofællesskabet, og gør op med så få betalinger som muligt. Uden konto
+Sommerhus: hvem skylder hvem. Juletur, julefrokost eller sommerhus med venner? Skriv hvem der betalte hvad, så viser Delt hvem der skylder hvem. Ingen konto, ingen reklamer
 
 ### Delt – Split Group Expenses (en)
 
 https://apps.baytech.nl/en/delt-split-group-expenses/
 
-Bill splitter for trips & rent. Who paid what, and who owes whom? Add the costs of a trip or a shared flat and settle up with as few payments as possible. No account needed
+Bill splitter for trips & rent. Christmas trip, Christmas party or a cabin with friends? Add who paid what and Delt shows who owes whom. No account, no ads
 
 ### Jaettu – jaa kulut ja laskut (fi)
 
 https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/
 
-Mökkireissu ja kimppakämppä. Kuka maksoi mitä ja kuka on velkaa kenelle? Lisää reissun tai kimppakämpän kulut ja selvitä ne mahdollisimman vähillä maksuilla. Ei tiliä
+Mökki: kuka on velkaa kenelle. Pikkujoulut, joulureissu tai mökki kavereiden kanssa? Lisää kuka maksoi mitäkin, niin Jaettu näyttää kuka on velkaa kenelle. Ei tiliä, ei mainoksia
 
 ### Delt – dele utgifter, regning (nb)
 
@@ -894,7 +1103,7 @@ A: Norsk, dansk, finsk og engelsk.
 
 https://apps.baytech.nl/sv/delt-dela-utgifter-notan/
 
-Resor, stuga och kollektiv. Vem betalade vad, och vem är skyldig vem? Lägg in kostnaderna för resan eller kollektivet och gör upp med så få betalningar som möjligt. Inget konto behövs
+Stugan: vem är skyldig vem. Julresa, julbord eller stuga med vänner? Lägg in vem som betalade vad, så visar Delt vem som är skyldig vem. Inget konto, ingen reklam
 
 ## Dosisklar – Drug Calculations
 
@@ -947,7 +1156,7 @@ Dose maths practice for nurses. Practise drug calculations with new numbers ever
 
 https://apps.baytech.nl/fi/dosisklar-laakelaskenta/
 
-Harjoittele lääkelaskukoetta. Harjoittele lääkelaskentaa uusilla tehtävillä joka kerta: yksiköt, infuusio ja laimennos vaihe vaiheelta. Vain koeharjoitteluun – ei kliiniseen käyttöön
+Lääkelaskut ja harjoituskoe. Harjoittele lääkelaskuja: uusia tehtäviä joka kerta – yksiköt, tippanopeus, infuusio ja laimennus ratkaisuineen. Opiskeluun, ei kliiniseen käyttöön
 
 ### Dosisklar – calcul de dose (fr)
 
@@ -965,13 +1174,23 @@ Oefen rekenen voor de zorg. Oefen medisch rekenen met steeds nieuwe opgaven: een
 
 https://apps.baytech.nl/nb/dosisklar-legemiddelregning/
 
-Øv til prøven i sykepleien. Øv medikamentregning med nye oppgaver hver gang: enheter, infusjon og fortynning med løsning trinn for trinn. Kun for eksamenstrening – ikke klinisk bruk
+Medikamentregning og oppgaver. Øv medikamentregning med nye oppgaver hver gang: enheter, infusjon og fortynning med løsning trinn for trinn. Kun for eksamenstrening – ikke klinisk bruk
 
 ### Dosisklar: läkemedelsberäkning (sv)
 
 https://apps.baytech.nl/sv/dosisklar-lakemedelsberakning/
 
 Öva inför tentan i vården. Öva läkemedelsberäkning med nya uppgifter varje gång: enheter, infusion och spädning steg för steg. Endast för tentaträning – inte för klinisk användning
+
+## Drogist EFZ – Salvira
+
+App Store: https://apps.apple.com/app/id6847690037
+
+### Drogist EFZ – Salvira (de)
+
+https://apps.baytech.nl/de/drogist-efz-salvira/
+
+QV-Fragen & Beratungsfälle. 1100 Fragen, 150 Beratungsfälle und 20 Prüfungssätze für die Drogist/in-Prüfung in CH und DE. Eigene Texte mit Quelle. Ohne Konto, offline nutzbar
 
 ## Duelighedsbevis: Boat Licence
 
@@ -1032,31 +1251,31 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.enummer
 
 https://apps.baytech.nl/da/e-numre-e-tjek/
 
-Scan indhold, forstå stofferne. Ret kameraet mod ingredienslisten og se med det samme, hvad hvert E-nummer er. Alle 339 tilsætningsstoffer på EU's liste, med kilder. Virker uden internet
+Scan offline, uden konto. Ret kameraet mod ingredienslisten og se med det samme, hvad hvert E-nummer er. Alle 339 tilsætningsstoffer på EU's liste, med kilder. Virker uden internet
 
 ### E-Check – Zusatzstoffe (de)
 
 https://apps.baytech.nl/de/e-check-zusatzstoffe/
 
-Zutaten scannen & verstehen. Kamera auf die Zutatenliste halten und sofort sehen, was jede E-Nummer ist. Alle 339 Zusatzstoffe der EU-Liste, mit Quellen. Funktioniert ohne Internet
+Vegan & Zutaten, ohne Konto. Kamera auf die Zutatenliste halten und sofort sehen, was jede E-Nummer ist. Alle 339 Zusatzstoffe der EU-Liste, mit Quellen. Funktioniert ohne Internet
 
 ### E-numbers – E-koll (en)
 
 https://apps.baytech.nl/en/e-numbers-e-koll/
 
-Scan labels, know additives. Point the camera at the ingredients list and see straight away what every E-number is. All 339 additives on the EU list, with sources. Works offline
+Additives offline, no account. Point the camera at the ingredients list and see straight away what every E-number is. All 339 additives on the EU list, with sources. Works offline
 
 ### E-koodit – lisäaineet (fi)
 
 https://apps.baytech.nl/fi/e-koodit-lisaaineet/
 
-Skannaa ainesosat, ymmärrä. Osoita kameralla ainesosaluetteloa ja näe heti, mikä kukin E-koodi on. Kaikki EU:n luettelon 339 lisäainetta lähteineen. Toimii ilman nettiä
+Lisäaineet offline, ei tiliä. Osoita kameralla ainesosaluetteloa ja näe heti, mikä kukin E-koodi on. Kaikki EU:n luettelon 339 lisäainetta lähteineen. Toimii ilman nettiä
 
 ### E-nummer – E-koll (nb)
 
 https://apps.baytech.nl/nb/e-nummer-e-koll/
 
-Skann innhold, forstå stoffene. Rett kameraet mot ingredienslisten og se med en gang hva hvert E-nummer er. Alle 339 tilsetningsstoffene på EUs liste, med kilder. Virker uten internett
+E-stoffer offline, uten konto. Rett kameraet mot ingredienslisten og se med en gang hva hvert E-nummer er. Alle 339 tilsetningsstoffene på EUs liste, med kilder. Virker uten internett
 
 ### E-nummer – E-koll (sv)
 
@@ -1090,6 +1309,105 @@ A: Ja, texten läses direkt på din iPhone, även utan internet.
 
 Q: Kostar den något per månad?
 A: Full version är ett engångsköp, ingen prenumeration. Utan köp får du 5 skanningar per dag samt sök och fakta om alla tillsatser, grupper och guider.
+
+## Elsősegély vizsga – Mentőlap
+
+App Store: https://apps.apple.com/app/id6846743291
+
+### Elsősegély vizsga – Mentőlap (hu)
+
+https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/
+
+A Mentőlap a B kategóriás közúti elsősegélynyújtó vizsgára készít fel: a főképernyő egy nyitott autós elsősegélydoboz, 12 rekesz 12 témakör. Magyarul, internet és fiók nélkül, egyszeri vásárlással.
+
+- 600 saját kérdés: Magyarázattal és forrásmegjelöléssel; hibás kérdést a „Hibát jelzek” gombbal jelezhetsz.
+- 48 tétel, tételhúzás: Kihúzol egy kártyát két témakörrel, a kulcsszavakat szóbeli sorrendbe rakod, majd összeveted az ellenőrző listával.
+- 12 próbavizsga: Egy lépéssor, egy húzott tétel és 20 kérdés; súlyos hibánál a próba azonnal véget ér, és megmutatjuk, miért.
+- 60 helyzetgyakorlat: Jelenet, amelyben te állítod sorba a teendőket; 12 gyakorlati lépéssor megjelölt hibapontokkal.
+- 30:2 ütemgyakorló: Hüvelykujjas ritmusgyakorlás 100–120/perc sávban, csak gyakorlásra, nem orvosi eszköz.
+
+Q: Mire való az alkalmazás?
+A: A közúti elsősegélynyújtó vizsga gyakorlására. Független alkalmazás: nem kapcsolódik vizsgaszervezőhöz vagy mentőszervezethez, nem állít ki igazolást, és nem helyettesíti a tanfolyamot.
+
+Q: Mennyi tartalom van benne?
+A: 600 kérdés, 48 tétel, 60 helyzetgyakorlat, 12 gyakorlati lépéssor, 12 próbavizsga, 24 lecke és 150 fogalom.
+
+Q: Van előfizetés?
+A: Nincs. A Plus egyszeri vásárlás, és működik a Családi megosztással.
+
+Q: Mit próbálhatok vásárlás előtt?
+A: 50 kérdés, 4 tétel, 6 helyzet, 1 lépéssor, 1 teljes próbavizsga, 2 lecke és 15 fogalom az első indítástól nyitva van.
+
+Q: Ad orvosi tanácsot?
+A: Nem. Gyakorló alkalmazás, a tartalom az európai újraélesztési irányelvekre épül. Vészhelyzetben hívd a 112-t.
+
+## Ermessenskarte – VFA Fälle
+
+App Store: https://apps.apple.com/app/id6847532802
+
+### Ermessenskarte – VFA Fälle (de)
+
+https://apps.baytech.nl/de/verwaltungsfachangestellte-abschlusspruefung/
+
+Fragen mit Quelle, Fälle im Prüfungsschema, Bescheide zum Zusammensetzen und Fristen zum Ausrechnen. Du wählst Fachrichtung und Bundesland, die App zeigt dir den passenden Teil.
+
+- Bis zu 1.000 Fragen: 960 gemeinsame Fragen und 40 für dein Land (NRW, BY, BW, NI, HE) oder den Bund, mit Paragraph und Stand.
+- 150 Fälle: Mit Sachverhalt, Prüfungsschema und den Fragen aus dem Prüfungsgespräch.
+- Bescheid-Baukasten: 60 Aufgaben: Briefkopf, Tenor, Begründung und Rechtsbehelfsbelehrung an die richtige Stelle setzen.
+- Fristen berechnen: 40 Aufgaben zu Bekanntgabe, Widerspruchsfrist und Klagefrist, mit Wochenende und Feiertag.
+- 20 Prüfungssätze: Simulationen mit Prüfungszeit und Bewertungsregel nach § 8.
+
+Q: Ist die App ein Abo?
+A: Nein, der Vollzugriff ist ein einmaliger Kauf und lässt sich mit der Familienfreigabe teilen.
+
+Q: Ist die App offiziell?
+A: Nein, Ermessenskarte ist unabhängig, mit keiner Behörde, Kammer oder Prüfungsstelle verbunden und ersetzt keine Rechtsberatung.
+
+Q: Was enthält der Vollzugriff?
+A: Bis zu 1.000 Fragen, 150 Fälle, 20 Prüfungssätze, 60 Bescheide, 40 Fristen und 300 Lernkarten.
+
+Q: Funktioniert die App offline?
+A: Ja, ohne Internet und ohne Konto.
+
+Q: Was kann ich ohne Kauf nutzen?
+A: 60 Fragen, 5 Fälle, 1 Prüfungssatz, 5 Bescheide, 4 Fristen und 30 Lernkarten.
+
+Q: Für welche Bundesländer ist die App?
+A: Eigene Fragen gibt es für NRW, BY, BW, NI, HE und den Bund. In anderen Bundesländern lernst du mit dem gemeinsamen Teil.
+
+## Examen ULM 2027 – QCM pilote
+
+App Store: https://apps.apple.com/app/id6847016500
+
+### Examen ULM 2027 – QCM pilote (fr)
+
+https://apps.baytech.nl/fr/examen-ulm-qcm/
+
+Préparez l'examen théorique de pilote ULM avec 720 questions expliquées et sourcées. Pendulaire, multiaxe, paramoteur, autogire, aérostat ou hélicoptère ULM.
+
+- 720 questions en 8 rubriques: De la réglementation à la météorologie, chaque réponse avec une explication et une source.
+- 12 examens blancs: 60 questions en 1 h 30, seuil à 45 sur 60, temps restant toujours visible.
+- 24 tours de piste: Déplacez votre ULM sur un aérodrome fictif ; une mauvaise réponse redessine la branche et affiche la règle.
+- Fiches et navigation: 48 fiches de cours, 240 cartes mémo et 24 exercices de navigation.
+- Hors connexion, sans compte: Sans publicité, avec mode sombre, texte agrandi et VoiceOver.
+
+Q: Quels sont les contenus disponibles dans l'application ?
+A: L'app contient 720 questions, 12 examens blancs, 24 tours de piste, 48 fiches de cours, 240 cartes mémo et 24 exercices de navigation.
+
+Q: Comment fonctionnent les examens blancs ?
+A: 60 questions en 1 h 30, avec un seuil à 45 bonnes réponses. Le résultat est une mesure d'entraînement, pas un résultat d'examen.
+
+Q: L'application fonctionne-t-elle sans internet ?
+A: Oui, hors connexion, sans compte et sans publicité.
+
+Q: Y a-t-il un abonnement ?
+A: Non. 60 questions, 1 examen blanc, 4 fiches et 2 tours de piste sont ouverts dès le premier lancement ; un achat unique débloque tout.
+
+Q: L'application est-elle officielle ?
+A: Non, elle est indépendante, n'est affiliée à aucune administration ni fédération, ne délivre aucun certificat et ne remplace pas la formation.
+
+Q: Les questions viennent-elles de la banque d'examen ?
+A: Non, les questions, explications et scénarios sont écrits par nos soins. Les valeurs des exemples sont fictives et ne servent pas en vol.
 
 ## Fischerprüfung Österreich
 
@@ -1133,7 +1451,41 @@ A: Die Regeln deines Reviers können strenger sein. Die App ist ein unabhängige
 
 https://apps.baytech.nl/en/fischerprufung-osterreich/
 
-Fischerkurs & Prüfungsfragen. Austrian fishing licence exam: over 680 questions per state with sources, closed seasons, fish quiz and exam simulation. Vienna, Lower and Upper Austria. In German
+Fischerkurs & Prüfungsfragen. New: Winter on the water – 27 questions on winter closed seasons, spawning and ice. Plus 680+ sourced questions and exam simulation for Vienna, NÖ, OÖ. In German
+
+## Fonia aeronautica – Radiopista
+
+App Store: https://apps.apple.com/app/id6846519997
+
+### Fonia aeronautica – Radiopista (it)
+
+https://apps.baytech.nl/it/esame-fonia-aeronautica/
+
+Preparati all'esame di fonia aeronautica seguendo un volo VFR in nove fasi, dalla messa in moto al parcheggio. Domande, scenari radio con voce e collazionamento con il tasto PTT.
+
+- 10 simulazioni d'esame: 20 domande in 30 minuti con soglia al 75 %, in formato di allenamento.
+- 60 scenari radio con voce: In italiano e in inglese, più 120 ascolti di ATIS e autorizzazioni con la voce del telefono.
+- Collazionamento: Tieni premuto il PTT e trascina al posto giusto pista, QNH, squillo e nominativo. Se manca un elemento, vedi la regola.
+- 560 domande in 10 argomenti: Ogni risposta ha spiegazione e fonte. In più 36 schede di fraseologia e 240 carte.
+- Offline e senza account: Nessuna pubblicità e avanzamento salvato sul tuo iPhone.
+
+Q: Cosa contiene l'app?
+A: 560 domande, 60 scenari radio con voce, 10 simulazioni, 36 schede di fraseologia, 240 carte e 120 ascolti.
+
+Q: Come funzionano le simulazioni?
+A: 20 domande in 30 minuti con soglia al 75 %. Il risultato è un esito di allenamento, non un esito d'esame.
+
+Q: Serve internet o un account?
+A: No, l'app funziona offline, senza account e senza pubblicità.
+
+Q: Cosa posso usare senza acquisto?
+A: 40 domande, 5 scenari, 1 simulazione completa, 3 schede, 20 carte e 10 ascolti. L'acquisto unico sblocca tutto.
+
+Q: L'app è ufficiale?
+A: No, Radiopista è indipendente: non è affiliata ad alcun ente aeronautico o aeroclub, non rilascia attestati e non sostituisce il corso.
+
+Q: Le domande vengono dalla banca dati d'esame?
+A: No, domande, scenari e spiegazioni sono scritti da noi. Frequenze, QNH e piste negli esempi sono fittizi e non vanno usati in volo.
 
 ## Fødselsklar: Contraction Timer
 
@@ -1143,7 +1495,7 @@ App Store: https://apps.apple.com/app/id6824084037
 
 https://apps.baytech.nl/da/foedselsklar-ve-taeller-og-veer/
 
-Hospitalstaske og fødeplan. Veer-timer med én stor knap, din jordemoders regel, hospitalstaske og fødeplan – din partner ser det samme via iCloud. Appen fører log, den giver ikke medicinske råd
+Vetimer, hospitalstaske & plan. Veer-timer med én stor knap, din jordemoders regel, hospitalstaske og fødeplan – din partner ser det samme via iCloud. Appen fører log, den giver ikke medicinske råd
 
 ### Fødselsklar: Contraction Timer (en)
 
@@ -1197,6 +1549,12 @@ A: Nei. Fødselsklar fører logg og hjelper deg å huske. Følg rådene fra jord
 
 App Store: https://apps.apple.com/app/id6823285179
 
+### مذكرة GLP-1 – سجل الحقن (ar)
+
+https://apps.baytech.nl/ar/glp-1/
+
+الجرعات والوزن والأعراض. مذكرة خاصة وهادئة لحقن GLP-1 الأسبوعية أو اليومية: مواضع الحقن والوزن والأعراض الجانبية وتقرير PDF لطبيبك
+
 ### GLP-1 Tagebuch – Abnehmspritze (de)
 
 https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/
@@ -1237,7 +1595,13 @@ Q: What do I get without Pro?
 A: You keep the injection log, reminders and the last 30 days of weight.
 
 Q: Which languages does it support?
-A: The app is available in 5 languages.
+A: The app is available in 7 languages.
+
+### Diario GLP-1 – inyecciones (es-MX)
+
+https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/
+
+Dosis, peso y efectos. Un diario tranquilo y privado para tus inyecciones GLP-1 semanales o diarias: sitios, peso, efectos secundarios y un informe PDF para tu médico
 
 ### Journal GLP-1 – injections (fr)
 
@@ -1266,7 +1630,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.greenca
 
 https://apps.baytech.nl/de/green-card-golf-osterreich/
 
-Golfregeln & Etikette üben. Jetzt 249 Fragen, auch zu den Regeländerungen 2023. Üben für den Regeltest zur Turnier-Lizenz, mit Erklärung nach jeder Antwort
+Golfregeln & Etikette üben. Golfregeln vor der ersten Runde lernen: Bildfragen nach Thema, ein Probetest zu den Regeln und eine Regelsuche, dazu Etikette für Clubs in Österreich
 
 ### Golf Green Card: Rules Test (en)
 
@@ -1305,13 +1669,13 @@ A: No. All questions and rule summaries are written by us, and the app is not af
 
 https://apps.baytech.nl/fi/golf-green-card-saantokoe/
 
-Golfin säännöt ja etiketti. Nyt 249 kysymystä, myös vuoden 2023 sääntömuutoksista. Harjoittele Green Card -sääntökokeeseen, selitys jokaisen vastauksen jälkeen
+Golfin säännöt ja etiketti. Opettele golfin säännöt ennen ensimmäistä kierrosta: kuvakysymykset aiheittain, sääntökokeen harjoitus ja sääntöhaku sekä etiketti suomalaisille kerhoille
 
 ### Green Card – golfregler (nb)
 
 https://apps.baytech.nl/nb/green-card-golfregler/
 
-Lær golfregler og etikette. Nå 249 spørsmål, også om regelendringene i 2023. Lær golfreglene før første runde, med forklaring etter hvert svar
+Grønt kort · teori og etikette. Lær golfreglene før første runde: bildespørsmål per tema, en øvingsprøve i regler og regelsøk, med etikette for norske, svenske og finske klubber
 
 ### Grönt kort golf – teoriprov (sv)
 
@@ -1384,7 +1748,7 @@ A: Nej, Gusjournal er en notesbog. Følg altid producentens anvisning for æteri
 
 https://apps.baytech.nl/de/gusjournal-aufguss/
 
-Düfte, Mischungen, Aufgussplan. Die Saunasaison läuft: 21 Düfte mit Notizen, eigene Mischungen, Aufgussrunden mit Timer planen und jeden Aufguss festhalten – auch ohne Internet
+Düfte, Mischungen, Aufgussplan. Weihnachtsaufguss: 6 Mischungen mit Orange, Nelke, Zimt und Fichte in Tropfen pro Aufguss und ein fertiger Plan mit drei Runden. Zu finden unter Heute Abend
 
 ### Gusjournal – löylyhetki (fi)
 
@@ -1413,31 +1777,31 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.hestegy
 
 https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/
 
-Udstrækning, styrke og ugeplan. Øvelser fra jorden til din hest: udstrækning, styrke og balance i korte træninger med timer, ugeplan og logbog – også uden net i stalden
+Udstrækning, styrke og ugeplan
 
 ### Pferdegym – Bodenarbeit (de)
 
 https://apps.baytech.nl/de/pferdegym-bodenarbeit/
 
-Dehnen, Kraft und Wochenplan. Übungen vom Boden für dein Pferd: Dehnen, Kraft und Balance in kurzen Einheiten mit Timer, Wochenplan und Tagebuch – auch ohne Internet im Stall
+Dehnen, Kraft und Wochenplan. Winter ohne Reiten? Bodenarbeit, Dehnen und Kraft für dein Pferd mit Wochenplan. Tagesübung mit Timer und Protokoll, auch offline. Einmal kaufen, kein Abo
 
 ### Hestegym – Horse Groundwork (en)
 
 https://apps.baytech.nl/en/hestegym-horse-groundwork/
 
-Horse stretching & week plan. Groundwork exercises for your horse: stretching, strength and balance in short sessions with a timer, week plan and log – also offline in the stable
+Horse stretching & week plan
 
 ### Hestegym – hevosen jumppa (fi)
 
 https://apps.baytech.nl/fi/hestegym-hevosen-jumppa/
 
-Venyttely, lihaskunto, ohjelma. Maasta tehtävät harjoitukset hevosellesi: venyttely, lihaskunto ja tasapaino lyhyinä treeneinä ajastimella, viikko-ohjelmalla ja päiväkirjalla
+Venyttely, lihaskunto, ohjelma
 
 ### Hestegym – grondwerk (nl)
 
 https://apps.baytech.nl/nl/hestegym-grondwerk/
 
-Rekken, kracht en weekschema. Oefeningen vanaf de grond voor je paard: rekken, kracht en balans in korte sessies met timer, weekschema en logboek – ook zonder internet in de stal
+Rekken, kracht en weekschema
 
 ### Hestegym – Øvelser fra bakken (nb)
 
@@ -1473,7 +1837,41 @@ A: Nei. Er hesten skadet, halt eller under behandling, spør veterinæren før d
 
 https://apps.baytech.nl/sv/hestegym-markarbete/
 
-Töjning, styrka och veckoplan. Övningar från marken för din häst: töjning, styrka och balans i korta pass med timer, veckoplan och loggbok – även utan nät i stallet
+Töjning, styrka och veckoplan
+
+## Hotelfach & Restaurant Prüfung
+
+App Store: https://apps.apple.com/app/id6839943284
+
+### Hotelfach & Restaurant Prüfung (de)
+
+https://apps.baytech.nl/de/hotelfach-restaurant-pruefung/
+
+Für Azubis in Hotel und Restaurant: übe für die Abschlussprüfung Teil 1 und Teil 2 (DE), die LAP (AT) oder das QV EFZ (CH). Jede Antwort wird erklärt.
+
+- 1.100 Fragen in 10 Themen: Von Service, Wein und Empfang bis Warenwirtschaft, Hygiene, Gastrecht und WiSo.
+- 120 Getränke- und Weinkarten: Herkunft, Serviertemperatur, Glas und Speiseempfehlung.
+- 60 Fallbeispiele: Reklamation, Check-in-Probleme oder Bankett: Schritt für Schritt entscheiden.
+- Probeprüfungen: Im eigenen Übungsformat, mit Auswertung je Bereich.
+- Offline und ohne Konto: Der Fortschritt bleibt nur auf deinem Gerät.
+
+Q: Was enthält die Vollversion?
+A: 1.100 Fragen, 120 Getränke- und Weinkarten, 60 Fallbeispiele und 12 Prüfungssätze plus gemischte.
+
+Q: Was kann ich ohne Kauf nutzen?
+A: 70 Fragen aus allen Themen, 10 Getränkekarten, 1 Fallbeispiel und 1 Probeprüfung.
+
+Q: Für welche Berufe ist die App?
+A: Für Hotelfachleute, Fachleute für Restaurants und Veranstaltungsgastronomie und Kaufleute für Hotelmanagement.
+
+Q: Funktioniert die App offline?
+A: Ja, offline und ohne Konto. Der Fortschritt bleibt auf deinem Gerät.
+
+Q: Ist die App ein Abo?
+A: Nein, die Vollversion ist ein Einmalkauf mit Familienfreigabe. Werbung gibt es nicht.
+
+Q: Ist das eine offizielle App?
+A: Nein, sie ist eine unabhängige Lern-App und mit keiner Kammer, keinem Verband und keiner Prüfungsbehörde verbunden.
 
 ## Hygieniapassi Treeni
 
@@ -1484,7 +1882,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.hygieni
 
 https://apps.baytech.nl/en/hygieniapassi-treeni/
 
-Food safety & hygiene test. 448 true/false statements in English, Finnish or Swedish: an explanation for each, a timed 40-statement mock test, temperatures and test-day reminders
+Food safety & hygiene test. Test date booked? 608 true/false statements with explanations and sources, a timed 40-statement mock test and a new hard test from the 241 trickiest statements
 
 ### Hygieniapassi Treeni – testi (fi)
 
@@ -1492,7 +1890,7 @@ https://apps.baytech.nl/fi/hygieniapassitesti-harjoittelu/
 
 Hygieniapassi Treeni auttaa harjoittelemaan hygieniapassitestiä samanlaisilla oikein/väärin-väittämillä kuin testissä. Jokaiseen väittämään on selitys.
 
-- 448 väittämää: Aiheittain: mikrobiologia, ruokamyrkytykset, omavalvonta, allergeenit ja muut.
+- 608 väittämää: Aiheittain: mikrobiologia, ruokamyrkytykset, omavalvonta, allergeenit ja muut.
 - Harjoituskoe ajastimella: Testin muodossa, tulos aiheittain.
 - Kertaa virheet: Väärin menneet väittämät ja heikot aiheet yhdessä paikassa.
 - Lämpötilat yhdellä sivulla: Säilytys, kypsennys, jäähdytys ja kuumana pito.
@@ -1502,7 +1900,7 @@ Q: Mitä testiä sovellus harjoittelee?
 A: Hygieniapassitestiä, samanlaisilla oikein/väärin-väittämillä kuin testissä.
 
 Q: Kuinka monta väittämää on?
-A: 448 väittämää, jaoteltu aiheisiin kuten mikrobiologia, ruokamyrkytykset, hygieeniset työtavat, puhtaanapito, omavalvonta, lainsäädäntö ja allergeenit.
+A: 608 väittämää, jaoteltu aiheisiin kuten mikrobiologia, ruokamyrkytykset, hygieeniset työtavat, puhtaanapito, omavalvonta, lainsäädäntö ja allergeenit.
 
 Q: Saanko selityksen vastauksiin?
 A: Kyllä, jokaiseen väittämään on selitys ja tieto aiheesta, johon se kuuluu.
@@ -1526,7 +1924,7 @@ A: Kieli vaihdetaan sovelluksessa: suomi, svenska tai English.
 
 https://apps.baytech.nl/sv/hygieniapassi-hygienpass/
 
-Övningsprov med förklaringar. Öva inför hygienpasstestet på svenska: rätt/fel-påståenden med förklaringar, övningsprov med timer och temperaturer på en sida. 448 påståenden på tre språk
+Övningsprov med förklaringar. Testdagen bokad? 608 rätt/fel-påståenden med förklaringar och källor, ett övningsprov med 40 påståenden och ett nytt krävande prov av de 241 svåraste
 
 ## Jagdprüfung Österreich
 
@@ -1570,7 +1968,41 @@ A: Ja, sie funktioniert offline.
 
 https://apps.baytech.nl/en/jagdprufung-osterreich/
 
-Jungjägerprüfung & Jagdkurs. Austrian hunting exam: practise the oral exam with your state's hunting law, open seasons and game species. Lower Austria, Upper Austria, Styria. In German
+Jungjägerprüfung & Jagdkurs. Austrian hunting exam 2027: study plan up to your exam date, your state's deadlines and 400 questions per state (Lower/Upper Austria, Styria). In German
+
+## KV Lehre – QV Kauffrau EFZ
+
+App Store: https://apps.apple.com/app/id6841052471
+
+### KV Lehre – QV Kauffrau EFZ (de)
+
+https://apps.baytech.nl/de/kv-lehre-qv-kauffrau-efz/
+
+Bereite dich auf das Qualifikationsverfahren (QV) vor, passend zur Reform 2023: mit Buchungen, Fällen und Fallarbeit statt Auswendiglernen.
+
+- 1'300 Fragen: Zu den Handlungskompetenzbereichen a bis e.
+- Buchungstrainer: 150 Buchungssätze: Beträge auf die T-Konten ziehen, mit Kontenrahmen KMU und MWST 8,1 / 2,6 / 3,8 %.
+- 80 Fälle: Obligationenrecht und Berufsalltag, mit Teilaufgaben und begründeter Musterlösung.
+- 10 Probe-Fallarbeiten: 75 Minuten je Fallarbeit, dazu ein Zufallsmodus.
+- Einmal kaufen, kein Abo: Kein Konto, keine Werbung, und der Fortschritt bleibt auf deinem iPhone.
+
+Q: Was enthält die App für das QV?
+A: Mit Kauf 1'300 Fragen, 150 Buchungssätze, 80 Fälle, 10 Kurzfassungen und 10 Probe-Fallarbeiten.
+
+Q: Wie übe ich die Fallarbeit?
+A: Mit Fällen in Teilaufgaben und Probe-Fallarbeiten à 75 Minuten. Du trainierst den Lösungsweg und das Nachschlagen, denn die schriftlichen Teile sind als Open-Book-Verfahren angelegt.
+
+Q: Brauche ich Internet?
+A: Alle Inhalte liegen auf dem Gerät, auch das Vorlesen geht offline. Ein Konto ist nicht nötig.
+
+Q: Ist die App ein Abo?
+A: Nein, du kaufst sie einmal. Eltern können den Kauf über die Familienfreigabe teilen.
+
+Q: Ist die App offiziell?
+A: Nein, KV Lehre ist unabhängig und steht in keiner Verbindung zu Bildungsbehörden, Kantonen oder Prüfungsorganisationen. Massgeblich sind die Vorgaben deines Kantons und deines Lehrbetriebs.
+
+Q: Was kann ich ohne Kauf nutzen?
+A: 100 Fragen, 15 Buchungssätze, 8 Fälle, 1 Kurzfassung und 1 Probe-Fallarbeit, dazu Fehlerjournal und QV-Termin-Zähler.
 
 ## Karta Wędkarska Test – Atlas
 
@@ -1581,7 +2013,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.kartawe
 
 https://apps.baytech.nl/en/karta-wedkarska-test-atlas/
 
-Wędkowanie i rozpoznawanie. Mock test and 2026 questions for the Polish fishing card exam, with explanations, fish protection sizes and seasons – in Polish, offline
+Wędkowanie i rozpoznawanie. Ice-fishing season: Polish rules under ice, the 2027 closed-season calendar and ice safety, plus 26 new questions. One-time purchase, works offline
 
 ### Karta Wędkarska Test (pl)
 
@@ -1966,6 +2398,127 @@ A: Dagens dag, kalenderen og tekstene for de neste 28 dagene. Den lille widgeten
 Q: Er det et abonnement?
 A: Nei, et engangskjøp låser opp hele kirkeåret. Kjøpet kan deles med familien via Familiedeling. Appen er ikke laget av Den norske kirke.
 
+## Kishajó vizsga – Horgonyzó
+
+App Store: https://apps.apple.com/app/id6846516670
+
+### Kishajó vizsga – Horgonyzó (hu)
+
+https://apps.baytech.nl/hu/kishajo-vizsga-horgonyzo/
+
+A Horgonyzó a kishajó-vezetői elméleti vizsgára készít fel: a főképernyő a Balaton térképe, nyolc kikötő nyolc témakör. Motoros kisgéphajó és vitorlás is benne van, offline, egyszeri vásárlással.
+
+- 500 saját kérdés: Magyarázat és szabályzati témahivatkozás minden tételnél; több válasz is lehet helyes.
+- 10 próbavizsga: 45 kérdés, 45 perc (saját gyakorló formátum); az eredmény kikötőnként mutatja, mi kész.
+- 80 jelzéskártya: Fények, nappali jelek, hangjelek, hajóút- és bójajelzések, parti jelek.
+- Szélkakas és szkót: 48 szél- és vitorlahelyzet, 36 kitérési helyzet: állítsd a vitorlát, olvasd le az irányt, döntsd el, ki tér ki.
+- Offline: Hirdetés és fiók nélkül; az előrehaladás csak a telefonodon marad.
+
+Q: Mire való az alkalmazás?
+A: A kishajó-vezetői elméleti vizsga gyakorlására, motoros kisgéphajóra és vitorlásra. Független alkalmazás; nem állít ki bizonyítványt, és nem helyettesíti a felkészítő tanfolyamot.
+
+Q: Mennyi tartalom van benne?
+A: 500 kérdés, 80 jelzéskártya, 10 próbavizsga, 48 szél- és vitorlahelyzet, 36 kitérési helyzet és 30 lecke.
+
+Q: Van előfizetés?
+A: Nincs. A Plus egyszeri vásárlás, és működik a Családi megosztással.
+
+Q: Mit próbálhatok vásárlás előtt?
+A: 40 kérdés, 8 jelzéskártya, 1 próbavizsga, 4 szélhelyzet, 3 kitérési helyzet és 3 lecke az első indítástól nyitva van.
+
+Q: Kinek kell képesítés?
+A: 7 méter alatt, 14,7 kW-ig a hajó csónaknak számít; az alkalmazás egy leckében összefoglalja, kinek kell egyáltalán képesítés.
+
+## Kodanik – kodakondsuse eksam
+
+App Store: https://apps.apple.com/app/id6847038941
+
+### Kodanik – kodakondsuse eksam (en)
+
+https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/
+
+Kodanik is an independent practice app for the citizenship exam of Estonia (kodakondsuse eksam), Latvia (pilsonības eksāmens) and Lithuania (pilietybės egzaminas). Practise with 550 original questions, 24 mock exams that follow the published format of each country, 130 constitution cards, 80 clause searches, 36 topic cards, 160 terms and 12 anthem exercises. Questions are in the exam language; explanations and terms come with a Russian line. Works offline, no account.
+
+- 550 questions with a legal source: Every answer shows the clause it comes from and the date the law text was checked. All questions are our own work.
+- 24 mock exams in each country's format: Estonia: 24 questions in 45 minutes, at least 18 correct. Latvia: 10 history and culture questions, 8 Satversme questions and the anthem text. Lithuania: 20 questions with three answers, at least 14 correct.
+- Find the clause: For the Estonian open-book exam: read the constitution text and practise finding the right paragraph quickly.
+- Russian line beneath explanations: Explanations, constitution cards and terms come with a Russian line, so you can prepare in two languages at once.
+
+Q: Who is Kodanik for?
+A: For anyone preparing for the citizenship exam of Estonia, Latvia or Lithuania, especially Russian speakers who want to study in the exam language with a Russian line beside it.
+
+Q: Is this the official exam?
+A: No. Kodanik is an independent practice app and is not affiliated with Harno, the Estonian Police and Border Guard Board, the Latvian Office of Citizenship and Migration Affairs (PMLP), the Lithuanian National Education Agency or the Migration Department. Your score is a practice measure, not an exam result.
+
+Q: Can it guarantee that I pass?
+A: No. The app helps you practise and see your mistakes, but it cannot promise a result. Rules and dates change: check the current requirements with the authority in your country before you register.
+
+Q: Do I need internet or an account?
+A: No. The app works offline and without an account.
+
+Q: How does the purchase work?
+A: A limited part of the content can be used without buying. The full version is a single purchase, not a subscription, and it works with Family Sharing.
+
+### Kodanik – тест на гражданство (ru)
+
+https://apps.baytech.nl/ru/ekzamen-na-grazhdanstvo-estoniya-latviya-litva/
+
+Kodanik это независимое приложение для подготовки к экзамену на гражданство Эстонии (kodakondsuse eksam), Латвии (pilsonības eksāmens) и Литвы (pilietybės egzaminas). 550 собственных вопросов, 24 пробных экзамена по опубликованному формату каждой страны, 130 карточек конституции, 80 поисков параграфа, 36 карточек тем, 160 терминов и 12 упражнений по гимну. Вопросы даны на языке экзамена, объяснения и термины идут со строкой на русском. Работает без интернета и без аккаунта.
+
+- 550 вопросов с правовым источником: У каждого ответа указан параграф и дата проверки текста закона. Все вопросы написаны нами.
+- 24 пробных экзамена в формате каждой страны: Эстония: 24 вопроса за 45 минут, не менее 18 верных. Латвия: 10 вопросов по истории и культуре, 8 по Сатверсме и текст гимна. Литва: 20 вопросов с тремя вариантами, не менее 14 верных.
+- Найди параграф: Для эстонского экзамена с открытыми материалами: читайте текст конституции и тренируйтесь быстро находить нужный параграф.
+- Строка на русском под объяснением: Объяснения, карточки конституции и термины идут со строкой на русском: можно готовиться сразу на двух языках.
+
+Q: Для кого Kodanik?
+A: Для тех, кто готовится к экзамену на гражданство Эстонии, Латвии или Литвы, особенно для русскоязычных: учить материал на языке экзамена со строкой на русском рядом.
+
+Q: Это официальный экзамен?
+A: Нет. Kodanik это независимое тренировочное приложение, не связанное с Harno, Департаментом полиции и погранохраны Эстонии, Управлением по делам гражданства и миграции Латвии (PMLP), Национальным агентством образования Литвы и Департаментом миграции. Результат в приложении это тренировочный показатель, а не результат экзамена.
+
+Q: Есть ли гарантия, что я сдам?
+A: Нет. Приложение помогает тренироваться и видеть ошибки, но не обещает результат. Правила и даты меняются: перед регистрацией уточните актуальные требования в ведомстве своей страны.
+
+Q: Нужен ли интернет или аккаунт?
+A: Нет. Приложение работает без интернета и без аккаунта.
+
+Q: Как устроена покупка?
+A: Часть материалов доступна без покупки. Полная версия открывается одной покупкой, без подписки, и работает с Family Sharing.
+
+## Kokart – rehberlik sınavı
+
+App Store: https://apps.apple.com/app/id6847553817
+
+### Kokart – rehberlik sınavı (tr)
+
+https://apps.baytech.nl/tr/turist-rehberligi-sinavi/
+
+Turist rehberliği Mesleğe Kabul Sınavı'na 14 konuda 1.600 özgün soruyla hazırlan. Her cevaptan sonra nedenini ve kaynak satırını görürsün.
+
+- 1.600 özgün soru: Turizm mevzuatından arkeoloji ve mitolojiye, sanat tarihinden halk bilimine 14 konu.
+- 12 deneme sınavı: 100 soru, 120 dakika ve sonuçta 14 konu kırılımı.
+- Kartlar ve kronoloji: 300 ören yeri ve eser kartı, 18 dönemlik kronoloji ve 42 ders özeti.
+- Katmana yerleştir: Eseri ya da ören yerini höyük kesitinde doğru döneme sürükle; 60 katman turu.
+- Çevrimdışı ve reklamsız: Hesap gerekmez. Yanlışların günlük turda yeniden sorulur.
+
+Q: Uygulamada neler var?
+A: 1.600 soru, 12 deneme, 300 ören yeri ve eser kartı, 42 ders özeti, 60 katman turu ve 18 dönemlik kronoloji.
+
+Q: Denemeler gerçek sınavla aynı mı?
+A: Hayır, deneme bir alıştırmadır. Gerçek sınavın biçimi ve tarihi değişebilir, konu dağılımı resmî değildir.
+
+Q: İnternet olmadan çalışır mı?
+A: Evet, çevrimdışı çalışır; hesap ve reklam yoktur.
+
+Q: Abonelik var mı?
+A: Hayır. 160 soru, 1 deneme, 30 kart ve 4 ders özeti baştan açıktır; tam koleksiyon tek seferlik satın alınır.
+
+Q: Uygulama resmî mi?
+A: Hayır, Kokart bağımsız bir eğitim uygulamasıdır; hiçbir kamu kurumu ya da meslek kuruluşuyla bağlantısı yoktur.
+
+Q: Hangi konular var?
+A: Turizm mevzuatı, Türkiye tarihi ve coğrafyası, Osmanlı, arkeoloji ve mitoloji, sanat tarihi, dinler tarihi, ilk yardım, müzecilik ve diğerleri: toplam 14 konu.
+
 ## Krispa – air fryer & recipes
 
 App Store: https://apps.apple.com/app/id6824512615
@@ -2039,6 +2592,40 @@ A: Du väljer en årsprenumeration som förnyas automatiskt och kan avslutas i A
 
 Q: Vilken temperatur säger appen för kyckling och fläsk?
 A: Kyckling, fläsk och färs visar en lägsta kärntemperatur, det strängaste rådet bland de nordiska livsmedelsmyndigheterna. Kontrollera även att fisk är genomstekt.
+
+## Kuaförlük Ustalık Sınavı 2027
+
+App Store: https://apps.apple.com/app/id6847048755
+
+### Kuaförlük Ustalık Sınavı 2027 (tr)
+
+https://apps.baytech.nl/tr/kuaforluk-ustalik-sinavi/
+
+Erkek ya da kadın kuaförlüğü dalını seç, 610 özgün soruyla çalış. Her cevaptan sonra neden doğru ya da yanlış olduğunu görürsün.
+
+- 610 özgün soru: Dört şık, açıklama ve konusu. Yanlışların kendiliğinden tekrar kuyruğuna girer.
+- 12 deneme sınavı: Her biri 50 soru, 45 dakika.
+- 44 etkileşimli diyagram: Tutamı çek, kesim açısını gör; renk çarkı, bölümlendirme ve yüz şekli eşleme.
+- 33 konu kartı: Hijyen, iş sağlığı ve güvenliği, saç analizi, fön, renk açma, kesim, tıraş ve daha fazlası.
+- Randevu sayacı: Sınav tarihini gir, her gün kaç soru çözmen gerektiğini gör.
+
+Q: Uygulamada neler var?
+A: 610 soru, 12 deneme sınavı, 33 konu kartı, 44 etkileşimli diyagram ve 240 terimlik sözlük.
+
+Q: Deneme sınavları gerçek sınavla aynı mı?
+A: Hayır. Deneme bir alıştırmadır; gerçek sınavın biçimi değişebilir ve sonuç sınav başarısı anlamına gelmez.
+
+Q: İnternet gerekiyor mu?
+A: Hayır. İnternet ve hesap gerekmez, reklam yoktur.
+
+Q: Abonelik var mı?
+A: Hayır. 50 soru, 1 deneme, 3 konu, 4 diyagram ve 20 terim baştan açıktır; tam sürüm tek seferlik satın alınır.
+
+Q: Uygulama resmî mi?
+A: Hayır, bağımsız bir eğitim uygulamasıdır; bir kamu kurumu tarafından yayımlanmamıştır. Tüm sorular bize aittir.
+
+Q: Aile Paylaşımı açık mı?
+A: Evet, tam sürüm Aile Paylaşımı ile kullanılabilir.
 
 ## Kärryklar – BE-teoriakoe
 
@@ -2198,6 +2785,40 @@ A: Ei. Täysi versio on kertaosto, joka avaa kaikki 155 koetta, rajattomat visat
 Q: Mitä saan ilman ostoa?
 A: 30 yleisintä koetta, lyhenneavain, yksiköt ja yksi viiden kysymyksen visa päivässä.
 
+## Landwirt Prüfung – Fruchtfolge
+
+App Store: https://apps.apple.com/app/id6847505195
+
+### Landwirt Prüfung – Fruchtfolge (de)
+
+https://apps.baytech.nl/de/landwirt-pruefung/
+
+Lerne für die Zwischen- und Abschlussprüfung Landwirt/in in Deutschland oder die Facharbeiterprüfung Landwirtschaft in Österreich. Dein Hofplan zeigt, welches Fach schon sitzt.
+
+- Bis zu 1.100 Fragen in 8 Bereichen: 980 für Deutschland, 970 für Österreich, jede mit Erklärung und Quelle.
+- 100 Rechenaufgaben mit Rechenweg: Stickstoffbedarf, Saatstärke, Spritzbrühe, Gülle, Futterration und Deckungsbeitrag.
+- 20 Prüfungssätze: Mit Zeitlimit und Auswertung nach Bereichen, gewichtet 45 : 45 : 10 wie in der Abschlussprüfung.
+- Karten und Bodenprofile: 240 Lernkarten, 48 Merkblätter und 12 Bodenprofile zum Zuordnen mit dem Spaten.
+- Ohne Internet, ohne Konto: Keine Werbung; Unkrautnester auf dem Hofplan zeigen deine schwachen Stellen.
+
+Q: Welche Themen deckt die App ab?
+A: Boden, Pflanzenbau, Düngung, Pflanzenschutz, Tierhaltung und Fütterung, Technik, Wirtschafts- und Sozialkunde und Umwelt.
+
+Q: Sind die Prüfungssätze wie die echte Prüfung?
+A: Sie sind Training. Aufbau und Inhalt deiner echten Prüfung können abweichen, und ein Ergebnis hier sagt dein Prüfungsergebnis nicht voraus.
+
+Q: Brauche ich zum Lernen Internet?
+A: Nein, die App funktioniert ohne Internet und ohne Konto.
+
+Q: Ist die App ein Abo?
+A: Nein. 50 Fragen, 5 Rechenaufgaben und 1 Prüfungssatz sind zum Ausprobieren offen; das Komplettpaket kaufst du einmal.
+
+Q: Ist die App offiziell?
+A: Nein, sie ist unabhängig und nicht mit Behörden, Kammern oder Prüfungsausschüssen verbunden.
+
+Q: Gilt der Stoff auch für die neue Ausbildungsordnung?
+A: Abgedeckt ist die Prüfung nach der bisherigen Verordnung. Zur neuen Ordnung ab August 2027 gibt es einen Hinweis im Quellen-Bereich.
+
 ## Ledigplan – föräldraledighet
 
 App Store: https://apps.apple.com/app/id6824629514
@@ -2305,6 +2926,50 @@ A: Ja, det finnes en daglig tidsgrense med en vennlig «vi fortsetter i morgen»
 
 Q: Virker appen uten nett?
 A: Ja, appen virker uten nett. Det er ingen reklame og ingen innlogging, og alt lagres på enheten.
+
+## Lokführer Prüfung – Störfälle
+
+App Store: https://apps.apple.com/app/id6841089772
+
+### Lokführer Prüfung – Störfälle (de)
+
+https://apps.baytech.nl/de/lokfuehrer-pruefung/
+
+Die Meldung erscheint, du ordnest die Handgriffe in die richtige Reihenfolge, die Anzeigen reagieren. Für Triebfahrzeugführer in Ausbildung und Quereinsteiger.
+
+- 120 Störfälle: PZB-Zwangsbremsung, Bremse löst nicht, Hauptschalter fällt, Zugfunk oder Stillstand, gegen die Uhr.
+- 150 Bremsaufgaben: Bremshundertstel rechnen, Bremsstellung wählen, Ablauf der Bremsprobe, Bremszettel lesen.
+- 300 Prüferfragen: Die Frage wird vorgelesen, du antwortest, Kontrollpunkte zeigen, was fehlt.
+- 12 Prüfungstage: Je 10 Prüferfragen, 2 Störfälle und 5 Bremsaufgaben, dazu ein Zufalls-Prüfungstag.
+- Offline und ohne Konto: Der Fortschritt bleibt nur auf dem Gerät. Keine Werbung.
+
+Q: Was enthält die Vollversion?
+A: 120 Störfälle, 150 Bremsaufgaben, 300 Prüferfragen, 90 Fahrplan-Aufgaben und 12 Prüfungstage.
+
+Q: Wie übe ich die mündliche Prüfung?
+A: Die Prüferfrage wird vorgelesen, du antwortest, und Kontrollpunkte zeigen, was in deiner Antwort fehlt.
+
+Q: Funktioniert die App offline?
+A: Ja, offline und ohne Konto.
+
+Q: Ist die App ein Abo?
+A: Nein, der Vollzugriff ist ein Einmalkauf. Ohne Kauf nutzbar sind 10 Störfälle, 12 Bremsaufgaben, 25 Prüferfragen, 8 Fahrplan-Aufgaben und 1 Prüfungstag.
+
+Q: Ist die App offiziell?
+A: Nein, sie ist unabhängig, ohne Verbindung zu Eisenbahnunternehmen oder Behörden, und ersetzt keine betriebliche Unterweisung.
+
+Q: Für welche Länder ist die App?
+A: Sie hat einen Länderteil für Deutschland, Österreich und die Schweiz. Maßgeblich sind die Regeln deines Eisenbahnverkehrsunternehmens.
+
+## Luftsicherheit: Kontrollspur
+
+App Store: https://apps.apple.com/app/id6847697944
+
+### Luftsicherheit: Kontrollspur (de)
+
+https://apps.baytech.nl/de/luftsicherheit-kontrollspur/
+
+Röntgenbild & Prüfungsfragen. 788 Fragen, 300 Röntgenbilder und 12 Prüfungssimulationen für Zertifizierung und Rezertifizierung. Eigene Übungsbilder mit Quelle. Offline
 
 ## Metsästäjätutkinto/Jägarexamen
 
@@ -2548,6 +3213,104 @@ https://apps.baytech.nl/pl/test-na-obywatelstwo-norwegii/
 
 Statsborgerprøven po polsku. 150+ pytań po norwesku z wyjaśnieniami po polsku. Egzamin próbny z czasem: 36 pytań w 60 minut, jak na prawdziwym teście
 
+## Plate Hunt: Road Trip Game
+
+App Store: https://apps.apple.com/app/id6824629769
+
+### Kennzeichen-Jagd: Reisespiel (de)
+
+https://apps.baytech.nl/de/caccia-alle-targhe/
+
+Nummernschild-Spiel im Auto. Das Spiel für die Autofahrt: Kennzeichen sammeln – italienische Provinzen, Schweizer Kantone, französische Départements und Länder – und die Familie herausfordern
+
+### Plate Hunt: Road Trip Game (en)
+
+https://apps.baytech.nl/en/caccia-alle-targhe/
+
+Spot number plates in the car. The car-trip game: spot Italian province codes, special plates and foreign countries, fill in the map and challenge the family
+
+### Chasse aux plaques en voiture (fr)
+
+https://apps.baytech.nl/fr/caccia-alle-targhe/
+
+Jeu d'immatriculation en route. Le jeu des trajets en voiture : repérez les départements, les cantons suisses, les provinces italiennes et les pays étrangers, puis défiez la famille
+
+### Caccia alle Targhe (it)
+
+https://apps.baytech.nl/it/gioco-targhe-auto-viaggio/
+
+Caccia alle Targhe è il gioco per i passeggeri durante i viaggi in auto: raccogli le province italiane, le targhe speciali e i paesi stranieri.
+
+- Province e mappa: Tutte le sigle per regione, con una mappa che si colora.
+- Targhe speciali ed estere: CD, EE, VF, Polizia, Carabinieri e le sigle dei paesi.
+- Sfida in famiglia: Più giocatori, punti e classifica; le targhe rare valgono di più.
+- Medaglie e quiz: Medaglie per regioni, province e paesi, e quiz delle sigle.
+- Offline, senza pubblicità: Senza account; si salvano solo le sigle, mai numeri di targa completi.
+
+Q: Come si gioca?
+A: Durante il viaggio digiti o scegli la sigla della targa che vedi e confermi con «Trovata!» in un tocco.
+
+Q: Quali targhe posso raccogliere?
+A: Le province italiane, le targhe speciali come CD, EE, VF, CRI, Polizia, Carabinieri ed Esercito e le sigle dei paesi esteri.
+
+Q: Si può giocare in più persone?
+A: Sì, con punti e classifica. Senza acquisto si può giocare in due; con l'acquisto fino a sei giocatori.
+
+Q: Chi deve giocare?
+A: Il gioco è per i passeggeri, non per chi guida.
+
+Q: Salva le targhe complete?
+A: No, si salvano solo sigle (provincia, paese, categoria), mai numeri di targa completi.
+
+Q: Funziona offline?
+A: Sì, funziona offline, senza account e senza pubblicità.
+
+Q: Cosa posso usare senza acquisto?
+A: Le province italiane, un assaggio di targhe straniere e speciali, un viaggio e due giocatori.
+
+Q: Serve un abbonamento?
+A: No. Un acquisto unico sblocca targhe speciali, paesi esteri, viaggi illimitati, il quiz e i pacchetti con i cantoni svizzeri, i dipartimenti francesi e i distretti austriaci. Nessun abbonamento.
+
+### Łowcy tablic: gra w podróży (pl)
+
+https://apps.baytech.nl/pl/caccia-alle-targhe/
+
+Tablice rejestracyjne w aucie. Gra na podróż samochodem: zbieraj włoskie prowincje, kantony Szwajcarii, departamenty Francji i kody krajów, wypełniaj regiony i rywalizuj z rodziną
+
+## Poľovnícka skúška 2027
+
+App Store: https://apps.apple.com/app/id6847444248
+
+### Poľovnícka skúška 2027 (sk)
+
+https://apps.baytech.nl/sk/polovnicka-skuska-testy/
+
+Priprav sa na teoretickú časť poľovníckej skúšky podľa vyhlášky 344/2009 Z. z. Každá odpoveď má vysvetlenie a odkaz na paragraf.
+
+- 840 vlastných otázok: Sedem predmetov, od zoológie a lovu zveri po kynológiu, právne predpisy a streľectvo.
+- 12 cvičných skúšok: 70 otázok a 120 minút. Výsledok ukáže aj predmety pod hranicou 50 %.
+- Atlas zveri: 120 kariet druhov s rozpoznávaním, biológiou a časom lovu.
+- Stopovanie: 40 stôp zveri: vedieš stopu po snehu a vyberáš druh podľa rytmu krokov a tvaru odtlačkov.
+- Bez reklamy a bez účtu: Postup zostáva v tvojom zariadení, anonymnú štatistiku vypneš v Nastaveniach.
+
+Q: Čo v aplikácii nájdem?
+A: 840 otázok, 12 cvičných skúšok, 120 kariet zveri, 40 stôp, 42 lekcií a 120 kariet paragrafov.
+
+Q: Koľko otázok má poľovnícka skúška?
+A: Podľa vyhlášky 344/2009 Z. z. 70 otázok zo 7 predmetov na 120 minút. Treba 80 % celkom a najmenej 50 % z každého predmetu.
+
+Q: Je v aplikácii reklama alebo účet?
+A: Nie, aplikácia je bez reklamy a bez účtu.
+
+Q: Je potrebné predplatné?
+A: Nie. Pred nákupom je otvorených 60 otázok, 1 cvičná skúška a 12 kariet zveri; Plus odomkne všetko jedným nákupom.
+
+Q: Je to oficiálna aplikácia?
+A: Nie, je nezávislá a nie je spojená s poľovníckou komorou ani so skúšobnou komisiou. Nevydáva osvedčenie.
+
+Q: Sú to otázky zo skúšobnej databázy?
+A: Nie, otázky, vysvetlenia a karty sú naša vlastná tvorba.
+
 ## Pressure & Headache Forecast
 
 App Store: https://apps.apple.com/app/id6823286520
@@ -2620,6 +3383,64 @@ Trykkprognose og dagbok. Høststormene gir raske trykkfall. Se dem komme time fo
 https://apps.baytech.nl/sv/lufttryck-huvudvark/
 
 Tryckprognos och dagbok. Höstens stormar ger snabba tryckfall. Se dem komma timme för timme, få en varning kvällen före och logga huvudvärk med ett tryck
+
+## Profesní způsobilost – Návěs
+
+App Store: https://apps.apple.com/app/id6846682841
+
+### Profesní způsobilost – Návěs (cs)
+
+https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/
+
+Návěs připravuje na zkoušku profesní způsobilosti řidičů C, D a C+D: 8 okruhů, zkoušky nanečisto, výpočty doby řízení a odpočinku a krátká Dnešní jízda. Plně offline, jednorázový nákup.
+
+- 860 vlastních otázek: Ke každé 3 odpovědi, vysvětlení „Proč“ a odkaz na předpis.
+- 12 zkoušek nanečisto: 80 otázek, 8 okruhů po 10, 90 minut; v každém okruhu je potřeba aspoň 7 správně.
+- 40 výpočtů doby řízení: Posunete konec jízdy po časové ose a aplikace ukáže porušení řízení, přestávky a odpočinku.
+- 24 lekcí a 180 pojmů: Skupiny C, D a C+D, seznam chyb s exportem do PDF, odpočet do zkoušky.
+- Bez reklam a bez účtu: Postup zůstává ve vašem telefonu; světlý i tmavý režim.
+
+Q: Pro koho je aplikace?
+A: Pro řidiče skupin C, D a C+D, kteří se připravují na zkoušku profesní způsobilosti (kód 95).
+
+Q: Kolik je v aplikaci otázek?
+A: 860 otázek, 12 zkoušek nanečisto, 40 výpočtů doby řízení, 24 lekcí a 180 pojmů.
+
+Q: Je to předplatné?
+A: Ne. Plná verze je jednorázový nákup a funguje s Rodinným sdílením.
+
+Q: Co si mohu vyzkoušet před nákupem?
+A: 60 otázek, 1 zkoušku nanečisto, 3 výpočty, 2 lekce a 16 pojmů od prvního spuštění.
+
+Q: Je Návěs oficiální aplikace?
+A: Ne. Je to nezávislá cvičná aplikace; nevydává osvědčení a nenahrazuje školení. Otázky jsou naše vlastní.
+
+### Kvalifikačná karta – Návěs (sk)
+
+https://apps.baytech.nl/sk/kvalifikacna-karta-vodica-testy/
+
+Návěs pripravuje na skúšku pre kvalifikačnú kartu vodiča C, D a C+D: 4 skupiny, cvičné testy, výpočty času jazdy a odpočinku a krátka Denná jazda. Plne offline, jednorazový nákup.
+
+- 820 vlastných otázok: Ku každej 4 odpovede, vysvetlenie „Prečo“ a odkaz na predpis.
+- 10 cvičných testov: 80 otázok, 4 skupiny po 20; v každej skupine je potrebných aspoň 14 správnych.
+- 40 výpočtov času jazdy: Posuniete koniec jazdy po časovej osi a aplikácia ukáže porušenie jazdy, prestávky a odpočinku.
+- 20 lekcií a 170 pojmov: Skupiny C, D a C+D, zoznam chýb s exportom do PDF, odpočet do skúšky.
+- Bez reklám a bez účtu: Postup ostáva vo vašom telefóne; svetlý aj tmavý režim.
+
+Q: Pre koho je aplikácia?
+A: Pre vodičov skupín C, D a C+D, ktorí sa pripravujú na skúšku pre kvalifikačnú kartu vodiča (kód 95).
+
+Q: Koľko je v aplikácii otázok?
+A: 820 otázok, 10 cvičných testov, 40 výpočtov času jazdy, 20 lekcií a 170 pojmov.
+
+Q: Je to predplatné?
+A: Nie. Plná verzia je jednorazový nákup a funguje s Rodinným zdieľaním.
+
+Q: Čo si môžem vyskúšať pred nákupom?
+A: 60 otázok, 1 cvičný test, 3 výpočty, 2 lekcie a 16 pojmov od prvého spustenia.
+
+Q: Je Návěs oficiálna aplikácia?
+A: Nie. Je to nezávislá cvičná aplikácia; nevydáva osvedčenie a nenahrádza kurz. Otázky sú naše vlastné.
 
 ## Provklar – Citizenship Test
 
@@ -2727,6 +3548,40 @@ https://apps.baytech.nl/pl/verkeersheld-karta-rowerowa/
 
 Egzamin na kartę rowerową. Ćwicz do egzaminu na kartę rowerową: pytania z wyjaśnieniem, skrzyżowania, znaki drogowe i egzamin próbny – na wesoło, jasno i bez internetu
 
+## Radiowise – Marine Radio Test
+
+App Store: https://apps.apple.com/app/id6847663711
+
+### Radiowise – Marine Radio Test (en-AU)
+
+https://apps.baytech.nl/en-au/marine-radio-test-srocp/
+
+Practise for the Australian Short Range Operator Certificate of Proficiency (SROCP) and the New Zealand maritime VHF operator certificate. Hold to talk and build a Mayday in the right order.
+
+- 500 questions in 8 modules: From channels and phonetics to DSC, EPIRBs and New Zealand differences, each with an explanation and a source line.
+- 20 mock exams: 25 questions in 30 minutes with a 70 percent line.
+- 40 call scenarios: Build Mayday, Pan-Pan and Securite calls step by step and see the coast station reply.
+- 30 DSC alert drills: Distress, urgency, cancelling a false alert and acknowledging, on a general simulation panel.
+- Works without internet: No account and no ads. Nothing is transmitted and no microphone is used.
+
+Q: What does the app contain?
+A: 500 questions, 20 mock exams, 40 call scenarios, 30 DSC drills, 32 short lessons and 120 cards.
+
+Q: Which certificates does it cover?
+A: The Australian SROCP and the New Zealand maritime VHF operator certificate, with practice tests for the Australian Waters Qualification too.
+
+Q: Can I use it without internet?
+A: Yes, it works without internet and needs no account.
+
+Q: Is there a subscription?
+A: No. You can try 40 questions, 1 mock exam, 4 calls and 3 DSC drills; the full set is bought once.
+
+Q: Is the app official?
+A: No, Radiowise is independent and not affiliated with any authority, training provider or exam body.
+
+Q: Will my real assessment look the same?
+A: Not necessarily. Formats and content can differ, so follow the handbook your assessor uses and check with your provider.
+
 ## Rallyklar – Oldtimer Rallye
 
 App Store: https://apps.apple.com/app/id6825875169
@@ -2766,6 +3621,50 @@ A: Nein, es gilt immer die Ausschreibung des Veranstalters. Die App ist nicht mi
 https://apps.baytech.nl/nl/rallyklar-regelmatigheidsrit/
 
 Gemiddelde, tijden, stopwatch. Gemiddelde en tijd berekenen, tussentijden per proef, kilometerteller ijken en een stopwatch met afwijking – offline in de auto, zonder verplichte GPS
+
+## Raskeveok – C-kategooria
+
+App Store: https://apps.apple.com/app/id6847034970
+
+### Raskeveok – C-kategooria (en)
+
+https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/
+
+Raskeveok prepares you for the category C theory test in the Baltic states. Pick your country and practise with its rules: 600 questions in the exam language (Estonian, Lithuanian or Latvian) with explanations and terms in Russian, 30 vehicle-check points, 12 mock exams, topic cards and calculation tasks. Works offline.
+
+- 600 questions for the lorry theory test: Estonia 240, Lithuania 240, Latvia 120. Question text in the exam language, explanation and key terms with a Russian line.
+- 12 timed mock exams: Practise under time pressure and see your mistakes at the end. Check the current format with the national authority before the exam.
+- 30 vehicle-check points: A walk around the lorry: tyres, lights, couplings, tachograph and more, as close-up cards.
+- Your mistakes, your countdown: A mistake list, readiness per topic against a threshold line, an exam-date reminder, dark mode. No account.
+
+Q: Who is Raskeveok for?
+A: For anyone preparing for the category C (lorry) theory test in Estonia, Lithuania or Latvia, including Russian-speaking learners.
+
+Q: Is it an official exam?
+A: No. Raskeveok is an independent practice app and is not affiliated with Transpordiamet, Regitra or CSDD. Always check the current exam format with the authority.
+
+Q: Is there a subscription?
+A: No. One purchase unlocks everything; a sample part lets you try it first. No account, works offline.
+
+### Raskeveok – теория категории C (ru)
+
+https://apps.baytech.nl/ru/teoriya-gruzovik-c-pribaltika-testy/
+
+Raskeveok готовит к теоретическому экзамену категории C в странах Балтии. Выберите страну и тренируйтесь по её правилам: 600 вопросов на языке экзамена (эстонский, литовский или латышский) с пояснениями и терминами на русском, 30 пунктов осмотра машины, 12 пробных экзаменов, карточки по темам и задачи на расчёт. Работает без интернета.
+
+- 600 вопросов к теории на грузовик: Эстония 240, Литва 240, Латвия 120. Вопрос на языке экзамена, пояснение и ключевые термины с русской строкой.
+- 12 пробных экзаменов на время: Тренируйтесь с таймером и разбирайте ошибки в конце. Актуальный формат экзамена уточняйте в ведомстве вашей страны.
+- 30 пунктов осмотра машины: Обход грузовика: шины, свет, сцепка, тахограф и другое в виде карточек с крупным планом.
+- Ваши ошибки и обратный отсчёт: Список ошибок, готовность по темам с пороговой линией, напоминание о дате экзамена, тёмная тема. Без аккаунта.
+
+Q: Для кого Raskeveok?
+A: Для тех, кто готовится к теории категории C (грузовик) в Эстонии, Литве или Латвии, в том числе для русскоязычных.
+
+Q: Это официальный экзамен?
+A: Нет. Raskeveok — независимое приложение для подготовки, не связанное с Transpordiamet, Regitra и CSDD. Актуальный формат экзамена уточняйте в ведомстве.
+
+Q: Есть подписка?
+A: Нет. Одна покупка открывает всё; пробная часть доступна сразу. Без аккаунта, работает без интернета.
 
 ## Recipe Saver: Cookbook & Plan
 
@@ -2886,6 +3785,70 @@ Teori for klasse C og CE. Øv teorien til lastebillappen: egne spørsmål med fo
 https://apps.baytech.nl/sv/tungbilklar-c-teori/
 
 Teori för lastbil C och CE. Öva teorin för C-körkort: egna frågor med förklaring, övningsprov och kör- och vilotider samlat – på svenska och utan internet
+
+## Relvaluba – relvaeksam 2027
+
+App Store: https://apps.apple.com/app/id6847032613
+
+### Relvaluba – relvaeksam 2027 (en)
+
+https://apps.baytech.nl/en/firearms-licence-test-baltics/
+
+Pick your country and practise with its rules. Question text is in the exam language (Estonian, Latvian or Lithuanian), with explanations and terms also in Russian.
+
+- 750 questions with sources: Every question shows its legal source and the law version date.
+- 14 mock exams: They follow the published format where it is known: Estonia 10 questions in 30 minutes, Latvia 40 in 40 minutes.
+- Russian support line: Explanations and terms come with a Russian line, plus a bilingual list of 160 terms.
+- 24 real-life situations: Weigh cases about self-defence, storage and carrying, then see the rule behind each answer.
+- Works offline: No account needed.
+
+Q: What can I use without buying?
+A: 40 questions, 1 mock exam, 3 topic cards, 2 situations and 15 terms.
+
+Q: What format do the mock exams use?
+A: Estonia: 10 questions in 30 minutes, at least 8 correct. Latvia: 40 questions in 40 minutes, at most 4 mistakes. Lithuania: a 20-question practice test without a time limit, as we found no public format.
+
+Q: Which language are the questions in?
+A: Estonian, Latvian or Lithuanian, depending on the country you pick.
+
+Q: Is there a subscription?
+A: No, a single purchase unlocks the full version and works with Family Sharing.
+
+Q: Is this an official police app?
+A: No, it is independent and not affiliated with the police authorities in Estonia, Latvia or Lithuania. Check the current requirements with them before you book.
+
+Q: Are these the actual exam questions?
+A: No, all questions are written by us; no exam questions are copied.
+
+### Relvaluba – экзамен на оружие (ru)
+
+https://apps.baytech.nl/ru/ekzamen-na-oruzhie-pribaltika/
+
+Выберите страну и тренируйтесь по её правилам. Вопросы даны на языке экзамена, а пояснения и термины сопровождаются русской строкой.
+
+- 750 вопросов: У каждого указан правовой источник и дата редакции закона.
+- 14 пробных экзаменов: По опубликованному формату, где он известен: Эстония 10 вопросов за 30 минут, Латвия 40 вопросов за 40 минут.
+- На двух языках: Эстонский, латышский или литовский текст с русскими пояснениями и словарь на 160 терминов.
+- 24 ситуации: Самооборона, хранение и перевозка: разберите случай и посмотрите, какое правило за ним стоит.
+- Без интернета: Аккаунт не нужен.
+
+Q: Что доступно без покупки?
+A: 40 вопросов, 1 пробный экзамен, 3 карточки тем, 2 ситуации и 15 терминов.
+
+Q: Какой формат у пробных экзаменов?
+A: Эстония: 10 вопросов, 30 минут, не менее 8 верных. Латвия: 40 вопросов, 40 минут, не более 4 ошибок. Литва: тренировочный тест из 20 вопросов без ограничения по времени, публичного формата мы не нашли.
+
+Q: Нужен ли интернет?
+A: Нет, приложение работает без интернета и без аккаунта.
+
+Q: Есть ли подписка?
+A: Нет, полная версия открывается одной покупкой и работает с Family Sharing.
+
+Q: Это официальное приложение?
+A: Нет, Relvaluba независимое приложение, не связанное с полицией Эстонии, Латвии или Литвы.
+
+Q: Это настоящие вопросы экзамена?
+A: Нет, все вопросы написаны нами. Перед записью на экзамен уточните актуальные требования в ведомстве своей страны.
 
 ## Riseplan: Sourdough Planner
 
@@ -3464,6 +4427,98 @@ https://apps.baytech.nl/zh-hant/sohbet/
 
 訓練與他人溝通交談的方式. 無需訂閱即可體驗兩次對話，包含即時對話、語音模式與完整評估報告。 無需註冊帳號，無需電子郵件。 現已支援 41 種語言，Pro 版首週為試用期。
 
+## Stirnāns – mednieku eksāmens
+
+App Store: https://apps.apple.com/app/id6846521201
+
+### Stirnāns – mednieku eksāmens (en-US)
+
+https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/
+
+Prepare for the theory part of the mednieku eksāmens with 700 questions in 14 topics. Questions and explanations are in Latvian, because the exam is taken in Latvian.
+
+- 700 questions in 14 topics: Each with an explanation and a source.
+- 12 practice exams: 60 questions in 90 minutes, with the hunter or hunt-leader limit.
+- 110 animal cards: Telling features, the look-alike species, the open season and the tracks.
+- Shooting sector: Draw the safe arc of fire on a drive-hunt line, then decide to shoot or hold.
+- Works without internet: No account needed, and progress stays on your iPhone.
+
+Q: What is included?
+A: 700 questions, 12 practice exams, 110 animal and track cards, 40 hunt situations and 52 topic summaries.
+
+Q: How does the practice exam work?
+A: You answer 60 questions with a 90-minute timer and then see what you missed, topic by topic.
+
+Q: Can I use the app without internet?
+A: Yes, no internet and no account are needed, also in the forest.
+
+Q: Is this an official app?
+A: No, Stirnāns is an independent study app, not connected to any government body. We wrote every question ourselves.
+
+Q: Is there a subscription?
+A: No. You can try 50 questions, 10 cards, 1 practice exam and 3 situations first; one payment unlocks everything.
+
+Q: Which language are the questions in?
+A: Latvian, the language the exam is taken in.
+
+## Stuurbrevet – Roerganger
+
+App Store: https://apps.apple.com/app/id6846690186
+
+### Brevet bateau BE – Roerganger (fr)
+
+https://apps.baytech.nl/fr/brevet-bateau-be-roerganger/
+
+Roerganger prépare l'examen théorique du brevet de conduite limité et le complément du brevet général. L'écran d'accueil est une échelle d'écluses en coupe : chaque sas est une partie de l'examen. En néerlandais et en français, sans compte et entièrement hors ligne.
+
+- 750 questions originales: Avec explication et référence à l'arrêté royal ou au règlement ; une erreur se signale d'un toucher.
+- 15 examens blancs: Même structure que l'examen : 30 questions, au moins 50 % par partie et 60 % au total. Le résultat s'affiche sas par sas.
+- 150 fiches de signaux, feux et bouées: Séries de panneaux, feux de navigation, marques de jour, signaux sonores et balisage.
+- Éclusage pas à pas: 20 éclusages : vous faites glisser le bateau au bon endroit et vous recevez la raison avec l'article.
+- Erreurs et compte à rebours: Liste des erreurs par partie, exportable en PDF, et compte à rebours jusqu'à la date de l'examen avec rappel.
+
+Q: Pour quel examen est l'application ?
+A: Pour l'examen théorique du brevet de conduite limité et le complément du brevet général. C'est une application d'entraînement indépendante : elle n'est liée à aucun service public ni centre d'examen, ne délivre pas de brevet et ne remplace pas une formation.
+
+Q: Combien de contenu ?
+A: 750 questions originales en néerlandais et en français, 15 examens blancs, 150 fiches, 32 fiches de cours et 20 éclusages.
+
+Q: Y a-t-il un abonnement ?
+A: Non. La version complète est un achat unique, déverrouille tout et fonctionne avec le Partage familial.
+
+Q: Que puis-je essayer d'abord ?
+A: Dès le premier lancement : 50 questions, 1 examen blanc, 15 fiches, 3 fiches de cours et 2 éclusages.
+
+Q: Le pourcentage est-il mon résultat d'examen ?
+A: Non, c'est un résultat d'entraînement. Vérifiez toujours les règles d'examen en vigueur auprès du service compétent.
+
+### Stuurbrevet – Roerganger (nl)
+
+https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/
+
+Roerganger bereidt je voor op het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet. Het beginscherm is een sluizentrap in doorsnede: elke kamer is een onderdeel van het examen. In het Nederlands en het Frans, zonder account en volledig offline.
+
+- 750 eigen vragen: Met uitleg en verwijzing naar het koninklijk besluit of reglement; een fout meld je met één tik.
+- 15 proefexamens: Dezelfde opbouw als het examen: 30 vragen, minstens 50 % per onderdeel en 60 % in totaal. De uitslag toont het per kamer.
+- 150 kaarten met tekens, lichten en boeien: Bordenserie, navigatielichten, dagtekens, geluidsseinen en betonning als kaarten.
+- Schutten stap voor stap: 20 schuttingen: je sleept de boot naar de juiste plek en krijgt de reden met het artikel erbij.
+- Fouten en aftelling: Lijst met fouten per onderdeel, naar PDF, en een aftelling naar je examendatum met herinnering.
+
+Q: Voor welk examen is de app?
+A: Voor het theorie-examen van het beperkt stuurbrevet en de aanvulling voor het algemeen stuurbrevet. Het is een onafhankelijke oefenapp: niet verbonden met een overheidsdienst of examencentrum, geeft geen brevet af en vervangt geen opleiding.
+
+Q: Hoeveel inhoud zit erin?
+A: 750 eigen vragen in het Nederlands en het Frans, 15 proefexamens, 150 kaarten, 32 lesfiches en 20 schuttingen.
+
+Q: Is er een abonnement?
+A: Nee. De volledige versie is een eenmalige aankoop, ontgrendelt alles en werkt met Delen met gezin.
+
+Q: Wat kan ik eerst proberen?
+A: Vanaf de eerste start: 50 vragen, 1 proefexamen, 15 kaarten, 3 lesfiches en 2 schuttingen.
+
+Q: Is het percentage mijn examenuitslag?
+A: Nee, het is een oefenresultaat. Controleer de actuele examenregels altijd bij de bevoegde overheidsdienst.
+
 ## Sägeschein – Motorsägenkurs
 
 App Store: https://apps.apple.com/app/id6825264068
@@ -3726,6 +4781,50 @@ A: Ja, den fungerar utan internet.
 
 Q: Kan jag boka provet i appen?
 A: Nej. Teoriklar är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. Provet bokar du hos Trafikverket.
+
+## Tesisat Ustalık Sınavı 2027
+
+App Store: https://apps.apple.com/app/id6847642793
+
+### Tesisat Ustalık Sınavı 2027 (tr)
+
+https://apps.baytech.nl/tr/tesisat-ustalik-sinavi-2027/
+
+Doğalgaz · Kombi · Kalorifer. Her dalda 610 soru, 12 deneme sınavı ve ders kartları. Hattı döşe, basınç ver; yanlışların kendiliğinden tekrar kuyruğuna girer
+
+## Tierpfleger Prüfung Artenkunde
+
+App Store: https://apps.apple.com/app/id6847716436
+
+### Tierpfleger Prüfung Artenkunde (de)
+
+https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/
+
+Bereite dich auf die schriftliche Abschlussprüfung zur Tierpflegerin oder zum Tierpfleger vor, in Deutschland für Zoo, Tierheim und Tierpension oder Forschung und Klinik, in Österreich für die Lehrabschlussprüfung Tierpflege. Die App funktioniert offline.
+
+- 654 Fragen mit Quelle: Zu jeder Antwort eine Begründung und die Quellenzeile.
+- Futterwaage: 80 Futterrechnungen: Teile auf die Waage ziehen, Rechenweg Schritt für Schritt.
+- 18 Prüfungssimulationen: Mit Zeitlimit, nach Prüfungsbereichen deiner Fachrichtung, angelehnt an das Prüfungsformat.
+- 240 Artenkarten: Haltung, Futter und Gefahren, dazu 40 Hunde-Szenarien für Tierheim und Tierpension.
+- Krankenbox und Prüfungstermin: Falsche Fragen kommen wieder, bis sie sitzen. Der Countdown zählt bis zu deinem Termin.
+
+Q: Für welche Prüfung ist die App?
+A: Für die schriftliche Abschlussprüfung Tierpfleger/in in Deutschland (Zoo, Tierheim und Tierpension, Forschung und Klinik) und die Lehrabschlussprüfung Tierpflege in Österreich.
+
+Q: Sind die Fragen aus der echten Prüfung?
+A: Nein. Alle Fragen, Karten und Merkblätter sind eigene Arbeit nach der Ausbildungsverordnung, nicht aus Prüfungsunterlagen. Die Prüfungssimulation ist an das Format angelehnt.
+
+Q: Wie funktioniert die Futterwaage?
+A: Du bekommst ein Beispiel mit Tierzahl, Körpergewicht und Tagesration, ziehst die Futterteile auf die Waage und siehst danach die Rechnung Schritt für Schritt. Die Mengen sind Beispielwerte; es gilt der Futterplan deines Betriebs.
+
+Q: Funktioniert die App offline?
+A: Ja. Ohne Konto, ohne Werbung, dein Fortschritt bleibt auf deinem Gerät.
+
+Q: Muss ich ein Abo abschließen?
+A: Nein. Du kannst mit 50 Fragen, 5 Futterrechnungen, 1 Prüfung, 12 Artenkarten, 2 Hunde-Szenarien und 4 Merkblättern starten. Die Vollversion ist ein Einmalkauf, kein Abo.
+
+Q: Ersetzt die App Berufsschule und Ausbildungsbetrieb?
+A: Nein. Sie ist ein unabhängiges Lernangebot ohne Verbindung zu Behörden, Kammern oder Schulen. Prüfe Termin und Ablauf bei deiner zuständigen Stelle.
 
 ## Tieturva Treeni – Road Work
 
@@ -4046,6 +5145,37 @@ A: Du väljer årsvis, med förnyelse automatiskt och uppsägning när som helst
 Q: Ersätter appen läkare eller dietist?
 A: Nej. Tåla är en informationsapp och ställer inga diagnoser. Betygen är allmän vägledning och tålighet är individuell.
 
+## Tűzvédelmi szakvizsga – Lángőr
+
+App Store: https://apps.apple.com/app/id6846481900
+
+### Tűzvédelmi szakvizsga – Lángőr (hu)
+
+https://apps.baytech.nl/hu/tuzvedelmi-szakvizsga-langor/
+
+A Lángőr a munkakörönkénti tűzvédelmi szakvizsga írásbeli részére készít fel: napi kör, próbavizsga, oltóválasztó és jogtár – offline, egyszeri vásárlással.
+
+- 780 saját kérdés: 3 válasz, magyarázat és jogszabály-hivatkozás minden tételnél.
+- 32 próbavizsga: 25 kérdéses gyakorló vizsga; a manométer a 50 / 90 %-os sávokat mutatja.
+- 48 oltóválasztó: Mi ég, melyik oltó való hozzá – hibánál a láng nő, és megmutatjuk miért.
+- 16 munkakör: A 45/2011. BM rendelet 1. mellékletének minden ága.
+- Offline: A tartalom az alkalmazással érkezik; fiók és hirdetés nélkül.
+
+Q: Mire való az alkalmazás?
+A: A munkakörönkénti tűzvédelmi szakvizsga írásbeli részének gyakorlására. Független alkalmazás; nem állít ki bizonyítványt.
+
+Q: Hány kérdés van benne?
+A: 780 kérdés, 32 próbavizsga, 48 oltóválasztó helyzet, 160 jogszabálykártya és 202 fogalom.
+
+Q: Van előfizetés?
+A: Nincs. A Plus egyszeri vásárlás; családi megosztással is működik.
+
+Q: Mit próbálhatok vásárlás előtt?
+A: 40 kérdés, 1 teljes próbavizsga, 3 oltóválasztó, 10 kártya és 15 fogalom az első indítástól nyitva van.
+
+Q: Kapcsolódik a katasztrófavédelemhez?
+A: Nem. A Lángőr független gyakorló alkalmazás, nem helyettesíti a felkészítő tanfolyamot.
+
 ## Vaarbewijs KVB 1 & 2 Practice
 
 App Store: https://apps.apple.com/app/id6824009558
@@ -4133,6 +5263,38 @@ Vergelijking met andere manieren van oefenen
 | We Vaarbewijs | 2.000+ (ook andere landen) | 7 talen | Ja | € 9,99, één aankoop |
 
 Bron: app-beschrijvingen en prijzen in de Nederlandse App Store, gecontroleerd op 2 november 2026. Gebruik ook de voorbeeldexamens van het CBR; geen enkele app is van het CBR.
+
+## Vadászvizsga – Vadles
+
+App Store: https://apps.apple.com/app/id6846482975
+
+### Vadászvizsga – Vadles (hu)
+
+https://apps.baytech.nl/hu/vadaszvizsga-vadles/
+
+A Vadles az állami vadászvizsga elméleti részére készít fel: írásbeli kérdések, vadászati idény, képfelismerés és szóbeli tételek – offline, egyszeri vásárlással.
+
+- 800 saját kérdés: 4 válasz, magyarázat és jogszabályi hivatkozás minden tételnél.
+- 10 próbavizsga: 50 kérdés, 50 perc, legalább 40 helyes válasz – a vizsga szerkezetét követve.
+- 300 felismerő kép: Távcsővel és fókuszgyűrűvel élesítesz, és megnevezed a fajt; 15 kép, képenként 20 másodperc.
+- Idénykerék: A vadászati idények körben, a mai napra állítva: hány faj vadászható ma.
+- 120 kártya, 50 tétel, 240 fogalom: Faj- és trófeakártyák, kidolgozott szóbeli vázlatok és vadásznyelvi fogalmak.
+- Offline: A tartalom az alkalmazással érkezik; fiók és hirdetés nélkül.
+
+Q: Mire való az alkalmazás?
+A: Az állami vadászvizsga elméleti részének gyakorlására. Független alkalmazás; nem állít ki bizonyítványt.
+
+Q: Hány kérdés van benne?
+A: 800 kérdés, 10 próbavizsga, 300 felismerő kép, 120 faj- és trófeakártya, 50 kidolgozott tétel és 240 vadásznyelvi fogalom.
+
+Q: Van előfizetés?
+A: Nincs. A Plus egyszeri vásárlás; Családi megosztással is működik.
+
+Q: Mit próbálhatok vásárlás előtt?
+A: 50 kérdés, 1 teljes próbavizsga, 20 kép, 10 kártya, 3 tétel és 20 fogalom az első indítástól nyitva van.
+
+Q: Kapcsolódik a vadászkamarához?
+A: Nem. A Vadles független gyakorló alkalmazás, nem helyettesíti a felkészítő tanfolyamot.
 
 ## Vaktplan – Shifts & Pay
 
@@ -4222,6 +5384,147 @@ https://apps.baytech.nl/sv/vaktplan-arbetspass-och-lon/
 
 Pass, tillägg och timmar. Lägg in din turlista på sekunder och se timmarna fördelade på kväll, natt, helg och helgdag. Med Pro: beräknad bruttolön med tillägg, så du kan kontrollera lönespecen
 
+## Vilkur – liiklusteooria B
+
+App Store: https://apps.apple.com/app/id6846688686
+
+### Vilkur – liiklusteooria B (en)
+
+https://apps.baytech.nl/en/estonian-b-theory-exam-practice/
+
+Vilkur prepares you for the Estonian B-category theory exam: 40 questions in 30 minutes, at most 5 mistakes and at most 1 among the 10 road-safety questions. 800 questions in Estonian or Russian, 12 mock exams, 48 junction tasks and over 100 road signs as cards. Works offline.
+
+- 800 questions with the rule behind them: Each answer is explained and points to the section of the Estonian Traffic Act or the sign regulation it comes from.
+- 12 mock exams in the exam format: 40 questions, 30 minutes, the 5-mistake limit and the separate road-safety limit; mistakes are shown at the end.
+- Vilkur & järjekord junctions: A bird's-eye view: set the indicator on your own car, then tap the cars in the order they go. 48 tasks.
+- Over 100 road signs as flip cards: Meaning on the back, plus the trap people fall for.
+- Your mistakes, your countdown: A mistake list that clears after two right answers, an exam-date countdown, dark mode, large text and VoiceOver.
+
+Q: Who is Vilkur for?
+A: For anyone preparing for the Estonian category B theory exam; questions and explanations are in Estonian or Russian, the interface also in English.
+
+Q: How many questions does the app have?
+A: 800 questions, 12 mock exams, 48 junction tasks, over 100 road signs and 24 topic summaries.
+
+Q: Is it a subscription?
+A: No. The full version is a single purchase and works with Family Sharing; you need no account.
+
+Q: What can I try before buying?
+A: 50 questions, 1 full mock exam, 10 signs, 4 junction tasks, 2 topic summaries and 1 road-safety set from the first launch.
+
+Q: Is Vilkur an official app?
+A: No. It is an independent practice app, not affiliated with the Estonian Transport Administration or any exam body. All questions are written by us; your score is a practice measure, not an exam result.
+
+### Vilkur – теория ПДД B (ru)
+
+https://apps.baytech.nl/ru/teoriya-pdd-estoniya-b-testy/
+
+Vilkur готовит к теоретическому экзамену категории B в Эстонии: 40 вопросов за 30 минут, не более 5 ошибок и не более 1 среди 10 вопросов по безопасности движения. 800 вопросов на эстонском или русском, 12 пробных экзаменов, 48 задач на перекрёстки и более 100 дорожных знаков в карточках. Работает без интернета.
+
+- 800 вопросов с правилом: К каждому ответу есть объяснение и ссылка на раздел закона о дорожном движении или постановления о знаках.
+- 12 пробных экзаменов в формате экзамена: 40 вопросов, 30 минут, лимит 5 ошибок и отдельный лимит по безопасности; ошибки показываются в конце.
+- Перекрёстки Vilkur & järjekord: Вид сверху: включите поворотник своей машины и нажимайте на машины в порядке проезда. 48 задач.
+- Более 100 дорожных знаков в карточках: Значение на обороте и ошибка, на которой чаще всего попадаются.
+- Ваши ошибки и обратный отсчёт: Список ошибок очищается после двух верных ответов, отсчёт до экзамена, тёмная тема, крупный шрифт и VoiceOver.
+
+Q: Для кого Vilkur?
+A: Для тех, кто готовится к теоретическому экзамену категории B в Эстонии; вопросы и объяснения на эстонском или русском, интерфейс есть и на английском.
+
+Q: Сколько в приложении вопросов?
+A: 800 вопросов, 12 пробных экзаменов, 48 задач на перекрёстки, более 100 знаков и 24 конспекта тем.
+
+Q: Это подписка?
+A: Нет. Полная версия это одна покупка, она работает с «Семейным доступом»; аккаунт не нужен.
+
+Q: Что можно попробовать до покупки?
+A: С первого запуска: 50 вопросов, 1 полный пробный экзамен, 10 знаков, 4 задачи на перекрёстки, 2 конспекта и 1 набор по безопасности.
+
+Q: Vilkur официальное приложение?
+A: Нет. Это независимое приложение для тренировки, не связанное с Эстонским транспортным департаментом или другой экзаменационной организацией. Все вопросы написаны нами; результат это тренировочный показатель, а не результат экзамена.
+
+## Voltaro – grile electrician
+
+App Store: https://apps.apple.com/app/id6846186203
+
+### Voltaro – grile electrician (ro)
+
+https://apps.baytech.nl/ro/voltaro-grile-electrician/
+
+Voltaro este o aplicație independentă pentru iPhone, în limba română, pentru pregătirea examenului de electrician autorizat (grad I, II, III, IV; tip A și B). Conține grile scrise de noi, cu trimitere la articolul de lege, simulări de 25 de întrebări în 60 de minute cu pragul de 18 din 25, fișe normative, manevre pe schema monofilară și probleme de calcul. Nu este afiliată ANRE și nu este chestionarul oficial.
+
+- 600 de grile cu temei legal: Fiecare grilă are 3 variante, articolul pe care se sprijină și o explicație scurtă.
+- 15 simulări de 25 de întrebări: 60 de minute și pragul de 18 din 25, cu rezultat pe capitole.
+- 30 de manevre pe schema monofilară: Execuți pașii de comutare în ordinea corectă, ca la tabloul real.
+- 120 de fișe și 40 de probleme: Fișe normative pe scurt și calcule cu rezultat verificat.
+
+Q: Cine a scris grilele?
+A: Grilele sunt scrise de noi, cu trimitere la articolul de lege. Aplicația nu conține chestionarul oficial și nu este afiliată ANRE.
+
+Q: Am nevoie de cont?
+A: Nu. Nu există cont și nici server: progresul rămâne pe iPhone-ul tău.
+
+Q: Cât costă versiunea completă?
+A: Este o singură plată în aplicație, fără abonament; prețul îl vezi în App Store. Poți începe cu o parte din conținut fără să cumperi nimic.
+
+Q: Ce date trimite aplicația?
+A: Doar statistici anonime de utilizare (Firebase), fără răspunsurile tale; le poți opri din Servicii interne › Analiză anonimă.
+
+## Wapenwet – Theoretische proef
+
+App Store: https://apps.apple.com/app/id6847018956
+
+### Loi armes – Épreuve théorique (fr)
+
+https://apps.baytech.nl/fr/loi-armes-examen-theorique-qcm/
+
+Loi armes est une application d'entraînement indépendante pour l'épreuve théorique de la loi belge sur les armes. Travaillez avec 550 questions originales, 12 examens blancs de 10 questions, 24 questions ouvertes sur la légitime défense, 120 fiches de catégories, 30 scénarios de valise et 30 fiches de cours. En français et en néerlandais, hors ligne et sans compte.
+
+- 550 questions avec source: Chaque question a son explication et renvoie aux articles de loi. Toutes les questions sont originales.
+- 12 examens blancs: Dix questions : neuf à choix multiple et une question ouverte sur la légitime défense, avec le résultat à la fin.
+- La légitime défense en vos mots: 24 questions ouvertes autour de l'article 14 du Code pénal, avec six notions clés.
+- Faire sa valise et 120 fiches: Glissez chaque élément au bon endroit selon les règles de transport et découvrez les catégories d'armes par des descriptions, sans photo d'arme.
+
+Q: Pour qui est Loi armes ?
+A: Pour toute personne qui prépare l'épreuve théorique sur la loi belge sur les armes, par exemple pour une autorisation ou une licence de tireur sportif.
+
+Q: S'agit-il de l'épreuve officielle ?
+A: Non. Loi armes est une application d'entraînement indépendante, sans lien avec un service public ou une zone de police. Le pourcentage affiché est un résultat d'entraînement. Vérifiez toujours les règles en vigueur auprès du service compétent.
+
+Q: Y a-t-il une garantie de réussite ?
+A: Non. L'application aide à s'entraîner et à repérer ses erreurs, mais ne peut promettre aucun résultat.
+
+Q: Faut-il internet ou un compte ?
+A: Non. L'application fonctionne entièrement hors ligne, sans compte et sans publicité. Votre progression reste sur votre appareil et dans votre iCloud privé.
+
+Q: Quelles langues ?
+A: Français et néerlandais, y compris pour les explications.
+
+### Wapenwet – Theoretische proef (nl)
+
+https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/
+
+Wapenwet is een onafhankelijke oefenapp voor de theoretische proef van de Belgische wapenwet. Oefen met 550 eigen vragen, 12 proefexamens van 10 vragen, 24 open vragen over wettige verdediging, 120 wapencategoriekaarten, 30 koffer-scenario's en 30 lesfiches. In het Nederlands en het Frans, offline en zonder account.
+
+- 550 vragen met bron: Elke vraag heeft uitleg en een verwijzing naar de wetsartikelen. Alle vragen zijn eigen werk.
+- 12 proefexamens: Tien vragen: negen meerkeuze en één open vraag over wettige verdediging, met je uitslag aan het einde.
+- Wettige verdediging in eigen woorden: 24 open vragen rond artikel 14 van het Strafwetboek, met zes kernbegrippen.
+- Koffer inpakken en 120 kaarten: Sleep alles naar de juiste plaats volgens de vervoerregels en leer de wapencategorieën kennen aan de hand van omschrijvingen, zonder wapenfoto's.
+
+Q: Voor wie is Wapenwet?
+A: Voor iedereen die zich voorbereidt op de theoretische proef over de Belgische wapenwet, bijvoorbeeld voor een vergunning of een sportschutterslicentie.
+
+Q: Is dit de officiële proef?
+A: Nee. Wapenwet is een onafhankelijke oefenapp en niet verbonden met een overheidsdienst of politiezone. Het percentage in de app is een oefenresultaat. Controleer de actuele regels altijd bij de bevoegde dienst.
+
+Q: Is er garantie dat ik slaag?
+A: Nee. De app helpt je oefenen en je fouten te zien, maar kan geen uitslag beloven.
+
+Q: Heb ik internet of een account nodig?
+A: Nee. De app werkt volledig offline, zonder account en zonder reclame. Je voortgang blijft op je toestel en in je privé-iCloud.
+
+Q: Welke talen zijn er?
+A: Nederlands en Frans, ook voor de uitleg.
+
 ## Wishlist – Gift Lists
 
 App Store: https://apps.apple.com/app/id6824064449
@@ -4298,6 +5601,74 @@ A: Nej. Ett engångsköp ger full tillgång och gäller hela familjen via Familj
 
 Q: Kan barn ha egna listor?
 A: Ja, du gör listor åt barnen med bara ett förnamn och inget konto för barnet.
+
+## Zaagslag – kettingzaag cursus
+
+App Store: https://apps.apple.com/app/id6848034191
+
+### Zaagslag – kettingzaag cursus (nl)
+
+https://apps.baytech.nl/nl/kettingzaag-examen-oefenen/
+
+Voor wie brandhout zaagt of een opleiding boomverzorging, bosbouw of groen doet. Oefen de theorie en zaag de valkerf zelf met je vinger.
+
+- 560 vragen in 11 thema's: Van terugslag en spanning in hout tot vellen, stormhout en de regels in Nederland en Vlaanderen. Met uitleg en bron.
+- Valkerf zagen: 36 oefeningen: de app meet de hoek, de diepte en de breuklijst en laat zien of de boom goed valt.
+- 12 proefexamens: 30 vragen per examen in een eigen oefenformaat, met een score per thema.
+- Lessen en begrippen: 22 korte lessen, 220 begrippen (ook Vlaamse termen) en 50 onderdelen van de kettingzaag.
+- Zonder internet, zonder account: Geen reclame, wel een foutenlijst en een teller naar je cursusdatum.
+
+Q: Wat zit er in de app?
+A: 560 vragen, 12 proefexamens, 36 velkerf-oefeningen, 22 lessen, 220 begrippen en 50 onderdelen om te herkennen.
+
+Q: Zijn de proefexamens gelijk aan het echte examen?
+A: Nee, ze hebben een eigen oefenformaat van 30 vragen. Een oefenscore is geen examenuitslag.
+
+Q: Werkt de app zonder internet?
+A: Ja, zonder internet, zonder account en zonder reclame.
+
+Q: Is het een abonnement?
+A: Nee. Een deel van de inhoud gebruik je zonder aankoop; met Plus ontgrendel je alles met een eenmalige aankoop.
+
+Q: Is dit een officiële app van een instantie?
+A: Nee, Zaagslag is een onafhankelijke oefenapp zonder verbinding met cursusaanbieders, certificerende instanties of overheden.
+
+Q: Vervangt de app de kettingzaagcursus?
+A: Nee. Je eigen cursus en de gebruiksaanwijzing van je kettingzaag blijven leidend.
+
+## Zahntechnik Prüfung – Okklusio
+
+App Store: https://apps.apple.com/app/id6847627176
+
+### Zahntechnik Prüfung – Okklusio (de)
+
+https://apps.baytech.nl/de/zahntechniker-gesellenpruefung/
+
+Lerne für die schriftlichen Prüfungsbereiche in Deutschland, Österreich und der Schweiz. Dein Zahnschema ist die Lernkarte: Jeder Zahn steht für ein Thema.
+
+- 650 Fragen in 8 Themen: Von Zahnanatomie und Werkstoffkunde bis CAD/CAM und Kalkulation, mit Erklärung und Quelle.
+- Zahnschema und Okklusionsfolie: 108 Aufgaben: Zahnnummer bestimmen, Brückenpfeiler markieren, Klammerzahn wählen. Dazu Frühkontakte finden.
+- 65 Rechenaufgaben: Legierungsbedarf, Gips-Wasser-Verhältnis, Expansion und Stundensatz, immer mit Rechenweg.
+- 13 Prüfungssätze: Mit Übungszeit und Auswertung nach Bereichen.
+- Ohne Internet, ohne Konto: Keine Werbung; 325 Lernkarten und 43 Kurzlektionen sind auch offline dabei.
+
+Q: Welche Prüfungen deckt die App ab?
+A: Die App deckt die schriftlichen Prüfungsbereiche der Gesellenprüfung Zahntechniker/in in Deutschland, der Lehrabschlussprüfung (LAP) in Österreich und des Qualifikationsverfahrens (QV) in der Schweiz ab.
+
+Q: Was kann ich ohne Kauf ausprobieren?
+A: 50 Fragen, 8 Zahnschema-Aufgaben, 5 Rechenaufgaben, 25 Lernkarten, 3 Kurzlektionen und 1 Prüfungssatz.
+
+Q: Ist die App ein Abo?
+A: Nein, die Vollversion kaufst du einmal. Die Familienfreigabe ist aktiviert.
+
+Q: Sind das offizielle Prüfungsfragen?
+A: Nein. Okklusio ist unabhängig und nicht mit Behörden, Kammern oder Prüfungsausschüssen verbunden; alle Fragen haben wir selbst geschrieben.
+
+Q: Funktioniert die App ohne Internetverbindung?
+A: Die App funktioniert ohne Internet, benötigt kein Konto und zeigt keine Werbung.
+
+Q: Deckt die App auch die praktische Prüfung ab?
+A: Die App deckt nur die schriftlichen Prüfungsbereiche ab; die praktische Prüfung ist nicht enthalten.
 
 ## Zoemwoord – word party game
 
@@ -4395,6 +5766,40 @@ O telemóvel ouve a palavra. Novidade para o Natal e a Passagem de Ano: 100 cart
 https://apps.baytech.nl/sv/zoemwoord-ordlek-for-fest/
 
 Mobilen hör förbjudna ord. Nytt till jul och nyår: 100 festkort, från lussekatt till tolvslaget. Beskriv ordet utan de förbjudna orden medan mobilen lyssnar och surrar
+
+## Įtampa – elektrosauga
+
+App Store: https://apps.apple.com/app/id6847426777
+
+### Įtampa – elektrosauga (en)
+
+https://apps.baytech.nl/en/elektrosauga-test-lithuania/
+
+Prepare for the elektrosaugos atestavimas with 850+ questions and 12 practice tests. Questions and in-app content are in Lithuanian; after every answer you see which rule item applies.
+
+- 863 questions in 10 topics: From the legal basis and protection categories to first aid, earthing and work above 1000 V.
+- 12 timed practice tests: With a result summary by topic after each one.
+- 120 reference cards: Plus safety posters and 20 situations where you find what is wrong in the photo.
+- Protective equipment checks: 12 checks, including dielectric gloves, boots, insulating stick and voltage indicator.
+- Works offline: No accounts and no ads, with a mistake list that links to the rule items.
+
+Q: What does the app contain?
+A: 863 questions, 12 practice tests, 120 reference cards, 20 photo situations and 12 equipment checks.
+
+Q: Is the practice test the same as the real exam?
+A: No. It is an exercise: the real exam format may differ and the result promises nothing.
+
+Q: Can I use the app without internet?
+A: Yes, it works offline and needs no account.
+
+Q: Is there a subscription?
+A: No. The app opens with 50 questions, 1 test, 6 cards, 2 situations and 1 check; the full edition is bought once.
+
+Q: Is the app official?
+A: No, Įtampa is an independent study app and is not affiliated with any government body or qualification authority.
+
+Q: Which language are the questions in?
+A: Lithuanian. You can filter them by protection category (AK, VK, PK) and by voltage, up to or above 1000 V.
 
 ## Żeglarz – Sternik motorowodny
 
