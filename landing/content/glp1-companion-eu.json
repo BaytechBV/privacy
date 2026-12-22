@@ -2,7 +2,7 @@
  "en-GB": {
   "slug": "glp-1-injection-diary",
   "title": "GLP-1 injection diary and log | GLP-1 Diary",
-  "description": "Private GLP-1 injection log: rotate 8 injection sites, track weight and side effects, and share a PDF report with your doctor. Works in 5 languages.",
+  "description": "Private GLP-1 injection log: rotate 8 injection sites, track weight and side effects, and share a PDF report with your doctor. Works in 7 languages.",
   "h1": "GLP-1 injection diary – log shots, weight and side effects",
   "lead": "GLP-1 Diary is a private diary for people on GLP-1 medication prescribed by their doctor. Log every injection, follow your weight and note side effects, then share a clear PDF report.",
   "benefits": [
@@ -58,7 +58,7 @@
    },
    {
     "q": "Which languages does it support?",
-    "a": "The app is available in 5 languages."
+    "a": "The app is available in 7 languages."
    }
   ]
  }

@@ -1,0 +1,57 @@
+{
+ "de-DE": {
+  "slug": "landwirt-pruefung",
+  "title": "Landwirt Prüfung: Fragen für Abschluss- & Zwischenprüfung",
+  "description": "Fragen für die Landwirt-Prüfung (DE) und die Facharbeiterprüfung (AT): mit Erklärung, 100 Rechenaufgaben und 20 Prüfungssätzen. Kein Abo.",
+  "h1": "Landwirt Prüfung: Fragen und Rechenaufgaben üben",
+  "lead": "Lerne für die Zwischen- und Abschlussprüfung Landwirt/in in Deutschland oder die Facharbeiterprüfung Landwirtschaft in Österreich. Dein Hofplan zeigt, welches Fach schon sitzt.",
+  "benefits": [
+   {
+    "t": "Bis zu 1.100 Fragen in 8 Bereichen",
+    "d": "980 für Deutschland, 970 für Österreich, jede mit Erklärung und Quelle."
+   },
+   {
+    "t": "100 Rechenaufgaben mit Rechenweg",
+    "d": "Stickstoffbedarf, Saatstärke, Spritzbrühe, Gülle, Futterration und Deckungsbeitrag."
+   },
+   {
+    "t": "20 Prüfungssätze",
+    "d": "Mit Zeitlimit und Auswertung nach Bereichen, gewichtet 45 : 45 : 10 wie in der Abschlussprüfung."
+   },
+   {
+    "t": "Karten und Bodenprofile",
+    "d": "240 Lernkarten, 48 Merkblätter und 12 Bodenprofile zum Zuordnen mit dem Spaten."
+   },
+   {
+    "t": "Ohne Internet, ohne Konto",
+    "d": "Keine Werbung; Unkrautnester auf dem Hofplan zeigen deine schwachen Stellen."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welche Themen deckt die App ab?",
+    "a": "Boden, Pflanzenbau, Düngung, Pflanzenschutz, Tierhaltung und Fütterung, Technik, Wirtschafts- und Sozialkunde und Umwelt."
+   },
+   {
+    "q": "Sind die Prüfungssätze wie die echte Prüfung?",
+    "a": "Sie sind Training. Aufbau und Inhalt deiner echten Prüfung können abweichen, und ein Ergebnis hier sagt dein Prüfungsergebnis nicht voraus."
+   },
+   {
+    "q": "Brauche ich zum Lernen Internet?",
+    "a": "Nein, die App funktioniert ohne Internet und ohne Konto."
+   },
+   {
+    "q": "Ist die App ein Abo?",
+    "a": "Nein. 50 Fragen, 5 Rechenaufgaben und 1 Prüfungssatz sind zum Ausprobieren offen; das Komplettpaket kaufst du einmal."
+   },
+   {
+    "q": "Ist die App offiziell?",
+    "a": "Nein, sie ist unabhängig und nicht mit Behörden, Kammern oder Prüfungsausschüssen verbunden."
+   },
+   {
+    "q": "Gilt der Stoff auch für die neue Ausbildungsordnung?",
+    "a": "Abgedeckt ist die Prüfung nach der bisherigen Verordnung. Zur neuen Ordnung ab August 2027 gibt es einen Hinweis im Quellen-Bereich."
+   }
+  ]
+ }
+}

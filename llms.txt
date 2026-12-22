@@ -9,64 +9,101 @@ Full text with facts and FAQ per app: https://apps.baytech.nl/llms-full.txt
 - [AM-Klar – Moped AM theory](https://apps.baytech.nl/en/am-klar-moped-am-theory/): Moped licence test practice
 - [Abonnement – Subscriptions](https://apps.baytech.nl/en/subscription-tracker-cancel/): Reminders before renewals
 - [Ajokortti – Driving Theory B](https://apps.baytech.nl/en/ajokortti-driving-theory-b/): Finnish road signs, mock tests
-- [Anhukerklar – anhuker G11](https://apps.baytech.nl/nb/anhuker-teori/): Teori for stropping og kran
-- [Antincendio Pronto – Quiz](https://apps.baytech.nl/en/antincendio-pronto-quiz/): Italian fire warden exam prep
+- [Anhukerklar – anhukerkurs G11](https://apps.baytech.nl/nb/anhuker-teori/): Teoriprøve, stropping og kran
+- [Antincendio Pronto – livello 2](https://apps.baytech.nl/en/antincendio-pronto-quiz/): Simulazione prova scritta VVF
+- [Asdruk – theorie C & D](https://apps.baytech.nl/nl/theorie-vrachtwagen-bus-oefenen/): Rijbewijs C/D · proefexamen
+- [Avbelge – Avcılık Sınavı](https://apps.baytech.nl/tr/avbelge-avcilik-sinavi/): 600 soru · 12 deneme
 - [BHV Klaar – Herhaling en toets](https://apps.baytech.nl/en/bhv-klaar-herhaling-en-toets/): Eerste hulp en ploegleider
 - [Babyhender: Baby Sign Language](https://apps.baytech.nl/en/babyhender-baby-sign-language/): Signs before your baby talks
+- [Basistheorie 2027 Schweiz](https://apps.baytech.nl/de/basistheorie-lernen/): Lernfahrausweis Theorie üben
 - [Bilboka – Car Service Log](https://apps.baytech.nl/en/bilboka-car-service-log/): Inspection, tyres, fuel & EV
+- [Blendenwert – MTR Staatsexamen](https://apps.baytech.nl/de/blendenwert-mtr-staatsexamen/): MTRA Prüfung · Strahlenschutz
 - [Bloedmaatje – donorlogboek](https://apps.baytech.nl/en/bloedmaatje-donorlogboek/): Blood donation tracker
-- [Brummiklar – Lkw-Führerschein](https://apps.baytech.nl/de/lkw-fuehrerschein-theorie/): Theorie für C, C1, D und C95
+- [Brummiklar – Lkw-Führerschein](https://apps.baytech.nl/de/lkw-fuehrerschein-theorie/): Theorie C, D & C95 Österreich
 - [Båtkörkort – Boat Licence SE](https://apps.baytech.nl/en/baatkorkort-boat-licence-se/): Swedish boating theory & test
-- [Caccia alle Targhe](https://apps.baytech.nl/en/caccia-alle-targhe/): Licence plate road trip game
-- [Danish Citizenship Test Prep](https://apps.baytech.nl/en/danish-citizenship-test-prep/): Danish Citizenship Test Prep is an independent app for iPhone, iPad and Android by Baytech BV for the Danish citizenship test (indfødsretsprøven) and the permanent residence test (medborgerskabsprøven). It has 244 questions (148 plus 22 values questions for the citizenship test, 74 for the residence test), timed mock tests in the real format, and explanations in English, Danish, German, Polish, Turkish and Arabic. It works offline, and one purchase of 129 DKK unlocks everything, with no subscription.
+- [CAP Boulanger – Fournil](https://apps.baytech.nl/fr/cap-boulanger-revision/): Révision examen : QCM, calculs
+- [CAP MV – Maintenance véhicules](https://apps.baytech.nl/fr/cap-maintenance-vehicules/): Mécanique auto : QCM et oral
+- [Danish Citizenship Test Prep](https://apps.baytech.nl/en/danish-citizenship-test-prep/): Danish Citizenship Test Prep is an independent app for iPhone, iPad and Android by Baytech BV for the Danish citizenship test (indfødsretsprøven) and the permanent residence test (medborgerskabsprøven). It has 269 questions (148 plus 22 values questions for the citizenship test, 74 for the residence test, 25 on recent events), timed mock tests in the real format, and explanations in English, Danish, German, Polish, Turkish and Arabic. It works offline, and one purchase of 129 DKK unlocks everything, with no subscription.
 - [Delt – Split Group Expenses](https://apps.baytech.nl/en/delt-split-group-expenses/): Bill splitter for trips & rent
 - [Dosisklar – Drug Calculations](https://apps.baytech.nl/en/dosisklar-drug-calculations/): Dose maths practice for nurses
+- [Drogist EFZ – Salvira](https://apps.baytech.nl/de/drogist-efz-salvira/): QV-Fragen & Beratungsfälle
 - [Duelighedsbevis: Boat Licence](https://apps.baytech.nl/en/duelighedsbevis-boat-licence/): Danish boating theory test
-- [E-numbers – E-koll](https://apps.baytech.nl/en/e-numbers-e-koll/): Scan labels, know additives
+- [E-numbers – E-koll](https://apps.baytech.nl/en/e-numbers-e-koll/): Additives offline, no account
+- [Elsősegély vizsga – Mentőlap](https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/): Tételek és próbavizsga 2026
+- [Ermessenskarte – VFA Fälle](https://apps.baytech.nl/de/verwaltungsfachangestellte-abschlusspruefung/): Verwaltungsfachangestellte AP
+- [Examen ULM 2027 – QCM pilote](https://apps.baytech.nl/fr/examen-ulm-qcm/): Révision du brevet théorique
 - [Fischerprüfung Österreich](https://apps.baytech.nl/en/fischerprufung-osterreich/): Fischerkurs & Prüfungsfragen
+- [Fonia aeronautica – Radiopista](https://apps.baytech.nl/it/esame-fonia-aeronautica/): Radiotelefonia: test e ascolto
 - [Fødselsklar: Contraction Timer](https://apps.baytech.nl/en/foedselsklar-contraction-timer/): Birth plan & hospital bag
 - [GLP-1 Diary – Injection Log](https://apps.baytech.nl/en/glp-1-injection-diary/): Shots, weight & doctor report
-- [Golf Green Card: Rules Test](https://apps.baytech.nl/en/golf-green-card-rules-test/): Golf rules & etiquette quiz
+- [Golf Green Card: Rules Test](https://apps.baytech.nl/en/golf-green-card-rules-test/): Golf rules, etiquette & theory
 - [Gusjournal – saunagus](https://apps.baytech.nl/da/saunagus-dufte-gusplan/): Dufte, blandinger og gusplan
 - [Hestegym – Horse Groundwork](https://apps.baytech.nl/en/hestegym-horse-groundwork/): Horse stretching & week plan
+- [Hotelfach & Restaurant Prüfung](https://apps.baytech.nl/de/hotelfach-restaurant-pruefung/): Abschlussprüfung & Getränke
 - [Hygieniapassi Treeni](https://apps.baytech.nl/en/hygieniapassi-treeni/): Food safety & hygiene test
 - [Jagdprüfung Österreich](https://apps.baytech.nl/en/jagdprufung-osterreich/): Jungjägerprüfung & Jagdkurs
+- [KV Lehre – QV Kauffrau EFZ](https://apps.baytech.nl/de/kv-lehre-qv-kauffrau-efz/): Buchungssätze & Fallarbeit
 - [Karta Wędkarska Test – Atlas](https://apps.baytech.nl/en/karta-wedkarska-test-atlas/): Wędkowanie i rozpoznawanie
 - [Kids Guitar Lessons: Tıngır](https://apps.baytech.nl/en/kids-guitar-lessons-tingir/): Learn songs, notes & tuner
 - [Kirkeåret – Nordic Church Year](https://apps.baytech.nl/en/kirkeaaret-nordic-church-year/): Lectionary, colours, Sundays
+- [Kishajó vizsga – Horgonyzó](https://apps.baytech.nl/hu/kishajo-vizsga-horgonyzo/): Kisgéphajó és vitorlás
+- [Kodanik – kodakondsuse eksam](https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/): Citizenship test: EE, LV, LT
+- [Kokart – rehberlik sınavı](https://apps.baytech.nl/tr/turist-rehberligi-sinavi/): 1.600 soru · 12 deneme
 - [Krispa – air fryer & recipes](https://apps.baytech.nl/en/krispa-air-fryer-recipes/): Cooking times & shake timer
+- [Kuaförlük Ustalık Sınavı 2027](https://apps.baytech.nl/tr/kuaforluk-ustalik-sinavi/): Kalfalık soruları · 12 deneme
 - [Kärryklar – BE-teoriakoe](https://apps.baytech.nl/fi/be-kortti-teoriakoe/): Perävaunu, massat ja kytkentä
 - [Körbok – övningsköra & körprov](https://apps.baytech.nl/en/korbok-ovningskora-korprov/): Ajoharjoittelu, ledsagerkørsel
 - [Labraopas – laboratoriokokeet](https://apps.baytech.nl/en/labraopas-laboratoriokokeet/): Lab test values & reference
+- [Landwirt Prüfung – Fruchtfolge](https://apps.baytech.nl/de/landwirt-pruefung/): Landwirtschaft: 1.100 Fragen
 - [Ledigplan – föräldraledighet](https://apps.baytech.nl/en/ledigplan-foraldraledighet/): Forældreorlov, pappapermisjon
 - [Lesestart – lær å lese](https://apps.baytech.nl/nb/lese-app-for-barn/): Lesespill: bokstaver og lyder
+- [Lokführer Prüfung – Störfälle](https://apps.baytech.nl/de/lokfuehrer-pruefung/): Mündliche Prüfung & Bremse
+- [Luftsicherheit: Kontrollspur](https://apps.baytech.nl/de/luftsicherheit-kontrollspur/): Röntgenbild & Prüfungsfragen
 - [Metsästäjätutkinto/Jägarexamen](https://apps.baytech.nl/en/metsastajatutkinto-jagarexamen/): Finnish hunting exam practice
 - [Nomira – woorden oefenen](https://apps.baytech.nl/nl/afasie-woorden-oefenen/): Plaatje zien, woord zeggen
 - [Norwegian Citizenship Test](https://apps.baytech.nl/en/norwegian-citizenship-test/): Norwegian Citizenship Test is an independent app for iPhone, iPad and Android by Baytech BV for the Norwegian citizenship test (statsborgerprøven) and the social studies test (samfunnskunnskapsprøven). It has 150+ questions on the 8 social studies themes, a timed mock test in the real format (36 questions in 60 minutes, pass at 75%) and explanations in English, Norwegian, German, Polish and Arabic. It works offline, and one purchase of 129 NOK unlocks everything, with no subscription.
+- [Plate Hunt: Road Trip Game](https://apps.baytech.nl/en/caccia-alle-targhe/): Spot number plates in the car
+- [Poľovnícka skúška 2027](https://apps.baytech.nl/sk/polovnicka-skuska-testy/): Príprava, testy a atlas zveri
 - [Pressure & Headache Forecast](https://apps.baytech.nl/en/pressure-headache-forecast/): Barometer alerts and diary
+- [Profesní způsobilost – Návěs](https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/): Testy a výpočty pro řidiče C/D
 - [Provklar – Citizenship Test](https://apps.baytech.nl/en/provklar-citizenship-test/): Swedish society exam practice
 - [Radheld – Fahrradprüfung](https://apps.baytech.nl/en/radheld-fahrradprufung/): Verkehrserziehung Grundschule
+- [Radiowise – Marine Radio Test](https://apps.baytech.nl/en-au/marine-radio-test-srocp/): Maritime VHF Operator Practice
 - [Rallyklar – Oldtimer Rallye](https://apps.baytech.nl/de/oldtimer-rallye-rechner/): Schnitt, Sollzeit, Stoppuhr
+- [Raskeveok – C-kategooria](https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/): Lorry C licence theory test
 - [Recipe Saver: Cookbook & Plan](https://apps.baytech.nl/en/recipe-saver-app/): Meal plan & shopping list
 - [Rekkaklar – C-luokan teoriakoe](https://apps.baytech.nl/en/rekkaklar-c-luokan-teoriakoe/): Kuorma-auton C ja CE suomeksi
+- [Relvaluba – relvaeksam 2027](https://apps.baytech.nl/en/firearms-licence-test-baltics/): Firearms licence theory test
 - [Riseplan: Sourdough Planner](https://apps.baytech.nl/en/riseplan-sourdough-planner/): Feed your starter, plan bakes
 - [SRC Klar – VHF-certifikat](https://apps.baytech.nl/sv/src-provet-ova/): Öva SRC-provet och nödanrop
 - [Serveringsklar – Alcohol Test](https://apps.baytech.nl/en/serveringsklar-alcohol-test/): Serving licence exam practice
 - [Skoterklar – förarbevis skoter](https://apps.baytech.nl/sv/snoskoter-forarbevis-teori/): Teori för snöskoter på svenska
 - [Smørklar – XC ski wax guide](https://apps.baytech.nl/en/smoerklar-xc-ski-wax-guide/): Grip wax & glide for skiing
 - [Sohbet: Social Skills Practice](https://apps.baytech.nl/en/sohbet-social-skills-practice/): Small talk & confidence coach
+- [Stirnāns – mednieku eksāmens](https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/): Latvian hunter exam prep
+- [Stuurbrevet – Roerganger](https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/): Beperkt & algemeen, theorie
 - [Sägeschein – Motorsägenkurs](https://apps.baytech.nl/de/motorsaegenkurs-theorie/): Theorie für AS Baum I und II
 - [Sågklar – motorsågskörkort](https://apps.baytech.nl/en/saagklar-motorsaagskorkort/): Swedish chainsaw licence test
 - [Takstklar – normaltariffen](https://apps.baytech.nl/en/takstklar-normaltariffen/): Norwegian GP tariff look-up
 - [Taxiklar – Swedish taxi test](https://apps.baytech.nl/en/taxiklar-swedish-taxi-test/): Taxiförare theory & mock exam
 - [Teoriklar – driving theory](https://apps.baytech.nl/en/teoriklar-driving-theory/): In Arabic, Ukrainian, Somali
+- [Tesisat Ustalık Sınavı 2027](https://apps.baytech.nl/tr/tesisat-ustalik-sinavi-2027/): Doğalgaz · Kombi · Kalorifer
+- [Tierpfleger Prüfung Artenkunde](https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/): Prüfungsfragen Zoo & Tierheim
 - [Tieturva Treeni – Road Work](https://apps.baytech.nl/en/tieturva-treeni-road-work/): Work zone safety test prep
 - [Tirelire – Pocket Money](https://apps.baytech.nl/en/tirelire-pocket-money/): Chores, savings and goals
 - [Traktorklar – klasse T](https://apps.baytech.nl/nb/traktorforerkort-teori/): Teori til traktorførerkort
 - [Työturva – TTK ja tulityö](https://apps.baytech.nl/en/tyoturva-ttk-ja-tulityo/): Finnish safety card practice
 - [Tåla – histamine & fructose](https://apps.baytech.nl/en/taala-histamine-fructose/): Food intolerance list & diary
+- [Tűzvédelmi szakvizsga – Lángőr](https://apps.baytech.nl/hu/tuzvedelmi-szakvizsga-langor/): Próbavizsga és oltóválasztó
 - [Vaarbewijs KVB 1 & 2 Practice](https://apps.baytech.nl/en/vaarbewijs-kvb-1-2-practice/): Vaarbewijs KVB 1 & 2 Practice is an independent iPhone and iPad app by Baytech BV for the Dutch CBR boating licence theory exams Klein Vaarbewijs 1 and 2. It has 616 original questions with explanations, timed mock exams with CBR-style scoring (KVB 1: 40 questions in 60 minutes; KVB 2: 27 questions in 90 minutes including open calculation questions) and chart reading and course plotting for KVB 2. It works offline, in Dutch, English and German, and one purchase of €9.99 unlocks everything, with no subscription.
+- [Vadászvizsga – Vadles](https://apps.baytech.nl/hu/vadaszvizsga-vadles/): Próbavizsga és képfelismerés
 - [Vaktplan – Shifts & Pay](https://apps.baytech.nl/en/shift-planner-pay-calculator/): Shifts, supplements, hours
+- [Vilkur – liiklusteooria B](https://apps.baytech.nl/en/estonian-b-theory-exam-practice/): Estonian B theory exam prep
+- [Voltaro – grile electrician](https://apps.baytech.nl/ro/voltaro-grile-electrician/): Voltaro este o aplicație independentă pentru iPhone, în limba română, pentru pregătirea examenului de electrician autorizat (grad I, II, III, IV; tip A și B). Conține grile scrise de noi, cu trimitere la articolul de lege, simulări de 25 de întrebări în 60 de minute cu pragul de 18 din 25, fișe normative, manevre pe schema monofilară și probleme de calcul. Nu este afiliată ANRE și nu este chestionarul oficial.
+- [Wapenwet – Theoretische proef](https://apps.baytech.nl/nl/wapenwet-theorie-oefenen-examen/): Vergunning & sportschutter
 - [Wishlist – Gift Lists](https://apps.baytech.nl/en/wishlist-gift-lists/): Shared lists and Secret Santa
+- [Zaagslag – kettingzaag cursus](https://apps.baytech.nl/nl/kettingzaag-examen-oefenen/): Motorzaag examen oefenen
+- [Zahntechnik Prüfung – Okklusio](https://apps.baytech.nl/de/zahntechniker-gesellenpruefung/): Teil 1 + 2 · 650 Fragen
 - [Zoemwoord – word party game](https://apps.baytech.nl/en/zoemwoord-word-party-game/): Your phone hears banned words
+- [Įtampa – elektrosauga](https://apps.baytech.nl/en/elektrosauga-test-lithuania/): Electrical safety test prep
 - [Żeglarz – Sternik motorowodny](https://apps.baytech.nl/en/zeglarz-sternik-motorowodny/): Węzły, COLREG, locja i meteo

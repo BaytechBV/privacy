@@ -1,0 +1,57 @@
+{
+ "de-DE": {
+  "slug": "lokfuehrer-pruefung",
+  "title": "Lokführer Prüfung üben: Störfälle, Bremse, mündlich",
+  "description": "Lokführer-Prüfung üben: 120 Störfälle, 150 Bremsaufgaben und 300 Prüferfragen für die mündliche Prüfung. Einmal kaufen, offline, ohne Konto.",
+  "h1": "Lokführer Prüfung üben: Störfälle und mündliche Prüfung",
+  "lead": "Die Meldung erscheint, du ordnest die Handgriffe in die richtige Reihenfolge, die Anzeigen reagieren. Für Triebfahrzeugführer in Ausbildung und Quereinsteiger.",
+  "benefits": [
+   {
+    "t": "120 Störfälle",
+    "d": "PZB-Zwangsbremsung, Bremse löst nicht, Hauptschalter fällt, Zugfunk oder Stillstand, gegen die Uhr."
+   },
+   {
+    "t": "150 Bremsaufgaben",
+    "d": "Bremshundertstel rechnen, Bremsstellung wählen, Ablauf der Bremsprobe, Bremszettel lesen."
+   },
+   {
+    "t": "300 Prüferfragen",
+    "d": "Die Frage wird vorgelesen, du antwortest, Kontrollpunkte zeigen, was fehlt."
+   },
+   {
+    "t": "12 Prüfungstage",
+    "d": "Je 10 Prüferfragen, 2 Störfälle und 5 Bremsaufgaben, dazu ein Zufalls-Prüfungstag."
+   },
+   {
+    "t": "Offline und ohne Konto",
+    "d": "Der Fortschritt bleibt nur auf dem Gerät. Keine Werbung."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was enthält die Vollversion?",
+    "a": "120 Störfälle, 150 Bremsaufgaben, 300 Prüferfragen, 90 Fahrplan-Aufgaben und 12 Prüfungstage."
+   },
+   {
+    "q": "Wie übe ich die mündliche Prüfung?",
+    "a": "Die Prüferfrage wird vorgelesen, du antwortest, und Kontrollpunkte zeigen, was in deiner Antwort fehlt."
+   },
+   {
+    "q": "Funktioniert die App offline?",
+    "a": "Ja, offline und ohne Konto."
+   },
+   {
+    "q": "Ist die App ein Abo?",
+    "a": "Nein, der Vollzugriff ist ein Einmalkauf. Ohne Kauf nutzbar sind 10 Störfälle, 12 Bremsaufgaben, 25 Prüferfragen, 8 Fahrplan-Aufgaben und 1 Prüfungstag."
+   },
+   {
+    "q": "Ist die App offiziell?",
+    "a": "Nein, sie ist unabhängig, ohne Verbindung zu Eisenbahnunternehmen oder Behörden, und ersetzt keine betriebliche Unterweisung."
+   },
+   {
+    "q": "Für welche Länder ist die App?",
+    "a": "Sie hat einen Länderteil für Deutschland, Österreich und die Schweiz. Maßgeblich sind die Regeln deines Eisenbahnverkehrsunternehmens."
+   }
+  ]
+ }
+}

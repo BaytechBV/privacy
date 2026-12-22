@@ -1,0 +1,57 @@
+{
+ "it": {
+  "slug": "esame-fonia-aeronautica",
+  "title": "Esame di fonia aeronautica: quiz e radiotelefonia",
+  "description": "Esame di fonia aeronautica: 560 domande con spiegazione, 60 scenari radio con voce, 10 simulazioni e 240 carte. Acquisto unico, offline.",
+  "h1": "Esame di fonia aeronautica: quiz e ascolto",
+  "lead": "Preparati all'esame di fonia aeronautica seguendo un volo VFR in nove fasi, dalla messa in moto al parcheggio. Domande, scenari radio con voce e collazionamento con il tasto PTT.",
+  "benefits": [
+   {
+    "t": "10 simulazioni d'esame",
+    "d": "20 domande in 30 minuti con soglia al 75 %, in formato di allenamento."
+   },
+   {
+    "t": "60 scenari radio con voce",
+    "d": "In italiano e in inglese, più 120 ascolti di ATIS e autorizzazioni con la voce del telefono."
+   },
+   {
+    "t": "Collazionamento",
+    "d": "Tieni premuto il PTT e trascina al posto giusto pista, QNH, squillo e nominativo. Se manca un elemento, vedi la regola."
+   },
+   {
+    "t": "560 domande in 10 argomenti",
+    "d": "Ogni risposta ha spiegazione e fonte. In più 36 schede di fraseologia e 240 carte."
+   },
+   {
+    "t": "Offline e senza account",
+    "d": "Nessuna pubblicità e avanzamento salvato sul tuo iPhone."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Cosa contiene l'app?",
+    "a": "560 domande, 60 scenari radio con voce, 10 simulazioni, 36 schede di fraseologia, 240 carte e 120 ascolti."
+   },
+   {
+    "q": "Come funzionano le simulazioni?",
+    "a": "20 domande in 30 minuti con soglia al 75 %. Il risultato è un esito di allenamento, non un esito d'esame."
+   },
+   {
+    "q": "Serve internet o un account?",
+    "a": "No, l'app funziona offline, senza account e senza pubblicità."
+   },
+   {
+    "q": "Cosa posso usare senza acquisto?",
+    "a": "40 domande, 5 scenari, 1 simulazione completa, 3 schede, 20 carte e 10 ascolti. L'acquisto unico sblocca tutto."
+   },
+   {
+    "q": "L'app è ufficiale?",
+    "a": "No, Radiopista è indipendente: non è affiliata ad alcun ente aeronautico o aeroclub, non rilascia attestati e non sostituisce il corso."
+   },
+   {
+    "q": "Le domande vengono dalla banca dati d'esame?",
+    "a": "No, domande, scenari e spiegazioni sono scritti da noi. Frequenze, QNH e piste negli esempi sono fittizi e non vanno usati in volo."
+   }
+  ]
+ }
+}

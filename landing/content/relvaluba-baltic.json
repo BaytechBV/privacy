@@ -1,0 +1,112 @@
+{
+ "en-GB": {
+  "slug": "firearms-licence-test-baltics",
+  "title": "Firearms licence test: Estonia, Latvia, Lithuania",
+  "description": "Practise for the firearms licence theory exam in Estonia, Latvia or Lithuania: 750 questions with legal sources and 14 mock exams. Offline.",
+  "h1": "Firearms licence theory test: Estonia, Latvia, Lithuania",
+  "lead": "Pick your country and practise with its rules. Question text is in the exam language (Estonian, Latvian or Lithuanian), with explanations and terms also in Russian.",
+  "benefits": [
+   {
+    "t": "750 questions with sources",
+    "d": "Every question shows its legal source and the law version date."
+   },
+   {
+    "t": "14 mock exams",
+    "d": "They follow the published format where it is known: Estonia 10 questions in 30 minutes, Latvia 40 in 40 minutes."
+   },
+   {
+    "t": "Russian support line",
+    "d": "Explanations and terms come with a Russian line, plus a bilingual list of 160 terms."
+   },
+   {
+    "t": "24 real-life situations",
+    "d": "Weigh cases about self-defence, storage and carrying, then see the rule behind each answer."
+   },
+   {
+    "t": "Works offline",
+    "d": "No account needed."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What can I use without buying?",
+    "a": "40 questions, 1 mock exam, 3 topic cards, 2 situations and 15 terms."
+   },
+   {
+    "q": "What format do the mock exams use?",
+    "a": "Estonia: 10 questions in 30 minutes, at least 8 correct. Latvia: 40 questions in 40 minutes, at most 4 mistakes. Lithuania: a 20-question practice test without a time limit, as we found no public format."
+   },
+   {
+    "q": "Which language are the questions in?",
+    "a": "Estonian, Latvian or Lithuanian, depending on the country you pick."
+   },
+   {
+    "q": "Is there a subscription?",
+    "a": "No, a single purchase unlocks the full version and works with Family Sharing."
+   },
+   {
+    "q": "Is this an official police app?",
+    "a": "No, it is independent and not affiliated with the police authorities in Estonia, Latvia or Lithuania. Check the current requirements with them before you book."
+   },
+   {
+    "q": "Are these the actual exam questions?",
+    "a": "No, all questions are written by us; no exam questions are copied."
+   }
+  ]
+ },
+ "ru": {
+  "slug": "ekzamen-na-oruzhie-pribaltika",
+  "title": "Экзамен на оружие: Эстония, Латвия, Литва – вопросы",
+  "description": "Подготовка к теории на разрешение на оружие в Эстонии, Латвии и Литве: 750 вопросов с пояснениями на русском и 14 пробных экзаменов.",
+  "h1": "Экзамен на оружие в Эстонии, Латвии и Литве",
+  "lead": "Выберите страну и тренируйтесь по её правилам. Вопросы даны на языке экзамена, а пояснения и термины сопровождаются русской строкой.",
+  "benefits": [
+   {
+    "t": "750 вопросов",
+    "d": "У каждого указан правовой источник и дата редакции закона."
+   },
+   {
+    "t": "14 пробных экзаменов",
+    "d": "По опубликованному формату, где он известен: Эстония 10 вопросов за 30 минут, Латвия 40 вопросов за 40 минут."
+   },
+   {
+    "t": "На двух языках",
+    "d": "Эстонский, латышский или литовский текст с русскими пояснениями и словарь на 160 терминов."
+   },
+   {
+    "t": "24 ситуации",
+    "d": "Самооборона, хранение и перевозка: разберите случай и посмотрите, какое правило за ним стоит."
+   },
+   {
+    "t": "Без интернета",
+    "d": "Аккаунт не нужен."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Что доступно без покупки?",
+    "a": "40 вопросов, 1 пробный экзамен, 3 карточки тем, 2 ситуации и 15 терминов."
+   },
+   {
+    "q": "Какой формат у пробных экзаменов?",
+    "a": "Эстония: 10 вопросов, 30 минут, не менее 8 верных. Латвия: 40 вопросов, 40 минут, не более 4 ошибок. Литва: тренировочный тест из 20 вопросов без ограничения по времени, публичного формата мы не нашли."
+   },
+   {
+    "q": "Нужен ли интернет?",
+    "a": "Нет, приложение работает без интернета и без аккаунта."
+   },
+   {
+    "q": "Есть ли подписка?",
+    "a": "Нет, полная версия открывается одной покупкой и работает с Family Sharing."
+   },
+   {
+    "q": "Это официальное приложение?",
+    "a": "Нет, Relvaluba независимое приложение, не связанное с полицией Эстонии, Латвии или Литвы."
+   },
+   {
+    "q": "Это настоящие вопросы экзамена?",
+    "a": "Нет, все вопросы написаны нами. Перед записью на экзамен уточните актуальные требования в ведомстве своей страны."
+   }
+  ]
+ }
+}

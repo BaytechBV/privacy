@@ -1,0 +1,57 @@
+{
+ "de-DE": {
+  "slug": "verwaltungsfachangestellte-abschlusspruefung",
+  "title": "Verwaltungsfachangestellte: Abschlussprüfung 2027 üben",
+  "description": "Abschlussprüfung Verwaltungsfachangestellte üben: bis zu 1.000 Fragen, 150 Fälle, 60 Bescheide und 40 Fristen. Einmal kaufen, kein Abo.",
+  "h1": "Verwaltungs­fachangestellte: Abschlussprüfung üben",
+  "lead": "Fragen mit Quelle, Fälle im Prüfungsschema, Bescheide zum Zusammensetzen und Fristen zum Ausrechnen. Du wählst Fachrichtung und Bundesland, die App zeigt dir den passenden Teil.",
+  "benefits": [
+   {
+    "t": "Bis zu 1.000 Fragen",
+    "d": "960 gemeinsame Fragen und 40 für dein Land (NRW, BY, BW, NI, HE) oder den Bund, mit Paragraph und Stand."
+   },
+   {
+    "t": "150 Fälle",
+    "d": "Mit Sachverhalt, Prüfungsschema und den Fragen aus dem Prüfungsgespräch."
+   },
+   {
+    "t": "Bescheid-Baukasten",
+    "d": "60 Aufgaben: Briefkopf, Tenor, Begründung und Rechtsbehelfsbelehrung an die richtige Stelle setzen."
+   },
+   {
+    "t": "Fristen berechnen",
+    "d": "40 Aufgaben zu Bekanntgabe, Widerspruchsfrist und Klagefrist, mit Wochenende und Feiertag."
+   },
+   {
+    "t": "20 Prüfungssätze",
+    "d": "Simulationen mit Prüfungszeit und Bewertungsregel nach § 8."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ist die App ein Abo?",
+    "a": "Nein, der Vollzugriff ist ein einmaliger Kauf und lässt sich mit der Familienfreigabe teilen."
+   },
+   {
+    "q": "Ist die App offiziell?",
+    "a": "Nein, Ermessenskarte ist unabhängig, mit keiner Behörde, Kammer oder Prüfungsstelle verbunden und ersetzt keine Rechtsberatung."
+   },
+   {
+    "q": "Was enthält der Vollzugriff?",
+    "a": "Bis zu 1.000 Fragen, 150 Fälle, 20 Prüfungssätze, 60 Bescheide, 40 Fristen und 300 Lernkarten."
+   },
+   {
+    "q": "Funktioniert die App offline?",
+    "a": "Ja, ohne Internet und ohne Konto."
+   },
+   {
+    "q": "Was kann ich ohne Kauf nutzen?",
+    "a": "60 Fragen, 5 Fälle, 1 Prüfungssatz, 5 Bescheide, 4 Fristen und 30 Lernkarten."
+   },
+   {
+    "q": "Für welche Bundesländer ist die App?",
+    "a": "Eigene Fragen gibt es für NRW, BY, BW, NI, HE und den Bund. In anderen Bundesländern lernst du mit dem gemeinsamen Teil."
+   }
+  ]
+ }
+}
