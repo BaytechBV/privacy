@@ -1364,6 +1364,13 @@ APPS_NEW.update({
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse, QV-Termin) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung an deine Aufgaben und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'schmelzbad-at': dict(name={'de': 'Schmelzbad – Schweißerprüfung'}, langs=['de'], updated='2026-12-22', data={
+  'de': ('Schmelzbad fragt nur Zugriff auf Mitteilungen an (Lern-Erinnerungen, Fehlerliste und die Erinnerung an deine eingetragenen Belegdaten); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Dein Prüfcode, deine Antworten, dein Fortschritt, die Fehlerliste, Übungssätze, dein Prüfungstermin und deine Belegdaten bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server. Die Fragen und Schliffbilder sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Das Ergebnis ist ein eigenes Übungsziel, kein Prüfungsergebnis. Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde, Prüfstelle oder einem Verband verbunden.', 'Frage beantwortet (richtig/falsch), Übungssatz beendet (Ergebnisbereich), Schliffbild geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin, Belegdaten oder persönliche Daten'),
+  },
+  icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Prüfcode, Antworten, Fehlerliste, Übungsergebnisse, Prüfungstermin) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
+  notif={'de': 'Das betrifft Lern-Erinnerungen und die Erinnerung an deine eingetragenen Belegdaten; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
