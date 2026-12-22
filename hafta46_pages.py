@@ -1407,6 +1407,13 @@ APPS_NEW.update({
   icloud={'sv': 'Dina framsteg, fel och provresultat synkas via Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen \u00e5tkomst. Med iCloud avst\u00e4ngt stannar allt p\u00e5 telefonen.'},
   notif={'sv': 'P\u00e5minnelserna \u00e4r lokala aviseringar som schemal\u00e4ggs p\u00e5 din iPhone (dagens ark och din m\u00f6nstringsdag); inget skickas till oss. Du kan st\u00e4nga av dem i Inst\u00e4llningar eller i iOS.'}),
 })
+APPS_NEW.update({
+ 'paragriff-ch': dict(name={'de': 'Paragriff \u2013 ABU Pr\u00fcfung'}, langs=['de'], updated='2026-12-22', data={
+  'de': ('Paragriff braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt nur Zugriff auf Mitteilungen an (die t\u00e4gliche \u00dcbungserinnerung und die Erinnerung vor deinem Pr\u00fcfungstag); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Kamera, Mikrofon, Standort, Fotos, Kontakte und Gesundheitsdaten fragt die App nicht an. Deine Antworten, dein Fortschritt, die Fehlerliste, deine Etiketten, Probepr\u00fcfungen, dein Kanton und dein Pr\u00fcfungstag bleiben auf deinem iPhone und in deinem privaten iCloud, sofern du iCloud nutzt. Wir betreiben keinen eigenen Server. Alle F\u00e4lle, Griffe, Fragen und Gesetzestexte sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die anonyme Nutzungsstatistik kannst du in den Einstellungen jederzeit ausschalten. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Beh\u00f6rde, einem Kanton oder einem Verband verbunden und ersetzt keine Rechtsberatung.', 'Fall gel\u00f6st, Griff ge\u00fcbt, Probepr\u00fcfung beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Pr\u00fcfungstag oder pers\u00f6nliche Daten'),
+  },
+  icloud={'de': 'Wenn du in iCloud angemeldet bist, synchronisiert die App deinen Lernstand \u00fcber den privaten iCloud-Bereich (CloudKit) deines Apple-Kontos zwischen deinen Ger\u00e4ten. Wir haben darauf keinen Zugriff. Ohne iCloud l\u00e4uft die App lokal auf deinem Ger\u00e4t.'},
+  notif={'de': 'Das betrifft die t\u00e4gliche \u00dcbungserinnerung und die Erinnerung vor deinem Pr\u00fcfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
