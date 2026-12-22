@@ -92,8 +92,20 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/daily-horoscope/virgo/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/ar/glp-1/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/ar/indfodsretsprove-dk/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -480,7 +492,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/abonnementer-opsigelse/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/abonnementer-opsigelse/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/subscription-tracker-cancel/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/"/>
@@ -490,7 +502,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/bilbogen-syn-og-service/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bilbogen-syn-og-service/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bilboka-car-service-log/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/autokirja-katsastus/"/>
@@ -500,7 +512,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/bloedmaatje-bloddonor/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -521,7 +533,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/delt-dele-udgifter-regning/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/delt-dele-udgifter-regning/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/delt-split-group-expenses/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/"/>
@@ -539,7 +551,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/e-numre-e-tjek/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/e-numre-e-tjek/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/e-check-zusatzstoffe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/e-numbers-e-koll/"/>
@@ -550,7 +562,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/foedselsklar-ve-taeller-og-veer/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/foedselsklar-ve-taeller-og-veer/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/foedselsklar-contraction-timer/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/synnytysvalmis-supistukset/"/>
@@ -608,7 +620,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -620,7 +632,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -714,7 +726,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/lyftklar-anhuggerkursus/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/lyftklar-anhuggerkursus/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lyftklar-anschlager-kran/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/"/>
@@ -724,7 +736,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/medicinregning-proeve/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -869,7 +881,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/da/tegnbaby-babytegn/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -970,7 +982,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/babyhender-babyzeichen/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -981,6 +993,16 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nb/babytegn-app/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/de/basistheorie-lernen/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="hr" href="https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://apps.baytech.nl/pt/teoria-carta-conducao-suica/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/de/blendenwert-mtr-staatsexamen/</loc>
   <lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/blendenwert-mtr-staatsexamen/"/>
@@ -988,7 +1010,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/caccia-alle-targhe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/caccia-alle-targhe/"/>
@@ -998,7 +1020,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/danischer-einburgerungstest/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -1023,7 +1045,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/e-check-zusatzstoffe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/e-numre-e-tjek/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/e-check-zusatzstoffe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/e-numbers-e-koll/"/>
@@ -1034,7 +1056,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/fischerpruefung-oesterreich-ueben/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/fischerpruefung-oesterreich-ueben/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/fischerprufung-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/fischerpruefung-oesterreich-ueben/"/>
@@ -1100,9 +1122,11 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
@@ -1110,7 +1134,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/green-card-golf-osterreich/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/green-card-golf-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/golf-green-card-rules-test/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/golf-green-card-saantokoe/"/>
@@ -1120,13 +1144,19 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/gusjournal-aufguss/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/saunagus-dufte-gusplan/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/gusjournal-aufguss/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/gusjournal-loylyhetki/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/gusjournal-opgieting/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/gusjournal-bastuceremoni/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/da/saunagus-dufte-gusplan/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/de/hotelfach-restaurant-pruefung/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/hotelfach-restaurant-pruefung/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/hotelfach-restaurant-pruefung/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/jagdpruefung-oesterreich/</loc>
@@ -1148,10 +1178,28 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/airfryer-tider-grader/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/de/kv-lehre-qv-kauffrau-efz/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/kv-lehre-qv-kauffrau-efz/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/kv-lehre-qv-kauffrau-efz/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/de/landwirt-pruefung/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/landwirt-pruefung/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/landwirt-pruefung/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/de/lkw-fuehrerschein-theorie/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lkw-fuehrerschein-theorie/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/lkw-fuehrerschein-theorie/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/de/lokfuehrer-pruefung/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lokfuehrer-pruefung/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/lokfuehrer-pruefung/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/luftdruck-kopfschmerz/</loc>
@@ -1173,7 +1221,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/lyftklar-anschlager-kran/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/lyftklar-anhuggerkursus/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lyftklar-anschlager-kran/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/"/>
@@ -1221,7 +1269,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/pferdegym-bodenarbeit/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -1340,6 +1388,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/taxiforarlegitimation-prov/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/de/traktorklar-fuhrerschein-f/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/traktorklar-traktorkoerekort/"/>
@@ -1358,6 +1412,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/klein-vaarbewijs-oefenen/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/de/verwaltungsfachangestellte-abschlusspruefung/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/verwaltungsfachangestellte-abschlusspruefung/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/verwaltungsfachangestellte-abschlusspruefung/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/de/wunschzettel-wichteln/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/oenskeseddel-julegaver/"/>
@@ -1368,6 +1428,12 @@
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/verlanglijstje-lootjes/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/onskelista-julklappar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/onskelista-julklappar/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/de/zahntechniker-gesellenpruefung/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/zahntechniker-gesellenpruefung/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/zahntechniker-gesellenpruefung/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/de/zoemwoord-worter-partyspiel/</loc>
@@ -1480,7 +1546,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/ajokortti-driving-theory-b/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/ajokortti-driving-theory-b/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/ajokortti-teoria-harjoituskoe/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-finland/"/>
@@ -1500,21 +1566,21 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/antincendio-pronto-quiz/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/antincendio-pronto-quiz/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://apps.baytech.nl/it/quiz-antincendio-livello-3/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/it/quiz-antincendio-livello-3/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/baatkorkort-boat-licence-se/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/baatkorkort-boat-licence-se/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/babyhender-baby-sign-language/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -1526,14 +1592,14 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/bhv-klaar-herhaling-en-toets/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bhv-klaar-herhaling-en-toets/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/bhv-examen-oefenen/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/bhv-examen-oefenen/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/bilboka-car-service-log/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bilbogen-syn-og-service/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bilboka-car-service-log/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/autokirja-katsastus/"/>
@@ -1543,7 +1609,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/bloedmaatje-donorlogboek/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -1554,7 +1620,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/caccia-alle-targhe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/caccia-alle-targhe/"/>
@@ -1655,7 +1721,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/danish-citizenship-test-prep/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -1666,7 +1732,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/delt-split-group-expenses/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/delt-dele-udgifter-regning/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/delt-split-group-expenses/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/"/>
@@ -1676,7 +1742,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/dosisklar-drug-calculations/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -1696,7 +1762,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/e-numbers-e-koll/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/e-numre-e-tjek/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/e-check-zusatzstoffe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/e-numbers-e-koll/"/>
@@ -1704,6 +1770,12 @@
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/e-nummer-e-koll/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/e-nummer-tillsatser/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/e-nummer-tillsatser/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/en/elektrosauga-test-lithuania/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/elektrosauga-test-lithuania/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/elektrosauga-test-lithuania/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/</loc>
@@ -1720,8 +1792,15 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/estonian-b-theory-exam-practice/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/en/firearms-licence-test-baltics/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/firearms-licence-test-baltics/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/ekzamen-na-oruzhie-pribaltika/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/firearms-licence-test-baltics/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/en/fischerprufung-osterreich/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/fischerpruefung-oesterreich-ueben/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/fischerprufung-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/fischerpruefung-oesterreich-ueben/"/>
@@ -1747,9 +1826,11 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/glp-1-injection-diary/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
@@ -1757,7 +1838,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/golf-green-card-rules-test/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/green-card-golf-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/golf-green-card-rules-test/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/golf-green-card-saantokoe/"/>
@@ -1767,7 +1848,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/hestegym-horse-groundwork/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -1779,7 +1860,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/hygieniapassi-treeni/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hygieniapassi-treeni/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/hygieniapassitesti-harjoittelu/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/hygieniapassi-hygienpass/"/>
@@ -1787,14 +1868,14 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/jagdprufung-osterreich/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/jagdpruefung-oesterreich/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/jagdprufung-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/jagdpruefung-oesterreich/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/karta-wedkarska-test-atlas/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/karta-wedkarska-test-atlas/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://apps.baytech.nl/pl/egzamin-na-karte-wedkarska-test/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/pl/egzamin-na-karte-wedkarska-test/"/>
@@ -2075,7 +2156,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/en/subscription-tracker-cancel/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/abonnementer-opsigelse/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/subscription-tracker-cancel/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/"/>
@@ -2244,6 +2325,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/cocuklar-icin-gitar-dersi/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.baytech.nl/zh-hans/tingir/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/tingir/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/en-au/marine-radio-test-srocp/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-AU" href="https://apps.baytech.nl/en-au/marine-radio-test-srocp/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en-au/marine-radio-test-srocp/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/en-au/sohbet-social-skills-practice/</loc>
@@ -2444,6 +2531,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/airfryer-tider-grader/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/en-us/norwegian-citizenship-test/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/statsborgerprove-no/"/>
@@ -2634,6 +2727,18 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/woorden-raadspel-partyspel/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/es-mx/guitarra-para-ninos-tingir/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/tingir/"/>
@@ -2728,7 +2833,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/ajokortti-teoria-harjoituskoe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/ajokortti-driving-theory-b/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/ajokortti-teoria-harjoituskoe/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-finland/"/>
@@ -2758,7 +2863,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/autokirja-katsastus/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bilbogen-syn-og-service/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bilboka-car-service-log/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/autokirja-katsastus/"/>
@@ -2768,7 +2873,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/babyhender-vauvaviittomat/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -2789,7 +2894,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -2810,7 +2915,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/dosisklar-laakelaskenta/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -2822,7 +2927,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/e-koodit-lisaaineet/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/e-numre-e-tjek/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/e-check-zusatzstoffe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/e-numbers-e-koll/"/>
@@ -2833,7 +2938,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/golf-green-card-saantokoe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/green-card-golf-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/golf-green-card-rules-test/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/golf-green-card-saantokoe/"/>
@@ -2853,7 +2958,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/hestegym-hevosen-jumppa/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -2865,7 +2970,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/hygieniapassitesti-harjoittelu/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hygieniapassi-treeni/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/hygieniapassitesti-harjoittelu/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/hygieniapassi-hygienpass/"/>
@@ -2885,7 +2990,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/delt-dele-udgifter-regning/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/delt-split-group-expenses/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/"/>
@@ -2982,7 +3087,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/lyftklar-anhuggerkursus/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lyftklar-anschlager-kran/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/"/>
@@ -3154,7 +3259,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/abonnementer-opsigelse/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/subscription-tracker-cancel/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/"/>
@@ -3235,7 +3340,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fr/caccia-alle-targhe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/caccia-alle-targhe/"/>
@@ -3265,8 +3370,20 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/glp-1-injection-calendar/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/fr/cap-boulanger-revision/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/cap-boulanger-revision/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/fr/cap-boulanger-revision/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/fr/cap-maintenance-vehicules/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/cap-maintenance-vehicules/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/fr/cap-maintenance-vehicules/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/fr/dosisklar-calcul-de-dose/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -3275,6 +3392,12 @@
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/dosisklar-medisch-rekenen/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/dosisklar-lakemedelsberakning/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/fr/examen-ulm-qcm/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/examen-ulm-qcm/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/fr/examen-ulm-qcm/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/fr/guitare-pour-enfants-tingir/</loc>
@@ -3327,9 +3450,11 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/fr/journal-glp-1-injections/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
@@ -3411,6 +3536,16 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/sosyal-kaygi-sohbet-pratigi/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.baytech.nl/zh-hans/sohbet/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/sohbet/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="hr" href="https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://apps.baytech.nl/pt/teoria-carta-conducao-suica/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/fr/zoemwoord-jeu-de-mots/</loc>
@@ -3764,6 +3899,16 @@
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/sohbet/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="hr" href="https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://apps.baytech.nl/pt/teoria-carta-conducao-suica/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/</loc>
   <lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="hu" href="https://apps.baytech.nl/hu/elsosegely-vizsga-mentolap/"/>
@@ -4023,12 +4168,18 @@
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/tingir/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/it/esame-fonia-aeronautica/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="it" href="https://apps.baytech.nl/it/esame-fonia-aeronautica/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/it/esame-fonia-aeronautica/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/it/fonia-aeronautica-radiopista/</loc>
   <lastmod>2026-12-13</lastmod>
 </url>
 <url>
   <loc>https://apps.baytech.nl/it/gioco-targhe-auto-viaggio/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/caccia-alle-targhe/"/>
@@ -4052,7 +4203,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/it/quiz-antincendio-livello-3/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/antincendio-pronto-quiz/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://apps.baytech.nl/it/quiz-antincendio-livello-3/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/it/quiz-antincendio-livello-3/"/>
@@ -4431,7 +4582,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/abonnementer-si-opp/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/abonnementer-opsigelse/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/subscription-tracker-cancel/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/"/>
@@ -4453,7 +4604,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/anhuker-teori/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/lyftklar-anhuggerkursus/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lyftklar-anschlager-kran/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/"/>
@@ -4472,7 +4623,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/babytegn-app/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -4484,7 +4635,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/bloedmaatje-blodgiver/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -4505,7 +4656,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/dosisklar-legemiddelregning/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -4517,7 +4668,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/e-nummer-e-koll/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/e-numre-e-tjek/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/e-check-zusatzstoffe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/e-numbers-e-koll/"/>
@@ -4528,7 +4679,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/eu-kontroll-dekkskift-varsel/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bilbogen-syn-og-service/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bilboka-car-service-log/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/autokirja-katsastus/"/>
@@ -4587,7 +4738,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nb/green-card-golfregler/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/green-card-golf-osterreich/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/golf-green-card-rules-test/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/golf-green-card-saantokoe/"/>
@@ -4943,7 +5094,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/babyhender-babygebaren/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -4962,7 +5113,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/bloeddonor-logboek/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -4973,7 +5124,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/dosisklar-medisch-rekenen/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -5034,9 +5185,11 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
@@ -5064,7 +5217,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/hestegym-grondwerk/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -5073,6 +5226,12 @@
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/hestegym-grondwerk/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/hestegym-markarbete/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nb/hestetrening-bakkearbeid-ovelser/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/nl/kettingzaag-examen-oefenen/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/kettingzaag-examen-oefenen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nl/kettingzaag-examen-oefenen/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/nl/klein-vaarbewijs-examen-kosten-data/</loc>
@@ -5257,7 +5416,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/pl/caccia-alle-targhe/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/caccia-alle-targhe/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/caccia-alle-targhe/"/>
@@ -5388,7 +5547,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/pl/test-na-obywatelstwo-danii/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -5540,6 +5699,16 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/sosyal-kaygi-sohbet-pratigi/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://apps.baytech.nl/zh-hans/sohbet/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://apps.baytech.nl/zh-hant/sohbet/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/pt/teoria-carta-conducao-suica/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="hr" href="https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://apps.baytech.nl/pt/teoria-carta-conducao-suica/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/pt/zoemwoord-jogo-de-palavras/</loc>
@@ -5761,6 +5930,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/estonia-latvia-lithuania-citizenship-test/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/ru/ekzamen-na-oruzhie-pribaltika/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/firearms-licence-test-baltics/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://apps.baytech.nl/ru/ekzamen-na-oruzhie-pribaltika/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/en/firearms-licence-test-baltics/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/ru/sohbet/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/sohbet/"/>
@@ -5924,6 +6100,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/sk/polovnicka-skuska-testy/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="sk" href="https://apps.baytech.nl/sk/polovnicka-skuska-testy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sk/polovnicka-skuska-testy/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/sk/sohbet-trening-komunikacie/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/sohbet/"/>
@@ -6042,7 +6224,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/babyhender-babytecken/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tegnbaby-babytegn/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/babyhender-babyzeichen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/babyhender-baby-sign-language/"/>
@@ -6054,7 +6236,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/bilboken-besiktning-dack/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bilbogen-syn-og-service/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bilboka-car-service-log/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/autokirja-katsastus/"/>
@@ -6064,7 +6246,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/bloedmaatje-blodgivning/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/bloedmaatje-bloddonor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/bloedmaatje-donorlogboek/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/bloedmaatje-verenluovutus/"/>
@@ -6075,7 +6257,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/delt-dela-utgifter-notan/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/delt-dele-udgifter-regning/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/delt-split-group-expenses/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/jaettu-jaa-kulut-ja-laskut/"/>
@@ -6085,7 +6267,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/dosisklar-lakemedelsberakning/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/medicinregning-proeve/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/dosisklar-drug-calculations/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/dosisklar-laakelaskenta/"/>
@@ -6122,7 +6304,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/baatkorkort-boat-licence-se/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/forarintyg-fritidsbat-ovningsprov/"/>
@@ -6178,9 +6360,11 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/glp-1/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/glp-1-tagebuch-abnehmspritze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/glp-1-injection-diary/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://apps.baytech.nl/es-mx/diario-glp-1-inyecciones/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/journal-glp-1-injections/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://apps.baytech.nl/nl/glp-1-dagboek-afvalprik/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/glp-1-dagbok-viktspruta/"/>
@@ -6218,7 +6402,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/hestegym-markarbete/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/hestegym-oevelser-fra-jorden/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/pferdegym-bodenarbeit/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hestegym-horse-groundwork/"/>
@@ -6250,7 +6434,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/hygieniapassi-hygienpass/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/hygieniapassi-treeni/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/hygieniapassitesti-harjoittelu/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/hygieniapassi-hygienpass/"/>
@@ -6266,7 +6450,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/korkortsteori-finland/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/ajokortti-driving-theory-b/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/ajokortti-teoria-harjoituskoe/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-finland/"/>
@@ -6296,7 +6480,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/lyftklar-lyftkort-teori/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/lyftklar-anhuggerkursus/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/lyftklar-anschlager-kran/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/"/>
@@ -6355,7 +6539,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/prenumerationer-sag-upp/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/abonnementer-opsigelse/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/subscription-tracker-cancel/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/"/>
@@ -6820,7 +7004,7 @@
 </url>
 <url>
   <loc>https://apps.baytech.nl/tr/danimarka-vatandaslik-testi/</loc>
-  <lastmod>2026-11-22</lastmod>
+  <lastmod>2026-12-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/indfodsretsprove-dk/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/danischer-einburgerungstest/"/>
@@ -6828,6 +7012,22 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://apps.baytech.nl/pl/test-na-obywatelstwo-danii/"/>
   <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/danimarka-vatandaslik-testi/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/da/indfodsretsproeven-oevespoergsmaal/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://apps.baytech.nl/fr/theorie-permis-eleve-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="hr" href="https://apps.baytech.nl/hr/teorija-vozacki-ispit-svicarska/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://apps.baytech.nl/pt/teoria-carta-conducao-suica/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/isvicre-ehliyet-teori-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/de/basistheorie-lernen/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/tr/kuaforluk-ustalik-sinavi/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/kuaforluk-ustalik-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/kuaforluk-ustalik-sinavi/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/tr/sosyal-kaygi-sohbet-pratigi/</loc>
@@ -6878,6 +7078,12 @@
   <lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/tesisat-ustalik-sinavi-2027/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/tesisat-ustalik-sinavi-2027/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/tr/turist-rehberligi-sinavi/</loc>
+  <lastmod>2026-12-22</lastmod>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://apps.baytech.nl/tr/turist-rehberligi-sinavi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/tr/turist-rehberligi-sinavi/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/uk/sohbet/</loc>
