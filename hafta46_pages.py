@@ -1414,6 +1414,13 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du in iCloud angemeldet bist, synchronisiert die App deinen Lernstand \u00fcber den privaten iCloud-Bereich (CloudKit) deines Apple-Kontos zwischen deinen Ger\u00e4ten. Wir haben darauf keinen Zugriff. Ohne iCloud l\u00e4uft die App lokal auf deinem Ger\u00e4t.'},
   notif={'de': 'Das betrifft die t\u00e4gliche \u00dcbungserinnerung und die Erinnerung vor deinem Pr\u00fcfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'eignungstest-lehre-ch': dict(name={'de': 'Stifti \u2013 Eignungstest Lehre'}, langs=['de'], updated='2026-12-22', data={
+  'de': ('Stifti braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt nur Zugriff auf Mitteilungen an (Erinnerung an deinen Lauf und deinen Testtag); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Kamera, Mikrofon, Standort, Fotos, Kontakte und Gesundheitsdaten fragt die App nicht an. Deine Antworten, dein Fortschritt, deine L\u00e4ufe, dein Berufsfeld und dein Testtag bleiben auf deinem iPhone und in deinem privaten iCloud, sofern du iCloud nutzt. Wir betreiben keinen eigenen Server. Alle Aufgaben und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die anonyme Nutzungsstatistik ist standardm\u00e4ssig ausgeschaltet; du kannst sie in den Einstellungen einschalten und jederzeit wieder ausschalten. Die App ist unabh\u00e4ngig, geh\u00f6rt zu keinem Testanbieter und ist nicht mit einer Beh\u00f6rde, einem Kanton oder einem Verband verbunden. Sie verspricht kein Testergebnis.', 'Serie beendet, Testlauf beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Testtag oder pers\u00f6nliche Daten'),
+  },
+  icloud={'de': 'Wenn du in iCloud angemeldet bist, synchronisiert die App deinen Lernstand \u00fcber den privaten iCloud-Bereich (CloudKit) deines Apple-Kontos zwischen deinen Ger\u00e4ten. Wir haben darauf keinen Zugriff. Ohne iCloud l\u00e4uft die App lokal auf deinem Ger\u00e4t.'},
+  notif={'de': 'Das betrifft die Erinnerung an deinen Lauf und an deinen Testtag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
@@ -1568,6 +1575,26 @@ def _elt(slug, htmls):
     return out
 
 
+STF_POST = [
+    ("Bei uns kommt nur eine anonyme Nutzungsstatistik an, die du ausschalten kannst.", "Bei uns kommt h\u00f6chstens eine anonyme Nutzungsstatistik an, und nur wenn du sie in den Einstellungen einschaltest."),
+    ("Wir nutzen Google Analytics for Firebase", "Nur wenn du die Nutzungsstatistik in den Einstellungen einschaltest (standardm\u00e4ssig aus), nutzen wir Google Analytics for Firebase"),
+    ("unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO)", "deine Einwilligung durch das Einschalten (Art. 6 Abs. 1 lit. a DSGVO), jederzeit widerrufbar"),
+    ("Einstellungen \u203a Nutzungsstatistik senden.", "Einstellungen \u203a Nutzungsstatistik (aus = nichts wird gesendet)."),
+    ("Wie schalte ich die Nutzungsstatistik aus?", "Wie steuere ich die Nutzungsstatistik?"),
+]  # Stifti: Analytik varsay\u0131lan kapal\u0131, opt-in (2026-12-22)
+
+
+def _stf(slug, htmls):
+    if slug != "eignungstest-lehre-ch":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in STF_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 AVB_POST = [("Ayarlar › Kullanım istatistiklerini gönder.", "Ayarlar › Anonim kullanım ölçümü.")]  # Avbelge: anahtar adı uygulamadakiyle aynı (2026-12-15)
 
 
@@ -1637,6 +1664,7 @@ for slug, a in APPS.items():
     secs, sups = _luft(slug, secs), _luft(slug, sups)
     secs, sups = _avb(slug, _rle(slug, secs)), _avb(slug, _rle(slug, sups))
     secs, sups = _elt(slug, secs), _elt(slug, sups)
+    secs, sups = _stf(slug, secs), _stf(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
