@@ -1388,6 +1388,12 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die tägliche Erinnerung an deine Fragen und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'immotreuhand-at': dict(name={'de': 'Maklerrecht \u2013 ImmoTreu'}, langs=['de'], updated='2026-12-22', data={
+  'de': ('ImmoTreu fragt nur Zugriff auf Mitteilungen an (die tägliche Erinnerung an die Frage des Tages und die Erinnerung vor deinem Prüfungstermin); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt, die Fehlerliste, Probeprüfungen, deine Gewerbe-Auswahl und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server, es gibt kein Konto und keine Synchronisierung. Alle Fragen, Fälle und Rechner sind in der App enthalten und funktionieren offline. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen. Die anonyme Nutzungsstatistik kannst du in den Einstellungen jederzeit ausschalten. Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde, Kammer oder einem Verband verbunden und ersetzt keine Rechtsberatung.', 'Frage beantwortet (richtig/falsch), Probeprüfung beendet, Provisionsrechner geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die tägliche Erinnerung an die Frage des Tages und die Erinnerung vor deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
