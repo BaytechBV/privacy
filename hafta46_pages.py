@@ -1382,6 +1382,12 @@ APPS_NEW.update({
   'fr': 'La progression, les erreurs, la date du test et la langue d\'explication se synchronisent via iCloud d\'Apple (CloudKit, base priv\u00e9e) vers votre propre compte iCloud. Nous n\'y avons pas acc\u00e8s. Avec iCloud d\u00e9sactiv\u00e9, tout reste sur le t\u00e9l\u00e9phone et l\'application fonctionne hors ligne.'},
   notif={'nl': 'Het gaat om de dagelijkse brief om te oefenen en de aftelling naar je testdatum; het zijn lokale meldingen op je iPhone die je altijd uitzet in de instellingen van de app of in iOS.', 'en': 'These are the daily letter to practise and the countdown to your test date; they are local notifications on your iPhone that you can turn off at any time in the app settings or in iOS.', 'fr': 'Il s\'agit de la lettre quotidienne pour vous entra\u00eener et du compte \u00e0 rebours jusqu\'\u00e0 la date du test ; ce sont des notifications locales sur votre iPhone que vous pouvez d\u00e9sactiver \u00e0 tout moment dans les r\u00e9glages de l\'app ou dans iOS.'}),
 })
+APPS_NEW.update({
+ 'landtechnik-dach': dict(name={'de': 'Hydraulikplan – Landmaschinen'}, langs=['de'], updated='2026-12-22', data={
+  'de': ('Hydraulikplan fragt nur Zugriff auf Mitteilungen an (die tägliche Erinnerung an deine Fragen und der Countdown zu deinem Prüfungstermin); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt, das Werkstattbuch mit deinen Fehlern, Probeprüfungen und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server, es gibt kein Konto und keine Synchronisierung. Alle Fragen, Schaltpläne und Diagnosefälle sind in der App enthalten und funktionieren offline. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen. Die App ist unabhängig, keine amtliche Prüfung und nicht mit einer Behörde, Kammer oder einem Verband verbunden.', 'Frage beantwortet (richtig/falsch), Probeprüfung beendet, Schaltplan geöffnet, Diagnosefall gestartet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die tägliche Erinnerung an deine Fragen und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
