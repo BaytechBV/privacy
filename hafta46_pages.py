@@ -1435,6 +1435,20 @@ APPS_NEW.update({
   },
   notif={'sv': 'Det gäller påminnelsen om tävlingsdag och träningspass; det är lokala aviseringar på din iPhone som du när som helst kan stänga av i appens inställningar eller i iOS.', 'da': 'Det gælder påmindelsen om konkurrencedag og træning; det er lokale notifikationer på din iPhone, som du til enhver tid kan slå fra i appens indstillinger eller i iOS.'}),
 })
+APPS_NEW.update({
+ 'psychotesty-plcz': dict(name={'cs': 'Zelená kontrolka – psychotesty', 'pl': 'Zielona Lampka – psychotesty'}, langs=['cs', 'pl'], updated='2026-12-23', data={
+  'cs': ('Zelená kontrolka nepotřebuje účet a nesbírá jména ani e-mailové adresy. Aplikace žádá jen o přístup k oznámením (upozornění před vyšetřením a denní krátké cvičení); je dobrovolný a požádá se o něj až při nastavení připomínky. Fotoaparát, mikrofon, polohu, fotky, kontakty ani zdravotní data aplikace nepoužívá; hlasové zadání se čte systémovým hlasem a tvůj hlas se nenahrává. Aplikace je trénink, ne vyšetření: nestanovuje diagnózu ani neslibuje výsledek. Tvoje reakční časy, postup, zkoušky nanečisto a datum vyšetření zůstávají v tvém iPhonu a v tvém soukromém iCloudu, pokud iCloud používáš. Nemáme vlastní server. Všechny úrovně a karty jsou součástí aplikace a fungují offline. Widget zobrazuje jen datum vyšetření a zvolenou zemi uložené v tvém iPhonu. Anonymní statistiku můžeš v nastavení kdykoli vypnout. Aplikace je nezávislá a nevytvořil ji žádný úřad ani autoškola.',
+         'úroveň dokončena, zkouška nanečisto zahájena a dokončena, zobrazení nákupní obrazovky, zobrazení obrazovek',
+         'tvoje reakční časy, datum vyšetření nebo osobní údaje'),
+  'pl': ('Zielona Lampka nie wymaga konta i nie zbiera imion ani adresów e-mail. Aplikacja prosi tylko o dostęp do powiadomień (przypomnienie przed badaniem i krótkie codzienne ćwiczenie); jest dobrowolny, a prośba pojawia się dopiero przy ustawianiu przypomnienia. Aparat, mikrofon, lokalizacja, zdjęcia, kontakty ani dane zdrowotne nie są używane; polecenia głosowe czyta głos systemowy, a Twój głos nie jest nagrywany. Aplikacja to trening, nie badanie: nie stawia diagnozy i nie obiecuje wyniku. Twoje czasy reakcji, postępy, próby generalne i data badania zostają w Twoim iPhonie oraz w Twoim prywatnym iCloud, jeśli z niego korzystasz. Nie mamy własnego serwera. Wszystkie poziomy i karty są częścią aplikacji i działają offline. Widżet pokazuje tylko datę badania i wybrany kraj zapisane w Twoim iPhonie. Anonimowe statystyki możesz w każdej chwili wyłączyć w ustawieniach. Aplikacja jest niezależna i nie powstała w żadnym urzędzie ani ośrodku badań.',
+         'poziom ukończony, próba generalna rozpoczęta i ukończona, wyświetlenie ekranu zakupu, wyświetlenia ekranów',
+         'Twoje czasy reakcji, data badania ani dane osobowe'),
+  },
+  icloud={'cs': 'Pokud jsi přihlášen do iCloudu, aplikace synchronizuje tvůj postup mezi zařízeními přes soukromou část iCloudu (CloudKit) tvého Apple účtu. My k ní nemáme přístup. Bez iCloudu běží aplikace lokálně v tvém zařízení.',
+          'pl': 'Jeśli jesteś zalogowany w iCloud, aplikacja synchronizuje Twoje postępy między urządzeniami przez prywatną część iCloud (CloudKit) Twojego konta Apple. Nie mamy do niej dostępu. Bez iCloud aplikacja działa lokalnie na Twoim urządzeniu.'},
+  notif={'cs': 'Jde o upozornění 7 dní před vyšetřením a o denní krátké cvičení, které si sám zvolíš; jsou to místní oznámení v tvém iPhonu, která můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.',
+         'pl': 'Chodzi o przypomnienie na 7 dni przed badaniem i o codzienne krótkie ćwiczenie, które sam wybierasz; to lokalne powiadomienia na Twoim iPhonie, które możesz w każdej chwili wyłączyć w ustawieniach aplikacji lub w iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
