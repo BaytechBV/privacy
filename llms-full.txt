@@ -4725,12 +4725,6 @@ A: Hos Trafikverket. Taxiklar är fristående och inte kopplad till Transportsty
 App Store: https://apps.apple.com/app/id6825874939
 Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.teoriklar
 
-### Teoriklar – teoriprøven (da)
-
-https://apps.baytech.nl/da/teoriklar-teoriproeven/
-
-Køreteori på dit eget sprog. Øv til teoriprøven med spørgsmålet på dansk og på dit sprog – ukrainsk, somali, persisk, arabisk eller engelsk. Lær de danske ord og tag prøveeksamener
-
 ### Teoriklar – driving theory (en)
 
 https://apps.baytech.nl/en/teoriklar-driving-theory/
