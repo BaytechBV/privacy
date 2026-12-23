@@ -1456,6 +1456,15 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du in iCloud angemeldet bist, synchronisiert die App dein Heft und deine eigenen Fassungen \u00fcber den privaten iCloud-Bereich (CloudKit) deines Apple-Kontos zwischen deinen Ger\u00e4ten. Wir haben darauf keinen Zugriff. Ohne iCloud l\u00e4uft die App lokal auf deinem Ger\u00e4t.'},
   notif={'de': 'Das betrifft die t\u00e4gliche \u00dcbungserinnerung; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'apk-keurmeester-nl': dict(name={'nl': 'Keurput \u2013 APK-keurmeester'}, langs=['nl'], updated='2026-12-23', data={
+  'nl': ('Keurput heeft geen account nodig en verzamelt geen namen of e-mailadressen. De app vraagt alleen toegang tot meldingen (herinnering 60 en 30 dagen v\u00f3\u00f3r je bevoegdheid verloopt); dat is vrijwillig en gebeurt pas als je de herinnering instelt. Camera, microfoon, locatie, foto\u2019s, contacten en gezondheidsgegevens vraagt de app niet. Je antwoorden, je halen en missers, je pasdatum en je eigen oefenbladen blijven op je iPhone en in je priv\u00e9-iCloud, als je iCloud gebruikt. We hebben geen eigen server. Alle auto\u2019s, vragen en rekentaken zitten in de app en werken offline. De widget toont alleen het aantal dagen tot je pasdatum, dat op je iPhone staat. De anonieme gebruikscijfers staan standaard aan; je kunt ze in Instellingen op elk moment uitzetten. De app is onafhankelijk en hoort niet bij een overheidsinstantie of exameninstituut.',
+         'oefening gedaan, proefexamen gestart en afgerond, aankoopscherm bekeken, schermweergaven',
+         'je antwoorden, je pasdatum of persoonlijke gegevens'),
+  },
+  icloud={'nl': 'Als je bent ingelogd bij iCloud, synchroniseert de app je voortgang en je eigen oefenbladen tussen je apparaten via het priv\u00e9-deel van iCloud (CloudKit) van je Apple-account. Wij hebben daar geen toegang toe. Zonder iCloud werkt de app lokaal op je apparaat.'},
+  notif={'nl': 'Het gaat om de herinnering 60 en 30 dagen voordat je bevoegdheid verloopt; het zijn lokale meldingen op je iPhone die je op elk moment kunt uitzetten in de instellingen van de app of in iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
