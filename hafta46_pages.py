@@ -1572,6 +1572,12 @@ APPS_NEW.update({
          'stikkord, svar, lydopptak, eksamensdato eller navn'),
   }, notif={'nb': 'P\u00e5minnelsen er et lokalt varsel p\u00e5 iPhonen din (7 og 1 dag f\u00f8r eksamen og, om du vil, en daglig \u00f8velse); ingenting sendes til oss. Tillatelsen sp\u00f8rres om f\u00f8rst n\u00e5r du sl\u00e5r p\u00e5 p\u00e5minnelsen, og du kan sl\u00e5 den av i iOS-innstillingene.'}),
 })
+APPS_NEW.update({
+ 'unternehmerpruefung-at': dict(name={'de': 'Chefblick – Unternehmerprüfung'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Chefblick fragt nur Zugriff auf Mitteilungen an (die tägliche Erinnerung und der Countdown zu deinem Prüfungstermin); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt, die Fehlerliste, deine Prüfungstermine und deine Fallmappen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server. Die Fragen und Fälle sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die App ist unabhängig, keine amtliche Prüfung und nicht mit der Wirtschaftskammer oder einer Behörde verbunden.', 'Frage beantwortet (richtig/falsch), Probeprüfung beendet (Ergebnisbereich), Fall geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die tägliche Erinnerung und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
