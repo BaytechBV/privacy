@@ -1476,6 +1476,15 @@ APPS_NEW.update({
   icloud={'fi': 'Jos iCloud on p\u00e4\u00e4ll\u00e4, sovellus synkronoi keh\u00e4si ja vastauksesi laitteidesi v\u00e4lill\u00e4 Apple-tilisi yksityisess\u00e4 iCloud-tilassa (CloudKit). Meill\u00e4 ei ole siihen p\u00e4\u00e4sy\u00e4. Ilman iCloudia sovellus toimii vain laitteellasi.'},
   notif={'fi': 'Muistutukset ovat iPhonessasi ajastettuja paikallisia ilmoituksia (p\u00e4iv\u00e4n muistutus ja koep\u00e4iv\u00e4n l\u00e4hestyminen); meille ei l\u00e4hetet\u00e4 mit\u00e4\u00e4n. Voit kytke\u00e4 ne pois Asetuksista tai iOS:n asetuksista.'}),
 })
+APPS_NEW.update({
+ 'casetraek-dk': dict(name={'da': 'SOSU eksamen \u2013 Casetr\u00e6k'}, langs=['da'], updated='2026-12-23', data={
+  'da': ('Casetr\u00e6k har ingen konto og samler ikke navne, e-mailadresser eller placeringer. Dine svar, fremskridt pr. fag, resultater fra generalpr\u00f8ver og indstillinger gemmes p\u00e5 din iPhone; vi kan ikke se dem. Egne cases, du skriver, bliver p\u00e5 din iPhone og sendes ikke til os (skriv ingen navne eller cpr-numre). Appen sp\u00f8rger om adgang til mikrofonen, f\u00f8rst n\u00e5r du vil optage dit opl\u00e6g; optagelsen bliver p\u00e5 din iPhone og slettes efter pr\u00f8ven, medmindre du selv gemmer den. Kamera, placering, fotos, kontakter og sundhedsdata bruger appen ikke.',
+         'sp\u00f8rgsm\u00e5l besvaret, generalpr\u00f8ve startet og afsluttet, k\u00f8b gennemf\u00f8rt',
+         'cases, optagelser, sp\u00f8rgsm\u00e5ls- eller svartekster'),
+  },
+  icloud={'da': 'Hvis iCloud er slået til, synkroniserer appen dine fremskridt (ikke dine egne cases eller optagelser) mellem dine enheder i den private del af din Apple-konto (CloudKit). Vi har ikke adgang til den. Uden iCloud k\u00f8rer appen kun p\u00e5 enheden.'},
+  notif={'da': 'Det er en p\u00e5mindelse f\u00f8r din pr\u00f8vedag og en dagsp\u00e5mindelse; de er lokale notifikationer p\u00e5 din iPhone, som du kan slå fra i appen eller i iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
