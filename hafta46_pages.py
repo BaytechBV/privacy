@@ -1469,6 +1469,13 @@ APPS_NEW.update({
   icloud={'cs': 'Pokud jsi přihlášen do iCloudu, aplikace synchronizuje tvůj postup mezi zařízeními přes soukromou část iCloudu (CloudKit) tvého Apple účtu. My k ní nemáme přístup. Bez iCloudu běží aplikace lokálně v tvém zařízení.'},
   notif={'cs': 'Jde o ranní větu a připomínku zkoušky; jsou to místní oznámení v tvém iPhonu, která můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.'}),
 })
+APPS_NEW.update({
+ 'terveystieto-yo-fi': dict(name={'fi': 'Terveystieto yo \u2013 Terkkakeh\u00e4'}, langs=['fi'], updated='2026-12-23', data={
+  'fi': ('Terkkakeh\u00e4 ei tarvitse tili\u00e4 eik\u00e4 ker\u00e4\u00e4 nimi\u00e4, s\u00e4hk\u00f6postiosoitteita tai sijaintitietoja. Sovellus ei kysy lupaa kameraan, mikrofoniin, sijaintiin, kuviin, yhteystietoihin eik\u00e4 terveystietoihin. Ainoa valinnainen lupa on ilmoitus (p\u00e4iv\u00e4n muistutus ja koep\u00e4iv\u00e4n l\u00e4hestyminen); lupaa pyydet\u00e4\u00e4n vasta, kun otat muistutuksen k\u00e4ytt\u00f6\u00f6n. Keh\u00e4si, vastauksesi, edistymisesi ja koep\u00e4iv\u00e4m\u00e4\u00e4r\u00e4 tallentuvat laitteellesi ja, jos iCloud on p\u00e4\u00e4ll\u00e4, omaan iCloud-tilaasi. Meill\u00e4 ei ole omaa palvelinta. Kaikki teht\u00e4v\u00e4t ja kortit tulevat sovelluksen mukana ja toimivat ilman internetyhteytt\u00e4. Widget n\u00e4ytt\u00e4\u00e4 vain iPhonessasi olevia tietoja. Nimet\u00f6n k\u00e4ytt\u00f6tilasto (Firebase Analytics) voidaan kytke\u00e4 pois Asetuksista milloin tahansa; tiedot s\u00e4ilyv\u00e4t enint\u00e4\u00e4n 14 kuukautta. Sovellus on itsen\u00e4inen harjoitussovellus: se ei ole kokeen j\u00e4rjest\u00e4v\u00e4n tahon tuote eik\u00e4 lupaa arvosanaa.', 'teht\u00e4v\u00e4 avattu, keh\u00e4 t\u00e4ytetty, ostotarjous n\u00e4hty, osto, n\u00e4ytt\u00f6kerrat', 'vastaustesi tekstej\u00e4, koep\u00e4iv\u00e4m\u00e4\u00e4r\u00e4\u00e4 tai henkil\u00f6tietoja'),
+  },
+  icloud={'fi': 'Jos iCloud on p\u00e4\u00e4ll\u00e4, sovellus synkronoi keh\u00e4si ja vastauksesi laitteidesi v\u00e4lill\u00e4 Apple-tilisi yksityisess\u00e4 iCloud-tilassa (CloudKit). Meill\u00e4 ei ole siihen p\u00e4\u00e4sy\u00e4. Ilman iCloudia sovellus toimii vain laitteellasi.'},
+  notif={'fi': 'Muistutukset ovat iPhonessasi ajastettuja paikallisia ilmoituksia (p\u00e4iv\u00e4n muistutus ja koep\u00e4iv\u00e4n l\u00e4hestyminen); meille ei l\u00e4hetet\u00e4 mit\u00e4\u00e4n. Voit kytke\u00e4 ne pois Asetuksista tai iOS:n asetuksista.'}),
+})
 APPS.update(APPS_NEW)
 
 
