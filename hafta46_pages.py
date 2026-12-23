@@ -1517,6 +1517,12 @@ APPS_NEW.update({
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (per il giorno dell\u2019esame e per il passaggio successivo); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando la attivi e puoi disattivarla nelle Impostazioni di iOS.',
          'en': 'The reminder is a local notification on your iPhone (for your exam day and the next step); nothing is sent to us. Permission is asked only when you turn it on, and you can switch it off in iOS Settings.'}),
 })
+APPS_NEW.update({
+ 'ozo-bozp-cz': dict(name={'cs': 'Bezpečák – zkouška OZO BOZP'}, langs=['cs'], updated='2026-12-23', data={
+  'cs': ('Bezpečák nepotřebuje účet a nesbírá jména ani e-mailové adresy. Aplikace žádá jen o přístup k oznámením (připomínka zkoušky); je dobrovolný a požádá se o něj až při nastavení připomínky. Fotoaparát, mikrofon, polohu, fotky, kontakty ani zdravotní data aplikace nepoužívá. Tvoje odpovědi, označené sporné body ve scénách, historie zkoušek nanečisto, zvolený typ zkoušky a datum zkoušky zůstávají v tvém iPhonu. Nemáme vlastní server a aplikace nesynchronizuje data přes iCloud. Všechny otázky, scény a vysvětlení jsou součástí aplikace a fungují offline. Widget zobrazuje jen počet dní do zkoušky uložený v tvém iPhonu. Anonymní statistiku můžeš v nastavení kdykoli vypnout. Aplikace je nezávislá, nevytvořil ji žádný úřad ani certifikační orgán a neslibuje úspěch u zkoušky.', 'otázka zodpovězena, scéna dokončena, zkouška nanečisto zahájena a dokončena (výsledek jako pásmo), zobrazení nákupní obrazovky, zobrazení obrazovek', 'text otázek, tvoje odpovědi, typ a datum tvé zkoušky nebo osobní údaje'),
+  },
+  notif={'cs': 'Jde o připomínku zkoušky; je to místní oznámení v tvém iPhonu, které můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
