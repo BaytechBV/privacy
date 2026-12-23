@@ -1585,6 +1585,13 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du iCloud eingeschaltet hast, gleicht die App deinen Fortschritt über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto zwischen deinen Geräten ab. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem iPhone.'},
   notif={'de': 'Das betrifft die Erinnerung und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'co-examen-nl': dict(name={'nl': 'Vlambeeld – CO examen monteur'}, langs=['nl'], updated='2026-12-24', data={
+  'nl': ('Vlambeeld vraagt alleen toegang tot meldingen (de herinnering voor je examendatum en voor het verlopen van je bewijs van vakbekwaamheid); dat is vrijwillig en wordt pas gevraagd als je de herinnering instelt. De app vraagt geen toegang tot camera, microfoon, spraakherkenning, locatie, foto\'s, contacten of gezondheidsgegevens. Je antwoorden, voortgang per huis, het foutenzakje, resultaten van proefexamens, je examendatum en instellingen blijven op je iPhone. Wij hebben geen eigen server. De vragen, huizen en sommen zitten in de app en werken offline. De functie Lees voor gebruikt de stem van je iPhone en blijft op het apparaat. Wij ontvangen de aankoop niet zelf: die verloopt via Apple. De app is onafhankelijk, geen officieel examen en niet verbonden aan een overheid of certificerende instelling.', 'vraag beantwoord (goed of fout), proefexamen gestart en afgerond (score als bereik), huis geopend, aankoopscherm getoond, schermweergaven', 'antwoordteksten, examendatum of persoonlijke gegevens'),
+  },
+  icloud={'nl': 'Als iCloud op je iPhone aanstaat, wordt je voortgang (antwoorden, foutenzakje, examenresultaten, examendatum) gesynchroniseerd via Apples iCloud (CloudKit, privédatabase) in je eigen iCloud-account. Wij hebben er geen toegang toe. Staat iCloud uit, dan blijft alles alleen op dit apparaat.'},
+  notif={'nl': 'Het gaat om de herinnering voor je examendatum en voor het verlopen van je bewijs; dit zijn lokale meldingen op je iPhone die je altijd kunt uitzetten in de instellingen van de app of in iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
