@@ -1522,6 +1522,12 @@ APPS_NEW.update({
   'cs': ('Bezpečák nepotřebuje účet a nesbírá jména ani e-mailové adresy. Aplikace žádá jen o přístup k oznámením (připomínka zkoušky); je dobrovolný a požádá se o něj až při nastavení připomínky. Fotoaparát, mikrofon, polohu, fotky, kontakty ani zdravotní data aplikace nepoužívá. Tvoje odpovědi, označené sporné body ve scénách, historie zkoušek nanečisto, zvolený typ zkoušky a datum zkoušky zůstávají v tvém iPhonu. Nemáme vlastní server a aplikace nesynchronizuje data přes iCloud. Všechny otázky, scény a vysvětlení jsou součástí aplikace a fungují offline. Widget zobrazuje jen počet dní do zkoušky uložený v tvém iPhonu. Anonymní statistiku můžeš v nastavení kdykoli vypnout. Aplikace je nezávislá, nevytvořil ji žádný úřad ani certifikační orgán a neslibuje úspěch u zkoušky.', 'otázka zodpovězena, scéna dokončena, zkouška nanečisto zahájena a dokončena (výsledek jako pásmo), zobrazení nákupní obrazovky, zobrazení obrazovek', 'text otázek, tvoje odpovědi, typ a datum tvé zkoušky nebo osobní údaje'),
   },
   notif={'cs': 'Jde o připomínku zkoušky; je to místní oznámení v tvém iPhonu, které můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.'}),
+ 'prova-ciad-it': dict(name={'it': 'Prova CIAD 2027 \u2013 Scrivania'}, langs=['it'], updated='2026-12-23', data={
+  'it': ('Prova CIAD 2027 \u2013 Scrivania non richiede un account e non raccoglie nomi né e-mail. I tuoi risultati (risposte, livelli raggiunti, lavori a metà, simulazioni), la data dell\u2019esame e le impostazioni restano sul tuo iPhone; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti né dati di Salute; la simulazione del desktop è interamente nell\u2019app e non apre né legge i tuoi file.',
+         'lavoro iniziato, lavoro concluso, simulazione avviata, acquisto completato',
+         'risposte, nomi di file, testi o la data dell\u2019esame'),
+  },
+  notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (quando lasci un lavoro a met\u00e0 e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando serve e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
 APPS.update(APPS_NEW)
 
