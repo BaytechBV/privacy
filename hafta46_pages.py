@@ -1505,6 +1505,18 @@ APPS_NEW.update({
   icloud={'it': 'Se iCloud \u00e8 attivo, i tuoi fogli e i progressi si sincronizzano tra i tuoi dispositivi nello spazio privato del tuo account Apple (CloudKit). Non abbiamo accesso. Senza iCloud, tutto resta sul dispositivo.'},
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo dispositivo (alle 17:00 nei giorni di scuola, solo se hai un foglio a metà, e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando inserisci la data dell\u2019esame e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
+APPS_NEW.update({
+ 'aso-it': dict(name={'it': 'Quattro Mani \u2013 Esame ASO', 'en': 'Quattro Mani \u2013 ASO Exam'}, langs=['it', 'en'], updated='2026-12-23', data={
+  'it': ('Quattro Mani non richiede un account e non raccoglie nomi n\u00e9 e-mail. Il tuo progresso (domande svolte, passaggi, vassoi, simulazioni), la data dell\u2019esame e le impostazioni restano sul tuo iPhone; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti n\u00e9 dati di Salute.',
+         'domanda svolta, passaggio completato, simulazione avviata, acquisto completato',
+         'risposte, note o nomi'),
+  'en': ('Quattro Mani needs no account and does not collect names or e-mail addresses. Your progress (questions answered, procedure steps, trays, mock exams), your exam date and your settings stay on your iPhone; we cannot see them. The app does not use the camera, microphone, location, photos, contacts or Health data.',
+         'question answered, step completed, mock exam started, purchase completed',
+         'answers, notes or names'),
+  },
+  notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (per il giorno dell\u2019esame e per il passaggio successivo); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando la attivi e puoi disattivarla nelle Impostazioni di iOS.',
+         'en': 'The reminder is a local notification on your iPhone (for your exam day and the next step); nothing is sent to us. Permission is asked only when you turn it on, and you can switch it off in iOS Settings.'}),
+})
 APPS.update(APPS_NEW)
 
 
