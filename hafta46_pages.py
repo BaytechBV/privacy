@@ -1485,6 +1485,14 @@ APPS_NEW.update({
   icloud={'da': 'Hvis iCloud er slået til, synkroniserer appen dine fremskridt (ikke dine egne cases eller optagelser) mellem dine enheder i den private del af din Apple-konto (CloudKit). Vi har ikke adgang til den. Uden iCloud k\u00f8rer appen kun p\u00e5 enheden.'},
   notif={'da': 'Det er en p\u00e5mindelse f\u00f8r din pr\u00f8vedag og en dagsp\u00e5mindelse; de er lokale notifikationer p\u00e5 din iPhone, som du kan slå fra i appen eller i iOS.'}),
 })
+APPS_NEW.update({
+ 'jagdhund-at': dict(name={'de': 'Jagdhund Prüfung – Bringtreu'}, langs=['de'], updated='2026-12-23', data={
+  'de': ('Bringtreu braucht kein Konto und sammelt keine Namen, E-Mail-Adressen oder Standortdaten. Deine Übungen, Einträge zu deinem Hund, Ergebnisse, Parzellen-Maße und Einstellungen bleiben nur auf deinem iPhone; wir können sie nicht sehen. Die Nutzungsstatistik ist standardmäßig aus: Sie wird erst gesendet, wenn du sie in den Einstellungen unter „Nutzungsstatistik teilen“ einschaltest. Der Schrittzähler beim Legen der Schleppe ist freiwillig; erst dann fragt die App nach „Bewegung & Fitness“, und die Schritte bleiben auf deinem iPhone. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die App ist unabhängig und nicht mit einem Jagdverband oder einer Behörde verbunden; die Prüfungsordnungen können sich ändern, prüfe sie bei deiner Stelle.',
+         'Übung abgeschlossen, Bildschirm aufgerufen, Kaufbildschirm angesehen',
+         'Hundenamen, Maße, Ergebnisse'),
+  },
+  notif={'de': 'Das betrifft die Erinnerung an deine Übungen und deinen Prüfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
