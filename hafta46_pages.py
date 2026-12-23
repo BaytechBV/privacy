@@ -1498,6 +1498,15 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die Erinnerung an deine Übungen und deinen Prüfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'terza-media-it': dict(name={'it': 'Terza Media \u2013 Bella Copia'}, langs=['it'], updated='2026-12-23', data={
+  'it': ('Terza Media non richiede un account e non raccoglie nomi né e-mail. I tuoi fogli (problemi, brutta e bella copia, note), i risultati delle simulazioni, la data dell\u2019esame e le impostazioni restano sul tuo iPhone o iPad e nel tuo iCloud; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti né dati di Salute. Gli audio d\u2019ascolto sono nel pacchetto dell\u2019app e vengono riprodotti sul dispositivo.',
+         'foglio iniziato, foglio consegnato, simulazione avviata, acquisto completato',
+         'testi dei fogli, risposte scritte, note o nomi'),
+  },
+  icloud={'it': 'Se iCloud \u00e8 attivo, i tuoi fogli e i progressi si sincronizzano tra i tuoi dispositivi nello spazio privato del tuo account Apple (CloudKit). Non abbiamo accesso. Senza iCloud, tutto resta sul dispositivo.'},
+  notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo dispositivo (alle 17:00 nei giorni di scuola, solo se hai un foglio a metà, e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando inserisci la data dell\u2019esame e puoi disattivarla nelle Impostazioni di iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
