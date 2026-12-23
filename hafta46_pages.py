@@ -1465,6 +1465,13 @@ APPS_NEW.update({
   icloud={'nl': 'Als je bent ingelogd bij iCloud, synchroniseert de app je voortgang en je eigen oefenbladen tussen je apparaten via het priv\u00e9-deel van iCloud (CloudKit) van je Apple-account. Wij hebben daar geen toegang toe. Zonder iCloud werkt de app lokaal op je apparaat.'},
   notif={'nl': 'Het gaat om de herinnering 60 en 30 dagen voordat je bevoegdheid verloopt; het zijn lokale meldingen op je iPhone die je op elk moment kunt uitzetten in de instellingen van de app of in iOS.'}),
 })
+APPS_NEW.update({
+ 'autorizace-cz': dict(name={'cs': 'Autorizace ve výstavbě 2027'}, langs=['cs'], updated='2026-12-23', data={
+  'cs': ('Autorizace ve výstavbě 2027 nepotřebuje účet a nesbírá jména ani e-mailové adresy. Aplikace žádá jen o přístup k oznámením (ranní věta a připomínka zkoušky); je dobrovolný a požádá se o něj až při nastavení připomínky. Fotoaparát, mikrofon, polohu, fotky, kontakty ani zdravotní data aplikace nepoužívá; ústní otázky čte systémový hlas a tvůj hlas se nenahrává. Tvoje odpovědi, postup, opravené věty, zkoušky nanečisto, zvolený obor a datum zkoušky zůstávají v tvém iPhonu a v tvém soukromém iCloudu, pokud iCloud používáš. Nemáme vlastní server. Všechny otázky, věty a vysvětlení jsou součástí aplikace a fungují offline. Widget zobrazuje jen opravenou větu uloženou v tvém iPhonu. Anonymní statistiku můžeš v nastavení kdykoli vypnout. Aplikace je nezávislá, nevytvořila ji Česká komora autorizovaných inženýrů a techniků činných ve výstavbě ani žádný úřad a neslibuje úspěch u zkoušky.', 'otázka zodpovězena, věta opravena, zkouška nanečisto zahájena a dokončena (výsledek jako pásmo), zobrazení nákupní obrazovky, zobrazení obrazovek', 'text otázek a vět, tvoje odpovědi, zvolený obor, datum tvé zkoušky nebo osobní údaje'),
+  },
+  icloud={'cs': 'Pokud jsi přihlášen do iCloudu, aplikace synchronizuje tvůj postup mezi zařízeními přes soukromou část iCloudu (CloudKit) tvého Apple účtu. My k ní nemáme přístup. Bez iCloudu běží aplikace lokálně v tvém zařízení.'},
+  notif={'cs': 'Jde o ranní větu a připomínku zkoušky; jsou to místní oznámení v tvém iPhonu, která můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
