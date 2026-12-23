@@ -1399,10 +1399,9 @@ APPS_NEW.update({
   notif={'fi': 'Muistutukset ovat iPhonessasi ajastettuja paikallisia ilmoituksia (opiskelumuistutus sekä haun alkamisen ja päättymisen päivät); meille ei lähetetä mitään. Voit kytkeä ne pois Asetuksista tai iOS:n asetuksista.'}),
 })
 APPS_NEW.update({
- 'vikform-se': dict(name={'sv': 'Vikform \u2013 m\u00f6nstring & I-prov'}, langs=['sv'], updated='2026-12-22', data={
+ 'vikform-se': dict(name={'sv': 'Vikform \u2013 m\u00f6nstring & I-prov'}, langs=['sv'], updated='2026-12-23', data={
   'sv': ('Vikform ber inte om tillst\u00e5nd till kamera, mikrofon, plats, bilder, kontakter eller h\u00e4lsodata. Det enda valfria tillst\u00e5ndet \u00e4r p\u00e5minnelser: dagens ark och din m\u00f6nstringsdag, och bara om du anger ett datum. Dina svar, dina fel, provresultat och m\u00f6nstringsdatum sparas p\u00e5 din iPhone. Vi har ingen egen server och inget konto. Alla uppgifter f\u00f6ljer med appen och fungerar utan internet. Widgeten visar bara antal dagar kvar till ditt datum. Anonym anv\u00e4ndningsstatistik kan du st\u00e4nga av i Inst\u00e4llningar n\u00e4r du vill. Appen \u00e4r ett eget \u00f6vningsmaterial och \u00e4r inte framtagen av eller kopplad till Försvarsmakten eller Plikt- och prövningsverket.', 'uppgift besvarad (r\u00e4tt/fel), prov startat och avslutat, k\u00f6perbjudande visat, antal visningar', 'inneh\u00e5llet i dina svar, m\u00f6nstringsdatum eller personuppgifter'),
   },
-  icloud={'sv': 'Dina framsteg, fel och provresultat synkas via Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen \u00e5tkomst. Med iCloud avst\u00e4ngt stannar allt p\u00e5 telefonen.'},
   notif={'sv': 'P\u00e5minnelserna \u00e4r lokala aviseringar som schemal\u00e4ggs p\u00e5 din iPhone (dagens ark och din m\u00f6nstringsdag); inget skickas till oss. Du kan st\u00e4nga av dem i Inst\u00e4llningar eller i iOS.'}),
 })
 APPS_NEW.update({
