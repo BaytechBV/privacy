@@ -40,7 +40,6 @@ https://apps.baytech.nl/da/src-klar-vhf-certifikat/
 https://apps.baytech.nl/da/taale-histamin-fruktose/
 https://apps.baytech.nl/da/taxiklar-taxikoerekort/
 https://apps.baytech.nl/da/tegnbaby-babytegn/
-https://apps.baytech.nl/da/teoriklar-teoriproeven/
 https://apps.baytech.nl/da/tirelire-lommepenge/
 https://apps.baytech.nl/da/trailerklar-koerekort-b-e/
 https://apps.baytech.nl/da/traktorklar-traktorkoerekort/

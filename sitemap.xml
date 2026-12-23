@@ -892,16 +892,6 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nb/babytegn-app/"/>
 </url>
 <url>
-  <loc>https://apps.baytech.nl/da/teoriklar-teoriproeven/</loc>
-  <lastmod>2026-11-22</lastmod>
-  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/teoriklar-teoriproeven/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
-  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
-  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
-  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
-</url>
-<url>
   <loc>https://apps.baytech.nl/da/tirelire-lommepenge/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/tirelire-lommepenge/"/>
@@ -2198,7 +2188,6 @@
 <url>
   <loc>https://apps.baytech.nl/en/teoriklar-driving-theory/</loc>
   <lastmod>2026-11-22</lastmod>
-  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/teoriklar-teoriproeven/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
@@ -3241,7 +3230,6 @@
 <url>
   <loc>https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/</loc>
   <lastmod>2026-11-22</lastmod>
-  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/teoriklar-teoriproeven/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
@@ -4995,7 +4983,6 @@
 <url>
   <loc>https://apps.baytech.nl/nb/teoriklar-teoriproeven/</loc>
   <lastmod>2026-11-22</lastmod>
-  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/teoriklar-teoriproeven/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
@@ -6459,7 +6446,6 @@
 <url>
   <loc>https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/</loc>
   <lastmod>2026-11-22</lastmod>
-  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/teoriklar-teoriproeven/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
   <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>

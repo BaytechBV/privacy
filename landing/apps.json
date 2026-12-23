@@ -2058,17 +2058,6 @@
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/67/0c/54670c85-d1be-8b17-a97b-db5f7c210239/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "id": "6825874939",
   "locales": {
-   "da": {
-    "description": "Teoriklar hjælper dig med at øve til teoriprøven til kørekort B, når dansk ikke er dit første sprog: hvert spørgsmål vises på dansk og på dit sprog.\n\n• Spørgsmål pr. emne med forklaring til hvert svar\n• Prøveeksamen i prøveformat med tid\n• Færdselstavler i grupper med ordene på dit sprog\n• Prøvedag: nedtælling, tjekliste og påmindelse\n• Øv dine fejl og se fremskridt pr. emne\n• Ordliste med de vigtigste begreber\n• Virker uden internet\n\nDu kan øve 20 spørgsmål, tage én hel prøvetest og bruge ordlisten og tjeklisten uden køb. Den fulde version er et engangskøb, der låser alle spørgsmål, prøveeksamener og statistik op. Intet abonnement.\n\nTeoriklar er uafhængig og ikke tilknyttet Færdselsstyrelsen eller politiet. Spørgsmål og oversættelser er vores egne.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
-    "name": "Teoriklar – teoriprøven",
-    "promo": "Øv til teoriprøven med spørgsmålet på dansk og på dit sprog – ukrainsk, somali, persisk, arabisk eller engelsk. Lær de danske ord og tag prøveeksamener.",
-    "shots": [
-     "https://is1-ssl.mzstatic.com/image/thumb/kit_8Q5EsygYmTdchgP9KA/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/1q7JtJDHwQYpe4UCWeZ-Fg/{w}x{h}bb.{f}",
-     "https://is1-ssl.mzstatic.com/image/thumb/-DLiQ0-yAMWWw4x3GEImbQ/{w}x{h}bb.{f}"
-    ],
-    "subtitle": "Køreteori på dit eget sprog"
-   },
    "en-GB": {
     "description": "Teoriklar helps you practise the theory test for the car (B) driving licence in Sweden, Norway, Denmark or Finland when the local language is not your first language: every question is shown in Swedish, Norwegian, Danish or Finnish and, right under it, in your own language – Arabic, Ukrainian, Somali, Persian (Farsi) or English.\n\n• Questions by topic with an explanation for every answer\n• Mock test in the test format, with a timer\n• Road signs in groups, with the names in your language\n• Test day: countdown, checklist and reminder\n• Practise your mistakes and see your progress per topic\n• Glossary of the key local words\n• Works offline\n\nYou can practise 20 questions, take one full mock test and use the glossary and checklist without purchase. The full version is a one-time purchase that unlocks all questions, mock tests and statistics. No subscription.\n\nTeoriklar is independent and not affiliated with Trafikverket, Transportstyrelsen, Statens vegvesen, Færdselsstyrelsen, Traficom or Ajovarma. The questions and translations are our own. The real test is booked with the authority in your country.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
     "name": "Teoriklar – driving theory",
