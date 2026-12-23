@@ -1484,6 +1484,11 @@ APPS_NEW.update({
   },
   icloud={'da': 'Hvis iCloud er slået til, synkroniserer appen dine fremskridt (ikke dine egne cases eller optagelser) mellem dine enheder i den private del af din Apple-konto (CloudKit). Vi har ikke adgang til den. Uden iCloud k\u00f8rer appen kun p\u00e5 enheden.'},
   notif={'da': 'Det er en p\u00e5mindelse f\u00f8r din pr\u00f8vedag og en dagsp\u00e5mindelse; de er lokale notifikationer p\u00e5 din iPhone, som du kan slå fra i appen eller i iOS.'}),
+ 'rekenbon-nl': dict(name={'nl': 'Rekenbon – mbo rekenexamen'}, langs=['nl'], updated='2026-12-23', data={
+  'nl': ('Rekenbon vraagt alleen toegang tot meldingen (de herinnering voor je examendag); dat is vrijwillig en wordt pas gevraagd als je de herinnering instelt. De app vraagt geen toegang tot camera, microfoon, spraakherkenning, locatie, foto\'s, contacten of gezondheidsgegevens. Je antwoorden, voortgang, foutenlijst, proefexamens en examendatum blijven op je iPhone en in je eigen iCloud. Wij hebben geen eigen server. De opgaven, bonnen en tabellen zitten in de app en werken offline. Het cijfer is een oefencijfer. De app is onafhankelijk, geen officieel examen en niet verbonden aan een school, examenorganisatie of overheid.', 'vraag beantwoord (goed/fout), proefexamen gestart of afgerond (nummer), gekozen niveau (2, 3 of 4), bon geopend, aankoopscherm bekeken, schermweergaven', 'antwoordinhoud, examendatum of persoonsgegevens'),
+  },
+  icloud={'nl': 'Als iCloud op je iPhone aanstaat, wordt je voortgang (antwoorden, foutenlijst, proefexamens, examendatum) gesynchroniseerd via Apples iCloud (CloudKit, privédatabase) in je eigen iCloud-account. Wij hebben er geen toegang toe. Staat iCloud uit, dan blijft alles alleen op dit toestel.'},
+  notif={'nl': 'Het gaat om de herinnering voor je examendag; dat is een lokale melding op je iPhone die je altijd kunt uitzetten in de instellingen van de app of in iOS.'}),
 })
 APPS.update(APPS_NEW)
 
