@@ -71,6 +71,7 @@ Full text with facts and FAQ per app: https://apps.baytech.nl/llms-full.txt
 - [Radiowise – Marine Radio Test](https://apps.baytech.nl/en-au/marine-radio-test-srocp/): Maritime VHF Operator Practice
 - [Rallyklar – Oldtimer Rallye](https://apps.baytech.nl/de/oldtimer-rallye-rechner/): Schnitt, Sollzeit, Stoppuhr
 - [Raskeveok – C-kategooria](https://apps.baytech.nl/en/lorry-c-theory-test-estonia-lithuania-latvia/): Lorry C licence theory test
+- [Rattvia – driving theory](https://apps.baytech.nl/en/rattvia-driving-theory/): In Arabic, Ukrainian, Somali
 - [Recipe Saver: Cookbook & Plan](https://apps.baytech.nl/en/recipe-saver-app/): Meal plan & shopping list
 - [Rekkaklar – C-luokan teoriakoe](https://apps.baytech.nl/en/rekkaklar-c-luokan-teoriakoe/): Kuorma-auton C ja CE suomeksi
 - [Relvaluba – relvaeksam 2027](https://apps.baytech.nl/en/firearms-licence-test-baltics/): Firearms licence theory test
@@ -86,7 +87,6 @@ Full text with facts and FAQ per app: https://apps.baytech.nl/llms-full.txt
 - [Sågklar – motorsågskörkort](https://apps.baytech.nl/en/saagklar-motorsaagskorkort/): Swedish chainsaw licence test
 - [Takstklar – normaltariffen](https://apps.baytech.nl/en/takstklar-normaltariffen/): Norwegian GP tariff look-up
 - [Taxiklar – Swedish taxi test](https://apps.baytech.nl/en/taxiklar-swedish-taxi-test/): Taxiförare theory & mock exam
-- [Teoriklar – driving theory](https://apps.baytech.nl/en/teoriklar-driving-theory/): In Arabic, Ukrainian, Somali
 - [Tesisat Ustalık Sınavı 2027](https://apps.baytech.nl/tr/tesisat-ustalik-sinavi-2027/): Doğalgaz · Kombi · Kalorifer
 - [Tierpfleger Prüfung Artenkunde](https://apps.baytech.nl/de/tierpfleger-pruefung-ueben-artenkunde/): Prüfungsfragen Zoo & Tierheim
 - [Tieturva Treeni – Road Work](https://apps.baytech.nl/en/tieturva-treeni-road-work/): Work zone safety test prep

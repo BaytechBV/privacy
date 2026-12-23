@@ -140,6 +140,7 @@ https://apps.baytech.nl/en/norwegian-citizenship-test/
 https://apps.baytech.nl/en/pressure-headache-forecast/
 https://apps.baytech.nl/en/provklar-citizenship-test/
 https://apps.baytech.nl/en/radheld-fahrradprufung/
+https://apps.baytech.nl/en/rattvia-driving-theory/
 https://apps.baytech.nl/en/recipe-saver-app/
 https://apps.baytech.nl/en/rekkaklar-c-luokan-teoriakoe/
 https://apps.baytech.nl/en/riseplan-sourdough-planner/
@@ -152,7 +153,6 @@ https://apps.baytech.nl/en/subscription-tracker-cancel/
 https://apps.baytech.nl/en/taala-histamine-fructose/
 https://apps.baytech.nl/en/takstklar-normaltariffen/
 https://apps.baytech.nl/en/taxiklar-swedish-taxi-test/
-https://apps.baytech.nl/en/teoriklar-driving-theory/
 https://apps.baytech.nl/en/tieturva-treeni-road-work/
 https://apps.baytech.nl/en/tirelire-pocket-money/
 https://apps.baytech.nl/en/tyoturva-ttk-ja-tulityo/
@@ -191,6 +191,7 @@ https://apps.baytech.nl/fi/ledigplan-vanhempainvapaa/
 https://apps.baytech.nl/fi/lyftklar-taakankiinnitys/
 https://apps.baytech.nl/fi/metsastajatutkinto-harjoituskoe/
 https://apps.baytech.nl/fi/opetusajo-ajokortti-ajoloki/
+https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/
 https://apps.baytech.nl/fi/reseptit-tallenna-kokkaa/
 https://apps.baytech.nl/fi/riseplan-juuri-leipa/
 https://apps.baytech.nl/fi/sieto-histamiini-fruktoosi/
@@ -199,7 +200,6 @@ https://apps.baytech.nl/fi/smoerklar-suksen-voitelu/
 https://apps.baytech.nl/fi/sohbet-sosiaaliset-taidot/
 https://apps.baytech.nl/fi/src-klar-vhf-todistus/
 https://apps.baytech.nl/fi/synnytysvalmis-supistukset/
-https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/
 https://apps.baytech.nl/fi/tieturva-1-harjoituskoe/
 https://apps.baytech.nl/fi/tilaukset-irtisano-helposti/
 https://apps.baytech.nl/fi/tirelire-viikkoraha/
@@ -273,6 +273,7 @@ https://apps.baytech.nl/nb/legetakst-normaltariffen/
 https://apps.baytech.nl/nb/lese-app-for-barn/
 https://apps.baytech.nl/nb/lufttrykk-hodepine/
 https://apps.baytech.nl/nb/oppskrifter-lagre-fra-nett/
+https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/
 https://apps.baytech.nl/nb/rieteller-fodsel/
 https://apps.baytech.nl/nb/riseplan-surdeig-broed/
 https://apps.baytech.nl/nb/serveringsklar-alkoholloven/
@@ -283,7 +284,6 @@ https://apps.baytech.nl/nb/src-klar-vhf-sertifikat/
 https://apps.baytech.nl/nb/statsborgerproven-oving/
 https://apps.baytech.nl/nb/taale-histamin-fruktose/
 https://apps.baytech.nl/nb/taxiklar-kjoereseddel-taxi/
-https://apps.baytech.nl/nb/teoriklar-teoriproeven/
 https://apps.baytech.nl/nb/tirelire-lommepenger/
 https://apps.baytech.nl/nb/trailerklar-hengervekt/
 https://apps.baytech.nl/nb/traktorforerkort-teori/
