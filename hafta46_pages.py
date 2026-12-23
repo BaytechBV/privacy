@@ -1449,6 +1449,13 @@ APPS_NEW.update({
   notif={'cs': 'Jde o upozornění 7 dní před vyšetřením a o denní krátké cvičení, které si sám zvolíš; jsou to místní oznámení v tvém iPhonu, která můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.',
          'pl': 'Chodzi o przypomnienie na 7 dni przed badaniem i o codzienne krótkie ćwiczenie, które sam wybierasz; to lokalne powiadomienia na Twoim iPhonie, które możesz w każdej chwili wyłączyć w ustawieniach aplikacji lub w iOS.'}),
 })
+APPS_NEW.update({
+ 'hegeruf-dach': dict(name={'de': 'Hegeruf \u2013 Jagdhorn \u00fcben'}, langs=['de'], updated='2026-12-23', data={
+  'de': ('Hegeruf braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt Zugriff auf das Mikrofon an, damit sie h\u00f6ren kann, welchen Ton du auf dem Horn triffst; das geschieht erst, wenn du das erste Mal bl\u00e4st. Dein Ton wird im Arbeitsspeicher ausgewertet, nicht gespeichert und nicht gesendet; nur das Ergebnis (welche Linie, wie viele Cent, wann der Einsatz kam) landet in deinem Heft. Optional fragt die App Zugriff auf Mitteilungen an (t\u00e4gliche Erinnerung); das geschieht erst, wenn du die Erinnerung einrichtest. Kamera, Standort, Fotos, Kontakte und Gesundheitsdaten fragt die App nicht an. Dein Heft, deine eigenen Fassungen und dein Fortschritt bleiben auf deinem iPhone und in deinem privaten iCloud, sofern du iCloud nutzt. Wir betreiben keinen eigenen Server. Alle Signale, \u00dcbungen und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Das Widget zeigt nur das Signal des Tages, das auf deinem iPhone liegt. Die anonyme Nutzungsstatistik ist standardm\u00e4ssig ausgeschaltet; du kannst sie in den Einstellungen einschalten und jederzeit wieder ausschalten. Die App ist unabh\u00e4ngig und geh\u00f6rt zu keinem Jagdverband.', 'Signal ge\u00fcbt, Los beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Aufnahmen, T\u00f6ne, Heft-Inhalte oder pers\u00f6nliche Daten'),
+  },
+  icloud={'de': 'Wenn du in iCloud angemeldet bist, synchronisiert die App dein Heft und deine eigenen Fassungen \u00fcber den privaten iCloud-Bereich (CloudKit) deines Apple-Kontos zwischen deinen Ger\u00e4ten. Wir haben darauf keinen Zugriff. Ohne iCloud l\u00e4uft die App lokal auf deinem Ger\u00e4t.'},
+  notif={'de': 'Das betrifft die t\u00e4gliche \u00dcbungserinnerung; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
@@ -1613,7 +1620,7 @@ STF_POST = [
 
 
 def _stf(slug, htmls):
-    if slug != "eignungstest-lehre-ch":
+    if slug not in ("eignungstest-lehre-ch", "hegeruf-dach"):
         return htmls
     out = []
     for h in htmls:
