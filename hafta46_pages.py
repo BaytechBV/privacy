@@ -1529,6 +1529,19 @@ APPS_NEW.update({
   },
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (quando lasci un lavoro a met\u00e0 e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando serve e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
+APPS_NEW.update({
+ 'nordsamisk-nordic': dict(name={'nb': 'Guolli \u2013 l\u00e6r nordsamisk', 'sv': 'Guolli \u2013 l\u00e4r dig nordsamiska', 'en': 'Guolli \u2013 learn Northern Sami'}, langs=['nb', 'sv', 'en'], updated='2026-12-23', data={
+  'nb': ('Guolli trenger ingen konto og samler ikke inn navn eller e-postadresser. Fremdriften din (ord du har sett, svar, Mine ord, \u00f8kter) og innstillingene dine blir p\u00e5 iPhonen din; vi kan ikke se dem. Appen bruker ikke kamera, mikrofon, posisjon, bilder, kontakter eller helsedata. Opptakene i appen er korte setninger fra \u00e5pne m\u00f8ter (NLOD, CC BY 4.0). Er du eller en du kjenner med i et opptak og vil ha det fjernet, skriv til adressen nederst; opptaket tas ut i neste oppdatering.',
+         'ord vist, svar gitt, \u00f8kt startet, kj\u00f8p fullf\u00f8rt',
+         'svar, notater eller navn'),
+  'sv': ('Guolli beh\u00f6ver inget konto och samlar inte in namn eller e-postadresser. Dina framsteg (ord du sett, svar, Mina ord, pass) och dina inst\u00e4llningar stannar p\u00e5 din iPhone; vi kan inte se dem. Appen anv\u00e4nder inte kamera, mikrofon, plats, bilder, kontakter eller h\u00e4lsodata. Inspelningarna i appen \u00e4r korta meningar fr\u00e5n \u00f6ppna m\u00f6ten (NLOD, CC BY 4.0). Om du eller n\u00e5gon du k\u00e4nner f\u00f6rekommer i en inspelning och vill ha den borttagen, skriv till adressen l\u00e4ngst ned; inspelningen tas bort i n\u00e4sta uppdatering.',
+         'ord visat, svar givet, pass startat, k\u00f6p genomf\u00f6rt',
+         'svar, anteckningar eller namn'),
+  'en': ('Guolli needs no account and does not collect names or e-mail addresses. Your progress (words seen, answers, My words, sessions) and your settings stay on your iPhone; we cannot see them. The app does not use the camera, microphone, location, photos, contacts or Health data. The recordings in the app are short sentences from open meetings (NLOD, CC BY 4.0). If you, or someone you know, is heard in a recording and you want it removed, write to the address at the bottom; the recording is removed in the next update.',
+         'word shown, answer given, session started, purchase completed',
+         'answers, notes or names'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
