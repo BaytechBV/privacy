@@ -1528,6 +1528,12 @@ APPS_NEW.update({
          'risposte, nomi di file, testi o la data dell\u2019esame'),
   },
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (quando lasci un lavoro a met\u00e0 e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando serve e puoi disattivarla nelle Impostazioni di iOS.'}),
+ 'boccascena-it': dict(name={'it': 'Boccascena \u2013 Dizione italiana'}, langs=['it'], updated='2026-12-23', data={
+  'it': ('Boccascena \u2013 Dizione italiana non richiede un account e non raccoglie nomi n\u00e9 e-mail. L\u2019app chiede il microfono solo per misurare quanto \u00e8 aperta la vocale che pronunci: l\u2019audio viene analizzato sul telefono, non viene registrato, salvato n\u00e9 inviato a noi. I tuoi progressi e le impostazioni restano sul tuo iPhone; noi non possiamo vederli. Non usiamo un nostro server e l\u2019app non sincronizza dati tramite iCloud. Fotocamera, posizione, foto, contatti e dati di Salute non vengono usati. Il widget mostra solo la parola del giorno, scelta sul tuo iPhone.',
+         'parola ascoltata e giudicata, schermata aperta, acquisto completato (nessun audio)',
+         'la tua voce, le registrazioni audio o dati personali'),
+  },
+  notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone, al massimo una al giorno; non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando serve e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
 APPS_NEW.update({
  'kemia-yo-fi': dict(name={'fi': 'Byretti \u2013 kemian yo-koe', 'en': 'Byretti \u2013 chemistry matriculation exam'}, langs=['fi', 'en'], updated='2026-12-23', data={
