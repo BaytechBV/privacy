@@ -1578,6 +1578,13 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die tägliche Erinnerung und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'feldbotanik-de': dict(name={'de': 'Kelchblatt – Feldbotanik'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Kelchblatt fragt nur Zugriff auf Mitteilungen an (die Erinnerung und der Countdown zu deinem Prüfungstermin); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Standort, Kamera, Mikrofon, Fotos, Kontakte oder Gesundheitsdaten an. Es gibt kein Konto. Dein Lernfortschritt, deine Antworten, deine Merkliste und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server. Die Artenlisten, Fotos und Texte sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die App ist eine unabhängige Übungs-App, kein amtliches Angebot und nicht mit einer Prüfungsstelle oder einem Verband verbunden.', 'Art geübt oder beantwortet (richtig/falsch), Übungsrunde beendet (Ergebnisbereich), Doppelgänger-Paar geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Prüfungstermin oder persönliche Daten'),
+  },
+  icloud={'de': 'Wenn du iCloud eingeschaltet hast, gleicht die App deinen Fortschritt über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto zwischen deinen Geräten ab. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem iPhone.'},
+  notif={'de': 'Das betrifft die Erinnerung und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
