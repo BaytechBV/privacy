@@ -1529,6 +1529,18 @@ APPS_NEW.update({
   },
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo iPhone (quando lasci un lavoro a met\u00e0 e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando serve e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
+APPS_NEW.update({
+ 'kemia-yo-fi': dict(name={'fi': 'Byretti \u2013 kemian yo-koe', 'en': 'Byretti \u2013 chemistry matriculation exam'}, langs=['fi', 'en'], updated='2026-12-23', data={
+  'fi': ('Byretti ei vaadi tiliä eikä kerää nimiä tai sähköpostiosoitteita. Vastauksesi, tuloksesi, koepäivä ja asetukset pysyvät iPhonessasi; emme näe niitä. Meillä ei ole omaa palvelinta, eikä sovellus synkronoi tietoja iCloudin kautta. Sovellus ei käytä kameraa, mikrofonia, sijaintia, kuvia, yhteystietoja eikä terveystietoja. Tehtävät ja selitykset tulevat sovelluksen mukana ja toimivat ilman internetyhteyttä. Widget näyttää vain iPhonessasi olevia tietoja. Nimettömän käyttötilaston voit kytkeä pois Asetuksista milloin tahansa. Sovellus on itsenäinen eikä liity ylioppilastutkintolautakuntaan.',
+         'tehtävä vastattu, koe aloitettu ja päättynyt, ostotarjous nähty, näyttökerrat',
+         'vastausten sisältöä, koepäivämäärää tai henkilötietoja'),
+  'en': ('Byretti needs no account and does not collect names or e-mail addresses. Your answers, results, exam date and settings stay on your iPhone; we cannot see them. We have no server of our own and the app does not sync through iCloud. The app does not use the camera, microphone, location, photos, contacts or Health data. Tasks and explanations come with the app and work offline. The widget shows only data stored on your iPhone. You can switch off the anonymous usage statistics in Settings at any time. The app is independent and is not affiliated with the Matriculation Examination Board.',
+         'task answered, exam started and finished, purchase offer seen, screen views',
+         'the content of answers, your exam date or personal data'),
+  },
+  notif={'fi': 'Muistutus on iPhonesi paikallinen ilmoitus (kesken jääneestä ratkaisusta, enintään kerran päivässä); mitään ei lähetetä meille. Lupaa pyydetään vasta, kun otat muistutuksen käyttöön, ja voit poistaa sen iOS:n Asetuksista.',
+         'en': 'The reminder is a local notification on your iPhone (about an unfinished solution, at most once a day); nothing is sent to us. Permission is asked only when you turn it on, and you can switch it off in iOS Settings.'}),
+})
 APPS.update(APPS_NEW)
 
 
