@@ -908,7 +908,7 @@ OLD_PLAY = {
     "indfodsretsprove-dk": {"da-DK": "Indfødsretsprøven 2026/2027", "en-GB": "Danish Citizenship Test Prep", "de-DE": "Dänischer Einbürgerungstest", "pl-PL": "Test na obywatelstwo Danii", "tr-TR": "Danimarka Vatandaşlık Testi", "ar": "اختبار الجنسية الدنماركية"},
     "jagdpruefung-at": {"de-DE": "Jagdprüfung Österreich 2027", "en-GB": "Jagdprüfung Österreich"},
     "karta-wedkarska-pl": {"pl-PL": "Karta Wędkarska Test", "en-GB": "Karta Wędkarska Test – Atlas"},
-    "korkortsteori-sprak-nordic": {"sv-SE": "Teoriklar – körkortsteori", "no-NO": "Teoriklar – teoriprøven", "da-DK": "Teoriklar – teoriprøven", "fi-FI": "Teoriklar – ajokorttiteoria", "en-GB": "Teoriklar – driving theory"},
+    "korkortsteori-sprak-nordic": {"sv-SE": "Rattvia – körkort teoriprov", "no-NO": "Rattvia: teoriprøven førerkort", "da-DK": "Rattvia: teoriprøven kørekort", "fi-FI": "Rattvia – ajokortti teoriakoe", "en-GB": "Rattvia – driving theory"},
     "lastbil-c-nordic": {"fi-FI": "Rekkaklar – C-luokan teoriakoe", "no-NO": "Lastebilklar – teoriprøve C", "da-DK": "Tungbilklar – teoriprøve C", "sv-SE": "Tungbilklar – C-teori", "en-US": "Rekkaklar – truck theory C"},
     "lesestart-nordic": {"no-NO": "Lesestart – lær å lese", "da-DK": "Læsestart – lær at læse", "en-GB": "Lesestart – knekk lesekoden"},
     "medborgarskapsprov-se": {"sv-SE": "Provklar – medborgarskapsprov", "en-GB": "Provklar – Citizenship Test"},

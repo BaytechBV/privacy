@@ -2059,8 +2059,8 @@
   "id": "6825874939",
   "locales": {
    "en-GB": {
-    "description": "Teoriklar helps you practise the theory test for the car (B) driving licence in Sweden, Norway, Denmark or Finland when the local language is not your first language: every question is shown in Swedish, Norwegian, Danish or Finnish and, right under it, in your own language – Arabic, Ukrainian, Somali, Persian (Farsi) or English.\n\n• Questions by topic with an explanation for every answer\n• Mock test in the test format, with a timer\n• Road signs in groups, with the names in your language\n• Test day: countdown, checklist and reminder\n• Practise your mistakes and see your progress per topic\n• Glossary of the key local words\n• Works offline\n\nYou can practise 20 questions, take one full mock test and use the glossary and checklist without purchase. The full version is a one-time purchase that unlocks all questions, mock tests and statistics. No subscription.\n\nTeoriklar is independent and not affiliated with Trafikverket, Transportstyrelsen, Statens vegvesen, Færdselsstyrelsen, Traficom or Ajovarma. The questions and translations are our own. The real test is booked with the authority in your country.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
-    "name": "Teoriklar – driving theory",
+    "description": "Rattvia helps you practise the theory test for the car (B) driving licence in Sweden, Norway, Denmark or Finland when the local language is not your first language: every question is shown in Swedish, Norwegian, Danish or Finnish and, right under it, in your own language – Arabic, Ukrainian, Somali, Persian (Farsi) or English.\n\n• Questions by topic with an explanation for every answer\n• Mock test in the test format, with a timer\n• Road signs in groups, with the names in your language\n• Test day: countdown, checklist and reminder\n• Practise your mistakes and see your progress per topic\n• Glossary of the key local words\n• Works offline\n\nYou can practise 20 questions, take one full mock test and use the glossary and checklist without purchase. The full version is a one-time purchase that unlocks all questions, mock tests and statistics. No subscription.\n\nRattvia is independent and not affiliated with Trafikverket, Transportstyrelsen, Statens vegvesen, Færdselsstyrelsen, Traficom or Ajovarma. The questions and translations are our own. The real test is booked with the authority in your country.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
+    "name": "Rattvia – driving theory",
     "promo": "Practise driving theory with each question in the local language and in yours: Arabic, Ukrainian, Somali, Persian or English. Learn the words, take a mock test.",
     "shots": [
      "https://is1-ssl.mzstatic.com/image/thumb/hj5p7MoCMlbh_weoax56eQ/{w}x{h}bb.{f}",
@@ -2070,8 +2070,8 @@
     "subtitle": "In Arabic, Ukrainian, Somali"
    },
    "fi": {
-    "description": "Teoriklar auttaa harjoittelemaan B-ajokortin teoriakoetta, kun suomi ei ole ensimmäinen kielesi: jokainen kysymys näkyy suomeksi ja omalla kielelläsi.\n\n• Kysymykset aiheittain, selitys jokaiseen vastaukseen\n• Koeharjoitus koemuodossa ajan kanssa\n• Liikennemerkit ryhmittäin ja sanat omalla kielelläsi\n• Koepäivä: laskuri, tarkistuslista ja muistutus\n• Virheiden kertaus ja edistyminen aiheittain\n• Sanasto tärkeimmistä käsitteistä\n• Toimii ilman nettiä\n\nVoit harjoitella 20 kysymystä, tehdä yhden kokonaisen harjoituskokeen sekä käyttää sanastoa ja tarkistuslistaa ilman ostoa. Täysi versio on kertaosto, joka avaa kaikki kysymykset, koeharjoitukset ja tilastot. Ei tilausta.\n\nTeoriklar on itsenäinen eikä liity Traficomiin tai Ajovarmaan. Kysymykset ja käännökset ovat omiamme.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
-    "name": "Teoriklar – ajokorttiteoria",
+    "description": "Rattvia auttaa harjoittelemaan B-ajokortin teoriakoetta, kun suomi ei ole ensimmäinen kielesi: jokainen kysymys näkyy suomeksi ja omalla kielelläsi.\n\n• Kysymykset aiheittain, selitys jokaiseen vastaukseen\n• Koeharjoitus koemuodossa ajan kanssa\n• Liikennemerkit ryhmittäin ja sanat omalla kielelläsi\n• Koepäivä: laskuri, tarkistuslista ja muistutus\n• Virheiden kertaus ja edistyminen aiheittain\n• Sanasto tärkeimmistä käsitteistä\n• Toimii ilman nettiä\n\nVoit harjoitella 20 kysymystä, tehdä yhden kokonaisen harjoituskokeen sekä käyttää sanastoa ja tarkistuslistaa ilman ostoa. Täysi versio on kertaosto, joka avaa kaikki kysymykset, koeharjoitukset ja tilastot. Ei tilausta.\n\nRattvia on itsenäinen eikä liity Traficomiin tai Ajovarmaan. Kysymykset ja käännökset ovat omiamme.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
+    "name": "Rattvia – ajokortti teoriakoe",
     "promo": "Harjoittele teoriakoetta: kysymys suomeksi ja omalla kielelläsi – ukrainaksi, somaliksi, persiaksi, arabiaksi tai englanniksi. Opi suomen sanat ja tee koeharjoituksia.",
     "shots": [
      "https://is1-ssl.mzstatic.com/image/thumb/RmuPPMNbSmB2A8px1VsP3w/{w}x{h}bb.{f}",
@@ -2081,26 +2081,26 @@
     "subtitle": "Teoria myös omalla kielelläsi"
    },
    "no": {
-    "description": "Teoriklar hjelper deg å øve til teoriprøven for klasse B når norsk ikke er førstespråket ditt: hvert spørsmål vises på norsk og på ditt språk.\n\n• Spørsmål per emne med forklaring til hvert svar\n• Prøvetest i prøveformat med tid\n• Trafikkskilt i grupper med ordene på ditt språk\n• Prøvedag: nedtelling, sjekkliste og påminnelse\n• Øv på feilene og se fremgang per emne\n• Ordliste med de viktigste begrepene\n• Fungerer uten internett\n\nDu kan øve på 20 spørsmål, ta én hel prøvetest og bruke ordlisten og sjekklisten uten kjøp. Fullversjonen er et engangskjøp som låser opp alle spørsmål, prøvetester og statistikk. Ingen abonnement.\n\nTeoriklar er uavhengig og ikke tilknyttet Statens vegvesen. Spørsmålene og oversettelsene er våre egne. Prøven bestiller du hos Statens vegvesen.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
-    "name": "Teoriklar – teoriprøven",
+    "description": "Rattvia hjelper deg å øve til teoriprøven for klasse B når norsk ikke er førstespråket ditt: hvert spørsmål vises på norsk og på ditt språk.\n\n• Spørsmål per emne med forklaring til hvert svar\n• Prøvetest i prøveformat med tid\n• Trafikkskilt i grupper med ordene på ditt språk\n• Prøvedag: nedtelling, sjekkliste og påminnelse\n• Øv på feilene og se fremgang per emne\n• Ordliste med de viktigste begrepene\n• Fungerer uten internett\n\nDu kan øve på 20 spørsmål, ta én hel prøvetest og bruke ordlisten og sjekklisten uten kjøp. Fullversjonen er et engangskjøp som låser opp alle spørsmål, prøvetester og statistikk. Ingen abonnement.\n\nRattvia er uavhengig og ikke tilknyttet Statens vegvesen. Spørsmålene og oversettelsene er våre egne. Prøven bestiller du hos Statens vegvesen.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
+    "name": "Rattvia: teoriprøven førerkort",
     "promo": "Øv til teoriprøven med spørsmålet på norsk og på ditt språk – ukrainsk, somali, persisk, arabisk eller engelsk. Lær de norske ordene og ta prøvetester.",
     "shots": [
      "https://is1-ssl.mzstatic.com/image/thumb/WZ6r8fYd0uQg86oz1TKmfQ/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/Hsu2FcsT2-k2TZB4M3FPBg/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/xVczxG3mUsQVZDK42x9XWw/{w}x{h}bb.{f}"
     ],
-    "subtitle": "Førerkortteori på ditt språk"
+    "subtitle": "Trafikkteori på ditt språk"
    },
    "sv": {
-    "description": "Teoriklar hjälper dig att öva teorin för körkort B när svenska inte är ditt första språk: varje fråga visas på svenska och på ditt språk.\n\n• Frågor per ämne med förklaring till varje svar\n• Övningsprov i provformat med tid\n• Vägmärken i grupper med orden på ditt språk\n• Provdag: nedräkning, checklista och påminnelse\n• Öva på dina fel och se framsteg per ämne\n• Ordlista med de viktigaste begreppen\n• Fungerar utan internet\n\nDu kan öva 20 frågor, göra ett helt övningsprov och använda ordlistan och checklistan utan köp. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration.\n\nTeoriklar är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. Frågorna och översättningarna är våra egna. Provet bokar du hos Trafikverket.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
-    "name": "Teoriklar – körkortsteori",
+    "description": "Rattvia hjälper dig att öva teorin för körkort B när svenska inte är ditt första språk: varje fråga visas på svenska och på ditt språk.\n\n• Frågor per ämne med förklaring till varje svar\n• Övningsprov i provformat med tid\n• Vägmärken i grupper med orden på ditt språk\n• Provdag: nedräkning, checklista och påminnelse\n• Öva på dina fel och se framsteg per ämne\n• Ordlista med de viktigaste begreppen\n• Fungerar utan internet\n\nDu kan öva 20 frågor, göra ett helt övningsprov och använda ordlistan och checklistan utan köp. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration.\n\nRattvia är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. Frågorna och översättningarna är våra egna. Provet bokar du hos Trafikverket.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://apps.baytech.nl/korkortsteori-sprak-nordic/",
+    "name": "Rattvia – körkort teoriprov",
     "promo": "Öva körkortsteorin med frågan på svenska och på ditt språk – ukrainska, somaliska, persiska, arabiska eller engelska. Lär dig de svenska orden och gör övningsprov.",
     "shots": [
      "https://is1-ssl.mzstatic.com/image/thumb/_u0gKeAqFbo_rw5H__qOxA/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/MnvKxiqcc9x7pxl8Z-WokQ/{w}x{h}bb.{f}",
      "https://is1-ssl.mzstatic.com/image/thumb/suVia_2Zh2ueAaTNB26dOQ/{w}x{h}bb.{f}"
     ],
-    "subtitle": "Frågor på ditt eget språk"
+    "subtitle": "Körkortsteori på ditt språk"
    }
   },
   "price": 0.0,

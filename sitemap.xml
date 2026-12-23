@@ -2186,11 +2186,11 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/taxiforarlegitimation-prov/"/>
 </url>
 <url>
-  <loc>https://apps.baytech.nl/en/teoriklar-driving-theory/</loc>
+  <loc>https://apps.baytech.nl/en/rattvia-driving-theory/</loc>
   <lastmod>2026-12-23</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
-  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
-  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/rattvia-driving-theory/"/>
+  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
 </url>
@@ -3228,11 +3228,11 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/nb/rieteller-fodsel/"/>
 </url>
 <url>
-  <loc>https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/</loc>
+  <loc>https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/</loc>
   <lastmod>2026-12-23</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
-  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
-  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/rattvia-driving-theory/"/>
+  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
 </url>
@@ -4981,11 +4981,11 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/taxiforarlegitimation-prov/"/>
 </url>
 <url>
-  <loc>https://apps.baytech.nl/nb/teoriklar-teoriproeven/</loc>
+  <loc>https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/</loc>
   <lastmod>2026-12-23</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
-  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
-  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/rattvia-driving-theory/"/>
+  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
 </url>
@@ -6446,9 +6446,9 @@
 <url>
   <loc>https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/</loc>
   <lastmod>2026-12-23</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/teoriklar-driving-theory/"/>
-  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/"/>
-  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/teoriklar-teoriproeven/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://apps.baytech.nl/en/rattvia-driving-theory/"/>
+  <xhtml:link rel="alternate" hreflang="fi" href="https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/"/>
 </url>

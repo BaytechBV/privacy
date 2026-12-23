@@ -3666,6 +3666,62 @@ A: Нет. Raskeveok — независимое приложение для по
 Q: Есть подписка?
 A: Нет. Одна покупка открывает всё; пробная часть доступна сразу. Без аккаунта, работает без интернета.
 
+## Rattvia – driving theory
+
+App Store: https://apps.apple.com/app/id6825874939
+Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.teoriklar
+
+### Rattvia – driving theory (en)
+
+https://apps.baytech.nl/en/rattvia-driving-theory/
+
+In Arabic, Ukrainian, Somali. Practise driving theory with each question in the local language and in yours: Arabic, Ukrainian, Somali, Persian or English. Learn the words, take a mock test
+
+### Rattvia – ajokortti teoriakoe (fi)
+
+https://apps.baytech.nl/fi/rattvia-ajokortti-teoriakoe/
+
+Teoria myös omalla kielelläsi. Harjoittele teoriakoetta: kysymys suomeksi ja omalla kielelläsi – ukrainaksi, somaliksi, persiaksi, arabiaksi tai englanniksi. Opi suomen sanat ja tee koeharjoituksia
+
+### Rattvia: teoriprøven førerkort (nb)
+
+https://apps.baytech.nl/nb/rattvia-teoriproven-forerkort/
+
+Trafikkteori på ditt språk. Øv til teoriprøven med spørsmålet på norsk og på ditt språk – ukrainsk, somali, persisk, arabisk eller engelsk. Lær de norske ordene og ta prøvetester
+
+### Rattvia – körkort teoriprov (sv)
+
+https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/
+
+Rattvia hjälper dig att öva teorin för körkort B när svenska inte är ditt första språk. Varje fråga visas på svenska och på ditt språk.
+
+- Frågor på två språk: Svenska plus ukrainska, somaliska, persiska, arabiska eller engelska.
+- Övningsprov med tid: Prova i provformat och se dina framsteg per ämne.
+- Vägmärken med orden på ditt språk: Märkena visas i grupper så att du lär dig de svenska orden.
+- Provdag: checklista och påminnelse: Nedräkning till provet, checklista och notis.
+- Fungerar utan internet: Öva var som helst, även utan uppkoppling.
+
+Q: Vilka språk finns i Rattvia?
+A: Frågorna visas på svenska och på ditt språk: ukrainska, somaliska, persiska, arabiska eller engelska.
+
+Q: Vilket körkort handlar appen om?
+A: Appen hjälper dig att öva teorin för körkort B.
+
+Q: Hur många frågor kan jag öva utan köp?
+A: Du kan öva 20 frågor, göra ett helt övningsprov och använda ordlistan och checklistan utan köp.
+
+Q: Kostar det en prenumeration?
+A: Nej. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration.
+
+Q: Hjälper appen mig att lära mig svenska trafikord?
+A: Ja. Vägmärkena visas i grupper med orden på ditt språk och det finns en ordlista med de viktigaste begreppen.
+
+Q: Fungerar appen utan internet?
+A: Ja, den fungerar utan internet.
+
+Q: Kan jag boka provet i appen?
+A: Nej. Rattvia är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. Provet bokar du hos Trafikverket.
+
 ## Recipe Saver: Cookbook & Plan
 
 App Store: https://apps.apple.com/app/id6823286418
@@ -4719,62 +4775,6 @@ A: Ja, den fungerar utan internet.
 
 Q: Var gör jag det riktiga provet?
 A: Hos Trafikverket. Taxiklar är fristående och inte kopplad till Transportstyrelsen eller Trafikverket.
-
-## Teoriklar – driving theory
-
-App Store: https://apps.apple.com/app/id6825874939
-Google Play: https://play.google.com/store/apps/details?id=com.baytechbv.teoriklar
-
-### Teoriklar – driving theory (en)
-
-https://apps.baytech.nl/en/teoriklar-driving-theory/
-
-In Arabic, Ukrainian, Somali. Practise driving theory with each question in the local language and in yours: Arabic, Ukrainian, Somali, Persian or English. Learn the words, take a mock test
-
-### Teoriklar – ajokorttiteoria (fi)
-
-https://apps.baytech.nl/fi/teoriklar-ajokorttiteoria/
-
-Teoria myös omalla kielelläsi. Harjoittele teoriakoetta: kysymys suomeksi ja omalla kielelläsi – ukrainaksi, somaliksi, persiaksi, arabiaksi tai englanniksi. Opi suomen sanat ja tee koeharjoituksia
-
-### Teoriklar – teoriprøven (nb)
-
-https://apps.baytech.nl/nb/teoriklar-teoriproeven/
-
-Førerkortteori på ditt språk. Øv til teoriprøven med spørsmålet på norsk og på ditt språk – ukrainsk, somali, persisk, arabisk eller engelsk. Lær de norske ordene og ta prøvetester
-
-### Teoriklar – körkortsteori (sv)
-
-https://apps.baytech.nl/sv/korkortsteori-pa-ditt-sprak/
-
-Teoriklar hjälper dig att öva teorin för körkort B när svenska inte är ditt första språk. Varje fråga visas på svenska och på ditt språk.
-
-- Frågor på två språk: Svenska plus ukrainska, somaliska, persiska, arabiska eller engelska.
-- Övningsprov med tid: Prova i provformat och se dina framsteg per ämne.
-- Vägmärken med orden på ditt språk: Märkena visas i grupper så att du lär dig de svenska orden.
-- Provdag: checklista och påminnelse: Nedräkning till provet, checklista och notis.
-- Fungerar utan internet: Öva var som helst, även utan uppkoppling.
-
-Q: Vilka språk finns i Teoriklar?
-A: Frågorna visas på svenska och på ditt språk: ukrainska, somaliska, persiska, arabiska eller engelska.
-
-Q: Vilket körkort handlar appen om?
-A: Appen hjälper dig att öva teorin för körkort B.
-
-Q: Hur många frågor kan jag öva utan köp?
-A: Du kan öva 20 frågor, göra ett helt övningsprov och använda ordlistan och checklistan utan köp.
-
-Q: Kostar det en prenumeration?
-A: Nej. Fullversionen är ett engångsköp som låser upp alla frågor, övningsprov och statistik. Ingen prenumeration.
-
-Q: Hjälper appen mig att lära mig svenska trafikord?
-A: Ja. Vägmärkena visas i grupper med orden på ditt språk och det finns en ordlista med de viktigaste begreppen.
-
-Q: Fungerar appen utan internet?
-A: Ja, den fungerar utan internet.
-
-Q: Kan jag boka provet i appen?
-A: Nej. Teoriklar är fristående och inte kopplad till Trafikverket eller Transportstyrelsen. Provet bokar du hos Trafikverket.
 
 ## Tesisat Ustalık Sınavı 2027
 
