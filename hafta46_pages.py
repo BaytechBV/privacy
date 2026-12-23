@@ -1560,6 +1560,11 @@ APPS_NEW.update({
          'answers, notes or names'),
   }),
 })
+APPS_NEW.update({
+ 'betreuer-de': dict(name={'de': 'Aufgabenkreis \u2013 Berufsbetreuer'}, langs=['de'], updated='2026-12-23', data={
+  'de': ('Aufgabenkreis fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Die einzige optionale Berechtigung sind Mitteilungen (die Erinnerung an deinen Prüfungstag), und nur, wenn du sie selbst einschaltest. Es gibt kein Konto, keine Werbung und kein iCloud. Dein Fortschritt, deine Fehlerliste, deine Ergebnisse und der Prüfungstag, den du eingibst, bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server. Fragen, Karten und Fälle sind in der App enthalten und funktionieren offline; die Personen in den Fällen sind erfunden. Das Widget zeigt nur Daten, die auf deinem iPhone liegen (Modul und Tage bis zum Prüfungstag); dafür nutzen App und Widget eine gemeinsame App-Gruppe auf deinem Gerät. Der PDF-Export (Durchschrift) entsteht auf deinem iPhone und wird nur geteilt, wenn du ihn selbst teilst. Die App ist unabhängig, stellt keinen Sachkundenachweis aus, ersetzt keinen Kurs und keine Rechtsberatung und gehört zu keiner Behörde, keinem Kursanbieter und keinem Verband.', 'Frage beantwortet (richtig/falsch), Modulprüfung beendet (Punktebereich), Karte oder Bericht geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstag oder persönliche Daten')},
+  notif={'de': 'Das betrifft die Erinnerung an deinen Prüfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
