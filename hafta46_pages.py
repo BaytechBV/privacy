@@ -1395,9 +1395,9 @@ APPS_NEW.update({
 })
 APPS_NEW.update({
  'osiokello-fi': dict(name={'fi': 'Osiokello \u2013 AMK-valintakoe'}, langs=['fi'], updated='2026-12-22', data={
-  'fi': ('Osiokello ei kysy lupaa kameraan, mikrofoniin, sijaintiin, kuviin, yhteystietoihin eikä terveystietoihin. Ainoa valinnainen lupa on ilmoitus: muistutus opiskelusta, hakuajan alkamisesta ja päättymisestä; lupaa pyydetään vasta, kun painat \u201dMuistuta\u201d. Vastauksesi, edistymisesi, valitsemasi ala, koepäivän tulokset ja koepäivämäärä tallennetaan vain iPhoneesi (ja laitteen oman varmuuskopion mukana). Meillä ei ole omaa palvelinta, tiliä eikä synkronointia. Kaikki tehtävät ja oppaat tulevat sovelluksen mukana ja toimivat ilman internetyhteyttä. Widget näyttää vain iPhonessasi olevia tietoja. Nimettömän käyttötilaston voit kytkeä pois Asetuksista milloin tahansa. Sovellus on itsenäinen harjoitussovellus: se ei ole ammattikorkeakoulujen tekemä eikä lupaa opiskelupaikkaa.', 'tehtävä vastattu (oikein/väärin), koepäivä aloitettu ja päättynyt, osio suljettu, ostotarjous nähty, näyttökerrat', 'tehtävien vastausten sisältöä, koepäivämäärää tai henkilötietoja'),
+  'fi': ('Osiokello ei kysy lupaa kameraan, mikrofoniin, sijaintiin, kuviin, yhteystietoihin eikä terveystietoihin. Ainoa valinnainen lupa on ilmoitus: muistutus hakuajan alkamisesta ja viimeisestä hakupäivästä; lupaa pyydetään vasta, kun kytket \u201dHakuajan muistutukset\u201d päälle. Vastauksesi, edistymisesi, valitsemasi ala, koepäivän tulokset ja koepäivämäärä tallennetaan vain iPhoneesi (ja laitteen oman varmuuskopion mukana). Meillä ei ole omaa palvelinta, tiliä eikä synkronointia. Kaikki tehtävät ja oppaat tulevat sovelluksen mukana ja toimivat ilman internetyhteyttä. Widget näyttää vain iPhonessasi olevia tietoja. Nimettömän käyttötilaston voit kytkeä pois Klo 8 -näkymässä milloin tahansa. Sovellus on itsenäinen harjoitussovellus: se ei ole ammattikorkeakoulujen tekemä eikä lupaa opiskelupaikkaa.', 'tehtävä vastattu (oikein/väärin), koepäivä aloitettu ja päättynyt, osio suljettu, ostotarjous nähty, näyttökerrat', 'tehtävien vastausten sisältöä, koepäivämäärää tai henkilötietoja'),
   },
-  notif={'fi': 'Muistutukset ovat iPhonessasi ajastettuja paikallisia ilmoituksia (opiskelumuistutus sekä haun alkamisen ja päättymisen päivät); meille ei lähetetä mitään. Voit kytkeä ne pois Asetuksista tai iOS:n asetuksista.'}),
+  notif={'fi': 'Muistutukset ovat iPhonessasi ajastettuja paikallisia ilmoituksia (haun alkamisen ja päättymisen päivät); meille ei lähetetä mitään. Voit kytkeä ne pois Klo 8 -näkymässä tai iOS:n asetuksista.'}),
 })
 APPS_NEW.update({
  'vikform-se': dict(name={'sv': 'Vikform \u2013 m\u00f6nstring & I-prov'}, langs=['sv'], updated='2026-12-23', data={
@@ -1784,8 +1784,12 @@ VOLT_POST = [("Setări › Trimite statistici de utilizare", "Servicii interne �
               "Pe ecranul de plată atinge „Restaurează” sau deschide Servicii interne și atinge „Restabilește achizițiile”.")]  # Voltaro: Settings row names as in the app
 
 
+OSK_POST = [("Asetukset › Lähetä käyttötilastoja", "Klo 8 › Nimetön käyttötilasto"),
+            ("Avaa sovelluksessa Asetukset ja napauta ”Palauta ostokset”.", "Napauta aloitusnäytöllä ”Klo 8” ja sitten ”Palauta ostot”.")]  # Osiokello: screen and toggle names as in the app
+
+
 def _skal(slug, htmls):
-    posts = {"skalklar-nordic": SKAL_POST, "anre-electrician-ro": VOLT_POST}.get(slug)
+    posts = {"osiokello-fi": OSK_POST, "skalklar-nordic": SKAL_POST, "anre-electrician-ro": VOLT_POST}.get(slug)
     if posts is None:
         return htmls
     out = []
