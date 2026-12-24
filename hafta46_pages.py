@@ -1726,6 +1726,12 @@ APPS_NEW.update({
          'nomi, e-mail o altro testo che inserisci'),
   }),
 })
+APPS_NEW.update({
+ 'suture-gb': dict(name='Squarethrow – Suture Skills', langs=['en'], updated='2026-12-24', data={
+  'en': ('Squarethrow needs no account and collects no names or email addresses. The app asks for no access to the camera, microphone, location, photos, contacts or health data. Your progress, your drill results, your Came back list and your settings stay on your iPhone or iPad, in the app\u2019s own files; we cannot see them. We run no server. All drills, wounds, knots and questions are inside the app and work offline. The internet is used only for the purchase, restoring it, the price and, if you turn it on, anonymous usage statistics. The app is a drawing model of a silicone pad for practice; it is not medical advice or a guide to treating a wound.', 'screens opened, drills and questions answered (right or wrong), purchase steps, purchase completed or restored, plus technical data about crashes and performance', 'names, email addresses or any text you type'),
+  },
+  notif={'en': 'If you turn it on, the app schedules one local reminder on your device (Came back). The permission is asked at that moment, and nothing is sent to us.'}),
+})
 APPS.update(APPS_NEW)
 
 
