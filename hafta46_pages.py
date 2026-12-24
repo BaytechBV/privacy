@@ -1583,13 +1583,11 @@ APPS_NEW.update({
   icloud={'de': 'Wenn du iCloud eingeschaltet hast, gleicht die App deinen Fortschritt über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto zwischen deinen Geräten ab. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem iPhone.'},
   notif={'de': 'Das betrifft die Erinnerung und den Countdown zu deinem Prüfungstermin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
  'esame-avvocato-it': dict(name={'it': 'Esame Avvocato – Fattispecie', 'en': 'Esame Avvocato – Fattispecie'}, langs=['it', 'en'], updated='2026-12-24', data={
-  'it': ("Fattispecie non chiede un account e non raccoglie nomi né e-mail. Le tue risposte, le previsioni sui casi, i progressi, l'elenco \u201cDa rivedere\u201d, i risultati delle simulazioni e il giorno d'esame che scegli restano sul tuo iPhone. Domande, casi e testi di legge sono nell'app e funzionano senza internet; i link alle fonti (Normattiva) si aprono in Safari. Il microfono si usa solo se avvii tu una registrazione nella sezione \u201cRiascoltati\u201d: l'audio resta in un file protetto su questo iPhone, non viene inviato a noi né a nessun server, non finisce in iCloud né nei backup, non viene trascritto e lo cancelli con un tocco o da Impostazioni. Senza permesso puoi provare senza registrare. I widget mostrano solo il giorno d'esame e il prossimo caso da rivedere, dati che stanno già sul tuo iPhone. L'app è indipendente e non è collegata ad alcun ordine, commissione o autorità d'esame.", "domanda risposta, caso aperto, simulazione iniziata e conclusa (esito come fascia), schermata di acquisto vista, schermate viste e tocchi sui pulsanti", "testo delle tue risposte, registrazioni audio, giorno d'esame o dati personali"),
-  'en': ("Fattispecie does not ask for an account and does not collect names or e-mail addresses. Your answers, case predictions, progress, the \u201cDa rivedere\u201d list, mock-exam results and the exam day you choose stay on your iPhone. Questions, cases and legal texts are in the app and work offline; links to sources (Normattiva) open in Safari. The microphone is used only when you start a recording in the \u201cRiascoltati\u201d section: the audio stays in a protected file on this iPhone, is never sent to us or to any server, does not go to iCloud or backups, is not transcribed, and you can delete it with one tap or in Settings. Without permission you can practise without recording. The widgets only show your exam day and the next case to review, data that is already on your iPhone. The app is independent and not affiliated with any bar council, exam board or authority.", "question answered, case opened, mock exam started and finished (result as a band), purchase screen viewed, screen views and button taps", "text of your answers, audio recordings, exam day or personal data"),
+  'it': ("Fattispecie non chiede un account e non raccoglie nomi né e-mail. Le tue risposte, le previsioni sui casi, i progressi, l'elenco \u201cDa rivedere\u201d, i risultati delle simulazioni e il giorno d'esame che scegli restano sul tuo iPhone. Domande, casi e testi di legge sono nell'app e funzionano senza internet; i link alle fonti (Normattiva) si aprono in Safari. Il microfono si usa solo se avvii tu una registrazione nella sezione \u201cRiascoltati\u201d: l'audio resta in un file protetto su questo iPhone, non viene inviato a noi né a nessun server, non finisce in iCloud né nei backup, non viene trascritto e puoi cancellarlo da Impostazioni. Senza permesso puoi provare senza registrare. Il widget mostra solo quanti fatti hai da rivedere, un numero che sta già sul tuo iPhone. L'app è indipendente e non è collegata ad alcun ordine, commissione o autorità d'esame.", "inizio completato, schermate viste, fatto cambiato in un caso (con il codice del caso), simulazione conclusa (senza risultato), schermata di acquisto vista (e da dove) o chiusa, acquisto o ripristino riuscito", "testo delle tue risposte, registrazioni audio, giorno d'esame o dati personali"),
+  'en': ("Fattispecie does not ask for an account and does not collect names or e-mail addresses. Your answers, case predictions, progress, the \u201cDa rivedere\u201d list, mock-exam results and the exam day you choose stay on your iPhone. Questions, cases and legal texts are in the app and work offline; links to sources (Normattiva) open in Safari. The microphone is used only when you start a recording in the \u201cRiascoltati\u201d section: the audio stays in a protected file on this iPhone, is never sent to us or to any server, does not go to iCloud or backups, is not transcribed, and you can delete it in Settings. Without permission you can practise without recording. The widget only shows how many facts you have to review, a number that is already on your iPhone. The app is independent and not affiliated with any bar council, exam board or authority.", "introduction completed, screens viewed, fact changed in a case (with the case code), mock exam finished (without a result), purchase screen viewed (and from where) or closed, purchase or restore succeeded", "text of your answers, audio recordings, exam day or personal data"),
   },
-  icloud={'it': "Se iCloud \u00e8 attivo sul tuo iPhone, i progressi (risposte, previsioni, elenco \u201cDa rivedere\u201d, simulazioni, giorno d'esame) si sincronizzano tra i tuoi dispositivi nello spazio privato del tuo account Apple (CloudKit). Non abbiamo accesso. Le registrazioni audio non vengono sincronizzate. Senza iCloud tutto resta solo su questo dispositivo.",
-          'en': "If iCloud is on for your iPhone, your progress (answers, predictions, \u201cDa rivedere\u201d list, mock exams, exam day) syncs between your devices in the private area of your Apple account (CloudKit). We have no access. Audio recordings are never synced. Without iCloud everything stays on this device only."},
-  notif={'it': "Sono il promemoria di studio e il conto alla rovescia verso il tuo giorno d'esame: notifiche locali sul tuo iPhone, che disattivi in ogni momento in Impostazioni.",
-         'en': "These are the study reminder and the countdown to your exam day: local notifications on your iPhone that you can turn off at any time in Settings."}),
+  notif={'it': "È un promemoria di studio alle 18:30, quando hai fatti da rivedere; lo disattivi in ogni momento in Impostazioni.",
+         'en': "It is a study reminder at 18:30 when you have facts to review; you can turn it off at any time in Settings."}),
 })
 APPS_NEW.update({
  'co-examen-nl': dict(name={'nl': 'Vlambeeld – CO examen monteur'}, langs=['nl'], updated='2026-12-24', data={
@@ -1831,12 +1829,25 @@ def _langor(slug, htmls):
         out.append(h)
     return out
 
+# Fattispecie (Italian-only app): toggle name as in the app; the toggle stops Firebase's automatic events only after a relaunch
+FTS_POST = [
+    ("Disattivale nell'app: Impostazioni › Invia statistiche d'uso.",
+     "Disattivale nell'app: Impostazioni › Statistiche d'uso anonime. Disattivandole, gli eventi dell'app si fermano subito, quelli automatici di Firebase dal successivo avvio dell'app."),
+    ("Switch it off in the app: Settings › Send usage statistics.",
+     "Switch it off in the app: Impostazioni (Settings) › Statistiche d'uso anonime. The app's own events then stop immediately; Firebase's automatic events stop from the next launch of the app."),
+    ("<p>Impostazioni › Invia statistiche d'uso.</p>", "<p>Impostazioni › Statistiche d'uso anonime.</p>"),
+    ("<p>Settings › Send usage statistics.</p>", "<p>Impostazioni (Settings) › Statistiche d'uso anonime.</p>"),
+    ("Open Settings in the app and tap “Restore purchases”.", "Open Impostazioni (Settings) in the app and tap “Ripristina acquisti” (restore purchases)."),
+]
+
+
 def _fonia(slug, htmls):
-    if slug != "fonia-aeronautica-it":
+    posts = {"fonia-aeronautica-it": FONIA_POST, "esame-avvocato-it": FTS_POST}.get(slug)
+    if posts is None:
         return htmls
     out = []
     for h in htmls:
-        for old, new in FONIA_POST:
+        for old, new in posts:
             h = h.replace(old, new)
         out.append(h)
     return out
