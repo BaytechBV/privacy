@@ -1600,6 +1600,16 @@ APPS_NEW.update({
   icloud={'nl': 'Als iCloud op je iPhone aanstaat, wordt je voortgang (antwoorden, foutenzakje, examenresultaten, examendatum) gesynchroniseerd via Apples iCloud (CloudKit, privédatabase) in je eigen iCloud-account. Wij hebben er geen toegang toe. Staat iCloud uit, dan blijft alles alleen op dit apparaat.'},
   notif={'nl': 'Het gaat om de herinnering voor je examendatum en voor het verlopen van je bewijs; dit zijn lokale meldingen op je iPhone die je altijd kunt uitzetten in de instellingen van de app of in iOS.'}),
 })
+APPS_NEW.update({
+ 'snirkel-nordic': dict(name={'sv': 'Snirkel \u2013 l\u00e4s gammal handstil', 'da': 'Snirkel \u2013 l\u00e6s gotisk skrift', 'nb': 'Snirkel \u2013 les gotisk skrift'}, langs=['sv', 'da', 'nb'], updated='2026-12-24', data={
+  'sv': ('Snirkel ber inte om åtkomst till kamera, mikrofon eller plats och läser inte ditt fotobibliotek; väljer du själv en bild i Apples bildväljare stannar den på din iPhone. Övningsraderna är färdiga i appen. Dina resultat, ordlistor och inställningar sparas på din iPhone. Bilden du eventuellt tittar på skickas inte till oss eller till någon lästjänst.', 'övning startad, rad avklarad, köpskärm visad', 'dina svar, ord, texter, namn'),
+  'da': ('Snirkel beder ikke om adgang til kamera, mikrofon eller placering og læser ikke dit fotobibliotek; vælger du selv et billede i Apples billedvælger, bliver det på din iPhone. Øvelseslinjerne er færdige i appen. Dine resultater, ordlister og indstillinger gemmes på din iPhone. Billedet sendes ikke til os eller til nogen læsetjeneste.', 'øvelse startet, linje klaret, købsskærm vist', 'dine svar, ord, tekster, navne'),
+  'nb': ('Snirkel ber ikke om tilgang til kamera, mikrofon eller posisjon og leser ikke bildebiblioteket ditt; velger du selv et bilde i Apples bildevelger, blir det på iPhonen din. Øvingslinjene er ferdige i appen. Resultatene, ordlistene og innstillingene dine lagres på iPhonen din. Bildet sendes ikke til oss eller til noen lesetjeneste.', 'øving startet, linje løst, kjøpsskjerm vist', 'dine svar, ord, tekster, navn'),
+  },
+  icloud={'sv': 'iCloud-synkronisering är avstängd som standard. Slår du på den synkas dina framsteg och ordlistor via Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst.',
+          'da': 'iCloud-synkronisering er slået fra som standard. Slår du den til, synkroniseres dine fremskridt og ordlister via Apples iCloud (CloudKit, privat database) i din egen iCloud-konto. Vi har ingen adgang.',
+          'nb': 'iCloud-synkronisering er av som standard. Slår du den på, synkroniseres fremgangen og ordlistene dine via Apples iCloud (CloudKit, privat database) i din egen iCloud-konto. Vi har ingen tilgang.'}),
+})
 APPS.update(APPS_NEW)
 
 
