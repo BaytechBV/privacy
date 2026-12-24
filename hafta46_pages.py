@@ -1636,6 +1636,12 @@ APPS_NEW.update({
   'sv': ('Kladdgraf ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter eller hälsodata och har inget konto. Det enda valfria tillståndet är aviseringar (påminnelsen om att öva), och bara om du själv slår på den. Uppgifter och blad finns färdiga i appen. Barnets framsteg, svar, anteckningar och inställningar sparas bara på din iPhone eller iPad och lämnar inte enheten. Vi samlar inte in några personuppgifter, och appen innehåller ingen annonsering och inga spårare. Köp hanteras av Apple.', '', ''),
   }, notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.'}),
 })
+APPS_NEW.update({
+ 'tueftolo-dach': dict(name={'de': 'Tüftolo – Mathe knobeln'}, langs=['de'], updated='2026-12-24', stats=False, data={
+  'de': ('Tüftolo fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Der Spitzname des Kindes, die Klasse, die Kreuze, die Knicke (Stellen, an denen ein Kind nicht weiterkam), die Ergebnisse der Proben und die Einstellungen bleiben nur auf diesem Gerät. Wir betreiben keinen eigenen Server und können nichts davon sehen. Alle Aufgaben, Zeichnungen und Proben sind in der App enthalten und funktionieren ohne Internet. Das Netz brauchen nur Kauf, Kauf wiederherstellen und der Preis, und das läuft über Apple. Die Elternübersicht als PDF entsteht auf dem Gerät und wird nur geteilt, wenn du sie selbst über das iOS-Menü weitergibst. Kauf, Verbindungen nach außen und PDF liegen hinter der Elternsicherung (Geburtsjahr; das Jahr wird nicht gespeichert). Die App ist unabhängig und nicht mit einem Wettbewerb, einem Verlag oder einer Behörde verbunden.', '', ''),
+  },
+  nostats={'de': ('Keine Statistik', 'Die App erfasst keine Nutzungsstatistik und enthält keine Analyse-Tools, keine Werbung und keine Tracker. Verbindungen nach außen (Datenschutz, Hilfe) öffnen sich nur hinter der Elternsicherung. Nichts wird an uns oder Dritte gesendet.')}),
+})
 APPS.update(APPS_NEW)
 
 
@@ -1868,7 +1874,8 @@ for slug, a in APPS.items():
                 _o, _n = a['never_zin'][l]; assert _o in _st, slug; _st = _st.replace(_o, _n)
             p.append(f"<h2>{t['stats']}</h2><p>{_st}</p>")
         else:
-            p.append(f"<h2>{NOSTATS[l][0]}</h2><p>{NOSTATS[l][1]}</p>")
+            _ns = a.get('nostats', NOSTATS)
+            p.append(f"<h2>{_ns[l][0]}</h2><p>{_ns[l][1]}</p>")
         p.append(f"<h2>{t['buy']}</h2><p>{t['buy_t']}</p>")
         if slug in android_privacy.PLAY:
             p.append(f"<h2>{android_privacy.HEAD}</h2><p>{android_privacy.android_html(slug, l)}</p>")
