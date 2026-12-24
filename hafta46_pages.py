@@ -1836,6 +1836,18 @@ def _rle(slug, htmls):
     return out
 
 
+VKF_POST = [("Skicka användningsstatistik", "Anonym användningsstatistik"),  # vikform: toggle adı uygulamadaki gibi (D1 2026-12-24)
+            ("Raderar du en post i appen försvinner den; raderar du appen", "Raderar du appen")]
+
+
+def _vkf(slug, htmls):
+    if slug != "vikform-se":
+        return htmls
+    for old, new in VKF_POST:
+        htmls = [h.replace(old, new) for h in htmls]
+    return htmls
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -1881,6 +1893,7 @@ for slug, a in APPS.items():
     secs, sups = _avb(slug, _rle(slug, secs)), _avb(slug, _rle(slug, sups))
     secs, sups = _elt(slug, secs), _elt(slug, sups)
     secs, sups = _stf(slug, secs), _stf(slug, sups)
+    secs, sups = _vkf(slug, secs), _vkf(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
