@@ -14,9 +14,9 @@ P = {
  "sv": [("Integritetspolicy", "Senast uppdaterad"),
   ("Vem vi är", f"Appen ges ut av {OWNER}. Kontakt: {M}."),
   ("Vilka data appen hanterar", "Appen kräver inget konto hos oss. Dina tävlingar – deltagarnas namn och nummer, klasser, passagetider, resultat och anteckningar – sparas på din enhet. "
-   "Appen synkar inte data till någon molntjänst. Har du slagit på säkerhetskopiering av enheten ingår tävlingarna i din egen säkerhetskopia, till exempel i ditt iCloud-konto. Vi har ingen server och får aldrig tillgång till dessa data. "
+   "Appen synkar inte data till någon molntjänst. Har du slagit på säkerhetskopiering av enheten ingår tävlingarna i din egen säkerhetskopia. Vi har ingen server och får aldrig tillgång till dessa data. "
    "Deltagarnas namn, även barns, är din egen lista och skickas aldrig till oss."),
-  ("Kamera och bilder", "Kameran är valfri och av som standard. Är den på, tar appen en liten bild vid varje tryck så att du kan se vem som kom först. Bilderna sparas bara på enheten (utanför iCloud och säkerhetskopior), tas inte med i PDF-filer och kan raderas när som helst, till exempel med «Radera rutorna» efter tävlingen. "
+  ("Kamera och bilder", "Kameran är valfri och av som standard. Är den på, tar appen en liten bild vid varje tryck så att du kan se vem som kom först. Bilderna sparas bara på enheten (utanför säkerhetskopior), tas inte med i PDF-filer och kan raderas när som helst, till exempel med «Radera rutorna» efter tävlingen. "
    "Numret i bilden läses på telefonen och är bara ett förslag; ingenting skickas till oss."),
   ("PDF och delning", "Resultat och listor skapas på telefonen. Du bestämmer själv om och hur de delas. För barn upp till 10 år finns en lista utan ordning och utan tider; den med tider är bara avsedd för utskrift till anslagstavlan."),
   ("Användningsstatistik (Google Analytics for Firebase)", "För att se vilka delar av appen som används skickar appen anonyma användningshändelser till Google Analytics for Firebase "
@@ -32,9 +32,9 @@ P = {
  "nb": [("Personvernerklæring", "Sist oppdatert"),
   ("Hvem vi er", f"Appen er utgitt av {OWNER}. Kontakt: {M}."),
   ("Hvilke data appen behandler", "Appen krever ingen konto hos oss. Konkurransene dine – deltakernes navn og numre, klasser, passeringstider, resultater og notater – lagres på enheten din. "
-   "Appen synkroniserer ikke data til noen skytjeneste. Har du slått på sikkerhetskopiering av enheten, inngår rennene i din egen sikkerhetskopi, for eksempel i iCloud-kontoen din. Vi har ingen server og får aldri tilgang til disse dataene. "
+   "Appen synkroniserer ikke data til noen skytjeneste. Har du slått på sikkerhetskopiering av enheten, inngår rennene i din egen sikkerhetskopi. Vi har ingen server og får aldri tilgang til disse dataene. "
    "Deltakernes navn, også barns, er din egen liste og sendes aldri til oss."),
-  ("Kamera og bilder", "Kameraet er valgfritt og av som standard. Er det på, tar appen et lite bilde ved hvert trykk, slik at du kan se hvem som kom først. Bildene lagres bare på enheten (utenfor iCloud og sikkerhetskopi), tas ikke med i PDF-er og kan slettes når som helst, for eksempel med «Slett rutene» etter konkurransen. "
+  ("Kamera og bilder", "Kameraet er valgfritt og av som standard. Er det på, tar appen et lite bilde ved hvert trykk, slik at du kan se hvem som kom først. Bildene lagres bare på enheten (utenfor sikkerhetskopi), tas ikke med i PDF-er og kan slettes når som helst, for eksempel med «Slett rutene» etter konkurransen. "
    "Nummeret i bildet leses på telefonen og er bare et forslag; ingenting sendes til oss."),
   ("PDF og deling", "Resultater og lister lages på telefonen. Du bestemmer selv om og hvordan de deles. For barn til og med 10 år finnes en liste uten rangering og uten tider; den med tider er bare ment for utskrift til oppslagstavlen."),
   ("Bruksstatistikk (Google Analytics for Firebase)", "For å se hvilke deler av appen som brukes, sender appen anonyme brukshendelser til Google Analytics for Firebase "
@@ -50,9 +50,9 @@ P = {
  "da": [("Privatlivspolitik", "Sidst opdateret"),
   ("Hvem vi er", f"Appen udgives af {OWNER}. Kontakt: {M}."),
   ("Hvilke data appen behandler", "Appen kræver ingen konto hos os. Dine løb – deltagernes navne og numre, klasser, passagetider, resultater og noter – gemmes på din enhed. "
-   "Appen synkroniserer ikke data til nogen skytjeneste. Har du slået sikkerhedskopiering af enheden til, indgår stævnerne i din egen sikkerhedskopi, fx i din iCloud-konto. Vi har ingen server og får aldrig adgang til disse data. "
+   "Appen synkroniserer ikke data til nogen skytjeneste. Har du slået sikkerhedskopiering af enheden til, indgår stævnerne i din egen sikkerhedskopi. Vi har ingen server og får aldrig adgang til disse data. "
    "Deltagernes navne, også børns, er din egen liste og sendes aldrig til os."),
-  ("Kamera og billeder", "Kameraet er valgfrit og slået fra som standard. Er det slået til, tager appen et lille billede ved hvert tryk, så du kan se, hvem der kom først. Billederne gemmes kun på enheden (uden for iCloud og sikkerhedskopi), kommer ikke med i PDF-filer og kan slettes når som helst, fx med »Slet felterne« efter løbet. "
+  ("Kamera og billeder", "Kameraet er valgfrit og slået fra som standard. Er det slået til, tager appen et lille billede ved hvert tryk, så du kan se, hvem der kom først. Billederne gemmes kun på enheden (uden for sikkerhedskopi), kommer ikke med i PDF-filer og kan slettes når som helst, fx med »Slet felterne« efter løbet. "
    "Nummeret i billedet læses på telefonen og er kun et forslag; intet sendes til os."),
   ("PDF og deling", "Resultater og lister laves på telefonen. Du bestemmer selv, om og hvordan de deles. For børn til og med 10 år findes en liste uden rækkefølge og uden tider; den med tider er kun til udskrift til opslagstavlen."),
   ("Brugsstatistik (Google Analytics for Firebase)", "For at se, hvilke dele af appen der bruges, sender appen anonyme brugshændelser til Google Analytics for Firebase "
@@ -68,9 +68,9 @@ P = {
  "fi": [("Tietosuojaseloste", "Päivitetty"),
   ("Rekisterinpitäjä", f"Sovelluksen julkaisija on {OWNER}. Yhteystiedot: {M}."),
   ("Mitä tietoja sovellus käsittelee", "Sovellus ei vaadi tiliä meillä. Kilpailusi – osallistujien nimet ja numerot, sarjat, ohitusajat, tulokset ja muistiinpanot – tallennetaan laitteellesi. "
-   "Sovellus ei synkronoi tietoja mihinkään pilvipalveluun. Jos laitteen varmuuskopiointi on päällä, kilpailut ovat mukana omassa varmuuskopiossasi, esimerkiksi iCloud-tililläsi. Meillä ei ole palvelinta, emmekä koskaan näe näitä tietoja. "
+   "Sovellus ei synkronoi tietoja mihinkään pilvipalveluun. Jos laitteen varmuuskopiointi on päällä, kilpailut ovat mukana omassa varmuuskopiossasi. Meillä ei ole palvelinta, emmekä koskaan näe näitä tietoja. "
    "Osallistujien nimet, myös lasten, ovat sinun omaa listaasi, eikä niitä koskaan lähetetä meille."),
-  ("Kamera ja kuvat", "Kamera on valinnainen ja oletuksena pois päältä. Kun se on päällä, sovellus ottaa pienen kuvan jokaisella napautuksella, jotta näet, kuka tuli ensin. Kuvat tallennetaan vain laitteelle (iCloudin ja varmuuskopion ulkopuolelle), niitä ei liitetä PDF-tiedostoihin ja ne voi poistaa milloin tahansa, esimerkiksi kilpailun jälkeen ”Poista ruudut” -toiminnolla. "
+  ("Kamera ja kuvat", "Kamera on valinnainen ja oletuksena pois päältä. Kun se on päällä, sovellus ottaa pienen kuvan jokaisella napautuksella, jotta näet, kuka tuli ensin. Kuvat tallennetaan vain laitteelle (varmuuskopion ulkopuolelle), niitä ei liitetä PDF-tiedostoihin ja ne voi poistaa milloin tahansa, esimerkiksi kilpailun jälkeen ”Poista ruudut” -toiminnolla. "
    "Kuvan numero luetaan puhelimessa ja on vain ehdotus; mitään ei lähetetä meille."),
   ("PDF ja jakaminen", "Tulokset ja listat luodaan puhelimessa. Päätät itse, jaatko ne ja miten. Enintään 10-vuotiaille on lista ilman järjestystä ja ilman aikoja; aikoja sisältävä lista on tarkoitettu vain ilmoitustaululle tulostettavaksi."),
   ("Käyttötilastot (Google Analytics for Firebase)", "Nähdäksemme, mitä sovelluksen osia käytetään, sovellus lähettää nimettömiä käyttötapahtumia Google Analytics for Firebaseen "
