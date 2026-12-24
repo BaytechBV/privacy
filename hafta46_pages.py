@@ -1656,6 +1656,12 @@ APPS_NEW.update({
   }, icloud={
   'en': 'Your progress and missed-question list sync through Apple\u2019s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
   notif={'en': 'This is the daily case reminder; it is a local notification on your iPhone that you can turn off any time in Settings or in iOS. Riderline is independent and not affiliated with any regulator, exam provider or insurer.'}),
+ 'idroschizzo-it': dict(name={'it': 'Idroschizzo \u2013 schema impianto'}, langs=['it'], updated='2026-12-24', data={
+  'it': ('Idroschizzo non richiede un account e non raccoglie nomi né e-mail. I tuoi schemi, i dati dell\u2019impianto, i dati di cantiere (indirizzo, committente, firma) e le impostazioni restano sul tuo iPhone o iPad e nel tuo iCloud personale; noi non possiamo vederli. L\u2019app non chiede accesso a fotocamera, microfono, posizione, foto, contatti, notifiche né dati di Salute. Il PDF si condivide con il foglio di condivisione di iOS, solo quando lo scegli tu.',
+         'schermate aperte, primo pezzo posato, primo schema completato, schema esportato in PDF, passaggi della schermata di acquisto e acquisto completato',
+         'nomi di clienti o di firme, indirizzi, misure o altro testo che inserisci'),
+  }, icloud={
+  'it': 'I tuoi schemi si sincronizzano tramite iCloud di Apple (CloudKit, database privato) nel tuo account iCloud. Noi non vi abbiamo accesso. Con iCloud disattivato tutto resta sul dispositivo. Il tecnico resta responsabile del progetto: l\u2019app non sostituisce la verifica normativa.'}),
 })
 APPS.update(APPS_NEW)
 
