@@ -1743,6 +1743,15 @@ APPS_NEW.update({
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Noten, Notizen, Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
   notif={'de': 'Das betrifft die Erinnerung vor dem Anmeldeschluss und am Prüfungstag (höchstens einmal am Tag); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'stemlight-au': dict(name='Stemlight \u2013 Grad Med Prep', langs=['en'], updated='2026-12-24', data={
+  'en': ('Stemlight needs no account and collects no names or email addresses. The only optional permission is notifications for the daily estimate reminder at the time you choose, and only if you turn it on yourself. The app asks for no access to the camera, microphone, location, photos, contacts or health data. Your answers, estimates, essay practice and settings stay on your device and in your own iCloud account. We run no server. All questions, estimates, essay pairs and timed papers are inside the app and work offline. The widget shows one estimate that is stored on your device. Anonymous usage statistics can be switched off in Settings at any time. Stemlight is independent and not affiliated with any exam provider or university.',
+         'screens opened, question answered (right/wrong), estimate tried, essay pair opened, timed paper started and finished, paywall and purchase steps',
+         'answer content, free text you write or personal data'),
+  }, icloud={
+  'en': 'Your progress and missed-question list sync through Apple\u2019s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
+  notif={'en': 'This is the daily estimate reminder (at most one a day); it is a local notification on your iPhone that you can turn off any time in Settings or in iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
