@@ -1729,6 +1729,13 @@ APPS_NEW.update({
   },
   notif={'en': 'If you turn it on, the app schedules one local reminder on your device (Came back). The permission is asked at that moment, and nothing is sent to us.'}),
 })
+APPS_NEW.update({
+ 'mluva-cee': dict(name='Slechy \u2013 mysliveck\u00e1 mluva', langs=['cs'], updated='2026-12-24', data={
+  'cs': ('Slechy nepot\u0159ebuje \u00fa\u010det a nesb\u00edr\u00e1 jm\u00e9na ani e-mailov\u00e9 adresy. Aplikace nežádá o přístup k mikrofonu, fotoaparátu, poloze, fotkám, kontaktům ani zdravotním datům; slova se čtou systémovým hlasem a tvůj hlas se nenahrává. Aplikace nepoužívá ani oznámení. Tvůj postup (která slova jsi řekl, označení „Ještě ne“, návraty za 1, 3, 8 a 21 dní) a nastavení zůstávají jen v tvém iPhonu nebo iPadu, v souborech aplikace; nevidíme je. Nepoužíváme iCloud ke sdílení dat; případná záloha je jen běžná záloha zařízení, kterou řídíš ty. Nemáme vlastní server. Všechna zvířata, slova, věty a prameny jsou součástí aplikace a fungují offline. Widget ukazuje jen místo a zvíře dne, které leží ve tvém zařízení. Anonymní statistiku můžeš v Nastavení kdykoli vypnout. Aplikace je nezávislá a nepatří k žádnému mysliveckému spolku.',
+         'úvod dokončen, otevření obrazovek (zvíře, místo, slovník, přehled „Co už umíš“), odkrytí slova, otevření nákupní obrazovky, klepnutí na nákup',
+         'slova, která jsi řekl, svůj postup, nahlášené chyby nebo osobní údaje'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
