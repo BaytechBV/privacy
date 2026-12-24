@@ -1682,6 +1682,12 @@ APPS_NEW.update({
   'da': ('Krokskaft har ingen konto og beder ikke om adgang til kamera, placering, billeder, kontakter eller sundhedsdata. Trinnene, tegningerne og teksterne er færdige i appen og virker uden net. Dine bindetrin, dine mål og dine indstillinger gemmes kun på din iPhone og forlader ikke enheden. Mikrofonen og talegenkendelsen bruges kun, hvis du selv slår stemmestyring til; ordene "næste" og "forrige" genkendes i telefonen, og intet optages eller sendes. Køb håndteres af Apple.', 'trin åbnet, mønster færdigt, købsskærm vist', 'dine mål, dine trin eller tale'),
   }),
 })
+APPS_NEW.update({
+ 'pferdeanatomie-eu': dict(name={'de': 'Sehnenzug – Pferdeanatomie', 'sv': 'Sehnenzug – Hästens anatomi'}, langs=['de', 'sv'], updated='2026-12-24', data={
+  'de': ('Sehnenzug braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Dein Lernfortschritt (Antworten, Karteikarten, Ergebnisse) liegt nur auf deinem Gerät. Wir betreiben keinen eigenen Server. Alle Strukturen, Muskeln und Fragen sind in der App enthalten und funktionieren offline. Die App ist ein Lernmittel und ersetzt keine tierärztliche Beratung.', 'Bildschirmaufrufe, Struktur oder Muskel geöffnet, Frage beantwortet (richtig/falsch), Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Antwortinhalte, Lernstand oder persönliche Daten'),
+  'sv': ('Sehnenzug kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Dina framsteg (svar, kort, resultat) finns bara på din enhet. Vi driver ingen egen server. Alla strukturer, muskler och frågor finns i appen och fungerar offline. Appen är ett studiemedel och ersätter inte veterinärrådgivning.', 'Skärmvisningar, struktur eller muskel öppnad, fråga besvarad (rätt/fel), köpskärm visad, köp slutfört eller återställt', 'Svarsinnehåll, inlärningsstatus eller personuppgifter'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
