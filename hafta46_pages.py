@@ -1433,12 +1433,14 @@ APPS_NEW.update({
 APPS_NEW.update({
  'psychotesty-plcz': dict(name={'cs': 'Zelená kontrolka – psychotesty', 'pl': 'Zielona Lampka – psychotesty'}, langs=['cs', 'pl'], updated='2026-12-24', data={
   'cs': ('Zelená kontrolka nepotřebuje účet a nesbírá jména ani e-mailové adresy. Aplikace žádá jen o přístup k oznámením (jedno upozornění týden před vyšetřením); je dobrovolný a požádá se o něj až při nastavení připomínky. Fotoaparát, mikrofon, polohu, fotky, kontakty ani zdravotní data aplikace nepoužívá; hlasové zadání se čte systémovým hlasem a tvůj hlas se nenahrává. Aplikace je trénink, ne vyšetření: nestanovuje diagnózu ani neslibuje výsledek. Historie reakčních časů, postup, zkoušky nanečisto a datum vyšetření zůstávají jen ve tvém iPhonu. Nemáme vlastní server. Všechny úrovně a karty jsou součástí aplikace a fungují offline. Anonymní statistiku můžeš v nastavení kdykoli vypnout. Aplikace je nezávislá a nevytvořil ji žádný úřad ani autoškola.',
-         'úvod dokončen (včetně času prvního stisku v úvodu a důvodu tréninku, pokud ho vybereš), otevření nastavení a nákupní obrazovky, klepnutí na nákup',
+         'úvod dokončen (včetně času prvního stisku v úvodu a důvodu tréninku, který je v úvodu označen; první možnost je označena předem), otevření nastavení a nákupní obrazovky, klepnutí na nákup',
          'ostatní reakční časy, výsledky zkoušek, datum vyšetření nebo osobní údaje'),
   'pl': ('Zielona Lampka nie wymaga konta i nie zbiera imion ani adresów e-mail. Aplikacja prosi tylko o dostęp do powiadomień (jedno przypomnienie tydzień przed badaniem); jest dobrowolny, a prośba pojawia się dopiero przy ustawianiu przypomnienia. Aparat, mikrofon, lokalizacja, zdjęcia, kontakty ani dane zdrowotne nie są używane; polecenia głosowe czyta głos systemowy, a Twój głos nie jest nagrywany. Aplikacja to trening, nie badanie: nie stawia diagnozy i nie obiecuje wyniku. Historia czasów reakcji, postępy, próby generalne i data badania zostają tylko w Twoim iPhonie. Nie mamy własnego serwera. Wszystkie poziomy i karty są częścią aplikacji i działają offline. Anonimowe statystyki możesz w każdej chwili wyłączyć w ustawieniach. Aplikacja jest niezależna i nie powstała w żadnym urzędzie ani ośrodku badań.',
-         'wprowadzenie ukończone (z czasem pierwszego naciśnięcia we wprowadzeniu i powodem treningu, jeśli go wybierzesz), otwarcie ustawień i ekranu zakupu, stuknięcie zakupu',
+         'wprowadzenie ukończone (z czasem pierwszego naciśnięcia we wprowadzeniu i zaznaczonym tam powodem treningu; pierwsza opcja jest zaznaczona z góry), otwarcie ustawień i ekranu zakupu, stuknięcie zakupu',
          'pozostałych czasów reakcji, wyników prób, daty badania ani danych osobowych'),
   },
+  sum_t={'cs': '{name} nemá účet ani náš server. Historie tréninku, výsledky zkoušek nanečisto a datum vyšetření zůstávají ve vašem iPhonu. K nám se dostávají jen anonymní statistiky používání, včetně času prvního stisku v úvodu a důvodu tréninku označeného v úvodu. Můžete je kdykoli vypnout v nastavení.',
+         'pl': '{name} nie ma konta ani naszego serwera. Historia treningu, wyniki prób generalnych i data badania zostają na Twoim iPhonie. Docierają do nas tylko anonimowe statystyki użycia, w tym czas pierwszego naciśnięcia we wprowadzeniu i zaznaczony tam powód treningu. Możesz je w każdej chwili wyłączyć w ustawieniach.'},
   notif={'cs': 'Jde o jedno upozornění 7 dní před vyšetřením, které si sám zapneš; je to místní oznámení v tvém iPhonu, které můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.',
          'pl': 'Chodzi o jedno przypomnienie na 7 dni przed badaniem, które sam włączasz; to lokalne powiadomienie na Twoim iPhonie, które możesz w każdej chwili wyłączyć w ustawieniach aplikacji lub w iOS.'}),
 })
@@ -1973,7 +1975,7 @@ for slug, a in APPS.items():
         name = a["name"] if isinstance(a["name"], str) else a["name"][l]
         stored, funnel, never = a["data"][l]
         p = [f"<section id='{l}' lang='{l}'><h1>{t['h']} – {html.escape(name)}</h1><p><em>{t['upd']}: {android_privacy.UPDATED if slug in android_privacy.PLAY else a.get('updated', UPDATED)}</em></p>",
-             f"<h2>{t['sum']}</h2><p>{t['sum_t'].format(name=html.escape(name))}</p>",
+             f"<h2>{t['sum']}</h2><p>{a.get('sum_t', {}).get(l, t['sum_t']).format(name=html.escape(name))}</p>",
              f"<h2>{t['data']}</h2><p>{stored}</p>"]
         if "icloud" in a:
             p.append(f"<h2>{t['icloud']}</h2><p>{a['icloud'][l]}</p>")
