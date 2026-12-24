@@ -1753,6 +1753,12 @@ APPS_NEW.update({
   'en': 'Your progress and missed-question list sync through Apple\u2019s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'},
   notif={'en': 'This is the daily estimate reminder (at most one a day); it is a local notification on your iPhone that you can turn off any time in Settings or in iOS.'}),
 })
+APPS_NEW.update({
+ 'wattlefork-au': dict(name='Wattlefork \u2013 Year 3 & 5 Tests', langs=['en'], updated='2026-12-25', stats=False, nostats={'en': ('No usage statistics', 'The app collects no usage statistics and contains no analytics tools or ads. Nothing is sent to us or to anyone else.')}, data={
+  'en': ('Wattlefork needs no account and collects no names, email addresses or usage data. The app asks for no access to the camera, microphone, location, photos, contacts, notifications or health data. Your child\u2019s nickname, answers, progress and settings stay on your device, or in your own iCloud account if you turn that on. We run no server. All questions, reading texts and spoken words are inside the app and work offline. There are no ads and no trackers. Wattlefork is independent and is not connected with any test authority or school.', '', ''),
+  }, icloud={
+  'en': 'If you turn on \u201cKeep in my iCloud\u201d, progress syncs through Apple\u2019s iCloud (CloudKit, private database) in your own iCloud account. We have no access. With iCloud off, everything stays on your device.'}),
+})
 APPS.update(APPS_NEW)
 
 
