@@ -1610,6 +1610,19 @@ APPS_NEW.update({
           'da': 'iCloud-synkronisering er slået fra som standard. Slår du den til, synkroniseres dine fremskridt og ordlister via Apples iCloud (CloudKit, privat database) i din egen iCloud-konto. Vi har ingen adgang.',
           'nb': 'iCloud-synkronisering er av som standard. Slår du den på, synkroniseres fremgangen og ordlistene dine via Apples iCloud (CloudKit, privat database) i din egen iCloud-konto. Vi har ingen tilgang.'}),
 })
+APPS_NEW.update({
+ 'tumgrepp-nordic': dict(name={'sv': 'Tumgrepp \u2013 orientering', 'nb': 'Tumgrepp \u2013 orientering', 'fi': 'Tumgrepp \u2013 suunnistus'}, langs=['sv', 'nb', 'fi'], updated='2026-12-24', data={
+  'sv': ('Tumgrepp ber inte om åtkomst till kamera, mikrofon, plats, foton eller hälsodata. Kartövningarna är färdiga i appen och föreställer påhittade kartor. Dina svar, dina framsteg, vad du läst om och dina inställningar sparas på din iPhone.', 'övning startad, sträcka klar, köpskärm visad', 'dina svar, dina framsteg eller texter'),
+  'nb': ('Tumgrepp ber ikke om tilgang til kamera, mikrofon, posisjon, bilder eller helsedata. Kartøvingene er ferdige i appen og viser oppdiktede kart. Svarene, fremgangen, det du har lest om igjen og innstillingene dine lagres på iPhonen din.', 'øving startet, strekk løst, kjøpsskjerm vist', 'svarene dine, fremgangen din eller tekster'),
+  'fi': ('Tumgrepp ei pyydä pääsyä kameraan, mikrofoniin, sijaintiin, kuviin tai terveystietoihin. Karttaharjoitukset ovat valmiina sovelluksessa ja esittävät keksittyjä karttoja. Vastauksesi, edistymisesi, uudelleen luetut kohdat ja asetuksesi tallennetaan iPhoneesi.', 'harjoitus aloitettu, rastiväli suoritettu, ostonäkymä avattu', 'vastauksiasi, edistymistäsi tai tekstejä'),
+  },
+  icloud={'sv': 'iCloud-synkronisering är avstängd som standard. Slår du på den synkas dina framsteg via Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst.',
+          'nb': 'iCloud-synkronisering er av som standard. Slår du den på, synkroniseres fremgangen din via Apples iCloud (CloudKit, privat database) i din egen iCloud-konto. Vi har ingen tilgang.',
+          'fi': 'iCloud-synkronointi on oletuksena pois päältä. Jos kytket sen päälle, edistymisesi synkronoidaan Applen iCloudin (CloudKit, yksityinen tietokanta) kautta omalla iCloud-tililläsi. Meillä ei ole pääsyä siihen.'},
+  notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.',
+         'nb': 'Det gjelder påminnelsen om å øve; den er et lokalt varsel på iPhonen din som du alltid kan slå av i innstillingene i appen eller i iOS.',
+         'fi': 'Kyse on harjoitusmuistutuksesta; se on iPhonessasi paikallinen ilmoitus, jonka voit aina kytkeä pois sovelluksen asetuksista tai iOS:stä.'}),
+})
 APPS.update(APPS_NEW)
 
 
