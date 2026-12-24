@@ -1629,6 +1629,11 @@ APPS_NEW.update({
   'sv': ('Radfynd ber inte om åtkomst till kamera, mikrofon, plats, foton eller hälsodata och har inget konto. Texter och frågor finns färdiga i appen. Barnets namn, svar, framsteg och inställningar sparas bara på din iPhone eller iPad och lämnar inte enheten. Vi samlar inte in några personuppgifter, och appen innehåller ingen annonsering och inga spårare.', '', ''),
   }),
 })
+APPS_NEW.update({
+ 'zahlengarn-dach': dict(name={'de': 'Zahlengarn'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Zahlengarn braucht kein Konto und fragt keinen Zugriff auf Standort, Kamera, Mikrofon, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Die Geschichten, Aufgaben und Texte sind in der App enthalten und funktionieren offline. Der Name des Kindes (nur der Name, den du wählst), der Lernstand und die Einstellungen bleiben auf deinem iPhone oder iPad und verlassen das Gerät nicht. Die Nutzungsstatistik ist standardmäßig ausgeschaltet; du kannst sie nur im Elternbereich der Einstellungen einschalten. Die App ist eine Übungsapp und kein Ersatz für den Unterricht.', 'Einstieg abgeschlossen, erste zehn Aufgaben, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Geschichtentext, Kindername oder Antworten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
