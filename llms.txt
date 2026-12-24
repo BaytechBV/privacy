@@ -65,6 +65,7 @@ Full text with facts and FAQ per app: https://apps.baytech.nl/llms-full.txt
 - [Plate Hunt: Road Trip Game](https://apps.baytech.nl/en/caccia-alle-targhe/): Spot number plates in the car
 - [Poľovnícka skúška 2027](https://apps.baytech.nl/sk/polovnicka-skuska-testy/): Príprava, testy a atlas zveri
 - [Pressure & Headache Forecast](https://apps.baytech.nl/en/pressure-headache-forecast/): Barometer alerts and diary
+- [Probatio – Physio-Tests](https://apps.baytech.nl/de/orthopaedische-tests-physiotherapie/): Orthopädische Tests mit Bild
 - [Profesní způsobilost – Návěs](https://apps.baytech.nl/cs/profesni-zpusobilost-ridicu-testy/): Testy a výpočty pro řidiče C/D
 - [Provklar – Citizenship Test](https://apps.baytech.nl/en/provklar-citizenship-test/): Swedish society exam practice
 - [Radheld – Fahrradprüfung](https://apps.baytech.nl/en/radheld-fahrradprufung/): Verkehrserziehung Grundschule

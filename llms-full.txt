@@ -3384,6 +3384,172 @@ https://apps.baytech.nl/sv/lufttryck-huvudvark/
 
 Tryckprognos och dagbok. Höstens stormar ger snabba tryckfall. Se dem komma timme för timme, få en varning kvällen före och logga huvudvärk med ett tryck
 
+## Probatio – Physio-Tests
+
+App Store: https://apps.apple.com/app/id6837927425
+
+### Probatio – Physio-Tests (de)
+
+https://apps.baytech.nl/de/orthopaedische-tests-physiotherapie/
+
+Tippe auf der Körperkarte eine Region an und sieh jeden Test in drei gezeichneten Schritten, vom Lachman-Test bis zum Lasègue.
+
+- 100 Tests aus 11 Regionen: Kiefer, HWS, BWS, Schulter, Ellenbogen, Hand, LWS, ISG, Hüfte, Knie und Fuß.
+- Drei gezeichnete Schritte je Test: Mit Ausgangsstellung, Durchführung und dem, was als positiv gilt.
+- Literaturwerte mit Quelle: Sensitivität und Spezifität mit der zitierten Studie, LR+ und LR− daraus berechnet.
+- Lernkarten und Prüfungsmodus: Fester Wiederholungsplan und 10 Fragen je Durchgang, Teil von Probatio Plus.
+- Ohne Konto, ohne Internet: Keine Werbung; die App funktioniert offline.
+
+Q: Welche Tests sind enthalten?
+A: 100 orthopädische Tests aus 11 Regionen, zum Beispiel Lachman-Test, Lasègue (Straight Leg Raise), McMurray und Bear-Hug-Test.
+
+Q: Was kann ich ohne Kauf nutzen?
+A: Schulter, Knie und LWS mit allen 44 Tests, Zeichnungen, Literaturwerten, Suche und Merkliste.
+
+Q: Ist Probatio Plus ein Abo?
+A: Nein. Du kaufst einmal und bekommst alle 11 Regionen, Lernkarten, Prüfungsmodus und PDF je Region.
+
+Q: Woher kommen Sensitivität und Spezifität?
+A: Aus veröffentlichten Metaanalysen, Reviews oder Einzelstudien; die Studie steht dabei. Fehlen belastbare Daten, sagt die App das.
+
+Q: Stellt die App eine Diagnose?
+A: Nein. Probatio ist eine unabhängige Lernhilfe und ersetzt keine klinische Untersuchung, Ausbildung oder Entscheidung.
+
+### Probatio – Test fisioterapia (es)
+
+https://apps.baytech.nl/es/pruebas-ortopedicas-fisioterapia/
+
+Toca una región en el mapa del cuerpo y mira cada prueba en tres pasos dibujados, de la prueba de Lachman al Lasègue.
+
+- 100 pruebas de 11 regiones: Mandíbula, cervical, torácica, hombro, codo, mano, lumbar, sacroilíaca, cadera, rodilla y pie.
+- Tres pasos dibujados por prueba: Con posición inicial, ejecución y lo que se considera positivo.
+- Valores de la literatura con fuente: Sensibilidad y especificidad con el estudio citado, LR+ y LR− calculados a partir de ellas.
+- Tarjetas y modo examen: Plan de repaso fijo y 10 preguntas por ronda, parte de Probatio Plus.
+- Sin cuenta y sin conexión: Sin anuncios; la app funciona sin internet.
+
+Q: ¿Qué pruebas incluye?
+A: 100 pruebas ortopédicas de 11 regiones, por ejemplo Lachman, Lasègue (elevación de la pierna recta), McMurray y bear hug.
+
+Q: ¿Qué puedo usar sin comprar?
+A: Hombro, rodilla y lumbar con sus 44 pruebas, los dibujos, los valores de la literatura, la búsqueda y los favoritos.
+
+Q: ¿Probatio Plus es una suscripción?
+A: No. Lo compras una vez y tienes las 11 regiones, las tarjetas, el modo examen y un PDF por región.
+
+Q: ¿De dónde salen la sensibilidad y la especificidad?
+A: De metaanálisis, revisiones o estudios publicados; el estudio aparece citado. Si no hay datos fiables, la app lo dice.
+
+Q: ¿La app hace diagnósticos?
+A: No. Probatio es una ayuda de estudio independiente y no sustituye la exploración clínica, la formación ni la decisión clínica.
+
+### Probatio – Tests kiné (fr)
+
+https://apps.baytech.nl/fr/tests-orthopediques-kine/
+
+Touche une région sur la carte du corps et vois chaque test en trois étapes dessinées, du test de Lachman au signe de Lasègue.
+
+- 100 tests de 11 régions: Mâchoire, rachis cervical et thoracique, épaule, coude, main, lombaires, sacro-iliaque, hanche, genou et pied.
+- Trois étapes dessinées par test: Avec la position de départ, la réalisation et ce qui est considéré comme positif.
+- Valeurs de la littérature avec source: Sensibilité et spécificité avec l’étude citée, LR+ et LR− calculés à partir de ces valeurs.
+- Cartes et mode examen: Plan de répétition fixe et 10 questions par série, inclus dans Probatio Plus.
+- Sans compte, sans connexion: Pas de publicité ; l’appli fonctionne hors ligne.
+
+Q: Quels tests sont inclus ?
+A: 100 tests orthopédiques de 11 régions, par exemple Lachman, Lasègue (Straight Leg Raise), McMurray et le Bear hug test.
+
+Q: Que puis-je utiliser sans achat ?
+A: Épaule, genou et lombaires avec leurs 44 tests, les dessins, les valeurs de la littérature, la recherche et les favoris.
+
+Q: Probatio Plus est-il un abonnement ?
+A: Non. Tu achètes une seule fois : les 11 régions, les cartes, le mode examen et un PDF par région.
+
+Q: D’où viennent la sensibilité et la spécificité ?
+A: De méta-analyses, de revues ou d’études publiées ; l’étude est citée. Sans données fiables, l’appli le dit.
+
+Q: L’appli pose-t-elle un diagnostic ?
+A: Non. Probatio est une aide à l’apprentissage indépendante et ne remplace ni l’examen clinique, ni la formation, ni la décision clinique.
+
+### Probatio – Test fisioterapia (it)
+
+https://apps.baytech.nl/it/test-ortopedici-fisioterapia/
+
+Tocca una regione sulla mappa del corpo e vedi ogni test in tre passi disegnati, dal test di Lachman al Lasègue.
+
+- 100 test da 11 regioni: Mandibola, cervicale, toracico, spalla, gomito, mano, lombare, sacroiliaca, anca, ginocchio e piede.
+- Tre passi disegnati per ogni test: Con posizione di partenza, esecuzione e cosa si considera positivo.
+- Valori dalla letteratura con fonte: Sensibilità e specificità con lo studio citato, LR+ e LR− calcolati da questi valori.
+- Flashcard e modalità esame: Piano di ripasso fisso e 10 domande per volta, parte di Probatio Plus.
+- Senza account, senza internet: Nessuna pubblicità; l’app funziona offline.
+
+Q: Quali test ci sono?
+A: 100 test ortopedici da 11 regioni, per esempio Lachman, Lasègue (SLR), McMurray e bear hug test.
+
+Q: Cosa posso usare senza acquisto?
+A: Spalla, ginocchio e lombare con tutti i 44 test, i disegni, i valori dalla letteratura, la ricerca e i preferiti.
+
+Q: Probatio Plus è un abbonamento?
+A: No. Lo acquisti una volta e hai tutte le 11 regioni, le flashcard, la modalità esame e un PDF per regione.
+
+Q: Da dove vengono sensibilità e specificità?
+A: Da meta-analisi, revisioni o singoli studi pubblicati; lo studio è citato. Se mancano dati affidabili, l’app lo scrive.
+
+Q: L’app fa diagnosi?
+A: No. Probatio è un aiuto allo studio indipendente e non sostituisce l’esame clinico, la formazione o la decisione clinica.
+
+### Probatio – Fysio testen (nl)
+
+https://apps.baytech.nl/nl/orthopedische-tests-fysiotherapie/
+
+Tik op de lichaamskaart een regio aan en bekijk elke test in drie getekende stappen, van de Lachmantest tot Lasègue.
+
+- 100 tests uit 11 regio’s: Kaak, nek, borstwervelkolom, schouder, elleboog, hand, lage rug, SI-gewricht, heup, knie en voet.
+- Drie getekende stappen per test: Met uitgangshouding, uitvoering en wat als positief geldt.
+- Literatuurwaarden met bron: Sensitiviteit en specificiteit met de geciteerde studie, LR+ en LR− daaruit berekend.
+- Leerkaarten en examenmodus: Vast herhaalschema en 10 vragen per ronde, onderdeel van Probatio Plus.
+- Zonder account, zonder internet: Geen reclame; de app werkt offline.
+
+Q: Welke tests zitten erin?
+A: 100 orthopedische tests uit 11 regio’s, zoals de Lachmantest, Lasègue (straight leg raise), McMurray en de bear hug test.
+
+Q: Wat kan ik zonder aankoop gebruiken?
+A: Schouder, knie en lage rug met alle 44 tests, tekeningen, literatuurwaarden, zoeken en favorieten.
+
+Q: Is Probatio Plus een abonnement?
+A: Nee. Je koopt het één keer en krijgt alle 11 regio’s, leerkaarten, de examenmodus en een pdf per regio.
+
+Q: Waar komen sensitiviteit en specificiteit vandaan?
+A: Uit gepubliceerde meta-analyses, reviews of losse studies; de studie staat erbij. Zijn er geen betrouwbare data, dan zegt de app dat.
+
+Q: Stelt de app een diagnose?
+A: Nee. Probatio is een onafhankelijk leermiddel en vervangt geen klinisch onderzoek, opleiding of beslissing.
+
+### Probatio – Testy fizjo (pl)
+
+https://apps.baytech.nl/pl/testy-ortopedyczne-fizjoterapia/
+
+Dotknij regionu na mapie ciała i zobacz każdy test w trzech narysowanych krokach, od testu Lachmana po objaw Lasègue’a.
+
+- 100 testów z 11 regionów: Żuchwa, odcinek szyjny, piersiowy i lędźwiowy, bark, łokieć, ręka, staw krzyżowo-biodrowy, biodro, kolano i stopa.
+- Trzy narysowane kroki w każdym teście: Z pozycją wyjściową, wykonaniem i tym, co uznaje się za wynik dodatni.
+- Wartości z literatury ze źródłem: Czułość i swoistość z cytowanym badaniem oraz wyliczone z nich LR+ i LR−.
+- Fiszki i tryb egzaminu: Stały plan powtórek i 10 pytań w serii, w ramach Probatio Plus.
+- Bez konta i bez internetu: Bez reklam; aplikacja działa offline.
+
+Q: Jakie testy są w aplikacji?
+A: 100 testów ortopedycznych z 11 regionów, na przykład test Lachmana, Lasègue’a (SLR), McMurraya i bear hug.
+
+Q: Z czego mogę korzystać bez zakupu?
+A: Bark, kolano i odcinek lędźwiowy ze wszystkimi 44 testami, rysunkami, wartościami z literatury, wyszukiwaniem i ulubionymi.
+
+Q: Czy Probatio Plus to subskrypcja?
+A: Nie. Kupujesz raz i masz wszystkie 11 regionów, fiszki, tryb egzaminu i PDF dla każdego regionu.
+
+Q: Skąd pochodzą czułość i swoistość?
+A: Z opublikowanych metaanaliz, przeglądów lub pojedynczych badań; badanie jest podane. Gdy brakuje wiarygodnych danych, aplikacja o tym informuje.
+
+Q: Czy aplikacja stawia diagnozę?
+A: Nie. Probatio to niezależna pomoc w nauce i nie zastępuje badania klinicznego, studiów ani decyzji klinicznej.
+
 ## Profesní způsobilost – Návěs
 
 App Store: https://apps.apple.com/app/id6846682841

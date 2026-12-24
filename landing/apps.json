@@ -3248,6 +3248,86 @@
   "rating": 0,
   "ratings": 0
  },
+ "probatio-eu": {
+  "country": "de",
+  "currency": "EUR",
+  "genre": "Medical",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/96/4c/7d964caa-be64-9695-cd52-4c8144b0c427/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "id": "6837927425",
+  "locales": {
+   "de-DE": {
+    "description": "Probatio ist deine Lern- und Nachschlage-App für orthopädische Spezialtests. Tippe auf der Körperkarte eine Region an und du siehst jeden Test mit Zweck, Ausgangsstellung, Durchführung und dem, was als positiv gilt. Eigene Zeichnungen zeigen jeden Test in drei Schritten. Wo belastbare Daten vorliegen, stehen Sensitivität und Spezifität mit der zitierten Studie dabei, LR+ und LR− sind daraus berechnet; sonst steht ehrlich „keine belastbaren Daten“. Mit Lernkarten und Prüfungsmodus bereitest du dich auf Klausur und praktische Prüfung vor.\n\n• 100 Tests aus 11 Regionen: Kiefer, HWS, BWS, Schulter, Ellenbogen, Hand/Handgelenk, LWS, ISG, Hüfte, Knie, Fuß/Sprunggelenk\n• Körperkarte: Region antippen, Test finden\n• Eigene Zeichnungen: jeder Test in 3 Schritten\n• Positiver Befund klar beschrieben\n• Sensitivität und Spezifität mit Quelle (Metaanalyse, Review oder Einzelstudie), LR+ und LR− berechnet – nichts geschätzt\n• Suche nach Testname, Synonym oder Struktur, Merkliste und eigene Sammlungen\n• Lernkarten mit festem Wiederholungsplan (1, 3, 6, 14, 30 Tage)\n• Prüfungsmodus: 10 Fragen aus gewählten Regionen, Ergebnis je Region\n• Fortschritt mit Prüfungsdatum, tägliche Lernerinnerung\n• PDF-Übersicht je Region, Spotlight-Suche; funktioniert offline\n\nSchulter, Knie und LWS mit allen 44 Tests, Zeichnungen, Schritten, Literaturwerten, Suche und Merkliste nutzt du immer ohne Kauf. Probatio Plus ist ein Einmalkauf: alle 11 Regionen mit 100 Tests, Lernkarten mit Wiederholungsplan, Prüfungsmodus mit Fortschritt und PDF je Region. Literaturwerte sind nie hinter dem Kauf. Kein Abo, keine Werbung, kein Konto.\n\nProbatio ist eine unabhängige Lernhilfe, ohne Verbindung zu Hochschulen, Verbänden oder Verlagen. Die App stellt keine Diagnose, gibt keine Behandlungsempfehlung und ersetzt keine klinische Untersuchung, Ausbildung oder Entscheidung.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Physio-Tests",
+    "promo": "100 orthopädische Tests aus 11 Körperregionen: eigene Zeichnungen Schritt für Schritt, klarer positiver Befund, Literaturwerte mit Quelle und Lernkarten.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/zjw1FKC85otT3LGctAXg1w/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/ibQ9AR_98568PlmQ0MzN3A/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/kB0PMLRLMTIg-yZtZIXhDQ/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Orthopädische Tests mit Bild"
+   },
+   "es-ES": {
+    "description": "Probatio es tu app para aprender y consultar las pruebas ortopédicas especiales. Toca una región en el mapa del cuerpo y verás cada prueba con su objetivo, la posición inicial, la ejecución y lo que se considera positivo. Nuestros dibujos muestran cada prueba en tres pasos. Cuando hay datos fiables, sensibilidad y especificidad aparecen con el estudio citado, y LR+ y LR− se calculan a partir de ellas; si no, lo decimos claramente: «sin datos fiables». Con las tarjetas y el modo examen preparas el examen escrito y el práctico.\n\n• 100 pruebas de 11 regiones: mandíbula, cervical, torácica, hombro, codo, mano/muñeca, lumbar, sacroilíaca, cadera, rodilla, pie/tobillo\n• Mapa del cuerpo: toca una región, encuentra la prueba\n• Dibujos propios: cada prueba en 3 pasos\n• Signo positivo descrito con claridad\n• Sensibilidad y especificidad con fuente (metaanálisis, revisión o estudio único), LR+ y LR− calculados – nada estimado\n• Búsqueda por nombre, sinónimo o estructura, favoritos y colecciones propias\n• Tarjetas con plan de repaso fijo (1, 3, 6, 14, 30 días)\n• Modo examen: 10 preguntas de las regiones elegidas, resultado por región\n• Progreso con fecha de examen, recordatorio diario de estudio\n• PDF por región, búsqueda en Spotlight; funciona sin conexión\n\nHombro, rodilla y lumbar con sus 44 pruebas, dibujos, pasos, valores de la literatura, búsqueda y favoritos están siempre disponibles sin compra. Probatio Plus es una compra única: las 11 regiones con 100 pruebas, tarjetas con plan de repaso, modo examen con progreso y PDF por región. Los valores de la literatura nunca dependen de la compra. Sin suscripción, sin anuncios, sin cuenta.\n\nProbatio es una ayuda de estudio independiente, sin relación con universidades, colegios profesionales ni editoriales. La app no hace diagnósticos, no da consejos de tratamiento y no sustituye la exploración clínica, la formación ni la decisión clínica.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Test fisioterapia",
+    "promo": "100 pruebas ortopédicas de 11 regiones del cuerpo: dibujos propios paso a paso, signo positivo claro, valores de la literatura con fuente y tarjetas.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/SQ-BTCJiPTM9NoicyTmt8w/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/rA4Ak-idAnoydMm-q-uHqA/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/mxww3m6hrIjQJXWuyFJhBg/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Pruebas ortopédicas ilustradas"
+   },
+   "fr-FR": {
+    "description": "Probatio est ton appli pour apprendre et retrouver les tests orthopédiques spécifiques. Touche une région sur la carte du corps et tu vois chaque test avec son objectif, la position de départ, la réalisation et ce qui est considéré comme positif. Nos propres dessins montrent chaque test en trois étapes. Quand des données fiables existent, sensibilité et spécificité sont indiquées avec l’étude citée, LR+ et LR− en sont calculés ; sinon, c’est écrit honnêtement : « pas de données fiables ». Avec les cartes et le mode examen, tu prépares tes partiels et ton examen pratique.\n\n• 100 tests de 11 régions : mâchoire, rachis cervical, rachis thoracique, épaule, coude, main/poignet, lombaires, sacro-iliaque, hanche, genou, pied/cheville\n• Carte du corps : touche une région, trouve le test\n• Nos dessins : chaque test en 3 étapes\n• Signe positif clairement décrit\n• Sensibilité et spécificité avec source (méta-analyse, revue ou étude unique), LR+ et LR− calculés – rien d’estimé\n• Recherche par nom, synonyme ou structure, favoris et collections personnelles\n• Cartes de révision avec plan de répétition fixe (1, 3, 6, 14, 30 jours)\n• Mode examen : 10 questions des régions choisies, résultat par région\n• Progression avec date d’examen, rappel de révision quotidien\n• Fiche PDF par région, recherche Spotlight ; fonctionne hors ligne\n\nÉpaule, genou et lombaires avec leurs 44 tests, dessins, étapes, valeurs de la littérature, recherche et favoris restent toujours accessibles sans achat. Probatio Plus est un achat unique : les 11 régions avec 100 tests, cartes avec plan de répétition, mode examen avec progression et PDF par région. Les valeurs de la littérature ne sont jamais réservées à l’achat. Sans abonnement, sans publicité, sans compte.\n\nProbatio est une aide à l’apprentissage indépendante, sans lien avec des instituts de formation, des associations ou des éditeurs. L’appli ne pose pas de diagnostic, ne donne pas de conseil de traitement et ne remplace ni l’examen clinique, ni la formation, ni la décision clinique.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Tests kiné",
+    "promo": "100 tests orthopédiques de 11 régions du corps : nos dessins étape par étape, un signe positif clair, des valeurs de la littérature sourcées et des cartes.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/GmptbrRPUSqbbr43QUjYeg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/KH5Rqb5BNMqG9QjjtSAI9Q/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/kGiil5uZ7k4eGU88jAgs5A/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Tests orthopédiques illustrés"
+   },
+   "it": {
+    "description": "Probatio è la tua app per imparare e ripassare i test ortopedici speciali. Tocca una regione sulla mappa del corpo e vedi ogni test con scopo, posizione di partenza, esecuzione e cosa si considera positivo. I nostri disegni mostrano ogni test in tre passi. Dove esistono dati affidabili, sensibilità e specificità sono indicate con lo studio citato e LR+ e LR− sono calcolati da questi valori; altrimenti scriviamo onestamente «nessun dato affidabile». Con le flashcard e la modalità esame ti prepari all’esame scritto e a quello pratico.\n\n• 100 test da 11 regioni: mandibola, cervicale, toracico, spalla, gomito, mano/polso, lombare, sacroiliaca, anca, ginocchio, piede/caviglia\n• Mappa del corpo: tocca una regione, trova il test\n• Disegni nostri: ogni test in 3 passi\n• Segno positivo descritto chiaramente\n• Sensibilità e specificità con fonte (meta-analisi, revisione o singolo studio), LR+ e LR− calcolati – nulla di stimato\n• Ricerca per nome, sinonimo o struttura, preferiti e raccolte personali\n• Flashcard con piano di ripasso fisso (1, 3, 6, 14, 30 giorni)\n• Modalità esame: 10 domande dalle regioni scelte, risultato per regione\n• Progressi con data dell’esame, promemoria di studio quotidiano\n• PDF per regione, ricerca Spotlight; funziona offline\n\nSpalla, ginocchio e lombare con tutti i 44 test, disegni, passi, valori dalla letteratura, ricerca e preferiti sono sempre disponibili senza acquisto. Probatio Plus è un acquisto unico: tutte le 11 regioni con 100 test, flashcard con piano di ripasso, modalità esame con progressi e PDF per regione. I valori dalla letteratura non sono mai legati all’acquisto. Nessun abbonamento, nessuna pubblicità, nessun account.\n\nProbatio è un aiuto allo studio indipendente, senza legami con università, associazioni o editori. L’app non fa diagnosi, non dà consigli di trattamento e non sostituisce l’esame clinico, la formazione o la decisione clinica.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Test fisioterapia",
+    "promo": "100 test ortopedici da 11 regioni del corpo: nostri disegni passo dopo passo, segno positivo chiaro, valori dalla letteratura con fonte e flashcard.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/AVTf_GAlXRd3D5s8gznfnA/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/QPXIgTh-UaGvZWaSCPU3vg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/01qXTZU58E6KV9LmWQQdCg/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Test ortopedici illustrati"
+   },
+   "nl-NL": {
+    "description": "Probatio is je leer- en naslagapp voor orthopedische speciale tests. Tik op de lichaamskaart een regio aan en je ziet elke test met doel, uitgangshouding, uitvoering en wat als positief geldt. Eigen tekeningen tonen elke test in drie stappen. Waar betrouwbare data bestaan, staan sensitiviteit en specificiteit erbij met de geciteerde studie, LR+ en LR− zijn daaruit berekend; anders staat er eerlijk „geen betrouwbare data”. Met leerkaarten en de examenmodus bereid je je voor op je tentamen en praktijktoets.\n\n• 100 tests uit 11 regio’s: kaak, nek, borstwervelkolom, schouder, elleboog, hand/pols, lage rug, SI-gewricht, heup, knie, voet/enkel\n• Lichaamskaart: tik een regio aan, vind de test\n• Eigen tekeningen: elke test in 3 stappen\n• Positieve bevinding duidelijk beschreven\n• Sensitiviteit en specificiteit met bron (meta-analyse, review of losse studie), LR+ en LR− berekend – niets geschat\n• Zoeken op testnaam, synoniem of structuur, favorieten en eigen verzamelingen\n• Leerkaarten met vast herhaalschema (1, 3, 6, 14, 30 dagen)\n• Examenmodus: 10 vragen uit gekozen regio’s, resultaat per regio\n• Voortgang met examendatum, dagelijkse leerherinnering\n• Pdf-overzicht per regio, Spotlight-zoeken; werkt offline\n\nSchouder, knie en lage rug met alle 44 tests, tekeningen, stappen, literatuurwaarden, zoeken en favorieten gebruik je altijd zonder aankoop. Probatio Plus is een eenmalige aankoop: alle 11 regio’s met 100 tests, leerkaarten met herhaalschema, examenmodus met voortgang en pdf per regio. Literatuurwaarden zitten nooit achter de aankoop. Geen abonnement, geen reclame, geen account.\n\nProbatio is een onafhankelijk leermiddel, zonder band met hogescholen, beroepsverenigingen of uitgevers. De app stelt geen diagnose, geeft geen behandeladvies en vervangt geen klinisch onderzoek, opleiding of beslissing.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Fysio testen",
+    "promo": "100 orthopedische tests uit 11 lichaamsregio’s: eigen tekeningen stap voor stap, een duidelijke positieve bevinding, literatuurwaarden met bron en leerkaarten.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/u2eCubfA5w154bzqB8kBNw/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/mZ5d2woBxSp_GuKEWKAMvw/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/8gs75oICs7hFfUW2ANIVOw/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Orthopedische tests in beeld"
+   },
+   "pl": {
+    "description": "Probatio to aplikacja do nauki i szybkiego sprawdzania specjalnych testów ortopedycznych. Dotknij regionu na mapie ciała, a zobaczysz każdy test z celem, pozycją wyjściową, wykonaniem i tym, co uznaje się za wynik dodatni. Własne rysunki pokazują każdy test w trzech krokach. Gdy istnieją wiarygodne dane, podajemy czułość i swoistość z cytowanym badaniem, a LR+ i LR− są z nich wyliczone; w przeciwnym razie uczciwie piszemy „brak wiarygodnych danych”. Z fiszkami i trybem egzaminu przygotujesz się do kolokwium i egzaminu praktycznego.\n\n• 100 testów z 11 regionów: żuchwa, odcinek szyjny, odcinek piersiowy, bark, łokieć, ręka/nadgarstek, odcinek lędźwiowy, staw krzyżowo-biodrowy, biodro, kolano, stopa/staw skokowy\n• Mapa ciała: dotknij regionu, znajdź test\n• Własne rysunki: każdy test w 3 krokach\n• Wynik dodatni jasno opisany\n• Czułość i swoistość ze źródłem (metaanaliza, przegląd lub pojedyncze badanie), wyliczone LR+ i LR− – nic szacowanego\n• Szukanie po nazwie, synonimie lub strukturze, ulubione i własne zestawy\n• Fiszki ze stałym planem powtórek (1, 3, 6, 14, 30 dni)\n• Tryb egzaminu: 10 pytań z wybranych regionów, wynik dla każdego regionu\n• Postępy z datą egzaminu, codzienne przypomnienie o nauce\n• PDF dla każdego regionu, wyszukiwanie Spotlight; działa offline\n\nBark, kolano i odcinek lędźwiowy ze wszystkimi 44 testami, rysunkami, krokami, wartościami z literatury, wyszukiwaniem i ulubionymi są zawsze dostępne bez zakupu. Probatio Plus to jednorazowy zakup: wszystkie 11 regionów ze 100 testami, fiszki z planem powtórek, tryb egzaminu z postępami i PDF dla każdego regionu. Wartości z literatury nigdy nie są ukryte za zakupem. Bez subskrypcji, reklam i konta.\n\nProbatio to niezależna pomoc w nauce, niezwiązana z uczelniami, stowarzyszeniami ani wydawnictwami. Aplikacja nie stawia diagnozy, nie zaleca leczenia i nie zastępuje badania klinicznego, studiów ani decyzji klinicznej.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://baytechbv.github.io/privacy/probatio-eu/",
+    "name": "Probatio – Testy fizjo",
+    "promo": "100 testów ortopedycznych z 11 regionów ciała: własne rysunki krok po kroku, jasny wynik dodatni, wartości z literatury ze źródłem i fiszki do nauki.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/ZC8oNmPOaNxBamIGbXfSEg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/w0TzKb8QVAXBe5rsPkfZsg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/jX40hyIIHj8B_Xh0mJFDWA/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Testy ortopedyczne z rysunkami"
+   }
+  },
+  "price": 0.0,
+  "primary": "de-DE",
+  "rating": 0,
+  "ratings": 0,
+  "version": "1.0.0"
+ },
  "recipe-saver-nordic": {
   "country": "gb",
   "currency": "GBP",
