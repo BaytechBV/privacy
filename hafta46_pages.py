@@ -1699,6 +1699,11 @@ APPS_NEW.update({
   'sv': ('Barbastell kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Alla läten, uppgifter och lektioner finns i appen och fungerar offline; dina framsteg finns bara på din enhet. Vi driver ingen egen server. Appen använder Firebase Analytics för anonym användningsstatistik (sparas högst 14 månader, kopplas inte till dig, ingen spårning mellan appar); du kan stänga av den i inställningarna. Köp hanteras av Apple.', 'Introduktion klar, uppgift startad och löst (art, rätt/fel), köpskärm visad, köp slutfört eller återställt', 'Ljud, inlärningsstatus eller personuppgifter'),
   }),
 })
+APPS_NEW.update({
+ 'haarschnitt-dach': dict(name={'de': 'Nackenlinie: Haarschnitt üben'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Nackenlinie fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Die App braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen; es gibt keine Kundennamen und keine freien Textfelder. Dein Fortschritt, die Noch-mal-Liste, deine Einstellungen und die Haarschnittblätter liegen nur auf deinem iPhone (oder iPad). Wir betreiben keinen eigenen Server. Alle Schnitte, Aufgaben und Erklärungen sind in der App enthalten und funktionieren ohne Internet. Das Haarschnittblatt als PDF entsteht auf deinem Gerät und wird nur geteilt, wenn du es selbst über das iOS-Menü weitergibst. Die Widgets zeigen nur Daten, die auf deinem Gerät liegen. Die App ist unabhängig, kein amtliches Prüfungsformular und nicht mit einer Behörde, einem Verband, einer Akademie oder einer Marke verbunden.', 'Aufgabe beantwortet (richtig/falsch), Schnitt geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Haarschnittblätter, Namen oder andere Texte'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
