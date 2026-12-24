@@ -1495,12 +1495,13 @@ APPS_NEW.update({
   notif={'de': 'Das betrifft die Erinnerung an deine Übungen und deinen Prüfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
 APPS_NEW.update({
- 'terza-media-it': dict(name={'it': 'Terza Media \u2013 Bella Copia'}, langs=['it'], updated='2026-12-23', data={
-  'it': ('Terza Media non richiede un account e non raccoglie nomi né e-mail. I tuoi fogli (problemi, brutta e bella copia, note), i risultati delle simulazioni, la data dell\u2019esame e le impostazioni restano sul tuo iPhone o iPad e nel tuo iCloud; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti né dati di Salute. Gli audio d\u2019ascolto sono nel pacchetto dell\u2019app e vengono riprodotti sul dispositivo.',
-         'foglio iniziato, foglio consegnato, simulazione avviata, acquisto completato',
+ 'terza-media-it': dict(name={'it': 'Terza Media \u2013 Bella Copia'}, langs=['it'], updated='2026-12-25', data={
+  'it': ('Terza Media non richiede un account e non raccoglie nomi né e-mail. I tuoi fogli (problemi, brutta e bella copia, note), i risultati delle simulazioni, la data dell\u2019esame e le impostazioni restano sul tuo iPhone; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti né dati di Salute. Gli ascolti sono letti dalla voce di sistema del tuo iPhone, sul dispositivo.',
+         'primo avvio completato, passo scritto, copia in bella, consegna del foglio (con il solo numero di note), prova di aprile consegnata, busta aperta, filo completato, lettera di sblocco mostrata o chiusa, acquisto',
          'testi dei fogli, risposte scritte, note o nomi'),
   },
-  icloud={'it': 'Se iCloud \u00e8 attivo, i tuoi fogli e i progressi si sincronizzano tra i tuoi dispositivi nello spazio privato del tuo account Apple (CloudKit). Non abbiamo accesso. Senza iCloud, tutto resta sul dispositivo.'},
+  sum_t={'it': '{name} non ha account né un nostro server. Ciò che inserisci resta sul tuo iPhone. Le statistiche anonime sono spente finché non le attivi in Impostazioni.'},
+  stats_t={'it': 'Le statistiche d\u2019uso sono <b>spente</b> quando installi l\u2019app: partono solo se scegli «Sì» in Impostazioni › Statistiche anonime (l\u2019app è pensata anche per ragazzi di 13–14 anni: attivale con un genitore). Se le attivi, usiamo Google Analytics for Firebase (senza identificatore pubblicitario e senza personalizzazione degli annunci), fornito da Google Ireland Ltd. Raccoglie: un ID di installazione casuale creato dall\u2019app, quali schermate e pulsanti vengono usati e i passaggi nell\u2019app (per esempio {funnel}), il prodotto e il prezzo di un acquisto, la posizione approssimativa (paese/regione) che Google ricava dall\u2019indirizzo IP e dati tecnici di installazione (Firebase Installations). Gli eventi non contengono mai {never} né altro testo che inserisci. I dati non sono collegati a te e non sono usati per tracciamento o pubblicità; Google li tratta per nostro conto e li conserva al massimo 14 mesi. Base giuridica: il tuo consenso (art. 6, par. 1, lett. a GDPR); Google può trattare i dati negli USA nell\u2019ambito dell\u2019EU-US Data Privacy Framework. Per spegnerle: Impostazioni › Statistiche anonime › No.'},
   notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo dispositivo (alle 17:00 nei giorni di scuola, solo se hai un foglio a metà, e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando inserisci la data dell\u2019esame e puoi disattivarla nelle Impostazioni di iOS.'}),
 })
 APPS_NEW.update({
@@ -1989,6 +1990,20 @@ def _els(slug, htmls):
     return out
 
 
+BCT_POST = [("Puoi opporti in qualsiasi momento alle statistiche d'uso disattivandole (art. 21 GDPR).", "Puoi ritirare il consenso in qualsiasi momento spegnendo le statistiche."),
+            ("«Ripristina acquisti»", "«Ripristina gli acquisti»"),
+            ("Impostazioni › Invia statistiche d'uso.", "Sono spente all'inizio. Le spegni in Impostazioni › Statistiche anonime › No."),
+            ("Come disattivo le statistiche d'uso?", "Come spengo le statistiche anonime?")]
+
+
+def _bct(slug, htmls):
+    if slug != "terza-media-it":
+        return htmls
+    for old, new in BCT_POST:
+        htmls = [h.replace(old, new) for h in htmls]
+    return htmls
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -2005,7 +2020,7 @@ for slug, a in APPS.items():
         if "icloud" in a:
             p.append(f"<h2>{t['icloud']}</h2><p>{a['icloud'][l]}</p>")
         if a.get("stats", True):
-            _st = t['stats_t'].format(funnel=funnel, never=never)
+            _st = a.get('stats_t', {}).get(l, t['stats_t']).format(funnel=funnel, never=never)
             if 'never_zin' in a:  # per-app override of the "events never contain" sentence (stuurbrevet-be 2026-12-14: events do carry juist/score/fouten)
                 _o, _n = a['never_zin'][l]; assert _o in _st, slug; _st = _st.replace(_o, _n)
             p.append(f"<h2>{t['stats']}</h2><p>{_st}</p>")
@@ -2037,6 +2052,7 @@ for slug, a in APPS.items():
     secs, sups = _stf(slug, secs), _stf(slug, sups)
     secs, sups = _vkf(slug, secs), _vkf(slug, sups)
     secs, sups = _els(slug, secs), _els(slug, sups)
+    secs, sups = _bct(slug, secs), _bct(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
