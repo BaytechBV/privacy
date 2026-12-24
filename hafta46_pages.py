@@ -1715,6 +1715,11 @@ APPS_NEW.update({
   'nb': ('Decela ber ikke om tilgang til kamera, mikrofon, posisjon, bevegelse, bilder, kontakter, varsler eller helsedata. Appen trenger ingen konto og samler ikke inn navn eller e-postadresser. Svarene dine, prøvene dine og framgangen din ligger bare på iPhonen eller iPaden din (og er med i iCloud-sikkerhetskopien hvis du har den på). Vi driver ingen egen server. Alle 600 kurvene, leksjonene og prøvene følger med i appen og fungerer uten internett. Ingen ekte pasientdata brukes: kurvene er generert. Appen er et øvingsverktøy for jordmødre og jordmorstudenter, ikke medisinsk utstyr og ikke klinisk beslutningsstøtte. Appen bruker Firebase Analytics til anonym bruksstatistikk (lagres i høyst 14 måneder, ikke knyttet til deg, ingen sporing på tvers av apper); du kan slå den av i Innstillinger. Kjøp håndteres av Apple.', 'introduksjon fullført, prøve startet eller avsluttet, kurve åpnet, kjøpsskjerm vist, kjøp fullført eller gjenopprettet, skjermvisninger', 'kurvesvar, prøveresultater eller personopplysninger'),
   'da': ('Decela beder ikke om adgang til kamera, mikrofon, placering, bevægelse, fotos, kontakter, notifikationer eller sundhedsdata. Appen kræver ingen konto og indsamler ikke navne eller e-mailadresser. Dine svar, dine prøver og dine fremskridt ligger kun på din iPhone eller iPad (og er med i din iCloud-sikkerhedskopi, hvis du har den slået til). Vi driver ingen egen server. Alle 600 kurver, lektioner og prøver er med i appen og virker uden internet. Der bruges ingen rigtige patientdata: kurverne er genereret. Appen er et øvelsesværktøj til jordemødre og jordemoderstuderende, ikke medicinsk udstyr og ikke klinisk beslutningsstøtte. Appen bruger Firebase Analytics til anonym brugsstatistik (gemmes højst 14 måneder, ikke knyttet til dig, ingen sporing på tværs af apps); du kan slå den fra i Indstillinger. Køb håndteres af Apple.', 'introduktion gennemført, prøve startet eller afsluttet, kurve åbnet, købsskærm vist, køb gennemført eller gendannet, skærmvisninger', 'kurvesvar, prøveresultater eller personoplysninger'),
   }),
+ 'elschema-nordic': dict(name={'sv': 'Vilokontakt – läs elschema', 'nb': 'Vilokontakt – koblingsskjema', 'da': 'Vilokontakt – eldiagram'}, langs=['sv', 'nb', 'da'], updated='2026-12-24', data={
+  'sv': ('Vilokontakt kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Dina framsteg, avklarade uppgifter, listan med glapp du vill repetera och dina inställningar sparas bara på din iPhone, i appens egna filer; ingenting synkas via iCloud. Vi driver ingen egen server. Alla scheman, uppgifter och symbolkort finns i appen och fungerar utan nät. Nätet används bara för köp, återställning, priset och användningsstatistiken. Appen övar på att läsa kopplingsscheman och ger ingen behörighet att arbeta på elanläggningar.', 'introduktion klar, schema öppnat, remsa körd, glapp visat, uppgift löst, köpskärm visad, köp slutfört eller återställt', 'dina svar, din tejp eller personuppgifter'),
+  'nb': ('Vilokontakt krever ingen konto og samler ikke inn navn eller e-postadresser. Appen ber ikke om tilgang til kamera, mikrofon, posisjon, bilder, kontakter, helsedata eller varsler. Fremgangen din, fullførte oppgaver, listen over glipp du vil repetere og innstillingene dine lagres bare på iPhonen din, i appens egne filer; ingenting synkroniseres via iCloud. Vi driver ingen egen server. Alle skjemaer, oppgaver og symbolkort ligger i appen og fungerer uten nett. Nettet brukes bare til kjøp, gjenoppretting, prisen og bruksstatistikken. Appen øver på å lese koblingsskjema og gir ingen rett til å arbeide på elektriske anlegg.', 'introduksjon fullført, skjema åpnet, stripe kjørt, glipp vist, oppgave løst, kjøpsskjerm vist, kjøp fullført eller gjenopprettet', 'svarene dine, teipen din eller personopplysninger'),
+  'da': ('Vilokontakt kræver ingen konto og indsamler ikke navne eller e-mailadresser. Appen beder ikke om adgang til kamera, mikrofon, placering, billeder, kontakter, sundhedsdata eller notifikationer. Dine fremskridt, løste opgaver, listen over fejl, du vil gentage, og dine indstillinger gemmes kun på din iPhone, i appens egne filer; intet synkroniseres via iCloud. Vi driver ingen egen server. Alle diagrammer, opgaver og symbolkort ligger i appen og virker uden net. Nettet bruges kun til køb, gendannelse, prisen og brugsstatistikken. Appen øver i at læse el-diagrammer og giver ingen autorisation til at arbejde på elinstallationer.', 'introduktion gennemført, diagram åbnet, stribe kørt, fejl vist, opgave løst, købsskærm vist, køb gennemført eller gendannet', 'dine svar, din tape eller personoplysninger'),
+  }),
 })
 APPS.update(APPS_NEW)
 
@@ -1932,6 +1937,23 @@ def _vkf(slug, htmls):
     return htmls
 
 
+ELS_POST = {"sv": [("Raderar du en post i appen försvinner den; raderar du appen", "Raderar du appen"), ("Stäng av i appen: Inställningar › Skicka användningsstatistik.", "Stäng av i appen: Inställningar."), ("Inställningar › Skicka användningsstatistik.", "Öppna Inställningar i appen och stäng av den anonyma användningsstatistiken.")],
+            "nb": [("Sletter du en oppføring i appen, forsvinner den; sletter du appen", "Sletter du appen"), ("Slå av i appen: Innstillinger › Send bruksstatistikk.", "Slå av i appen: Innstillinger."), ("Innstillinger › Send bruksstatistikk.", "Åpne Innstillinger i appen og slå av den anonyme bruksstatistikken.")],
+            "da": [("Sletter du en post i appen, forsvinder den; sletter du appen", "Sletter du appen"), ("Slå fra i appen: Indstillinger › Send brugsstatistik.", "Slå fra i appen: Indstillinger."), ("Indstillinger › Send brugsstatistik.", "Åbn Indstillinger i appen og slå den anonyme brugsstatistik fra.")]}  # toggle label not final in the build (D1 2026-12-24)
+
+
+def _els(slug, htmls):
+    if slug != "elschema-nordic":
+        return htmls
+    out = []
+    for h in htmls:
+        for rep in ELS_POST.values():
+            for old, new in rep:
+                h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -1979,6 +2001,7 @@ for slug, a in APPS.items():
     secs, sups = _elt(slug, secs), _elt(slug, sups)
     secs, sups = _stf(slug, secs), _stf(slug, sups)
     secs, sups = _vkf(slug, secs), _vkf(slug, sups)
+    secs, sups = _els(slug, secs), _els(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
