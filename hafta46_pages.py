@@ -1736,6 +1736,13 @@ APPS_NEW.update({
          'slova, která jsi řekl, svůj postup, nahlášené chyby nebo osobní údaje'),
   }),
 })
+APPS_NEW.update({
+ 'schulabschluss-de': dict(name={'de': 'Anlauf – Hauptschulabschluss'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Anlauf fragt nur Zugriff auf Mitteilungen an (eine Erinnerung vor dem Anmeldeschluss und am Prüfungstag, höchstens einmal am Tag); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Anlauf verlangt kein Konto und erfasst keine Namen oder E-Mail-Adressen. Deine Noten, dein Bundesland, deine Notizen, dein Fortschritt und dein Prüfungstermin bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Aufgaben und Lektionen sind in der App enthalten und funktionieren offline; die Vorlesefunktion nutzt die Sprachausgabe deines iPhones und nimmt keinen Ton auf. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen. Die Schätzung deiner Chancen ist keine amtliche Entscheidung. Die App ist unabhängig und nicht mit einer Behörde oder Schule verbunden.', 'Aufgabe beantwortet (richtig/falsch), Probeprüfung beendet (Punktebereich), Lektion geöffnet, Bundesland gewählt, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Noten, Notizen, dein Bundesland, deinen Prüfungstermin oder persönliche Daten'),
+  },
+  icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Noten, Notizen, Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
+  notif={'de': 'Das betrifft die Erinnerung vor dem Anmeldeschluss und am Prüfungstag (höchstens einmal am Tag); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
