@@ -1642,6 +1642,12 @@ APPS_NEW.update({
   },
   nostats={'de': ('Keine Statistik', 'Die App erfasst keine Nutzungsstatistik und enthält keine Analyse-Tools, keine Werbung und keine Tracker. Verbindungen nach außen (Datenschutz, Hilfe) öffnen sich nur hinter der Elternsicherung. Nichts wird an uns oder Dritte gesendet.')}),
 })
+APPS_NEW.update({
+ 'logopedie-cz': dict(name={'cs': 'Řeřicha – cvičení k logopedii'}, langs=['cs'], updated='2026-12-24', data={
+  'cs': ('Řeřicha nepotřebuje účet a nesbírá jména ani e-mailové adresy. Přední kamera se používá jen jako zrcátko: obraz se zobrazí dítěti a nikam se neukládá ani neodesílá. Mikrofon slouží k poslechu vzoru a nahrávky dítěte; nahrávka zůstává jen v paměti telefonu, po opuštění obrazovky se smaže a neodesílá se nám ani na servery k rozpoznávání řeči. Oba přístupy jsou dobrovolné a zeptáme se na ně až ve chvíli, kdy je potřebujete; bez nich cvičení funguje dál. Aplikace žádá také o oznámení (denní připomínka cvičení), rovněž dobrovolně. Jméno dítěte (jen přezdívka, kterou si zvolíte), vybrané hlásky, postup a nastavení zůstávají jen na tomto zařízení; nemáme vlastní server a nic z toho nevidíme. Všechna slova, věty, říkanky a cvičení jsou součástí aplikace a fungují bez internetu. Anonymní statistika je ve výchozím stavu vypnutá a zapnete ji sami v Nastavení; dětská část aplikace žádné události neposílá. Nákup a obnovení nákupu hlídá rodičovská brána. Aplikace je cvičební pomůcka, nestanoví diagnózu a nenahrazuje logopeda.', 'zobrazení nákupní obrazovky, otevření a dokončení nákupu, obnovení nákupu, první talíř', 'jména dítěte, nahrávky, obraz z kamery nebo osobní údaje'),
+  },
+  notif={'cs': 'Jde o denní připomínku cvičení; je to místní oznámení v tvém iPhonu, které můžeš kdykoli vypnout v nastavení aplikace nebo v iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
