@@ -1693,6 +1693,12 @@ APPS_NEW.update({
   'de': ('Lehrdorn braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Fortschritt und Noch-einmal-Liste liegen nur auf deinem Ger\u00e4t. Wir betreiben keinen eigenen Server. Alle Aufgaben, Zeichnungen und Fragen sind in der App enthalten und funktionieren offline. Die App ersetzt weder die Norm noch deinen Ausbilder.', 'Bildschirmaufrufe, Aufgabe ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Losprüfung gestartet oder beendet, Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Antwortinhalte, Lernstand oder pers\u00f6nliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'fledermausrufe-eu': dict(name={'de': 'Barbastell – Fledermausrufe', 'sv': 'Barbastell – fladdermöss'}, langs=['de', 'sv'], updated='2026-12-24', data={
+  'de': ('Barbastell braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Alle Rufe, Aufgaben und Lektionen sind in der App enthalten und funktionieren offline; dein Lernstand liegt nur auf deinem Gerät. Wir betreiben keinen eigenen Server. Die App nutzt Firebase Analytics für anonyme Nutzungsstatistik (höchstens 14 Monate gespeichert, keine Verknüpfung mit deiner Person, kein Tracking über andere Apps); du kannst sie in den Einstellungen ausschalten. Käufe verwaltet Apple.', 'Onboarding abgeschlossen, Aufgabe gestartet und gelöst (Art, richtig/falsch), Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Töne, Lernstand oder persönliche Daten'),
+  'sv': ('Barbastell kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Alla läten, uppgifter och lektioner finns i appen och fungerar offline; dina framsteg finns bara på din enhet. Vi driver ingen egen server. Appen använder Firebase Analytics för anonym användningsstatistik (sparas högst 14 månader, kopplas inte till dig, ingen spårning mellan appar); du kan stänga av den i inställningarna. Köp hanteras av Apple.', 'Introduktion klar, uppgift startad och löst (art, rätt/fel), köpskärm visad, köp slutfört eller återställt', 'Ljud, inlärningsstatus eller personuppgifter'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
