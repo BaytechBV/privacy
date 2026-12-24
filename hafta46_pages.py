@@ -1634,6 +1634,11 @@ APPS_NEW.update({
   'de': ('Zahlengarn braucht kein Konto und fragt keinen Zugriff auf Standort, Kamera, Mikrofon, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Die Geschichten, Aufgaben und Texte sind in der App enthalten und funktionieren offline. Der Name des Kindes (nur der Name, den du wählst), der Lernstand und die Einstellungen bleiben auf deinem iPhone oder iPad und verlassen das Gerät nicht. Die Nutzungsstatistik ist standardmäßig ausgeschaltet; du kannst sie nur im Elternbereich der Einstellungen einschalten. Die App ist eine Übungsapp und kein Ersatz für den Unterricht.', 'Einstieg abgeschlossen, erste zehn Aufgaben, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Geschichtentext, Kindername oder Antworten'),
   }),
 })
+APPS_NEW.update({
+ 'kladdgraf-se': dict(name={'sv': 'Kladdgraf \u2013 matte \u00e5k 6'}, langs=['sv'], updated='2026-12-24', stats=False, data={
+  'sv': ('Kladdgraf ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter eller hälsodata och har inget konto. Det enda valfria tillståndet är aviseringar (påminnelsen om att öva), och bara om du själv slår på den. Uppgifter och blad finns färdiga i appen. Barnets framsteg, svar, anteckningar och inställningar sparas bara på din iPhone eller iPad och lämnar inte enheten. Vi samlar inte in några personuppgifter, och appen innehåller ingen annonsering och inga spårare. Köp hanteras av Apple.', '', ''),
+  }, notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.'}),
+})
 APPS.update(APPS_NEW)
 
 
