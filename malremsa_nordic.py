@@ -5,7 +5,7 @@ from build import CSS  # importing build also rewrites index.html: do not commit
 
 CONTACT = "utqsall@gmail.com"
 OWNER = "Mustafa Utku Bayık"
-UPDATED = "2026-12-23"
+UPDATED = "2026-12-24"
 SLUG = "malremsa-nordic"
 NAME = "Målremsa"
 M = f"<a href='mailto:{CONTACT}'>{CONTACT}</a>"
@@ -14,8 +14,8 @@ P = {
  "sv": [("Integritetspolicy", "Senast uppdaterad"),
   ("Vem vi är", f"Appen ges ut av {OWNER}. Kontakt: {M}."),
   ("Vilka data appen hanterar", "Appen kräver inget konto hos oss. Dina tävlingar – deltagarnas namn och nummer, klasser, passagetider, resultat och anteckningar – sparas på din enhet. "
-   "Är du inloggad på iCloud sparas de även i ditt eget iCloud-konto (Apple CloudKit), så att de synkas mellan dina enheter. Vi har ingen server och får aldrig tillgång till dessa data. "
-   "Deltagarnas namn, även barns, är din egen lista och lämnar aldrig din enhet och ditt iCloud via oss."),
+   "Appen synkar inte data till någon molntjänst. Har du slagit på säkerhetskopiering av enheten ingår tävlingarna i din egen säkerhetskopia, till exempel i ditt iCloud-konto. Vi har ingen server och får aldrig tillgång till dessa data. "
+   "Deltagarnas namn, även barns, är din egen lista och skickas aldrig till oss."),
   ("Kamera och bilder", "Kameran är valfri och av som standard. Är den på, tar appen en liten bild vid varje tryck så att du kan se vem som kom först. Bilderna sparas bara på enheten (utanför iCloud och säkerhetskopior), tas inte med i PDF-filer och kan raderas när som helst, till exempel med «Radera rutorna» efter tävlingen. "
    "Numret i bilden läses på telefonen och är bara ett förslag; ingenting skickas till oss."),
   ("PDF och delning", "Resultat och listor skapas på telefonen. Du bestämmer själv om och hur de delas. För barn upp till 10 år finns en lista utan ordning och utan tider; den med tider är bara avsedd för utskrift till anslagstavlan."),
@@ -26,14 +26,14 @@ P = {
    "Rättslig grund: vårt berättigade intresse av att förbättra appen (GDPR art. 6.1 f). Google kan behandla data i USA (EU-US Data Privacy Framework). "
    "Händelsedata raderas efter 14 månader. Du kan stänga av statistiken i Inställningar."),
   ("Köp", "Engångsköpet hanteras helt av Apple via App Store. Vi får inte dina betalningsuppgifter."),
-  ("Radera dina data", "Radera en tävling i appen så försvinner den, även från iCloud. När du tar bort appen raderas data på enheten. Data i iCloud kan du radera under Inställningar → [ditt namn] → iCloud → Hantera lagring."),
+  ("Radera dina data", "Radera en tävling i appen så försvinner den från enheten. När du tar bort appen raderas appens data på enheten. Säkerhetskopior hanterar du i iOS Inställningar."),
   ("Dina rättigheter", "Har du frågor om policyn eller dina data (GDPR art. 15–21), kontakta oss på adressen ovan. Vi lagrar inga data om dig på egna servrar."),
   ("Ändringar", "Vi kan ändra denna policy. Datumet ovan visar gällande version.")],
  "nb": [("Personvernerklæring", "Sist oppdatert"),
   ("Hvem vi er", f"Appen er utgitt av {OWNER}. Kontakt: {M}."),
   ("Hvilke data appen behandler", "Appen krever ingen konto hos oss. Konkurransene dine – deltakernes navn og numre, klasser, passeringstider, resultater og notater – lagres på enheten din. "
-   "Er du logget inn på iCloud, lagres de også i din egen iCloud-konto (Apple CloudKit), slik at de synkes mellom enhetene dine. Vi har ingen server og får aldri tilgang til disse dataene. "
-   "Deltakernes navn, også barns, er din egen liste og forlater aldri enheten og iCloud-kontoen din via oss."),
+   "Appen synkroniserer ikke data til noen skytjeneste. Har du slått på sikkerhetskopiering av enheten, inngår rennene i din egen sikkerhetskopi, for eksempel i iCloud-kontoen din. Vi har ingen server og får aldri tilgang til disse dataene. "
+   "Deltakernes navn, også barns, er din egen liste og sendes aldri til oss."),
   ("Kamera og bilder", "Kameraet er valgfritt og av som standard. Er det på, tar appen et lite bilde ved hvert trykk, slik at du kan se hvem som kom først. Bildene lagres bare på enheten (utenfor iCloud og sikkerhetskopi), tas ikke med i PDF-er og kan slettes når som helst, for eksempel med «Slett rutene» etter konkurransen. "
    "Nummeret i bildet leses på telefonen og er bare et forslag; ingenting sendes til oss."),
   ("PDF og deling", "Resultater og lister lages på telefonen. Du bestemmer selv om og hvordan de deles. For barn til og med 10 år finnes en liste uten rangering og uten tider; den med tider er bare ment for utskrift til oppslagstavlen."),
@@ -44,14 +44,14 @@ P = {
    "Rettslig grunnlag: vår berettigede interesse i å forbedre appen (GDPR art. 6 nr. 1 bokstav f). Google kan behandle data i USA (EU-US Data Privacy Framework). "
    "Hendelsesdata slettes etter 14 måneder. Du kan slå statistikken av i Innstillinger."),
   ("Kjøp", "Engangskjøpet håndteres helt av Apple via App Store. Vi får ikke betalingsopplysningene dine."),
-  ("Slette data", "Slett en konkurranse i appen, så forsvinner den, også fra iCloud. Når du sletter appen, slettes dataene på enheten. Data i iCloud kan du slette under Innstillinger → [navnet ditt] → iCloud → Administrer lagring."),
+  ("Slette data", "Slett en konkurranse i appen, så forsvinner den fra enheten. Når du sletter appen, slettes appens data på enheten. Sikkerhetskopier styrer du i iOS-innstillingene."),
   ("Dine rettigheter", "Har du spørsmål om erklæringen eller dataene dine (GDPR art. 15–21), kontakt oss på adressen over. Vi lagrer ingen data om deg på egne servere."),
   ("Endringer", "Vi kan endre denne erklæringen. Datoen over viser gjeldende versjon.")],
  "da": [("Privatlivspolitik", "Sidst opdateret"),
   ("Hvem vi er", f"Appen udgives af {OWNER}. Kontakt: {M}."),
   ("Hvilke data appen behandler", "Appen kræver ingen konto hos os. Dine løb – deltagernes navne og numre, klasser, passagetider, resultater og noter – gemmes på din enhed. "
-   "Er du logget ind på iCloud, gemmes de også i din egen iCloud-konto (Apple CloudKit), så de synkroniseres mellem dine enheder. Vi har ingen server og får aldrig adgang til disse data. "
-   "Deltagernes navne, også børns, er din egen liste og forlader aldrig din enhed og din iCloud via os."),
+   "Appen synkroniserer ikke data til nogen skytjeneste. Har du slået sikkerhedskopiering af enheden til, indgår stævnerne i din egen sikkerhedskopi, fx i din iCloud-konto. Vi har ingen server og får aldrig adgang til disse data. "
+   "Deltagernes navne, også børns, er din egen liste og sendes aldrig til os."),
   ("Kamera og billeder", "Kameraet er valgfrit og slået fra som standard. Er det slået til, tager appen et lille billede ved hvert tryk, så du kan se, hvem der kom først. Billederne gemmes kun på enheden (uden for iCloud og sikkerhedskopi), kommer ikke med i PDF-filer og kan slettes når som helst, fx med »Slet felterne« efter løbet. "
    "Nummeret i billedet læses på telefonen og er kun et forslag; intet sendes til os."),
   ("PDF og deling", "Resultater og lister laves på telefonen. Du bestemmer selv, om og hvordan de deles. For børn til og med 10 år findes en liste uden rækkefølge og uden tider; den med tider er kun til udskrift til opslagstavlen."),
@@ -62,14 +62,14 @@ P = {
    "Retsgrundlag: vores legitime interesse i at forbedre appen (GDPR art. 6, stk. 1, litra f). Google kan behandle data i USA (EU-US Data Privacy Framework). "
    "Hændelsesdata slettes efter 14 måneder. Du kan slå statistikken fra i Indstillinger."),
   ("Køb", "Engangskøbet håndteres helt af Apple via App Store. Vi modtager ikke dine betalingsoplysninger."),
-  ("Slet dine data", "Slet et løb i appen, så forsvinder det, også fra iCloud. Når du sletter appen, slettes dataene på enheden. Data i iCloud kan du slette under Indstillinger → [dit navn] → iCloud → Administrer lagring."),
+  ("Slet dine data", "Slet et løb i appen, så forsvinder det fra enheden. Når du sletter appen, slettes appens data på enheden. Sikkerhedskopier styrer du i iOS-indstillingerne."),
   ("Dine rettigheder", "Har du spørgsmål om politikken eller dine data (GDPR art. 15–21), så kontakt os på adressen ovenfor. Vi gemmer ingen data om dig på egne servere."),
   ("Ændringer", "Vi kan ændre denne politik. Datoen ovenfor viser den gældende version.")],
  "fi": [("Tietosuojaseloste", "Päivitetty"),
   ("Rekisterinpitäjä", f"Sovelluksen julkaisija on {OWNER}. Yhteystiedot: {M}."),
   ("Mitä tietoja sovellus käsittelee", "Sovellus ei vaadi tiliä meillä. Kilpailusi – osallistujien nimet ja numerot, sarjat, ohitusajat, tulokset ja muistiinpanot – tallennetaan laitteellesi. "
-   "Jos olet kirjautunut iCloudiin, ne tallennetaan myös omaan iCloud-tiliisi (Apple CloudKit), jotta ne synkronoituvat laitteidesi välillä. Meillä ei ole palvelinta, emmekä koskaan näe näitä tietoja. "
-   "Osallistujien nimet, myös lasten, ovat sinun omaa listaasi, eivätkä ne lähde laitteeltasi tai iCloudistasi meidän kauttamme."),
+   "Sovellus ei synkronoi tietoja mihinkään pilvipalveluun. Jos laitteen varmuuskopiointi on päällä, kilpailut ovat mukana omassa varmuuskopiossasi, esimerkiksi iCloud-tililläsi. Meillä ei ole palvelinta, emmekä koskaan näe näitä tietoja. "
+   "Osallistujien nimet, myös lasten, ovat sinun omaa listaasi, eikä niitä koskaan lähetetä meille."),
   ("Kamera ja kuvat", "Kamera on valinnainen ja oletuksena pois päältä. Kun se on päällä, sovellus ottaa pienen kuvan jokaisella napautuksella, jotta näet, kuka tuli ensin. Kuvat tallennetaan vain laitteelle (iCloudin ja varmuuskopion ulkopuolelle), niitä ei liitetä PDF-tiedostoihin ja ne voi poistaa milloin tahansa, esimerkiksi kilpailun jälkeen ”Poista ruudut” -toiminnolla. "
    "Kuvan numero luetaan puhelimessa ja on vain ehdotus; mitään ei lähetetä meille."),
   ("PDF ja jakaminen", "Tulokset ja listat luodaan puhelimessa. Päätät itse, jaatko ne ja miten. Enintään 10-vuotiaille on lista ilman järjestystä ja ilman aikoja; aikoja sisältävä lista on tarkoitettu vain ilmoitustaululle tulostettavaksi."),
@@ -80,7 +80,7 @@ P = {
    "Oikeusperuste: oikeutettu etumme kehittää sovellusta (GDPR 6 artiklan 1 kohdan f alakohta). Google voi käsitellä tietoja Yhdysvalloissa (EU–US Data Privacy Framework). "
    "Tapahtumatiedot poistetaan 14 kuukauden kuluttua. Voit kytkeä tilastot pois Asetuksista."),
   ("Ostot", "Kertaosto käsitellään kokonaan Applen App Storessa. Emme saa maksutietojasi."),
-  ("Tietojen poistaminen", "Poista kilpailu sovelluksessa, niin se häviää myös iCloudista. Kun poistat sovelluksen, laitteen tiedot poistetaan. iCloud-tiedot voit poistaa kohdassa Asetukset → [nimesi] → iCloud → Hallitse tallennustilaa."),
+  ("Tietojen poistaminen", "Poista kilpailu sovelluksessa, niin se häviää laitteelta. Kun poistat sovelluksen, sovelluksen tiedot poistetaan laitteelta. Varmuuskopioita hallitset iOS-asetuksissa."),
   ("Oikeutesi", "Jos sinulla on kysyttävää selosteesta tai tiedoistasi (GDPR 15–21 artikla), ota yhteyttä yllä olevaan osoitteeseen. Emme tallenna sinusta tietoja omille palvelimillemme."),
   ("Muutokset", "Voimme päivittää tätä selostetta. Yllä oleva päivämäärä kertoo voimassa olevan version.")],
 }
@@ -133,5 +133,5 @@ for l in LANGS:
                 + "".join(f"<p><b>{q}</b><br>{a}</p>" for q, a in qs) + f"<p><a href='../'>{priv}</a></p></section>")
 open(f"{SLUG}/support/index.html", "w").write(page(f"{NAME} – Support", "sv", nav, "<hr>".join(secs)))
 for f in (f"{SLUG}/index.html", f"{SLUG}/support/index.html"):
-    s = open(f).read(); assert CONTACT in s and "Apple" in s and "iCloud" in s or "support" in f, f
+    s = open(f).read(); assert CONTACT in s and "Apple" in s and "CloudKit" not in s, f
 print("ok", SLUG)
