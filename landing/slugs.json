@@ -352,6 +352,14 @@
   "nl": "luchtdruk-hoofdpijn",
   "sv": "lufttryck-huvudvark"
  },
+ "probatio-eu": {
+  "de": "orthopaedische-tests-physiotherapie",
+  "es": "pruebas-ortopedicas-fisioterapia",
+  "fr": "tests-orthopediques-kine",
+  "it": "test-ortopedici-fisioterapia",
+  "nl": "orthopedische-tests-fysiotherapie",
+  "pl": "testy-ortopedyczne-fizjoterapia"
+ },
  "recipe-saver-nordic": {
   "da": "opskrifter-gem-madplan",
   "en": "recipe-saver-app",
