@@ -1662,6 +1662,17 @@ APPS_NEW.update({
          'nomi di clienti o di firme, indirizzi, misure o altro testo che inserisci'),
   }, icloud={
   'it': 'I tuoi schemi si sincronizzano tramite iCloud di Apple (CloudKit, database privato) nel tuo account iCloud. Noi non vi abbiamo accesso. Con iCloud disattivato tutto resta sul dispositivo. Il tecnico resta responsabile del progetto: l\u2019app non sostituisce la verifica normativa.'}),
+ 'obrysnik-cee': dict(name={'pl': 'Obrysnik \u2013 czo\u0142gi i pojazdy', 'cs': 'Obrysn\u00edk \u2013 tanky a vozidla'}, langs=['pl', 'cs'], updated='2026-12-24', data={
+  'pl': ('Obrysnik nie wymaga konta i nie zbiera imion ani adresów e-mail. Twoje notatki, postęp w pytaniach i ustawienia (język, rozmiar tekstu) zostają na Twoim iPhonie lub iPadzie oraz w Twoim prywatnym iCloud; my ich nie widzimy. Katalog pojazdów, rysunki i pytania są w całości w aplikacji, bez pobierania z internetu. Aplikacja nie prosi o dostęp do aparatu, mikrofonu, lokalizacji, zdjęć, kontaktów, powiadomień ani danych Zdrowie.',
+         'otwarte ekrany, rozpoczęte i ukończone rozpoznanie, odpowiedź w pytaniach, kroki ekranu zakupu i zakup ukończony',
+         'treści notatek, nazw własnych, plików, zdjęć ani lokalizacji'),
+  'cs': ('Obrysník nevyžaduje účet a neshromažďuje jména ani e-mailové adresy. Vaše poznámky, postup v otázkách a nastavení (jazyk, velikost textu) zůstávají ve vašem iPhonu nebo iPadu a ve vašem soukromém iCloudu; my je nevidíme. Katalog vozidel, kresby a otázky jsou celé v aplikaci, bez stahování z internetu. Aplikace nežádá o přístup k fotoaparátu, mikrofonu, poloze, fotografiím, kontaktům, oznámením ani datům Zdraví.',
+         'otevřené obrazovky, zahájené a dokončené rozpoznání, odpověď v otázkách, kroky obrazovky nákupu a dokončený nákup',
+         'obsah poznámek, vlastních názvů, souborů, fotografií ani polohy'),
+  }, icloud={
+  'pl': 'Notatki i postęp synchronizują się przez iCloud Apple (CloudKit, prywatna baza) w Twoim koncie iCloud. Nie mamy do nich dostępu. Przy wyłączonym iCloud wszystko zostaje na urządzeniu. Obrysnik to niezależny przewodnik edukacyjny; nie jest powiązany z żadną armią, ministerstwem, producentem ani instytucją, a nazwy pojazdów służą wyłącznie ich opisaniu.',
+  'cs': 'Poznámky a postup se synchronizují přes iCloud Applu (CloudKit, soukromá databáze) ve vašem účtu iCloud. Nemáme k nim přístup. S vypnutým iCloudem zůstává vše v zařízení. Obrysník je nezávislý vzdělávací průvodce; není spojen s žádnou armádou, ministerstvem, výrobcem ani institucí a názvy vozidel slouží jen k jejich popisu.'},
+  notif={'pl': 'Aplikacja nie wysyła powiadomień i nie prosi o ich zgodę; nic nie jest planowane na Twoim iPhonie.', 'cs': 'Aplikace neposílá oznámení a nežádá o jejich povolení; v iPhonu se nic nenaplánuje.'}),
 })
 APPS.update(APPS_NEW)
 
