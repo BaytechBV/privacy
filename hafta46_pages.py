@@ -1721,6 +1721,13 @@ APPS_NEW.update({
   'da': ('Vilokontakt kræver ingen konto og indsamler ikke navne eller e-mailadresser. Appen beder ikke om adgang til kamera, mikrofon, placering, billeder, kontakter, sundhedsdata eller notifikationer. Dine fremskridt, løste opgaver, listen over fejl, du vil gentage, og dine indstillinger gemmes kun på din iPhone, i appens egne filer; intet synkroniseres via iCloud. Vi driver ingen egen server. Alle diagrammer, opgaver og symbolkort ligger i appen og virker uden net. Nettet bruges kun til køb, gendannelse, prisen og brugsstatistikken. Appen øver i at læse el-diagrammer og giver ingen autorisation til at arbejde på elinstallationer.', 'introduktion gennemført, diagram åbnet, stribe kørt, fejl vist, opgave løst, købsskærm vist, køb gennemført eller gendannet', 'dine svar, din tape eller personoplysninger'),
   }),
 })
+APPS_NEW.update({
+ 'passolungo-it': dict(name={'it': 'Passolungo - Sci di fondo'}, langs=['it'], updated='2026-12-24', data={
+  'it': ('Passolungo non richiede un account e non raccoglie nomi né e-mail. Il tuo avanzamento, gli esercizi completati e le impostazioni restano sul tuo iPhone o iPad; noi non possiamo vederli. L\u2019app non chiede accesso a fotocamera, microfono, posizione, foto, contatti, notifiche né dati di Salute. Il ritmo audio si riproduce sul dispositivo e continua a sentirsi anche a schermo bloccato; non viene registrato né inviato nulla.',
+         'schermate aperte, passi ed esercizi iniziati e completati, ritmo avviato, passaggi della schermata di acquisto e acquisto completato, oltre a dati tecnici sugli arresti anomali e sulle prestazioni',
+         'nomi, e-mail o altro testo che inserisci'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
