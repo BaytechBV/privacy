@@ -239,6 +239,7 @@ NOSTATS = {
  "nl": ("Geen statistieken", "De app verzamelt geen gebruiksstatistieken en bevat geen analytics, advertenties of externe links. Er wordt niets naar ons of naar derden gestuurd."),
  "da": ("Ingen statistik", "Appen indsamler ingen brugsstatistik og indeholder ingen analyseværktøjer, reklamer eller eksterne links. Intet sendes til os eller til andre."),
  "de": ("Keine Statistik", "Die App erfasst keine Nutzungsstatistik und enthält keine Analyse-Tools, keine Werbung und keine externen Links. Nichts wird an uns oder Dritte gesendet."),
+ "sv": ("Ingen statistik", "Appen samlar inte in någon användningsstatistik och innehåller ingen analys, ingen annonsering och inga externa länkar. Inget skickas till oss eller till andra."),
  "pl": ("Brak statystyk", "Aplikacja nie zbiera statystyk użycia i nie zawiera narzędzi analitycznych, reklam ani linków zewnętrznych. Nic nie jest wysyłane do nas ani do innych."),
 }
 REGELK = {
@@ -1622,6 +1623,11 @@ APPS_NEW.update({
   notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.',
          'nb': 'Det gjelder påminnelsen om å øve; den er et lokalt varsel på iPhonen din som du alltid kan slå av i innstillingene i appen eller i iOS.',
          'fi': 'Kyse on harjoitusmuistutuksesta; se on iPhonessasi paikallinen ilmoitus, jonka voit aina kytkeä pois sovelluksen asetuksista tai iOS:stä.'}),
+})
+APPS_NEW.update({
+ 'lasforstaelse-se': dict(name={'sv': 'Radfynd \u2013 l\u00e4sf\u00f6rst\u00e5else'}, langs=['sv'], updated='2026-12-24', stats=False, data={
+  'sv': ('Radfynd ber inte om åtkomst till kamera, mikrofon, plats, foton eller hälsodata och har inget konto. Texter och frågor finns färdiga i appen. Barnets namn, svar, framsteg och inställningar sparas bara på din iPhone eller iPad och lämnar inte enheten. Vi samlar inte in några personuppgifter, och appen innehåller ingen annonsering och inga spårare.', '', ''),
+  }),
 })
 APPS.update(APPS_NEW)
 
