@@ -1688,6 +1688,11 @@ APPS_NEW.update({
   'sv': ('Sehnenzug kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Dina framsteg (svar, kort, resultat) finns bara på din enhet. Vi driver ingen egen server. Alla strukturer, muskler och frågor finns i appen och fungerar offline. Appen är ett studiemedel och ersätter inte veterinärrådgivning.', 'Skärmvisningar, struktur eller muskel öppnad, fråga besvarad (rätt/fel), köpskärm visad, köp slutfört eller återställt', 'Svarsinnehåll, inlärningsstatus eller personuppgifter'),
   }),
 })
+APPS_NEW.update({
+ 'toleranzen-dach': dict(name={'de': 'Lehrdorn \u2013 Toleranzen lernen'}, langs=['de'], updated='2026-12-24', data={
+  'de': ('Lehrdorn braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Fortschritt und Noch-einmal-Liste liegen nur auf deinem Ger\u00e4t. Wir betreiben keinen eigenen Server. Alle Aufgaben, Zeichnungen und Fragen sind in der App enthalten und funktionieren offline. Die App ersetzt weder die Norm noch deinen Ausbilder.', 'Bildschirmaufrufe, Aufgabe ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Losprüfung gestartet oder beendet, Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Antwortinhalte, Lernstand oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
@@ -1852,11 +1857,12 @@ STF_POST = [
     ("unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO)", "deine Einwilligung durch das Einschalten (Art. 6 Abs. 1 lit. a DSGVO), jederzeit widerrufbar"),
     ("Einstellungen \u203a Nutzungsstatistik senden.", "Einstellungen \u203a Nutzungsstatistik (aus = nichts wird gesendet)."),
     ("Wie schalte ich die Nutzungsstatistik aus?", "Wie steuere ich die Nutzungsstatistik?"),
+    ("Nutzungsstatistik (aus = nichts wird gesendet).", "Nutzungsdaten teilen (aus = nichts wird gesendet)."),
 ]  # Schattenlauf: Analytik varsay\u0131lan kapal\u0131, opt-in (2026-12-22)
 
 
 def _stf(slug, htmls):
-    if slug not in ("eignungstest-lehre-ch", "hegeruf-dach"):
+    if slug not in ("eignungstest-lehre-ch", "hegeruf-dach", "toleranzen-dach"):
         return htmls
     out = []
     for h in htmls:
