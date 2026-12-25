@@ -1769,6 +1769,12 @@ APPS_NEW.update({
   notif={'de': 'Das betrifft die Lernerinnerung bis zum Pr\u00fcfungstag (h\u00f6chstens einmal am Tag); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.',
          'nl': 'Dit gaat om de leerherinnering tot de examendag (hoogstens \u00e9\u00e9n per dag); het zijn lokale meldingen op je iPhone die je altijd kunt uitzetten in de instellingen van de app of in iOS.'}),
 })
+APPS_NEW.update({
+ 'muffelfleck-dach': dict(name={'de': 'Muffelfleck – Wild ansprechen'}, langs=['de'], updated='2026-12-25', data={
+  'de': ('Muffelfleck fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Bluetooth oder Gesundheitsdaten an und sendet keine Mitteilungen. Deine Tipps, dein Fortschritt, die Merkliste, Probe-Ergebnisse und deine Auswahl des Bundeslands bleiben auf deinem iPhone oder iPad. Wir betreiben keinen eigenen Server. Die Bilder und Lerntexte sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem Gerät liegen. Die App ist eine unabhängige Übungsapp, kein amtliches Angebot und nicht mit einer Behörde, einem Jagdverband oder einem Verlag verbunden.', 'Anblick angesehen, Antwort gegeben (richtig/falsch), Probe beendet, Kaufbildschirm angesehen, Kauf abgeschlossen, Bildschirmaufrufe', 'Deine Tipps, das gewählte Bundesland, das Tier eines Anblicks oder persönliche Daten'),
+  },
+  icloud={'de': 'Wenn iCloud auf deinem Gerät eingeschaltet ist, wird dein Fortschritt (Antworten, Merkliste, Probe-Ergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'}),
+})
 APPS.update(APPS_NEW)
 
 
