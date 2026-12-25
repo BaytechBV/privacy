@@ -1796,6 +1796,13 @@ APPS_NEW.update({
   'sv': 'Synkroniseringen använder Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst. Är iCloud avstängt stannar allt bara på din iPhone.'},
   notif={'sv': 'Det gäller påminnelsen på söndagar; det är lokala aviseringar på din iPhone som du kan stänga av när som helst i inställningarna. Appen är oberoende och inte kopplad till NKSE, Socialstyrelsen eller något lärosäte.'}),
 })
+APPS_NEW.update({
+ 'merkkiraja-fi': dict(name={'fi': 'Merkkiraja \u2013 ruotsin yo-koe'}, langs=['fi'], updated='2026-12-25', data={
+  'fi': ('Merkkiraja ei vaadi tili\u00e4 eik\u00e4 ker\u00e4\u00e4 nimi\u00e4, s\u00e4hk\u00f6postiosoitteita tai sijaintitietoja. Sovellus ei kysy lupaa kameraan, mikrofoniin, sijaintiin, kuviin, yhteystietoihin eik\u00e4 terveystietoihin. Tekstisi, vastauksesi, edistymisesi, koep\u00e4iv\u00e4m\u00e4\u00e4r\u00e4 ja asetukset tallentuvat laitteellesi ja, jos iCloud on p\u00e4\u00e4ll\u00e4, omaan iCloud-tilaasi. Meill\u00e4 ei ole omaa palvelinta. Teht\u00e4v\u00e4t, mallitekstit ja \u00e4\u00e4nitykset tulevat sovelluksen mukana. Widget n\u00e4ytt\u00e4\u00e4 vain koep\u00e4iv\u00e4n ja j\u00e4ljell\u00e4 olevat p\u00e4iv\u00e4t iPhonessasi. Ainoa valinnainen lupa on ilmoitus koep\u00e4iv\u00e4n muistutusta varten, ja sit\u00e4 pyydet\u00e4\u00e4n vasta, kun otat muistutuksen k\u00e4ytt\u00f6\u00f6n. Nimet\u00f6n k\u00e4ytt\u00f6tilasto (Firebase Analytics) voidaan kytke\u00e4 pois Asetuksista milloin tahansa; tiedot s\u00e4ilyv\u00e4t enint\u00e4\u00e4n 14 kuukautta. Ostot k\u00e4sittelee Apple. Sovellus on itsen\u00e4inen harjoitussovellus: se ei ole kokeen j\u00e4rjest\u00e4v\u00e4n tahon tuote eik\u00e4 lupaa arvosanaa.', 'teht\u00e4v\u00e4 avattu, harjoituskoe aloitettu ja p\u00e4\u00e4ttynyt (tulos vaihteluv\u00e4lin\u00e4), ostotarjous n\u00e4hty, osto', 'kirjoittamasi tekstit tai vastaukset'),
+  }, icloud={
+  'fi': 'Jos iCloud on p\u00e4\u00e4ll\u00e4, sovellus synkronoi tekstisi ja edistymisesi laitteidesi v\u00e4lill\u00e4 Apple-tilisi yksityisess\u00e4 iCloud-tilassa (CloudKit). Meill\u00e4 ei ole siihen p\u00e4\u00e4sy\u00e4. Ilman iCloudia sovellus toimii vain laitteellasi.'},
+  notif={'fi': 'Koep\u00e4iv\u00e4n muistutus on iPhonessasi ajastettu paikallinen ilmoitus, enint\u00e4\u00e4n kerran p\u00e4iv\u00e4ss\u00e4; meille ei l\u00e4hetet\u00e4 mit\u00e4\u00e4n. Voit kytke\u00e4 sen pois Asetuksista tai iOS:n asetuksista.'}),
+})
 APPS.update(APPS_NEW)
 
 
