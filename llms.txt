@@ -81,6 +81,7 @@ Full text with facts and FAQ per app: https://apps.baytech.nl/llms-full.txt
 - [Serveringsklar – Alcohol Test](https://apps.baytech.nl/en/serveringsklar-alcohol-test/): Serving licence exam practice
 - [Skoterklar – förarbevis skoter](https://apps.baytech.nl/sv/snoskoter-forarbevis-teori/): Teori för snöskoter på svenska
 - [Smørklar – XC ski wax guide](https://apps.baytech.nl/en/smoerklar-xc-ski-wax-guide/): Grip wax & glide for skiing
+- [Snirkel – läs gammal handstil](https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/): Släktforskning i kyrkböcker
 - [Sohbet: Social Skills Practice](https://apps.baytech.nl/en/sohbet-social-skills-practice/): Small talk & confidence coach
 - [Stirnāns – mednieku eksāmens](https://apps.baytech.nl/en-us/latvian-hunter-exam-prep/): Latvian hunter exam prep
 - [Stuurbrevet – Roerganger](https://apps.baytech.nl/nl/stuurbrevet-oefenen-roerganger/): Beperkt & algemeen, theorie

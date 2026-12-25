@@ -384,6 +384,11 @@
   "nb": "skismoring-langrenn",
   "sv": "vallaklar-vallaguide-langd"
  },
+ "snirkel-nordic": {
+  "da": "snirkel-laes-gotisk-skrift",
+  "nb": "snirkel-les-gotisk-skrift",
+  "sv": "snirkel-las-gammal-handstil"
+ },
  "snoskoter-nordic": {
   "fi": "skoterklar-moottorikelkka",
   "nb": "skoterklar-klasse-s",
