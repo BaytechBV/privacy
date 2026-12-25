@@ -1803,6 +1803,19 @@ APPS_NEW.update({
   'fi': 'Jos iCloud on p\u00e4\u00e4ll\u00e4, sovellus synkronoi tekstisi ja edistymisesi laitteidesi v\u00e4lill\u00e4 Apple-tilisi yksityisess\u00e4 iCloud-tilassa (CloudKit). Meill\u00e4 ei ole siihen p\u00e4\u00e4sy\u00e4. Ilman iCloudia sovellus toimii vain laitteellasi.'},
   notif={'fi': 'Koep\u00e4iv\u00e4n muistutus on iPhonessasi ajastettu paikallinen ilmoitus, enint\u00e4\u00e4n kerran p\u00e4iv\u00e4ss\u00e4; meille ei l\u00e4hetet\u00e4 mit\u00e4\u00e4n. Voit kytke\u00e4 sen pois Asetuksista tai iOS:n asetuksista.'}),
 })
+APPS_NEW.update({
+ 'stubenkater-nordic': dict(name={'da': 'Stubenkater \u2013 tysk grammatik', 'sv': 'Stubenkater \u2013 tysk grammatik', 'nb': 'Stubenkater \u2013 tysk grammatikk'}, langs=['da', 'sv', 'nb'], updated='2026-12-25', data={
+  'da': ('Stubenkater kræver ingen konto og samler ikke dine svar. Dine svar, din fremgang, dine fejl og dine indstillinger gemmes på din iPhone eller iPad og, hvis du selv vil, i din egen iCloud. Vi har ingen server og ingen adgang til dem. Appen spørger ikke om kamera, mikrofon, placering, billeder, kontakter, sundhed eller notifikationer. Alle øvelser og stemmen (tysk tekst-til-tale på enheden) følger med appen, og den virker uden internet. Appen er et selvstændigt øveværktøj og ikke knyttet til skoler, forlag eller eksamensorganer.', 'øvelse besvaret, første rum åbnet, købstilbud vist, køb', 'dine svar, sætninger eller endelser'),
+  'sv': ('Stubenkater kräver inget konto och samlar inte in dina svar. Dina svar, dina framsteg, dina fel och dina inställningar sparas på din iPhone eller iPad och, om du själv vill, i ditt eget iCloud. Vi har ingen server och ingen åtkomst till dem. Appen frågar inte efter kamera, mikrofon, plats, bilder, kontakter, hälsa eller aviseringar. Alla övningar och rösten (tyskt tal på enheten) följer med appen, och den fungerar utan internet. Appen är ett självständigt övningsverktyg och inte knuten till skolor, förlag eller provorgan.', 'övning besvarad, första rummet öppnat, köperbjudande visat, köp', 'dina svar, meningar eller ändelser'),
+  'nb': ('Stubenkater krever ingen konto og samler ikke inn svarene dine. Svarene, fremgangen, feilene og innstillingene dine lagres på iPhonen eller iPaden din og, hvis du selv vil, i din egen iCloud. Vi har ingen server og ingen tilgang til dem. Appen spør ikke om kamera, mikrofon, posisjon, bilder, kontakter, helse eller varsler. Alle øvelser og stemmen (tysk tekst-til-tale på enheten) følger med appen, og den virker uten internett. Appen er et selvstendig øvingsverktøy og ikke knyttet til skoler, forlag eller eksamensorganer.', 'øvelse besvart, første rom åpnet, kjøpstilbud vist, kjøp', 'svarene dine, setninger eller endelser'),
+  }, icloud={
+  'da': 'Hvis du slår iCloud til i Indstillinger, synkroniserer appen din fremgang mellem dine enheder i den private iCloud-database (CloudKit) på din egen Apple-konto. Vi har ingen adgang. Uden iCloud bliver alt kun på enheden. Ændringen gælder fra næste åbning af appen.',
+  'sv': 'Om du slår på iCloud i Inställningar synkroniserar appen dina framsteg mellan dina enheter i den privata iCloud-databasen (CloudKit) på ditt eget Apple-konto. Vi har ingen åtkomst. Utan iCloud stannar allt på enheten. Ändringen gäller från nästa öppning av appen.',
+  'nb': 'Hvis du slår på iCloud i Innstillinger, synkroniserer appen fremgangen din mellom enhetene dine i den private iCloud-databasen (CloudKit) på din egen Apple-konto. Vi har ingen tilgang. Uten iCloud blir alt på enheten. Endringen gjelder fra neste åpning av appen.'},
+  sum_t={'da': '{name} har ingen konto og ingen server hos os. Det, du indtaster, bliver på din enhed. Anonym brugsstatistik er slået fra, indtil du selv tænder den.',
+         'sv': '{name} har inget konto och ingen server hos oss. Det du skriver stannar på din enhet. Anonym användningsstatistik är avstängd tills du själv slår på den.',
+         'nb': '{name} har ingen konto og ingen server hos oss. Det du skriver, blir på enheten din. Anonym bruksstatistikk er av til du selv slår den på.'}),
+})
 APPS.update(APPS_NEW)
 
 
@@ -2049,6 +2062,36 @@ def _els(slug, htmls):
     return out
 
 
+KSU_POST = [
+ ("Vi bruger Google Analytics for Firebase", "Kun hvis du selv slår den til (den er slået fra fra start), bruger vi Google Analytics for Firebase"),
+ ("Vi använder Google Analytics for Firebase", "Bara om du själv slår på den (den är avstängd från start) använder vi Google Analytics for Firebase"),
+ ("Vi bruker Google Analytics for Firebase", "Bare hvis du selv slår den på (den er av fra start) bruker vi Google Analytics for Firebase"),
+ ("Slå fra i appen: Indstillinger › Send brugsstatistik.", "Slå fra igen: Indstillinger › Del anonym brugsstatistik."),
+ ("Stäng av i appen: Inställningar › Skicka användningsstatistik.", "Stäng av igen: Inställningar › Dela anonym användningsstatistik."),
+ ("Slå av i appen: Innstillinger › Send bruksstatistikk.", "Slå av igjen: Innstillinger › Del anonym bruksstatistikk."),
+ ("Du kan når som helst gøre indsigelse mod brugsstatistikken ved at slå den fra (GDPR art. 21).", "Du kan når som helst tilbagekalde samtykket til brugsstatistik ved at slå den fra (GDPR art. 7, stk. 3)."),
+ ("Indstillinger › Send brugsstatistik.", "Indstillinger › Del anonym brugsstatistik (den er slået fra fra start)."),
+ ("Inställningar › Skicka användningsstatistik.", "Inställningar › Dela anonym användningsstatistik (avstängd från start)."),
+ ("Innstillinger › Send bruksstatistikk.", "Innstillinger › Del anonym bruksstatistikk (av fra start)."),
+ ("Retsgrundlag: vores legitime interesse i at forbedre appen (GDPR art. 6, stk. 1, litra f)", "Retsgrundlag: dit samtykke (GDPR art. 6, stk. 1, litra a)"),
+ ("Rättslig grund: vårt berättigade intresse av att förbättra appen (art. 6.1 f GDPR)", "Rättslig grund: ditt samtycke (art. 6.1 a GDPR)"),
+ ("Rettslig grunnlag: vår berettigede interesse i å forbedre appen (GDPR art. 6 nr. 1 f)", "Rettslig grunnlag: ditt samtykke (GDPR art. 6 nr. 1 a)"),
+ ("Du kan när som helst invända mot användningsstatistiken genom att stänga av den (art. 21 GDPR).", "Du kan när som helst återkalla ditt samtycke till användningsstatistik genom att stänga av den (art. 7.3 GDPR)."),
+ ("Du kan når som helst protestere mot bruksstatistikken ved å slå den av (GDPR art. 21).", "Du kan når som helst trekke tilbake samtykket til bruksstatistikk ved å slå den av (GDPR art. 7 nr. 3)."),
+]
+
+
+def _ksu(slug, htmls):
+    if slug != "stubenkater-nordic":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in KSU_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
+
+
 BCT_POST = [("Puoi opporti in qualsiasi momento alle statistiche d'uso disattivandole (art. 21 GDPR).", "Puoi ritirare il consenso in qualsiasi momento spegnendo le statistiche."),
             ("«Ripristina acquisti»", "«Ripristina gli acquisti»"),
             ("Impostazioni › Invia statistiche d'uso.", "Sono spente all'inizio. Le spegni in Impostazioni › Statistiche anonime › No."),
@@ -2112,6 +2155,7 @@ for slug, a in APPS.items():
     secs, sups = _vkf(slug, secs), _vkf(slug, sups)
     secs, sups = _els(slug, secs), _els(slug, sups)
     secs, sups = _bct(slug, secs), _bct(slug, sups)
+    secs, sups = _ksu(slug, secs), _ksu(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
