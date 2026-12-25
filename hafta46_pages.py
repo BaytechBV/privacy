@@ -1840,6 +1840,11 @@ APPS_NEW.update({
   'sv': (EXAM['sv'][0] + ' Det gäller även dina försök på svetsfogarna (läge för sökaren och nålen, avvikelse i millimeter) och listan med det du förväxlat. Nahtecho ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, aviseringar eller hälsodata och har inget konto.', 'fog öppnad, nål satt, fråga besvarad, prov startat och avslutat, med resultatet som intervall', 'fråge- eller svarstexter'),
   'pl': (EXAM['pl'][0] + ' Dotyczy to także Twoich prób na spoinach (położenie głowicy i igły, odchylenie w milimetrach) oraz listy pomyłek „Jeszcze raz”. Nahtecho nie prosi o dostęp do aparatu, mikrofonu, lokalizacji, zdjęć, kontaktów, powiadomień ani danych zdrowotnych i nie ma konta.', 'spoina otwarta, igła ustawiona, odpowiedź na pytanie, rozpoczęcie i zakończenie egzaminu próbnego z wynikiem jako przedziałem', 'treści pytań ani odpowiedzi')}),
 })
+APPS_NEW.update({
+ 'baumfaellung-dach': dict(name={'de': 'Kerbdach – Baum fällen'}, langs=['de'], updated='2026-12-25', data={
+  'de': ('Deine Antworten, dein Fortschritt, deine Fehlerliste, deine Pläne und deine Einstellungen werden nur auf deinem iPhone oder iPad gespeichert. Wir betreiben keinen eigenen Server und haben kein Konto; wir können nichts davon sehen. Alle Baumlagen, Fälle, Stockbilder und Baumarten sind in der App enthalten und funktionieren ohne Internet. Kerbdach fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Den Plan als PDF erzeugt die App auf deinem Gerät; er wird nur geteilt, wenn du ihn selbst über das iOS-Menü weitergibst. Die App ist ein Lern- und Übungsmittel, unabhängig und nicht mit einer Behörde, einem Verband oder einem Hersteller verbunden.', 'Bildschirm geöffnet, Fall gelöst oder verworfen, Stopp-Karte angesehen, Kaufangebot gesehen', 'Baumlagen, Pläne, Maße oder andere Texte, die du eingibst'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
