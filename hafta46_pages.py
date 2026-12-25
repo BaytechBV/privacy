@@ -1872,6 +1872,12 @@ APPS_NEW.update({
   },
   notif={'sv': 'Påminnelsen är en lokal avisering som schemaläggs på din iPhone; inget skickas till oss. Du kan stänga av den i Inställningar eller i iOS.', 'fi': 'Muistutus on iPhonessasi ajastettu paikallinen ilmoitus; meille ei lähetetä mitään. Voit kytkeä sen pois Asetuksissa tai iOS:n asetuksista.'}),
 })
+APPS_NEW.update({
+ 'becherzelle-eu': dict(name={'de': 'Becherzelle – Histologie üben', 'sv': 'Becherzelle – träna histologi'}, langs=['de', 'sv'], updated='2026-12-25', data={
+  'de': ('Becherzelle braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Dein Fortschritt, deine Markierungen und deine Einstellungen liegen nur auf deinem iPhone oder iPad. Wir betreiben keinen eigenen Server. Die Präparate gehören zur App und funktionieren ohne Internet. Die Mikroskopbilder stammen aus dem Human Protein Atlas und von BCC; die Quellen stehen in der App. Becherzelle ist ein unabhängiges Lernwerkzeug, kein Medizinprodukt und nicht mit einer Hochschule, einem Verband oder einem Verlag verbunden.', 'Präparat geöffnet, Antwort gewählt, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Antworten, Notizen oder persönliche Daten'),
+  'sv': ('Becherzelle kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, bilder, kontakter, aviseringar eller hälsodata. Dina framsteg, markeringar och inställningar finns bara på din iPhone eller iPad. Vi driver ingen egen server. Preparaten följer med appen och fungerar utan internet. Mikroskopbilderna kommer från Human Protein Atlas och BCC; källorna anges i appen. Becherzelle är ett oberoende studieverktyg, inte en medicinteknisk produkt, och har ingen koppling till något lärosäte, någon organisation eller något förlag.', 'preparat öppnat, svar valt, köpskärm visad, skärmvisningar', 'dina svar, anteckningar eller personuppgifter')},
+  ),
+})
 APPS.update(APPS_NEW)
 
 
