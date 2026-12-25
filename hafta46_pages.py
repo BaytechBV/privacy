@@ -1789,6 +1789,13 @@ APPS_NEW.update({
   'de': 'Die Synchronisierung nutzt Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung (standardmäßig 18:30); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst. Die App ist unabhängig und nicht mit einer Behörde oder einem Verlag verbunden.'}),
 })
+APPS_NEW.update({
+ 'nkse-se': dict(name={'sv': 'Rondblad – NKSE sjuksköterska'}, langs=['sv'], updated='2026-12-25', data={
+  'sv': ('Rondblad har inget konto och ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter eller hälsodata. Fallen, frågorna och facit finns färdiga i appen och fungerar utan nätverk. Dina svar, din rättning, dina markeringar, ditt provdatum och dina inställningar sparas på din iPhone och, om iCloud är på, i ditt eget iCloud-konto. Vi kan inte se dem. Påminnelsen på söndagar är frivillig. Köp hanteras av Apple.', 'skärm öppnad, fall påbörjat och avslutat, köpskärm visad', 'dina svar, dina rader, dina markeringar eller text som du skriver'),
+  }, icloud={
+  'sv': 'Synkroniseringen använder Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst. Är iCloud avstängt stannar allt bara på din iPhone.'},
+  notif={'sv': 'Det gäller påminnelsen på söndagar; det är lokala aviseringar på din iPhone som du kan stänga av när som helst i inställningarna. Appen är oberoende och inte kopplad till NKSE, Socialstyrelsen eller något lärosäte.'}),
+})
 APPS.update(APPS_NEW)
 
 
