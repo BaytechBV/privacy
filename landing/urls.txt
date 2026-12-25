@@ -35,6 +35,7 @@ https://apps.baytech.nl/da/oenskeseddel-julegaver/
 https://apps.baytech.nl/da/opskrifter-gem-madplan/
 https://apps.baytech.nl/da/riseplan-surdej-broed/
 https://apps.baytech.nl/da/saunagus-dufte-gusplan/
+https://apps.baytech.nl/da/snirkel-laes-gotisk-skrift/
 https://apps.baytech.nl/da/sohbet-social-traening/
 https://apps.baytech.nl/da/src-klar-vhf-certifikat/
 https://apps.baytech.nl/da/taale-histamin-fruktose/
@@ -283,6 +284,7 @@ https://apps.baytech.nl/nb/riseplan-surdeig-broed/
 https://apps.baytech.nl/nb/serveringsklar-alkoholloven/
 https://apps.baytech.nl/nb/skismoring-langrenn/
 https://apps.baytech.nl/nb/skoterklar-klasse-s/
+https://apps.baytech.nl/nb/snirkel-les-gotisk-skrift/
 https://apps.baytech.nl/nb/sohbet-sosial-trening/
 https://apps.baytech.nl/nb/src-klar-vhf-sertifikat/
 https://apps.baytech.nl/nb/statsborgerproven-oving/
@@ -384,6 +386,7 @@ https://apps.baytech.nl/sv/recept-spara-veckomeny/
 https://apps.baytech.nl/sv/riseplan-surdeg-brod/
 https://apps.baytech.nl/sv/serveringsklar-alkohollagen/
 https://apps.baytech.nl/sv/slapklar-be-teori/
+https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/
 https://apps.baytech.nl/sv/snoskoter-forarbevis-teori/
 https://apps.baytech.nl/sv/sohbet-social-traning/
 https://apps.baytech.nl/sv/src-provet-ova/

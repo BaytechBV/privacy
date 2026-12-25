@@ -802,6 +802,14 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/da/saunagus-dufte-gusplan/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/da/snirkel-laes-gotisk-skrift/</loc>
+  <lastmod>2026-12-25</lastmod>
+  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/snirkel-laes-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/snirkel-les-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/da/sohbet-social-traening/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/sohbet/"/>
@@ -4926,6 +4934,14 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/snoskoter-forarbevis-teori/"/>
 </url>
 <url>
+  <loc>https://apps.baytech.nl/nb/snirkel-les-gotisk-skrift/</loc>
+  <lastmod>2026-12-25</lastmod>
+  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/snirkel-laes-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/snirkel-les-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
+</url>
+<url>
   <loc>https://apps.baytech.nl/nb/sohbet-sosial-trening/</loc>
   <lastmod>2026-11-22</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://apps.baytech.nl/ar/sohbet/"/>
@@ -6646,6 +6662,14 @@
   <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/trailerklar-hengervekt/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/slapklar-be-teori/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/fi/be-kortti-teoriakoe/"/>
+</url>
+<url>
+  <loc>https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/</loc>
+  <lastmod>2026-12-25</lastmod>
+  <xhtml:link rel="alternate" hreflang="da" href="https://apps.baytech.nl/da/snirkel-laes-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="nb" href="https://apps.baytech.nl/nb/snirkel-les-gotisk-skrift/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.baytech.nl/sv/snirkel-las-gammal-handstil/"/>
 </url>
 <url>
   <loc>https://apps.baytech.nl/sv/snoskoter-forarbevis-teori/</loc>

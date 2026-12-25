@@ -3554,6 +3554,53 @@
   "rating": 0,
   "ratings": 0
  },
+ "snirkel-nordic": {
+  "country": "se",
+  "currency": "",
+  "genre": "",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/41/b3/7741b339-4b3b-ce4a-2a5e-f4aed0acf2bf/AppIcon60x60@2x.png/{w}x{h}bb.{f}",
+  "id": "6851418611",
+  "locales": {
+   "da": {
+    "description": "Betal én gang – intet abonnement. Snirkel lærer dig at læse gotisk skrift i kirkebøger. Du klipper de bogstaver ud af en række, du genkender, og de bygger skriverens alfabet op. Når du går i stå på et ord, ser du det samme bogstav hos samme skriver ved siden af hinanden.\n\n• Skriverens alfabet: klip et bogstav ud af rækken, så lander det i sin rude. Hver skriver får sit eget alfabet\n• Bogstavnøglen: tryk på det ord, du sidder fast i, så stilles de bogstaver op, du allerede har klippet ud\n• Tæl toppene: fire toppe kan være im, mi, cm, mc, ee, nn og flere. Tæl dem og se, hvordan mulighederne bliver færre\n• Ens bogstaver: 24 sæt, for eksempel e og n eller f og h, med det der adskiller dem\n• Ord, forkortelser og helligdage: 400 ord fra kirkebøger og 44 forkortelser og kirkelige dage, for eksempel »Dom. 3 p. Trin.« med tolkning\n• Øvelsesrækker: 80 rækker om dåb, vielse, død og flytning, i tolv hænder fra pæn til hurtig. Personerne er opdigtede\n• Dit eget foto: vælg et billede af din slægts kirkebog, klip et ord ud, du kender, og byg den skrivers alfabet. Billedet sendes ikke til os eller til nogen læsetjeneste\n• Udskriv skriverens alfabet som PDF\n• Uden konto og uden internet; lys og mørk visning\n\nPrøv først: 36 ord, 6 rækker, 2 sæt ens bogstaver, 4 forkortelser, én hånd og én egen skriver. Alt åbnes med ét engangskøb: 400 ord, 80 rækker, 24 sæt, 44 forkortelser, tolv hænder og så mange egne skrivere, du vil. Svenske og norske rækker er med. Intet abonnement, ingen reklamer; Familiedeling.\n\nAppen læser ikke dit billede for dig og gætter ikke. Øvelsesrækkerne er skrevet efter kirkebøgernes mønster og er ikke afskrifter fra rigtige bøger. Uafhængig app uden tilknytning til arkiver eller myndigheder; alt indhold er skrevet af os.\n\nBrugsvilkår (Apples standardaftale): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatliv: https://apps.baytech.nl/snirkel-nordic/",
+    "name": "Snirkel – læs gotisk skrift",
+    "promo": "Klip de bogstaver ud, du genkender i rækken, og byg skriverens alfabet. Så læser du resten selv.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/MTFLAy5S8wizDBtAvn5hdg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/HcrGAN_RCq7fNU6n1sX_WA/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/ZqD19fZHF9mx6SqSf2TV6g/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Slægtsforskning i kirkebøger"
+   },
+   "no": {
+    "description": "Betal én gang – ikke noe abonnement. Snirkel lærer deg å lese gotisk skrift i kirkebøker. Du klipper ut bokstavene du kjenner igjen fra en linje, og de bygger opp skriverens alfabet. Når du står fast på et ord, ser du den samme bokstaven hos samme skriver side om side.\n\n• Skriverens alfabet: klipp en bokstav ut av linjen, så havner den i sin rute. Hver skriver får sitt eget alfabet\n• Bokstavnøkkelen: trykk på ordet du står fast i, så stilles bokstavene du allerede har klippet ut opp under hverandre\n• Tell toppene: fire topper kan være im, mi, cm, mc, ee, nn og flere. Tell dem og se hvordan mulighetene blir færre\n• Like bokstaver: 24 sett, for eksempel e og n eller f og h, med det som skiller dem\n• Ord, forkortelser og helligdager: 400 ord fra kirkebøker og 44 forkortelser og kirkelige dager, for eksempel «Dom. 2 p. Epiph.» med tolkning\n• Øvingslinjer: 80 linjer om dåp, vielse, død og flytting, i tolv hender fra pen til rask. Personene er diktet opp\n• Ditt eget foto: velg et bilde av slektens kirkebok, klipp ut et ord du kan, og bygg den skriverens alfabet. Bildet sendes ikke til oss eller til noen lesetjeneste\n• Skriv ut skriverens alfabet som PDF\n• Uten konto og uten nett; lys og mørk visning\n\nPrøv først: 36 ord, 6 linjer, 2 sett like bokstaver, 4 forkortelser, én hånd og én egen skriver. Alt åpnes med ett engangskjøp: 400 ord, 80 linjer, 24 sett, 44 forkortelser, tolv hender og så mange egne skrivere du vil. Svenske og danske linjer er med. Ikke noe abonnement, ingen reklame; Familiedeling.\n\nAppen leser ikke bildet ditt for deg og gjetter ikke. Øvingslinjene er skrevet etter kirkebøkenes mønster og er ikke avskrifter fra virkelige bøker. Uavhengig app uten tilknytning til arkiver eller myndigheter; alt innhold er skrevet av oss.\n\nBruksvilkår (Apples standardavtale): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvern: https://apps.baytech.nl/snirkel-nordic/",
+    "name": "Snirkel – les gotisk skrift",
+    "promo": "Klipp ut bokstavene du kjenner igjen i linjen, og bygg skriverens alfabet. Så leser du resten selv.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/CCTFkzqzJR5vyRVn5OlJcQ/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/E62v0ZVVRtE7Z27XKYwdMw/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/dFHfAdGyC3odvNgURqNgjw/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Slektsforskning i kirkebøker"
+   },
+   "sv": {
+    "description": "Betala en gång – inget abonnemang. Snirkel lär dig läsa gammal handstil i kyrkböcker. Du klipper ut bokstäverna du känner igen ur en rad, och de bygger upp skrivarens alfabet. När du fastnar på ett ord ser du samma bokstav hos samma skrivare, bredvid varandra.\n\n• Skrivarens alfabet: klipp ut en bokstav ur raden, så hamnar den i sin ruta. Varje skrivare får ett eget alfabet\n• Bokstavsnyckeln: tryck på ordet du fastnat på, så ställs de bokstäver du redan klippt ut upp under varandra\n• Räkna topparna: fyra toppar kan vara im, mi, cm, mc, ee, nn och fler. Räkna dem och se hur möjligheterna blir färre\n• Lika bokstäver: 24 par, till exempel e och n eller f och h, med vad som skiljer dem åt\n• Ord, förkortningar och helgdagar: 400 ord ur kyrkböcker och 44 förkortningar och kyrkliga dagar, till exempel ”Dom. 3 p. Trin.” med tolkning\n• Övningsrader: 80 rader om dop, vigsel, död och flytt, i tolv händer från prydlig till snabb. Personerna är påhittade\n• Ditt eget foto: välj en bild på din släkts kyrkbok, klipp ut ett ord du kan och bygg den skrivarens alfabet. Bilden skickas inte till oss eller till någon lästjänst\n• Skriv ut skrivarens alfabet som PDF\n• Utan konto, utan internet; ljust och mörkt läge\n\nProva först: 36 ord, 6 rader, 2 par lika bokstäver, 4 förkortningar, en hand och en egen skrivare. Allt öppnas med ett engångsköp: 400 ord, 80 rader, 24 par, 44 förkortningar, tolv händer och så många egna skrivare du vill. Danska och norska rader ingår. Inget abonnemang, ingen reklam; Familjedelning.\n\nAppen läser inte din bild åt dig och gissar inte. Övningsraderna är skrivna efter kyrkböckernas mönster, inte avskrifter ur riktiga böcker. Oberoende app utan koppling till arkiv eller myndigheter; allt innehåll är skrivet av oss.\n\nAnvändarvillkor (Apples standardavtal): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritet: https://apps.baytech.nl/snirkel-nordic/",
+    "name": "Snirkel – läs gammal handstil",
+    "promo": "Klipp ut bokstäverna du känner igen i raden och bygg skrivarens alfabet. Sedan läser du resten själv.",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/9xnDl6jFYaAR9BS7ZzKdxw/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/1HYfkKZTvtIoenyVtHN7qg/{w}x{h}bb.{f}",
+     "https://is1-ssl.mzstatic.com/image/thumb/OYp6RO3BKIn3AHQx_b1Asw/{w}x{h}bb.{f}"
+    ],
+    "subtitle": "Släktforskning i kyrkböcker"
+   }
+  },
+  "price": 0,
+  "primary": "sv",
+  "rating": 0,
+  "ratings": 0,
+  "version": "1.0.0"
+ },
  "snoskoter-nordic": {
   "country": "se",
   "currency": "SEK",
