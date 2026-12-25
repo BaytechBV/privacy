@@ -1848,6 +1848,11 @@ APPS_NEW.update({
   'sv': ('Din historik, dina fynd och dina inställningar sparas bara på din iPhone (inget konto, ingen iCloud-synkronisering). Vi kan inte se dem. Övningarna med hår, tecken och flyktbilder ingår i appen och fungerar utan internet; appen ställer ingen diagnos utifrån foton och ber inte om kamera, mikrofon, plats eller kontakter. Widgeten och Live Activity (väntetidstimern) visar det senast övade kortet och timern via en appgrupp på din enhet; inget innehåll överförs. Aviseringar (när väntetiden är slut) är frivilliga, lokala och efterfrågas först när funktionen används.', 'skärm öppnad, knapp tryckt (bara dess id)', 'dina svar, anteckningar eller fynd')
   }, notif={'de': 'Das betrifft das Ende der Wartezeit nach dem Schuss; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst. Die App ist unabhängig, ersetzt keine Jagdausbildung und keine Beratung durch Nachsucheführer oder Behörden.', 'sv': 'Det gäller slutet på väntetiden efter skottet; det är lokala aviseringar på din iPhone som du kan stänga av när som helst i inställningarna. Appen är oberoende, ersätter ingen jaktutbildning och ingen rådgivning från eftershållare eller myndigheter.'}),
 })
+APPS_NEW.update({
+ 'palpation-dach': dict(name={'de': 'Fingerbeere – Palpation'}, langs=['de'], updated='2026-12-25', data={
+  'de': ('Fingerbeere fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Die Übungen, deine Abweichungen und dein Fortschritt bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Strukturen, Wege und Aufgaben sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die Sprachausgabe im Modus „Am Partner“ läuft auf dem Gerät. Die App ist ein unabhängiges Lernwerkzeug, kein Medizinprodukt und nicht mit einer Schule, einem Verband oder einem Verlag verbunden.', 'Übung gestartet, Struktur gefunden, Weg geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Abweichungen, Notizen oder persönliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
