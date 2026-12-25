@@ -1816,6 +1816,11 @@ APPS_NEW.update({
          'sv': '{name} har inget konto och ingen server hos oss. Det du skriver stannar på din enhet. Anonym användningsstatistik är avstängd tills du själv slår på den.',
          'nb': '{name} har ingen konto og ingen server hos oss. Det du skriver, blir på enheten din. Anonym bruksstatistikk er av til du selv slår den på.'}),
 })
+APPS_NEW.update({
+ 'ptaki-drapiezne-cee': dict(name={'pl': 'Krążlot – ptaki drapieżne', 'cs': 'Krążlot – dravci v letu'}, langs=['pl', 'cs'], updated='2026-12-25', data={
+  'pl': ('Krążlot nie prosi o dostęp do aparatu, mikrofonu, lokalizacji, zdjęć, kontaktów ani danych zdrowotnych i nie wysyła powiadomień. Twoje odpowiedzi, postępy, lista pomyłek i ustawienia są zapisywane wyłącznie na Twoim iPhonie lub iPadzie. Nie mamy do nich dostępu. Sylwetki, opisy gatunków i pary podobnych gatunków są częścią aplikacji; nic nie jest pobierane z sieci. Widżet pokazuje sylwetkę dnia z danych zapisanych na urządzeniu.', 'odpowiedź w ćwiczeniu, ukończenie serii, wyświetlenie oferty zakupu', 'Twoich odpowiedzi, listy pomyłek ani wyników'),
+  'cs': ('Krążlot nežádá o přístup k fotoaparátu, mikrofonu, poloze, fotkám, kontaktům ani zdraví a neposílá oznámení. Tvé odpovědi, postup, seznam chyb a nastavení zůstávají jen v tvém iPhonu nebo iPadu. Nemáme k nim přístup. Siluety, popisy druhů a dvojice podobných druhů jsou součástí aplikace; nic se nestahuje ze sítě. Widget ukazuje siluetu dne z dat uložených v zařízení.', 'odpověď v procvičování, dokončení série, zobrazení nabídky nákupu', 'tvých odpovědí, seznamu chyb ani výsledků')}),
+})
 APPS.update(APPS_NEW)
 
 
