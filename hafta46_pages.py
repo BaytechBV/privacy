@@ -1782,6 +1782,13 @@ APPS_NEW.update({
   'sv': 'Synkroniseringen använder Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst. Är iCloud avstängt stannar allt bara på din iPhone.'},
   notif={'de': 'Das betrifft den Countdown zu deinem Wettkampf; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst. Die App ist unabhängig und nicht mit einem Reitsportverband verbunden.', 'sv': 'Det gäller nedräkningen till din tävling; det är lokala aviseringar på din iPhone som du kan stänga av när som helst i inställningarna. Appen är oberoende och inte kopplad till något ridsportförbund.'}),
 })
+APPS_NEW.update({
+ 'satzbogen-dach': dict(name={'de': 'Satzbogen – Kommas üben'}, langs=['de'], updated='2026-12-25', data={
+  'de': ('Deine Antworten, Fehlerliste, Merkliste, Fortschritt und Einstellungen werden auf deinem iPhone gespeichert und, wenn iCloud eingeschaltet ist, über deine eigene iCloud synchronisiert. Wir können sie nicht sehen. Alle Sätze, Texte und Regeln sind in der App enthalten und funktionieren ohne Internet. Die tägliche Erinnerung (Satz des Tages) ist freiwillig und wird erst am zweiten Tag angefragt; Kamera, Mikrofon, Standort und Kontakte werden nicht angefragt.', 'Bildschirm geöffnet, Übung gemacht und beendet, Kaufangebot gesehen', 'deine Sätze, Antworten, Fehlerliste, Merkliste oder Texte, die du eingibst'),
+  }, icloud={
+  'de': 'Die Synchronisierung nutzt Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf deinem iPhone.'},
+  notif={'de': 'Das betrifft die tägliche Erinnerung (standardmäßig 18:30); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst. Die App ist unabhängig und nicht mit einer Behörde oder einem Verlag verbunden.'}),
+})
 APPS.update(APPS_NEW)
 
 
