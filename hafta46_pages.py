@@ -1775,6 +1775,15 @@ APPS_NEW.update({
   },
   icloud={'de': 'Wenn iCloud auf deinem Gerät eingeschaltet ist, wird dein Fortschritt (Antworten, Merkliste, Probe-Ergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'}),
 })
+APPS_NEW.update({
+ 'sandspur-eu': dict(name={'de': 'Sandspur – Dressuraufgaben', 'sv': 'Sandspur – dressyrprogram'}, langs=['de', 'sv'], updated='2026-12-25', data={
+  'de': ('Deine Aufgabenblätter, Notizen, Wettkampftermine, Fortschritt und Einstellungen werden auf deinem iPhone gespeichert und, wenn iCloud eingeschaltet ist, über deine eigene iCloud synchronisiert. Wir können sie nicht sehen. Zum Einscannen eines Aufgabenblatts fragt Sandspur den Kamerazugriff an; das Foto wird auf deinem Gerät mit Apples Texterkennung gelesen und verlässt dein iPhone nicht. Die Vorlesefunktion nutzt die Sprachausgabe deines iPhones. Die Aufgaben und Programme sind in der App enthalten und funktionieren ohne Internet. Mitteilungen (der Countdown zu deinem Wettkampf) sind freiwillig und werden erst bei der jeweiligen Funktion angefragt; Mikrofon, Standort und Kontakte werden nicht angefragt.', 'Bildschirm geöffnet, Aufgabe geübt und beendet, Aufgabenblatt eingescannt oder angelegt (ohne Inhalt), Kaufangebot gesehen', 'Bilder oder Texte deiner Aufgabenblätter, Notizen oder Wettkampftermine'),
+  'sv': ('Dina programblad, anteckningar, tävlingsdatum, framsteg och inställningar sparas på din iPhone och, om iCloud är på, synkas via ditt eget iCloud. Vi kan inte se dem. För att skanna ett programblad ber Sandspur om kameraåtkomst; fotot läses på din enhet med Apples textigenkänning och lämnar inte din iPhone. Uppläsningen använder iPhonens egen talsyntes. Programmen och övningarna ingår i appen och fungerar utan internet. Aviseringar (nedräkningen till din tävling) är frivilliga och efterfrågas först när funktionen används; mikrofon, plats och kontakter efterfrågas inte.', 'skärm öppnad, övning gjord och avslutad, programblad skannat eller skapat (utan innehåll), köperbjudande visat', 'bilder eller texter från dina programblad, anteckningar eller tävlingsdatum')
+  }, icloud={
+  'de': 'Die Synchronisierung nutzt Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf deinem iPhone.',
+  'sv': 'Synkroniseringen använder Apples iCloud (CloudKit, privat databas) i ditt eget iCloud-konto. Vi har ingen åtkomst. Är iCloud avstängt stannar allt bara på din iPhone.'},
+  notif={'de': 'Das betrifft den Countdown zu deinem Wettkampf; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst. Die App ist unabhängig und nicht mit einem Reitsportverband verbunden.', 'sv': 'Det gäller nedräkningen till din tävling; det är lokala aviseringar på din iPhone som du kan stänga av när som helst i inställningarna. Appen är oberoende och inte kopplad till något ridsportförbund.'}),
+})
 APPS.update(APPS_NEW)
 
 
