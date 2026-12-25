@@ -1497,12 +1497,12 @@ APPS_NEW.update({
 APPS_NEW.update({
  'terza-media-it': dict(name={'it': 'Terza Media \u2013 Bella Copia'}, langs=['it'], updated='2026-12-25', data={
   'it': ('Terza Media non richiede un account e non raccoglie nomi né e-mail. I tuoi fogli (problemi, brutta e bella copia, note), i risultati delle simulazioni, la data dell\u2019esame e le impostazioni restano sul tuo iPhone; noi non possiamo vederli. L\u2019app non usa fotocamera, microfono, posizione, foto, contatti né dati di Salute. Gli ascolti sono letti dalla voce di sistema del tuo iPhone, sul dispositivo.',
-         'primo avvio completato, passo scritto, copia in bella, consegna del foglio (con il solo numero di note), prova di aprile consegnata, busta aperta, filo completato, lettera di sblocco mostrata o chiusa, acquisto',
+         'primo avvio completato, passo scritto, copia in bella, consegna del foglio (con il solo numero di note), rilettura di un testo con i criteri (con il solo numero di «Sì»), tocco su un\u2019altra nostra app (con il suo identificativo), prova di aprile consegnata, busta aperta, filo completato, lettera di sblocco mostrata o chiusa, acquisto',
          'testi dei fogli, risposte scritte, note o nomi'),
   },
   sum_t={'it': '{name} non ha account né un nostro server. Ciò che inserisci resta sul tuo iPhone. Le statistiche anonime sono spente finché non le attivi in Impostazioni.'},
   stats_t={'it': 'Le statistiche d\u2019uso sono <b>spente</b> quando installi l\u2019app: partono solo se scegli «Sì» in Impostazioni › Statistiche anonime (l\u2019app è pensata anche per ragazzi di 13–14 anni: attivale con un genitore). Se le attivi, usiamo Google Analytics for Firebase (senza identificatore pubblicitario e senza personalizzazione degli annunci), fornito da Google Ireland Ltd. Raccoglie: un ID di installazione casuale creato dall\u2019app, quali schermate e pulsanti vengono usati e i passaggi nell\u2019app (per esempio {funnel}), il prodotto e il prezzo di un acquisto, la posizione approssimativa (paese/regione) che Google ricava dall\u2019indirizzo IP e dati tecnici di installazione (Firebase Installations). Gli eventi non contengono mai {never} né altro testo che inserisci. I dati non sono collegati a te e non sono usati per tracciamento o pubblicità; Google li tratta per nostro conto e li conserva al massimo 14 mesi. Base giuridica: il tuo consenso (art. 6, par. 1, lett. a GDPR); Google può trattare i dati negli USA nell\u2019ambito dell\u2019EU-US Data Privacy Framework. Per spegnerle: Impostazioni › Statistiche anonime › No.'},
-  notif={'it': 'Il promemoria \u00e8 una notifica locale sul tuo dispositivo (alle 17:00 nei giorni di scuola, solo se hai un foglio a metà, e nel giorno dell\u2019esame); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando inserisci la data dell\u2019esame e puoi disattivarla nelle Impostazioni di iOS.'}),
+  notif={'it': 'Il promemoria \u00e8 una notifica locale programmata sul tuo iPhone (alle 17:00 nei giorni di scuola, solo se hai lasciato un foglio a metà, mai dal giorno dell\u2019esame in poi); non viene inviato nulla a noi. L\u2019autorizzazione si chiede solo quando, in Impostazioni › Giorno e promemoria, tocchi «Continua». Puoi spegnere il promemoria nella stessa schermata («Spegni il promemoria») oppure nelle Impostazioni di iOS.'}),
 })
 APPS_NEW.update({
  'aso-it': dict(name={'it': 'Quattro Mani \u2013 Esame ASO', 'en': 'Quattro Mani \u2013 ASO Exam'}, langs=['it', 'en'], updated='2026-12-23', data={
@@ -2052,7 +2052,8 @@ def _els(slug, htmls):
 BCT_POST = [("Puoi opporti in qualsiasi momento alle statistiche d'uso disattivandole (art. 21 GDPR).", "Puoi ritirare il consenso in qualsiasi momento spegnendo le statistiche."),
             ("«Ripristina acquisti»", "«Ripristina gli acquisti»"),
             ("Impostazioni › Invia statistiche d'uso.", "Sono spente all'inizio. Le spegni in Impostazioni › Statistiche anonime › No."),
-            ("Come disattivo le statistiche d'uso?", "Come spengo le statistiche anonime?")]
+            ("Come disattivo le statistiche d'uso?", "Come spengo le statistiche anonime?"),
+            ("I promemoria sono notifiche locali programmate sul tuo iPhone; non ci viene inviato nulla. ", "")]
 
 
 def _bct(slug, htmls):
