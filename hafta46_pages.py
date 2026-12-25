@@ -1452,12 +1452,11 @@ APPS_NEW.update({
   notif={'de': 'Das betrifft die t\u00e4gliche \u00dcbungserinnerung; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
 APPS_NEW.update({
- 'apk-keurmeester-nl': dict(name={'nl': 'Keurput \u2013 APK-keurmeester'}, langs=['nl'], updated='2026-12-23', data={
-  'nl': ('Keurput heeft geen account nodig en verzamelt geen namen of e-mailadressen. De app vraagt alleen toegang tot meldingen (herinnering 60 en 30 dagen v\u00f3\u00f3r je bevoegdheid verloopt); dat is vrijwillig en gebeurt pas als je de herinnering instelt. Camera, microfoon, locatie, foto\u2019s, contacten en gezondheidsgegevens vraagt de app niet. Je antwoorden, je halen en missers, je pasdatum en je eigen oefenbladen blijven op je iPhone en in je priv\u00e9-iCloud, als je iCloud gebruikt. We hebben geen eigen server. Alle auto\u2019s, vragen en rekentaken zitten in de app en werken offline. De widget toont alleen het aantal dagen tot je pasdatum, dat op je iPhone staat. De anonieme gebruikscijfers staan standaard aan; je kunt ze in Instellingen op elk moment uitzetten. De app is onafhankelijk en hoort niet bij een overheidsinstantie of exameninstituut.',
+ 'apk-keurmeester-nl': dict(name={'nl': 'Keurput \u2013 APK-keurmeester'}, langs=['nl'], updated='2026-12-25', data={
+  'nl': ('Keurput heeft geen account nodig en verzamelt geen namen of e-mailadressen. De app vraagt alleen toegang tot meldingen (herinnering 60 en 30 dagen v\u00f3\u00f3r je bevoegdheid verloopt); dat is vrijwillig en gebeurt pas als je de herinnering instelt. Camera, microfoon, locatievoorzieningen, foto\u2019s, contacten en gezondheidsgegevens vraagt de app niet (voor de gebruiksstatistieken leidt Google alleen land of regio af uit het IP-adres, zie hieronder). Kies je zelf voor \u2018Zet de datum in mijn agenda\u2019, dan opent het agendascherm van iOS; de app leest je agenda niet en er wordt niets naar ons gestuurd. Je antwoorden, je halen en missers, je pasdatum en je eigen oefenbladen blijven op je iPhone. We hebben geen eigen server. Alle auto\u2019s, vragen en rekentaken zitten in de app en werken offline. De anonieme gebruikscijfers staan standaard aan; je kunt ze in Instellingen op elk moment uitzetten. De app is onafhankelijk en hoort niet bij een overheidsinstantie of exameninstituut.',
          'oefening gedaan, proefexamen gestart en afgerond, aankoopscherm bekeken, schermweergaven',
          'je antwoorden, je pasdatum of persoonlijke gegevens'),
   },
-  icloud={'nl': 'Als je bent ingelogd bij iCloud, synchroniseert de app je voortgang en je eigen oefenbladen tussen je apparaten via het priv\u00e9-deel van iCloud (CloudKit) van je Apple-account. Wij hebben daar geen toegang toe. Zonder iCloud werkt de app lokaal op je apparaat.'},
   notif={'nl': 'Het gaat om de herinnering 60 en 30 dagen voordat je bevoegdheid verloopt; het zijn lokale meldingen op je iPhone die je op elk moment kunt uitzetten in de instellingen van de app of in iOS.'}),
 })
 APPS_NEW.update({
@@ -2140,6 +2139,18 @@ def _bct(slug, htmls):
     return htmls
 
 
+KPT_POST = [("Instellingen › Gebruiksstatistieken versturen.", "Instellingen › Anonieme gebruikscijfers."),
+            ("‘Aankopen herstellen’", "‘Aankoop herstellen’")]  # knopnamen = app (keurput 2026-12-25)
+
+
+def _kpt(slug, htmls):
+    if slug != "apk-keurmeester-nl":
+        return htmls
+    for old, new in KPT_POST:
+        htmls = [h.replace(old, new) for h in htmls]
+    return htmls
+
+
 for slug, a in APPS.items():
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
@@ -2190,6 +2201,7 @@ for slug, a in APPS.items():
     secs, sups = _els(slug, secs), _els(slug, sups)
     secs, sups = _bct(slug, secs), _bct(slug, sups)
     secs, sups = _ksu(slug, secs), _ksu(slug, sups)
+    secs, sups = _kpt(slug, secs), _kpt(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
