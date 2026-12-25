@@ -1829,6 +1829,11 @@ APPS_NEW.update({
   },
   notif={'sv': 'Det gäller påminnelsen "Kommer tillbaka"; det är lokala aviseringar på din iPhone som du när som helst kan stänga av i Inställningar.', 'de': 'Das betrifft die Erinnerung "Kommer tillbaka"; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen ausschalten kannst.', 'nl': 'Dit betreft de herinnering "Kommer tillbaka"; het zijn lokale meldingen op je iPhone die je op elk moment in de Instellingen kunt uitzetten.'}),
 })
+APPS_NEW.update({
+ 'koreprove-dk': dict(name={'da': 'Sidespejl \u2013 k\u00f8repr\u00f8ven'}, langs=['da'], updated='2026-12-25', data={
+  'da': ('Sidespejl kr\u00e6ver ingen konto og har ingen server hos os. Dine svar, din fremgang, dine fejl og dine indstillinger gemmes kun p\u00e5 din iPhone eller iPad. Vi kan ikke se dem. Appen sp\u00f8rger kun om adgang til kameraet, hvis du selv vil tage et billede af din skolevogn og s\u00e6tte m\u00e6rker p\u00e5 det; det er frivilligt, og billedet bliver p\u00e5 din enhed. Du kan i stedet v\u00e6lge et billede i dit fotobibliotek (v\u00e6lgeren beder ikke om adgang til hele biblioteket) eller bruge den f\u00e6rdige tegning. Appen sp\u00f8rger ikke om mikrofon, placering, kontakter, sundhed eller notifikationer. Scener, kontroller og \u00f8veprøver f\u00f8lger med appen og virker uden internet. Appen er et selvst\u00e6ndigt \u00f8vev\u00e6rkt\u00f8j og ikke knyttet til Færdselsstyrelsen, k\u00f8reskoler eller et pr\u00f8veorgan, og den lover ikke, at du best\u00e5r.', 'k\u00f8rsel \u00e5bnet, sp\u00f8rgsm\u00e5l besvaret, \u00f8veprøve afsluttet, k\u00f8bstilbud vist, k\u00f8b', 'dine fotos, dine svar i fritekst eller dine resultater som personoplysninger'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
