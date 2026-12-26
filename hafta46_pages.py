@@ -1676,9 +1676,8 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'pferdeanatomie-eu': dict(name={'de': 'Sehnenzug – Pferdeanatomie', 'sv': 'Sehnenzug – Hästens anatomi'}, langs=['de', 'sv'], updated='2026-12-24', data={
+ 'pferdeanatomie-eu': dict(name={'de': 'Sehnenzug – Pferdeanatomie'}, langs=['de'], updated='2026-12-24', data={
   'de': ('Sehnenzug braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Dein Lernfortschritt (Antworten, Karteikarten, Ergebnisse) liegt nur auf deinem Gerät. Wir betreiben keinen eigenen Server. Alle Strukturen, Muskeln und Fragen sind in der App enthalten und funktionieren offline. Die App ist ein Lernmittel und ersetzt keine tierärztliche Beratung.', 'Bildschirmaufrufe, Struktur oder Muskel geöffnet, Frage beantwortet (richtig/falsch), Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Antwortinhalte, Lernstand oder persönliche Daten'),
-  'sv': ('Sehnenzug kräver inget konto och samlar inte in namn eller e-postadresser. Appen ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Dina framsteg (svar, kort, resultat) finns bara på din enhet. Vi driver ingen egen server. Alla strukturer, muskler och frågor finns i appen och fungerar offline. Appen är ett studiemedel och ersätter inte veterinärrådgivning.', 'Skärmvisningar, struktur eller muskel öppnad, fråga besvarad (rätt/fel), köpskärm visad, köp slutfört eller återställt', 'Svarsinnehåll, inlärningsstatus eller personuppgifter'),
   }),
 })
 APPS_NEW.update({
