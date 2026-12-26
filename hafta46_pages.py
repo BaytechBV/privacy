@@ -2184,6 +2184,8 @@ def _kpt(slug, htmls):
 
 
 for slug, a in APPS.items():
+    if slug == "haarschnitt-dach":  # Seiten von Hand gepflegt: Statistik nur per Opt-in (2026-12-26)
+        continue
     if slug in HAND_EDITED:
         print("skip (hand-edited)", slug)
         continue
