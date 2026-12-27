@@ -1715,7 +1715,7 @@ APPS_NEW.update({
 })
 APPS_NEW.update({
  'passolungo-it': dict(name={'it': 'Passolungo - Sci di fondo'}, langs=['it'], updated='2026-12-24', data={
-  'it': ('Passolungo non richiede un account e non raccoglie nomi né e-mail. Il tuo avanzamento, gli esercizi completati e le impostazioni restano sul tuo iPhone o iPad; noi non possiamo vederli. L\u2019app non chiede accesso a fotocamera, microfono, posizione, foto, contatti, notifiche né dati di Salute. Il ritmo audio si riproduce sul dispositivo e continua a sentirsi anche a schermo bloccato; non viene registrato né inviato nulla.',
+  'it': ('Passolungo non richiede un account e non raccoglie nomi né e-mail. Il tuo avanzamento, gli esercizi completati e le impostazioni restano sul tuo iPhone o iPad; noi non possiamo vederli. L\u2019app non chiede accesso a fotocamera, microfono, posizione, foto, contatti, notifiche né dati di Salute. Il ritmo audio si riproduce sul dispositivo solo mentre l’app è aperta, con lo schermo acceso; non viene registrato né inviato nulla.',
          'schermate aperte, passi ed esercizi iniziati e completati, ritmo avviato, passaggi della schermata di acquisto e acquisto completato, oltre a dati tecnici sugli arresti anomali e sulle prestazioni',
          'nomi, e-mail o altro testo che inserisci'),
   }),
