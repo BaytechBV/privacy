@@ -1944,6 +1944,12 @@ APPS_NEW.update({
   },
   notif={'sv': 'Det gäller dagens påminnelse om en ny remiss; det är en lokal avisering på din iPhone som du kan stänga av när som helst i appens inställningar eller i iOS.', 'de': 'Das betrifft die tägliche Erinnerung an einen neuen Auftrag; es ist eine lokale Mitteilung auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'halmgrund-dach': dict(name={'de': 'Halmgrund \u2013 Gr\u00e4ser erkennen'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Halmgrund fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an und erkennt keine Fotos. Die einzige freiwillige Abfrage sind Mitteilungen (eine Erinnerung pro Tag), und nur wenn du sie in den Einstellungen einschaltest. Deine Antworten, dein Fortschritt, deine Paare, Rahmen-Eintr\u00e4ge und Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Gr\u00e4ser, Bilder und Aufgaben sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Beh\u00f6rde, Schule oder einem Verband verbunden.', 'Aufgabe beantwortet (richtig/falsch), Gras ge\u00f6ffnet, Rahmen abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Rahmen-Eintr\u00e4ge oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die t\u00e4gliche Erinnerung an ein paar Triebe; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
