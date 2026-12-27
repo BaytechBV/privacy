@@ -1895,6 +1895,12 @@ APPS_NEW.update({
   'nb': ('Appen ber ikke om tilgang til kamera, mikrofon, kontakter, bilder, kalender, varsler eller helsedata. Motoren din, propellene dine, pr\u00f8veturene og innstillingene lagres bare p\u00e5 enheten din. Vi har ingen konto og ingen egen server og kan ikke se dem. Posisjon (n\u00e5r appen er i bruk) brukes bare under en pr\u00f8vetur for \u00e5 hente farten fra GPS. Ruten lagres ikke og sendes ikke til oss. Gir du ikke tillatelse, skriver du inn farten selv. Motorer, symptomer og guider f\u00f8lger med appen og virker uten nett. Appen er uavhengig, er ikke knyttet til noen motor- eller propellprodusent og erstatter ikke motorprodusentens h\u00e5ndbok.', 'onboarding ferdig, pr\u00f8vetur ferdig (antall retninger, om farten kom fra GPS), sporet vist, symptom \u00e5pnet, kj\u00f8pslapp delt, kj\u00f8pstilbud vist, kj\u00f8p og gjenoppretting', 'tallene p\u00e5 navet, ruten din, koordinatene dine eller personopplysninger'),
   }),
 })
+APPS_NEW.update({
+ 'griffschrift-dach': dict(name={'de': 'Balgzug: Steirische Harmonika'}, langs=['de'], updated='2026-12-27', data={
+  'de': ('Balgzug fragt nur Zugriff auf Mitteilungen an (die Erinnerung an die Zeile des Tages zu der Uhrzeit, die du wählst); das ist freiwillig und wird erst beim Einschalten der Erinnerung in den Einstellungen angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Bluetooth oder Gesundheitsdaten an und hört dein Instrument nicht ab. Deine Antworten, dein Fortschritt, die Übersicht, was du verwechselst, und dein Instrument (Reihen und Stimmung) bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Leseübungen, Balgsätze, Bassmuster und Weisen sind in der App enthalten und funktionieren offline. Die Töne erzeugt die App selbst auf deinem Gerät. Das Widget zeigt nur das Zeichen des Tages aus den Daten auf deinem iPhone. Die App ist unabhängig und nicht mit einem Hersteller von Steirischen Harmonikas, einem Verlag oder einem Verband verbunden; sie ersetzt keinen Unterricht.', 'Übung beantwortet (richtig/falsch), Übungsrunde beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, dein Instrument oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die Erinnerung an die Zeile des Tages; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
