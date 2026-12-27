@@ -1364,6 +1364,11 @@ APPS_NEW.update({
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse, QV-Termin) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung an deine Aufgaben und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'taktfel-eu': dict(name={'de': 'Taktfel – Lahmheit erkennen', 'sv': 'Taktfel – träna ögat på hälta'}, langs=['de', 'sv'], updated='2026-12-27', data={
+  'de': ('Taktfel fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Du übst an gezeichneten Pferden; die App beurteilt kein echtes Pferd und nimmt keine Fotos oder Videos deines Pferdes auf. Dein Fortschritt, deine Einstellungen und deine Ergebnisse bleiben auf deinem iPhone (Teil der iCloud-Sicherung deines Geräts, auf die wir keinen Zugriff haben). Wir betreiben keinen eigenen Server und die App hat kein Konto. Die Fälle, Karten und Gangartfilme sind in der App enthalten und funktionieren offline. Taktfel stellt keine Diagnose und ersetzt keinen Tierarztbesuch.', 'Fall beantwortet (richtig/falsch), Stufe erreicht, Kaufdialog geöffnet', 'dein Name, deine Antworten im Einzelnen, Angaben zu deinem Pferd'),
+  'sv': ('Taktfel ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar. Du övar på tecknade hästar; appen bedömer ingen riktig häst och tar inga foton eller videor av din häst. Dina framsteg, inställningar och resultat finns bara på din iPhone (ingår i enhetens iCloud-säkerhetskopia, som vi inte har åtkomst till). Vi driver ingen egen server och appen har inget konto. Fallen, korten och gångartsfilmerna ingår i appen och fungerar offline. Taktfel ger ingen diagnos och ersätter inget veterinärbesök.', 'fall besvarat (rätt/fel), nivå nådd, köpdialog öppnad', 'ditt namn, dina enskilda svar eller uppgifter om din häst')}),
+})
 APPS.update(APPS_NEW)
 
 
