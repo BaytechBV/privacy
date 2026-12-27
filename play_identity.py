@@ -457,7 +457,19 @@ APPS = {
               "pl": "Dictilo – dyktando i pisownia", "fr": "Dictilo – dictée sur papier", "de": "Dictilo – Diktat üben",
               "en": "Dictilo – Spelling Dictation"},
         ios={"*": "Dictilo"}),
+    # added 2026-12-27: vadaszvizsga-hu, polovnik-sk and voditelj-brodice-hr android/ have no google-services.json
+    # (Firebase inactive), AD_ID removed, POST_NOTIFICATIONS for the opt-in daily reminder (+ RECEIVE_BOOT_COMPLETED),
+    # allowBackup=true, results shared as text through the share sheet, one-time purchases vadles.full / polovnik.full /
+    # kormilo.full, Play In-App Review (review-ktx).
+    "vadaszvizsga-hu": dict(pkg="com.baytechbv.vadles", backup=True, notif="reminder", extra=["share"],
+        play={"hu": "Vadászvizsga – Vadles", "en": "Vadászvizsga – Vadles"}, ios={"*": "Vadászvizsga – Vadles"}),
+    "polovnik-sk": dict(pkg="com.baytechbv.polovnik", backup=True, notif="reminder", extra=["share"],
+        play={"sk": "Poľovnícka skúška 2027", "en": "Poľovnícka skúška 2027"}, ios={"*": "Poľovnícka skúška 2027"}),
+    "voditelj-brodice-hr": dict(pkg="com.baytechbv.kormilo", backup=True, notif="reminder", extra=["share"],
+        play={"hr": "Kormilo – voditelj brodice", "de": "Kormilo – Bootsführerschein HR", "en": "Kormilo: Croatian boat license"},
+        ios={"*": "Kormilo – voditelj brodice"}),
 }
+
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
 L = {
@@ -835,6 +847,18 @@ for _k, _d in [("mlkit_dictilo", MLKIT_DICTILO), ("mlkit_fachweise", MLKIT_FACHW
     for _l, _v in _d.items():
         L[_l][_k] = _v
 
+
+
+# Kormilo (2026-12-27): Croatian page section.
+L["hr"] = dict(about="Aplikacija i izdavač", also="također kao",
+    ident="Ova pravila o privatnosti vrijede za Android aplikaciju {play} na Google Playu (paket {pkg}) i za iPhone aplikaciju {ios} u App Storeu. Na Google Playu aplikaciju izdaje Baytech B.V., a u App Storeu Mustafa Utku Bayık. Kontakt: {mail}.",
+    intro="Android verzija s Google Playa ne sadrži nikakav SDK za analitiku ili oglašavanje i ne šalje statistiku korištenja: ono što uneseš ostaje na tvom uređaju i ništa se ne šalje nama. Dijelovi ovih pravila o statistici korištenja (Google Analytics for Firebase), kupnjama putem Applea i ocjenama putem Applea vrijede samo za iPhone verziju.",
+    backup="Ako je u postavkama telefona uključeno sigurnosno kopiranje, Android može uključiti podatke aplikacije u sigurnosnu kopiju na tvom Google računu; tom kopijom upravlja Google, a ne mi.",
+    nobackup="Na Androidu su podaci aplikacije isključeni iz sigurnosne kopije telefona na tvom Google računu.",
+    buy=f"Kupnje se obavljaju putem Google Play Billinga; ne primamo nikakve podatke o plaćanju. Primjenjuju se {gp('Googleova pravila o privatnosti')}.",
+    share="Izvozi i tekstovi napuštaju telefon samo kad ih sam pošalješ putem izbornika za dijeljenje na Androidu.",
+    review="Ocjenjivanje koristi Google Playev dijalog za ocjenu unutar aplikacije, kojim upravlja Google.",
+    notif="Podsjetnici su lokalne obavijesti na tvom uređaju; od Androida 13 aplikacija najprije traži dopuštenje za prikaz obavijesti.")
 
 def t(lang, key):
     v = L[lang].get(key) or AT.get(lang, {}).get(key)
