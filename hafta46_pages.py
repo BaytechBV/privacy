@@ -1364,6 +1364,12 @@ APPS_NEW.update({
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse, QV-Termin) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung an deine Aufgaben und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'gezeiten-dach': dict(name={'de': 'Halbtide – Gezeiten rechnen'}, langs=['de'], updated='2026-12-27', data={
+  'de': ('Halbtide fragt nur Zugriff auf Mitteilungen an (die Erinnerung am Tag vor deiner Prüfung); das ist freiwillig und wird erst angefragt, wenn du die Erinnerung einrichtest. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt, deine Proben und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Alle Aufgaben, Lektionen und Häfen sind in der App enthalten und funktionieren ohne Internet. Alle Häfen sind erfunden; die App zeigt keine echten Gezeitenzeiten und ist nicht zum Navigieren gedacht. Die App ist unabhängig und nicht mit Prüfungsstellen, Verbänden oder Behörden verbunden.', 'Aufgabe beantwortet (richtig/falsch), Probe beendet (Ergebnisbereich), Lektion geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die Erinnerung am Tag vor deiner Prüfung; es ist eine lokale Mitteilung auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
