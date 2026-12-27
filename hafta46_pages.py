@@ -828,6 +828,12 @@ APPS_NEW = {
 # Nightly apps 2026-11-04 (Blubbo, Dactyla, Apisona, Brovia, Stepsize).
 U4 = "2026-11-04"
 APPS_NEW.update({
+ 'gezeiten-dach': dict(name={'de': 'Halbtide – Gezeiten rechnen'}, langs=['de'], updated='2026-12-27', data={
+  'de': ('Halbtide fragt nur Zugriff auf Mitteilungen an (die Erinnerung am Tag vor deiner Prüfung); das ist freiwillig und wird erst angefragt, wenn du die Erinnerung einrichtest. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt, deine Proben und dein Prüfungstermin bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Alle Aufgaben, Lektionen und Häfen sind in der App enthalten und funktionieren ohne Internet. Alle Häfen sind erfunden; die App zeigt keine echten Gezeitenzeiten und ist nicht zum Navigieren gedacht. Die App ist unabhängig und nicht mit Prüfungsstellen, Verbänden oder Behörden verbunden.', 'Aufgabe beantwortet (richtig/falsch), Probe beendet (Ergebnisbereich), Lektion geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Prüfungstermin oder persönliche Daten'),
+  },
+  notif={'de': 'Das betrifft die Erinnerung am Tag vor deiner Prüfung; es ist eine lokale Mitteilung auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
+APPS_NEW.update({
  'blubbo-eu': dict(name='Blubbo', langs=['de', 'cs', 'pl', 'nl', 'en'], updated=U4, data={
   'de': ('Das Mikrofon hört nur zu, während du eine Charge überwachst, und zählt die Blasen im Gärröhrchen. Die Auswertung erfolgt auf deinem iPhone; der Ton wird nie aufgenommen, gespeichert oder gesendet. Die Kamera wird nur benutzt, wenn du eine Spindel- oder Refraktometer-Anzeige abliest; das Bild wird auf dem iPhone gelesen und nicht gespeichert. Chargen, Kurven und Messwerte bleiben auf deinem iPhone.', 'Zuhören gestartet, Messwert gespeichert, Charge abgeschlossen', 'Blasenraten, Dichtewerte oder Chargennamen'),
   'cs': ('Mikrofon poslouchá jen tehdy, když sleduješ várku, a počítá bubliny v kvasné zátce. Vyhodnocení probíhá v tvém iPhonu; zvuk se nikdy nenahrává, neukládá ani neodesílá. Fotoaparát se používá jen ke čtení hustoměru nebo refraktometru; obraz se přečte v iPhonu a neukládá se. Várky, křivky a měření zůstávají v tvém iPhonu.', 'poslech spuštěn, měření uloženo, várka dokončena', 'počty bublin, hodnoty hustoty ani názvy várek'),
