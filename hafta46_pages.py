@@ -1915,6 +1915,13 @@ APPS_NEW.update({
   'fi': ('Vastauksesi, edistymisesi, reunakorttisi, juoksulistasi ja asetuksesi tallennetaan vain iPhoneesi. Sovellus ei käytä potilaskuvia eikä pyydä kameraa, kuvia, sijaintia tai terveystietoja. Sovelluksen kuvat on piirretty opetuskäyttöön, eivätkä ne ole tarkoitettu diagnostiikkaan. Emme näe tietojasi.', 'elokuvaan vastattu, harjoitus aloitettu ja päättynyt, tulos vaihteluvälinä', 'elokuvavastauksia, muistiinpanoja tai muita henkilötietoja'),
  }),
 })
+APPS_NEW.update({
+ 'viltstyckning-nordic': dict(name='Bogblad – stycka vilt', langs=['sv', 'nb', 'da', 'fi'], updated='2026-12-27', data={
+  'sv': ('Dina val (djurart, vikt, favoriter) och inställningar sparas bara på din iPhone. Mikrofonen används bara när du själv slår på ”Säg nästa”; ordet ”nästa” känns igen i telefonen, inget spelas in eller skickas. Appen ber inte om kamera, plats, foton, kontakter eller hälsodata.', 'steg öppnat, djurart vald, köp gjort', 'vikter, anteckningar, ljud, namn'),
+  'nb': ('Valgene dine (dyreart, vekt, favoritter) og innstillingene lagres bare på iPhonen din. Mikrofonen brukes bare når du selv slår på «Si neste»; ordet «neste» gjenkjennes i telefonen, ingenting tas opp eller sendes. Appen ber ikke om kamera, posisjon, bilder, kontakter eller helsedata.', 'trinn åpnet, dyreart valgt, kjøp gjort', 'vekter, notater, lyd, navn'),
+  'da': ('Dine valg (dyreart, vægt, favoritter) og indstillinger gemmes kun på din iPhone. Mikrofonen bruges kun, når du selv slår »Sig næste« til; ordet »næste« genkendes i telefonen, intet optages eller sendes. Appen beder ikke om kamera, placering, billeder, kontakter eller sundhedsdata.', 'trin åbnet, dyreart valgt, køb gennemført', 'vægte, noter, lyd, navne'),
+  'fi': ('Valintasi (eläinlaji, paino, suosikit) ja asetuksesi tallennetaan vain iPhoneesi. Mikrofonia käytetään vain, kun itse kytket päälle »Sano seuraava»; sana »seuraava» tunnistetaan puhelimessa, mitään ei tallenneta eikä lähetetä. Sovellus ei pyydä kameraa, sijaintia, kuvia, yhteystietoja eikä terveystietoja.', 'vaihe avattu, eläinlaji valittu, osto tehty', 'painoja, muistiinpanoja, ääntä, nimiä')}),
+})
 APPS.update(APPS_NEW)
 
 
