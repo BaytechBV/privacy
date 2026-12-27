@@ -413,6 +413,15 @@ APPS = {
               "nb": "Riseplan: Surdeig & brød", "da": "Riseplan: Surdej & brød", "fi": "Riseplan: Juuri & leipä",
               "en": "Riseplan: Sourdough Planner"},
         ios={"*": "Riseplan"}),
+    # added 2026-12-27: expansio-eu android (feat/android) has no google-services.json and no Firebase SDK (nothing is sent),
+    # AD_ID removed, only INTERNET/ACCESS_NETWORK_STATE for Play Billing, allowBackup=true, no notifications, no camera or
+    # microphone, 1:1 template / drawing / notebook PDFs through the share sheet, the system "save as" picker or Android
+    # printing, one-time purchase expansio.full, no Play In-App Review library.
+    "expansio-eu": dict(pkg="com.baytechbv.expansio", backup=True, notif=None, extra=["share"], review=False,
+        play={"de": "Expansio: 2-Takt Auspuff", "it": "Expansio: marmitta 2 tempi", "pl": "Expansio: wydech 2T",
+              "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio: 2-Stroke Exhaust"},
+        ios={"de": "Expansio: 2-Takt Auspuff", "it": "Expansio: marmitta 2 tempi", "pl": "Expansio: wydech 2T",
+             "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
