@@ -257,6 +257,21 @@ APPS = {
               "hu": "Hlasko – hangalapú segéd", "ro": "Hlasko – asistent vocal", "el": "Hlasko – φωνητικός βοηθός",
               "en": "Hlasko – voice assistant"},
         ios={"*": "Hlasko"}),
+    # added 2026-12-27: fachweise-dach android has no google-services.json (Firebase inactive), AD_ID removed, CAMERA only
+    # while a compartment photo is taken (labels read with ML Kit on-device text recognition, model bundled) + system photo
+    # picker, ML Kit diagnostics to Google (declared in Data safety), allowBackup=false, no notifications, loading plan and
+    # defect PDF through the share sheet, one-time purchase fachweise.plus, no Play In-App Review library.
+    "fachweise-dach": dict(pkg="com.baytechbv.fachweise", backup=False, notif=None, extra=["mlkit_fachweise", "share"],
+        review=False,
+        play={"de": "Fachweise – Beladeplan", "nl": "Fachweise – bepakkingsplan", "pl": "Fachweise – sprzęt w skrytkach",
+              "cs": "Fachweise – vybavení vozidla", "en": "Fachweise – Loading Plan"},
+        ios={"*": "Fachweise"}),
+    # added 2026-12-27: musikabzeichen-at android has no google-services.json (Firebase inactive), AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, tones are
+    # synthesised on the phone (no microphone), one-time purchase kapellklar.full, Play In-App Review (review-ktx).
+    "musikabzeichen-at": dict(pkg="com.baytechbv.kapellklar", backup=True, notif="reminder", extra=[],
+        play={"de": "Kapellklar – Musiktheorie"},
+        ios={"*": "Kapellklar"}),
     # added 2026-12-06: declino-eu android has no google-services.json, AD_ID removed, CAMERA only while the scanner is open
     # (ML Kit on-device text recognition, model bundled) + system photo picker, ML Kit Translate downloads its language model
     # from Google once and then translates on the phone, ML Kit diagnostics to Google (declared in Data safety),
@@ -734,7 +749,14 @@ CAMERA_DACTYLA = {
     "nl": "De app gebruikt de voorcamera (na je toestemming) alleen terwijl je oefent. De handvorm wordt op je telefoon zelf herkend met MediaPipe van Google, waarvan het model in de app zit; de herkenning gebruikt geen internet. De camerabeelden worden in het geheugen verwerkt en nooit bewaard of verstuurd, niet naar ons en niet naar Google.",
     "en": "The app uses the front camera (after you allow it) only while you practise. Your handshape is recognised on the phone itself with Google's MediaPipe, whose model is included in the app; recognition does not use the internet. Camera images are analysed in memory and never saved or sent, neither to us nor to Google.",
 }
-for _k, _d in [("mlkit_declino", MLKIT_DECLINO), ("scan_jaktpass", SCAN_JAKTPASS), ("camera_dactyla", CAMERA_DACTYLA)]:
+MLKIT_FACHWEISE = {
+    "de": "Die App nutzt die Kamera nur, während du ein Fach fotografierst, oder ein Foto, das du in der Fotoauswahl des Systems wählst. Fachbeschriftungen werden mit Google ML Kit direkt auf deinem Handy gelesen (das Modell ist in der App enthalten); Fotos und Texte bleiben in der App und werden nicht an uns gesendet. ML Kit kann Google technische Diagnosedaten senden (Geräte- und App-Informationen, Leistungswerte, eine Installationskennung), damit die Erkennung funktioniert; diese Daten erreichen uns nicht.",
+    "nl": "De app gebruikt de camera alleen terwijl je een vak fotografeert, of een foto die je kiest in de fotokiezer van het systeem. Vaklabels worden met Google ML Kit op je telefoon zelf gelezen (het model zit in de app); foto's en teksten blijven in de app en worden niet naar ons gestuurd. ML Kit kan Google technische diagnosegegevens sturen (apparaat- en app-informatie, prestatiegegevens, een installatie-ID) zodat de herkenning werkt; die gegevens komen niet bij ons.",
+    "pl": "Aplikacja używa aparatu tylko wtedy, gdy fotografujesz skrytkę, albo zdjęcia, które wybierzesz w systemowym selektorze zdjęć. Oznaczenia skrytek są odczytywane przez Google ML Kit bezpośrednio w telefonie (model jest zawarty w aplikacji); zdjęcia i teksty zostają w aplikacji i nie są do nas wysyłane. ML Kit może wysyłać do Google techniczne dane diagnostyczne (informacje o urządzeniu i aplikacji, wydajność, identyfikator instalacji), aby rozpoznawanie działało; te dane nie trafiają do nas.",
+    "cs": "Aplikace používá fotoaparát jen ve chvíli, kdy fotíte schránku, nebo fotku, kterou vyberete v systémovém výběru fotek. Štítky schránek čte Google ML Kit přímo v telefonu (model je součástí aplikace); fotky a texty zůstávají v aplikaci a neposílají se nám. ML Kit může Googlu posílat technická diagnostická data (informace o zařízení a aplikaci, výkon, identifikátor instalace), aby rozpoznávání fungovalo; tato data se k nám nedostanou.",
+    "en": "The app uses the camera only while you photograph a compartment, or a photo you choose in the system photo picker. Compartment labels are read with Google ML Kit on your phone itself (the model is included in the app); photos and texts stay in the app and are not sent to us. ML Kit may send Google technical diagnostics (device and app information, performance data, an installation identifier) so that recognition works; this data does not reach us.",
+}
+for _k, _d in [("mlkit_fachweise", MLKIT_FACHWEISE), ("mlkit_declino", MLKIT_DECLINO), ("scan_jaktpass", SCAN_JAKTPASS), ("camera_dactyla", CAMERA_DACTYLA)]:
     for _l, _v in _d.items():
         L[_l][_k] = _v
 
