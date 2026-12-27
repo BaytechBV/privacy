@@ -422,6 +422,30 @@ APPS = {
               "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio: 2-Stroke Exhaust"},
         ios={"de": "Expansio: 2-Takt Auspuff", "it": "Expansio: marmitta 2 tempi", "pl": "Expansio: wydech 2T",
              "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio"}),
+    # added 2026-12-27: tfa-de android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, questions
+    # read aloud by the on-device text-to-speech engine, Fehlerfilm PDF through the share sheet (FileProvider), one-time
+    # purchase tfa.full, Play In-App Review (review-ktx, after a result of 70 % or more).
+    "tfa-de": dict(pkg="com.baytechbv.tfa", backup=True, notif="reminder", extra=["share"],
+        play={"de": "TFA Abschluss – Tiermedizin", "en": "TFA Abschluss: Vet Nurse Exam"},
+        ios={"*": "TFA Abschluss – Tiermedizin"}),
+    # added 2026-12-27: hotelfach-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the Mo–Fr study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, mistakes
+    # PDF / backup through the share sheet (FileProvider), one-time purchase hotelfach.full, Play In-App Review (review-ktx).
+    "hotelfach-dach": dict(pkg="com.baytechbv.hotelfach", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Hotelfach & Restaurant Prüfung", "en": "Hotelfach: Hospitality Exam"},
+        ios={"*": "Hotelfach & Restaurant Prüfung"}),
+    # added 2026-12-27: sorobi-eu android has no Firebase/analytics at all, AD_ID + adservices removed, VIBRATE for bead
+    # clicks, POST_NOTIFICATIONS for the optional daily reminder a parent turns on behind the parent gate
+    # (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, PDF progress report through the share sheet (FileProvider), one-time
+    # purchase sorobi.plus, no Play In-App Review library.
+    "sorobi-eu": dict(pkg="com.baytechbv.sorobi", backup=False, notif="reminder", extra=["share"], review=False,
+        play={"ro": "Sorobi – abac și calcul mental", "pl": "Sorobi – soroban dla dzieci", "it": "Sorobi – abaco per bambini",
+              "el": "Sorobi – άβακας για παιδιά", "cs": "Sorobi – počítadlo pro děti", "hu": "Sorobi – abakusz gyerekeknek",
+              "es": "Sorobi – ábaco para niños", "en": "Sorobi – abacus & mental math"},
+        ios={"ro": "Sorobi – abac și calcul mental", "pl": "Sorobi – soroban dla dzieci", "it": "Sorobi – abaco per bambini",
+             "el": "Sorobi – άβακας για παιδιά", "cs": "Sorobi – počítadlo pro děti", "hu": "Sorobi – abakusz gyerekeknek",
+             "es": "Sorobi – ábaco para niños", "en": "Sorobi"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
