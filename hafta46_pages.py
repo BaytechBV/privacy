@@ -1907,6 +1907,14 @@ APPS_NEW.update({
   'nb': ('Appen ber ikke om tilgang til kamera, mikrofon, posisjon, kontakter, bilder, kalender eller helsedata. Fremdriften din, svarene dine og innstillingene lagres bare på enheten din. Vi har ingen konto og ingen egen server og kan ikke se dem. Påminnelsen om prøvedato er et lokalt varsel på enheten din og krever at du tillater varsler. Spørsmål, snøfall og begreper følger med appen og virker uten nett. Anonym statistikk kan slås av i Innstillinger. Appen er uavhengig, har ingen tilknytning til noen myndighet og erstatter ikke kurs, avtalekrav eller de gjeldende dokumentene.', 'onboarding ferdig, snøfall ferdig (riktig eller feil beslutning), prøve ferdig (poeng), kjøpsvisning vist, kjøp og gjenoppretting', 'svarene dine, prøvedatoen din, posisjonen din eller personopplysninger'),
   }),
 })
+APPS_NEW.update({
+ 'lungrontgen-nordic': dict(name={'sv': 'Kantfall – lungröntgen', 'nb': 'Kantfall – røntgen thorax', 'da': 'Kantfall – røntgen thorax', 'fi': 'Kantfall – keuhkokuva'}, langs=['sv', 'nb', 'da', 'fi'], updated='2026-12-27', data={
+  'sv': ('Dina svar, framsteg, kantkort, löplistor och inställningar sparas bara på din iPhone. Appen använder inga patientbilder och ber inte om kamera, foton, plats eller hälsodata. Bilderna i appen är ritade för undervisning och är inte avsedda för diagnos. Vi kan inte se dina data.', 'film besvarad, övningspass startat och avslutat, med resultatet som intervall', 'filmsvar, anteckningar eller andra personuppgifter'),
+  'nb': ('Svarene dine, fremgang, kantkort, løpslister og innstillinger lagres bare på iPhonen din. Appen bruker ingen pasientbilder og ber ikke om kamera, bilder, posisjon eller helsedata. Bildene i appen er tegnet for undervisning og er ikke ment for diagnostikk. Vi kan ikke se dataene dine.', 'film besvart, øvingsøkt startet og avsluttet, med resultatet som intervall', 'filmsvar, notater eller andre personopplysninger'),
+  'da': ('Dine svar, fremskridt, kantkort, løbelister og indstillinger gemmes kun på din iPhone. Appen bruger ingen patientbilleder og beder ikke om kamera, fotos, lokation eller sundhedsdata. Billederne i appen er tegnet til undervisning og er ikke beregnet til diagnostik. Vi kan ikke se dine data.', 'film besvaret, øvesession startet og afsluttet, med resultatet som interval', 'filmsvar, noter eller andre personoplysninger'),
+  'fi': ('Vastauksesi, edistymisesi, reunakorttisi, juoksulistasi ja asetuksesi tallennetaan vain iPhoneesi. Sovellus ei käytä potilaskuvia eikä pyydä kameraa, kuvia, sijaintia tai terveystietoja. Sovelluksen kuvat on piirretty opetuskäyttöön, eivätkä ne ole tarkoitettu diagnostiikkaan. Emme näe tietojasi.', 'elokuvaan vastattu, harjoitus aloitettu ja päättynyt, tulos vaihteluvälinä', 'elokuvavastauksia, muistiinpanoja tai muita henkilötietoja'),
+ }),
+})
 APPS.update(APPS_NEW)
 
 
