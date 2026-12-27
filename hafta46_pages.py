@@ -1901,6 +1901,12 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die Erinnerung an die Zeile des Tages; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'vintervag-nordic': dict(name={'sv': 'Plogvarv – vinterväghållning', 'nb': 'Brøyterunden – vinterdrift'}, langs=['sv', 'nb'], updated='2026-12-27', data={
+  'sv': ('Appen ber inte om tillgång till kamera, mikrofon, plats, kontakter, foton, kalender eller hälsodata. Dina framsteg, dina svar och inställningar sparas bara på din enhet. Vi har inget konto och ingen egen server och kan inte se dem. Påminnelsen om provdatum är en lokal avisering på din enhet och kräver att du tillåter aviseringar. Frågor, snöfall och begrepp följer med appen och fungerar utan internet. Anonym statistik kan stängas av i Inställningar. Appen är oberoende, har ingen koppling till någon myndighet och ersätter inte kurs, avtalskrav eller de aktuella dokumenten.', 'onboarding klar, snöfall klart (rätt eller fel beslut), prov klart (poäng), köpvy visad, köp och återställning', 'dina svar, ditt provdatum, din plats eller personuppgifter'),
+  'nb': ('Appen ber ikke om tilgang til kamera, mikrofon, posisjon, kontakter, bilder, kalender eller helsedata. Fremdriften din, svarene dine og innstillingene lagres bare på enheten din. Vi har ingen konto og ingen egen server og kan ikke se dem. Påminnelsen om prøvedato er et lokalt varsel på enheten din og krever at du tillater varsler. Spørsmål, snøfall og begreper følger med appen og virker uten nett. Anonym statistikk kan slås av i Innstillinger. Appen er uavhengig, har ingen tilknytning til noen myndighet og erstatter ikke kurs, avtalekrav eller de gjeldende dokumentene.', 'onboarding ferdig, snøfall ferdig (riktig eller feil beslutning), prøve ferdig (poeng), kjøpsvisning vist, kjøp og gjenoppretting', 'svarene dine, prøvedatoen din, posisjonen din eller personopplysninger'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
