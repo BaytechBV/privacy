@@ -404,6 +404,15 @@ APPS = {
               "pl": "Probatio – Testy fizjo", "it": "Probatio – Test fisioterapia", "es": "Probatio – Test fisioterapia",
               "en": "Probatio – Physio Tests"},
         ios={"*": "Probatio"}),
+    # added 2026-12-27: sourdough-eu android (Riseplan, PR #14) has no google-services.json (Firebase never starts), AD_ID
+    # removed, POST_NOTIFICATIONS for the starter-ready / fridge-feeding / bake-step reminders (+ RECEIVE_BOOT_COMPLETED to
+    # re-arm them), allowBackup=false, journal photos via the photo picker (no permission), bake card PNG through the share
+    # sheet (FileProvider), one-time purchase sourdough.fullaccess, Play In-App Review (review-ktx).
+    "sourdough-eu": dict(pkg="com.baytechbv.sourdough", backup=False, notif="reminder", extra=["media_riseplan"], review=True,
+        play={"de": "Riseplan: Sauerteig & Brot", "nl": "Riseplan: Zuurdesem & brood", "sv": "Riseplan: Surdeg & bröd",
+              "nb": "Riseplan: Surdeig & brød", "da": "Riseplan: Surdej & brød", "fi": "Riseplan: Juuri & leipä",
+              "en": "Riseplan: Sourdough Planner"},
+        ios={"*": "Riseplan"}),
 }
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
@@ -630,6 +639,19 @@ for _l, _v in MEDIA_CASEINA.items():
     L[_l]["media_caseina"] = _v
 
 
+
+# Riseplan (2026-12-27): journal photos via the photo picker (no permission), bake card image via the share sheet.
+MEDIA_RISEPLAN = {
+    "de": "Fotos für dein Backtagebuch wählst du in der Fotoauswahl von Android; die App hat keine Kamera- oder Fotoberechtigung, und die Kopie wird nur in der App auf deinem Handy gespeichert. Eine Brotkarte (Bild) verlässt das Handy nur, wenn du sie selbst über das Teilen-Menü von Android teilst.",
+    "nl": "Foto's voor je bakdagboek kies je in de fotokiezer van Android; de app heeft geen toestemming voor camera of foto's, en de kopie wordt alleen in de app op je telefoon bewaard. Een broodkaart (afbeelding) verlaat de telefoon alleen als je hem zelf deelt via het deelmenu van Android.",
+    "sv": "Foton till din bakdagbok väljer du i Androids bildväljare; appen har ingen behörighet till kamera eller bilder, och kopian sparas bara i appen på telefonen. Ett brödkort (bild) lämnar telefonen bara om du själv delar det via Androids delningsmeny.",
+    "nb": "Bilder til bakedagboken velger du i Androids bildevelger; appen har ingen tillatelse til kamera eller bilder, og kopien lagres bare i appen på telefonen. Et brødkort (bilde) forlater telefonen bare hvis du selv deler det via Androids delingsmeny.",
+    "da": "Billeder til din bagedagbog vælger du i Androids billedvælger; appen har ingen tilladelse til kamera eller billeder, og kopien gemmes kun i appen på telefonen. Et brødkort (billede) forlader kun telefonen, hvis du selv deler det via Androids delingsmenu.",
+    "fi": "Leivontapäiväkirjan kuvat valitset Androidin kuvavalitsimella; sovelluksella ei ole kamera- tai kuvalupaa, ja kopio tallennetaan vain sovellukseen puhelimessa. Leipäkortti (kuva) lähtee puhelimesta vain, jos jaat sen itse Androidin jakovalikon kautta.",
+    "en": "Photos for your bake journal are chosen in Android's photo picker; the app has no camera or photo permission, and the copy is kept only inside the app on your phone. A bread card (image) leaves the phone only if you share it yourself through Android's share menu.",
+}
+for _l, _v in MEDIA_RISEPLAN.items():
+    L[_l]["media_riseplan"] = _v
 
 # Kodexo (2026-12-06): Czech backup sentence and the Slovak page section.
 L["cs"].setdefault("backup", "Pokud máš v nastavení telefonu zapnuté zálohování, může Android zahrnout data aplikace do zálohy do tvého účtu Google; tuto zálohu spravuje Google, ne my.")
