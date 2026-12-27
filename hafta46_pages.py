@@ -1950,6 +1950,11 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die t\u00e4gliche Erinnerung an ein paar Triebe; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'bretterpuls-dach': dict(name={'de': 'Bretterpuls \u2013 Cajon lernen'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Bretterpuls nutzt das Mikrofon deines iPhones, um beim \u00dcben deine Cajon-Schl\u00e4ge zu h\u00f6ren. Der Ton wird nur auf dem Ger\u00e4t ausgewertet: Er wird nicht aufgenommen, nicht gespeichert und nicht \u00fcbertragen. Gespeichert wird allein, wann ein Schlag kam, welche Art es war und wie weit er neben dem Takt lag. Kamera, Standort, Fotos, Kontakte und Gesundheitsdaten werden nicht abgefragt. Deine \u00dcbungen, dein Fortschritt und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Grooves, Techniken und Fills sind in der App enthalten und funktionieren offline.', 'Groove ge\u00f6ffnet, \u00dcbung gestartet oder beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Ton, Aufnahmen, Schlagdaten oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
