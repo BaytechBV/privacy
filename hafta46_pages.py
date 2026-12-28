@@ -1364,6 +1364,14 @@ APPS_NEW.update({
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Antworten, Fehlerliste, Prüfungsergebnisse, QV-Termin) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
   notif={'de': 'Das betrifft die tägliche Erinnerung an deine Aufgaben und den Countdown zu deinem QV-Termin; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'ledsving-nordic': dict(name={'da': 'Ledsving', 'nb': 'Ledsving', 'sv': 'Ledsving'}, langs=['da', 'nb', 'sv'], updated='2026-12-28', data={
+  'da': ('Dine svar, din fremgang pr. regel, fejlbunken og dine indstillinger gemmes kun på din iPhone. Vi kan ikke se dem. Sætningerne, reglerne og fejlsøgningsøvelserne følger med appen og virker uden internet. Appen beder ikke om adgang til kamera, mikrofon, placering, fotos, kontakter eller sundhedsdata; oplæsning bruger iOS\' egne stemmer på enheden. Appen er uafhængig og ikke knyttet til nogen myndighed eller sprogskole.', 'sætning besvaret (rigtigt/forkert), regel åbnet, købsskærm vist, skærmvisninger', 'sætningsindhold, dine svar eller personlige oplysninger'),
+  'nb': ('Svarene dine, fremgangen per regel, feilbunken og innstillingene dine lagres bare på iPhonen din. Vi kan ikke se dem. Setningene, reglene og feiljaktøvelsene følger med appen og virker uten internett. Appen ber ikke om tilgang til kamera, mikrofon, posisjon, bilder, kontakter eller helsedata; opplesing bruker iOS sine egne stemmer på enheten. Appen er uavhengig og ikke knyttet til noen myndighet eller språkskole.', 'setning besvart (riktig/feil), regel åpnet, kjøpsskjerm vist, skjermvisninger', 'setningsinnhold, svarene dine eller personopplysninger'),
+  'sv': ('Dina svar, din framgång per regel, felhögen och dina inställningar sparas bara på din iPhone. Vi kan inte se dem. Meningarna, reglerna och felsökningsövningarna följer med appen och fungerar utan internet. Appen ber inte om åtkomst till kamera, mikrofon, plats, bilder, kontakter eller hälsodata; uppläsning använder iOS egna röster på enheten. Appen är oberoende och inte kopplad till någon myndighet eller språkskola.', 'mening besvarad (rätt/fel), regel öppnad, köpskärm visad, skärmvisningar', 'meningsinnehåll, dina svar eller personuppgifter'),
+  },
+  notif={'da': 'Påmindelsen om dagens sæt er en lokal notifikation på din iPhone på det tidspunkt, du selv vælger; du kan slå den fra når som helst.', 'nb': 'Påminnelsen om dagens sett er et lokalt varsel på iPhonen din til tidspunktet du selv velger; du kan slå det av når som helst.', 'sv': 'Påminnelsen om dagens set är en lokal avisering på din iPhone vid den tid du själv väljer; du kan stänga av den när som helst.'}),
+})
 APPS.update(APPS_NEW)
 
 
