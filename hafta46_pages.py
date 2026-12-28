@@ -1973,6 +1973,12 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben und an deinen Pr\u00fcfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'kfz-elektrik-de': dict(name={'de': 'Pr\u00fcfspitze \u2013 Kfz-Elektrik'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Pr\u00fcfspitze fragt nur Zugriff auf Mitteilungen an (die optionale Abenderinnerung ans \u00dcben); das ist freiwillig und wird erst abgefragt, wenn du sie in den Einstellungen einschaltest. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an und verbindet sich mit keinem Fahrzeug. Dein Fortschritt und deine Ergebnisse bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Fehler, Messaufgaben und Auftr\u00e4ge sind in der App enthalten und funktionieren offline; nur der Kauf l\u00e4uft \u00fcber Apple. In den Einstellungen kannst du die Nutzungsstatistik jederzeit ausschalten; sie wird h\u00f6chstens 14 Monate gespeichert. Die App ist eine \u00dcbung, keine Reparaturanleitung, und nicht mit einer Hersteller-, Kammer- oder Schulstelle verbunden.', 'Aufgabe gel\u00f6st (richtig/falsch), Messung gesetzt, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die optionale Abenderinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
