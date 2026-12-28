@@ -2011,6 +2011,11 @@ APPS_NEW.update({
   'de': ('Siegelpunkt fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, deine Pr\u00fcfungsergebnisse, dein Fortschritt, ein optional eingetragenes Pr\u00fcfungsdatum und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Teile, Fragen und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Das Widget \u201eTeil des Tages\u201c zeigt nur Inhalte aus der App und keine pers\u00f6nlichen Daten. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Kammer, Schule oder einem Verband verbunden.', 'Schuss ge\u00f6ffnet, Einstellung ge\u00e4ndert, Frage beantwortet (richtig/falsch), Probe abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Pr\u00fcfungsdatum oder pers\u00f6nliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'beygja-dach': dict(name={'de': 'Beygja \u2013 Isl\u00e4ndisch lernen'}, langs=['de'], updated='2026-12-29', data={
+  'de': ('Beygja fragt keinen Zugriff auf Mikrofon, Kamera, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Die Sprachausgabe ist in der App enthalten und wird nur abgespielt, nichts wird aufgenommen. Dein Lernstand und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Ortsnamen, Schilder und \u00dcbungen sind in der App enthalten und funktionieren offline.', 'Namen ge\u00f6ffnet, Schild gedreht, \u00dcbung gestartet oder beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Ton, Aufnahmen oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
