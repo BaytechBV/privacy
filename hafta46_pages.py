@@ -2049,7 +2049,7 @@ DROG_POST = [
 
 
 BGZ_POST = [
-    ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App „Mein Instrument und Quellen“ (oben auf den Luftknopf tippen) und tippe auf „Kauf wiederherstellen“."),
+    ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App „Mein Instrument und Quellen“ (über den Luftknopf) und tippe auf „Kauf wiederherstellen“."),
     ("Einstellungen › Nutzungsstatistik senden.", "Mein Instrument und Quellen › Nutzungsstatistik."),
 ]  # Balgzug Settings = Mein Instrument und Quellen; keine Mitteilungen (2026-12-28 D2)
 
