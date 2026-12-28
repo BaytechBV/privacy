@@ -1955,6 +1955,12 @@ APPS_NEW.update({
   'de': ('Bretterpuls nutzt das Mikrofon deines iPhones, um beim \u00dcben deine Cajon-Schl\u00e4ge zu h\u00f6ren. Der Ton wird nur auf dem Ger\u00e4t ausgewertet: Er wird nicht aufgenommen, nicht gespeichert und nicht \u00fcbertragen. Gespeichert wird allein, wann ein Schlag kam, welche Art es war und wie weit er neben dem Takt lag. Kamera, Standort, Fotos, Kontakte und Gesundheitsdaten werden nicht abgefragt. Deine \u00dcbungen, dein Fortschritt und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Grooves, Techniken und Fills sind in der App enthalten und funktionieren offline.', 'Groove ge\u00f6ffnet, \u00dcbung gestartet oder beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Ton, Aufnahmen, Schlagdaten oder pers\u00f6nliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'meldekopf-dach': dict(name={'de': 'Meldekopf \u2013 Taktische Zeichen'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Meldekopf fragt nur Zugriff auf Mitteilungen an (die optionale Erinnerung ans \u00dcben); das ist freiwillig und wird erst abgefragt, wenn du in den Einstellungen eine Erinnerung ausw\u00e4hlst. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Zeichen, Lagen, dein Fortschritt und dein Lagetagebuch bleiben auf deinem iPhone und verlassen es nur, wenn du ein PDF selbst teilst. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Lagen, Meldungen und Zeichenaufgaben sind in der App enthalten und funktionieren offline. Die App ist eine \u00dcbung, keine Einsatzanweisung, und nicht mit einer Beh\u00f6rde oder einem Verband verbunden.', 'Zeichenaufgabe beantwortet (richtig/falsch), Lage ge\u00f6ffnet oder abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Lagedaten, Tagebucheintr\u00e4ge oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
