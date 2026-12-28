@@ -1986,6 +1986,11 @@ APPS_NEW.update({
   'fi': ('Skedpuns pyytää kameran käyttöoikeutta vain, kun otat itse kuvan esineestä Omat esineet -osiossa; kuva pysyy iPhonessasi. Kuvavalitsin ei tarvitse lupaa. Mikrofonia, sijaintia, yhteystietoja, ilmoituksia tai terveystietoja sovellus ei koskaan pyydä. Kokoelmasi, harjoituksesi, merkintäsi, kuvasi ja asetuksesi tallentuvat iPhoneesi. Meillä ei ole omaa palvelinta eikä tilejä. Kaikki leimat, mestarit, paikkakunnat ja tehtävät kuuluvat sovellukseen ja toimivat ilman verkkoa; vain ostos kulkee Applen kautta. Kun jaat arkin PDF-tiedostona, se lähtee vain sinne, minne itse valitset. Nimetön käyttötilasto on alussa päällä; voit kytkeä sen pois Asetuksissa kohdasta Jaa käyttötietoja milloin tahansa. Sovellus on itsenäinen lukutyökalu, tulkitsee vain näkemiäsi leimoja eikä ole yhteydessä Swedaciin, Patentti- ja rekisterihallitukseen, Upmarkiin eikä mihinkään viranomaiseen tai huutokauppaan. Se ei arvioi esineiden arvoa.', 'näyttö avattu, leima luettu, tehtävä vastattu (oikein/väärin), ostotarjous nähty', 'kuviesi sisältö, merkintäsi tai henkilötiedot'),
   }),
 })
+APPS_NEW.update({
+ 'wildbrethygiene-dach': dict(name={'de': 'Drosselknopf – Wildbrethygiene'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Drosselknopf fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Dein Fortschritt, deine Entscheidungen und deine Auswahl von Land und Bundesland bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Befunde, Stücke, Fragen und Regelblätter sind in der App enthalten und funktionieren offline; nur der Kauf läuft über Apple. Wenn du einen Fehler meldest, öffnet sich dein Mail-Programm; der Text geht nur an dich und uns, wenn du ihn selbst sendest. In den Einstellungen kannst du die Nutzungsstatistik jederzeit ausschalten; sie wird höchstens 14 Monate gespeichert. Die App ist eine Übung zum Erkennen, keine Fleischuntersuchung und kein Ersatz für die Beurteilung durch eine tierärztliche Person oder eine kundige Person, und nicht mit einer Behörde, einem Jagdverband oder einer Prüfungsstelle verbunden.', 'Entscheidung getroffen (richtig/falsch), Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antworten, Fehlermeldetexte oder persönliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
