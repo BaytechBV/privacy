@@ -1991,6 +1991,11 @@ APPS_NEW.update({
   'de': ('Drosselknopf fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Dein Fortschritt, deine Entscheidungen und deine Auswahl von Land und Bundesland bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Befunde, Stücke, Fragen und Regelblätter sind in der App enthalten und funktionieren offline; nur der Kauf läuft über Apple. Wenn du einen Fehler meldest, öffnet sich dein Mail-Programm; der Text geht nur an dich und uns, wenn du ihn selbst sendest. In den Einstellungen kannst du die Nutzungsstatistik jederzeit ausschalten; sie wird höchstens 14 Monate gespeichert. Die App ist eine Übung zum Erkennen, keine Fleischuntersuchung und kein Ersatz für die Beurteilung durch eine tierärztliche Person oder eine kundige Person, und nicht mit einer Behörde, einem Jagdverband oder einer Prüfungsstelle verbunden.', 'Entscheidung getroffen (richtig/falsch), Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antworten, Fehlermeldetexte oder persönliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'lautschrift-dach': dict(name={'de': 'Knacklaut – Lautschrift üben'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Knacklaut fragt keinen Zugriff auf Mikrofon, Kamera, Standort, Fotos, Kontakte, Mitteilungen, Spracherkennung oder Gesundheitsdaten an. Deine Antworten, dein Fortschritt und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Wörter, Lautzeichen und Übungen sind in der App enthalten und funktionieren offline; die Wörter spricht die deutsche Stimme deines Geräts. Nur der Kauf läuft über Apple. Die Nutzungsstatistik ist beim ersten Start ausgeschaltet; erst wenn du in den Einstellungen „Nutzungsdaten senden“ einschaltest, beginnt sie, und du kannst sie jederzeit wieder ausschalten; sie wird höchstens 14 Monate gespeichert. Die App ist eine Übung zur Lautschrift, keine Sprachtherapie und kein Ersatz für Unterricht oder die Beurteilung durch eine Fachperson für Phonetik oder Logopädie, und nicht mit einer Hochschule, einer Behörde oder einer Prüfungsstelle verbunden.', 'Antwort geprüft (richtig/falsch), Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antworten, Tonaufnahmen oder persönliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
