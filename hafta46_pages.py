@@ -1913,11 +1913,16 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'lungrontgen-nordic': dict(name={'sv': 'Kantfall – lungröntgen', 'nb': 'Kantfall – røntgen thorax', 'da': 'Kantfall – røntgen thorax', 'fi': 'Kantfall – keuhkokuva'}, langs=['sv', 'nb', 'da', 'fi'], updated='2026-12-27', data={
-  'sv': ('Dina svar, framsteg, kantkort, löplistor och inställningar sparas bara på din iPhone. Appen använder inga patientbilder och ber inte om kamera, foton, plats eller hälsodata. Bilderna i appen är ritade för undervisning och är inte avsedda för diagnos. Vi kan inte se dina data.', 'film besvarad, övningspass startat och avslutat, med resultatet som intervall', 'filmsvar, anteckningar eller andra personuppgifter'),
-  'nb': ('Svarene dine, fremgang, kantkort, løpslister og innstillinger lagres bare på iPhonen din. Appen bruker ingen pasientbilder og ber ikke om kamera, bilder, posisjon eller helsedata. Bildene i appen er tegnet for undervisning og er ikke ment for diagnostikk. Vi kan ikke se dataene dine.', 'film besvart, øvingsøkt startet og avsluttet, med resultatet som intervall', 'filmsvar, notater eller andre personopplysninger'),
-  'da': ('Dine svar, fremskridt, kantkort, løbelister og indstillinger gemmes kun på din iPhone. Appen bruger ingen patientbilleder og beder ikke om kamera, fotos, lokation eller sundhedsdata. Billederne i appen er tegnet til undervisning og er ikke beregnet til diagnostik. Vi kan ikke se dine data.', 'film besvaret, øvesession startet og afsluttet, med resultatet som interval', 'filmsvar, noter eller andre personoplysninger'),
-  'fi': ('Vastauksesi, edistymisesi, reunakorttisi, juoksulistasi ja asetuksesi tallennetaan vain iPhoneesi. Sovellus ei käytä potilaskuvia eikä pyydä kameraa, kuvia, sijaintia tai terveystietoja. Sovelluksen kuvat on piirretty opetuskäyttöön, eivätkä ne ole tarkoitettu diagnostiikkaan. Emme näe tietojasi.', 'elokuvaan vastattu, harjoitus aloitettu ja päättynyt, tulos vaihteluvälinä', 'elokuvavastauksia, muistiinpanoja tai muita henkilötietoja'),
+ 'lungrontgen-nordic': dict(name={'sv': 'Kantfall – lungröntgen', 'nb': 'Kantfall – røntgen thorax', 'da': 'Kantfall – røntgen thorax', 'fi': 'Kantfall – keuhkokuva'}, langs=['sv', 'nb', 'da', 'fi'], updated='2026-12-28', data={
+  'sv': ('Dina svar, framsteg, kantkort och inställningar sparas bara på din iPhone. Appen använder inga patientbilder och ber inte om kamera, foton, plats eller hälsodata. Bilderna i appen är ritade för undervisning och är inte avsedda för diagnos. Vi kan inte se dina data.', 'övning öppnad, övning klar', 'dina svar, om du svarade rätt, hur säker du var, filmnummer, namn'),
+  'nb': ('Svarene dine, fremgang, kantkort og innstillinger lagres bare på iPhonen din. Appen bruker ingen pasientbilder og ber ikke om kamera, bilder, posisjon eller helsedata. Bildene i appen er tegnet for undervisning og er ikke ment for diagnostikk. Vi kan ikke se dataene dine.', 'øvelse åpnet, øvelse ferdig', 'svarene dine, om du svarte riktig, hvor sikker du var, filmnummer, navn'),
+  'da': ('Dine svar, fremskridt, kantkort og indstillinger gemmes kun på din iPhone. Appen bruger ingen patientbilleder og beder ikke om kamera, fotos, lokation eller sundhedsdata. Billederne i appen er tegnet til undervisning og er ikke beregnet til diagnostik. Vi kan ikke se dine data.', 'øvelse åbnet, øvelse færdig', 'dine svar, om du svarede rigtigt, hvor sikker du var, filmnummer, navn'),
+  'fi': ('Vastauksesi, edistymisesi, reunakorttisi ja asetuksesi tallennetaan vain iPhoneesi. Sovellus ei käytä potilaskuvia eikä pyydä kameraa, kuvia, sijaintia tai terveystietoja. Sovelluksen kuvat on piirretty opetuskäyttöön, eivätkä ne ole tarkoitettu diagnostiikkaan. Emme näe tietojasi.', 'harjoitus avattu, harjoitus valmis', 'vastauksiasi, sitä vastasitko oikein, varmuuttasi, kuvien numeroita, nimiä'),
+ }, stats_t={
+  'sv': 'Vi använder Google Analytics for Firebase (FirebaseAnalyticsCore, utan annonsidentifierare) från Google Ireland Ltd. Appen skickar: när den öppnas och hur länge den används, vilka skärmar och knappar som används (även vilken av våra andra appar du trycker på), {funnel}, när köpskärmen visas (och varifrån den öppnades) och stängs, och när ett köp görs; Google kan då registrera produkt och pris. Med följer appversion, telefonmodell, iOS-version, språk, ungefärlig plats (land/region) som Google härleder från IP-adressen, ett slumpmässigt installations-id (inte annons-id) och tekniska installationsdata (Firebase Installations). Appen skickar aldrig {never}. Uppgifterna används inte för spårning eller reklam; Google behandlar dem åt oss och sparar dem i högst 14 månader. Rättslig grund: vårt berättigade intresse av att förbättra appen (art. 6.1 f GDPR); Google kan behandla uppgifter i USA enligt EU–US Data Privacy Framework. Stäng av i appen: Källor och inställningar › Dela anonym statistik.',
+  'nb': 'Vi bruker Google Analytics for Firebase (FirebaseAnalyticsCore, uten annonse-ID) fra Google Ireland Ltd. Appen sender: når den åpnes og hvor lenge den brukes, hvilke skjermer og knapper som brukes (også hvilken av våre andre apper du trykker på), {funnel}, når kjøpsskjermen vises (og hvor den ble åpnet fra) og lukkes, og når et kjøp gjøres; Google kan da registrere produkt og pris. Med følger appversjon, telefonmodell, iOS-versjon, språk, omtrentlig posisjon (land/region) som Google utleder fra IP-adressen, en tilfeldig installasjons-ID (ikke annonse-ID) og tekniske installasjonsdata (Firebase Installations). Appen sender aldri {never}. Opplysningene brukes ikke til sporing eller reklame; Google behandler dem for oss og lagrer dem i høyst 14 måneder. Rettslig grunnlag: vår berettigede interesse i å forbedre appen (GDPR art. 6 nr. 1 f); Google kan behandle opplysninger i USA under EU–US Data Privacy Framework. Slå av i appen: Kilder og innstillinger › Del anonym statistikk.',
+  'da': 'Vi bruger Google Analytics for Firebase (FirebaseAnalyticsCore, uden reklame-id) fra Google Ireland Ltd. Appen sender: hvornår den åbnes, og hvor længe den bruges, hvilke skærme og knapper der bruges (også hvilken af vores andre apps du trykker på), {funnel}, hvornår købsskærmen vises (og hvorfra den blev åbnet) og lukkes, og hvornår der foretages et køb; Google kan da registrere produkt og pris. Med følger appversion, telefonmodel, iOS-version, sprog, omtrentlig placering (land/region), som Google udleder af IP-adressen, et tilfældigt installations-id (ikke reklame-id) og tekniske installationsdata (Firebase Installations). Appen sender aldrig {never}. Oplysningerne bruges ikke til sporing eller reklame; Google behandler dem for os og gemmer dem i højst 14 måneder. Retsgrundlag: vores legitime interesse i at forbedre appen (GDPR art. 6, stk. 1, litra f); Google kan behandle oplysninger i USA under EU–US Data Privacy Framework. Slå fra i appen (svensk menu): Källor och inställningar › Dela anonym statistik.',
+  'fi': 'Käytämme Google Analytics for Firebase -palvelua (FirebaseAnalyticsCore, ilman mainostunnistetta), jonka tarjoaa Google Ireland Ltd. Sovellus lähettää: milloin se avataan ja kauanko sitä käytetään, mitä näkymiä ja painikkeita käytetään (myös mitä muista sovelluksistamme painat), {funnel}, milloin ostonäkymä näytetään (ja mistä se avattiin) ja suljetaan sekä milloin osto tehdään; Google voi silloin kirjata tuotteen ja hinnan. Mukana menevät sovellusversio, puhelimen malli, iOS-versio, kieli, likimääräinen sijainti (maa/alue), jonka Google päättelee IP-osoitteesta, satunnainen asennustunnus (ei mainostunniste) ja teknisiä asennustietoja (Firebase Installations). Sovellus ei koskaan lähetä {never}. Tietoja ei käytetä seurantaan tai mainontaan; Google käsittelee ne puolestamme ja säilyttää enintään 14 kuukautta. Oikeusperuste: oikeutettu etumme kehittää sovellusta (GDPR 6 art. 1 f); Google voi käsitellä tietoja Yhdysvalloissa EU–US Data Privacy Framework -järjestelyn mukaisesti. Kytke pois sovelluksessa: Lähteet ja asetukset › Jaa anonyymiä tilastoa.',
  }),
 })
 APPS_NEW.update({
@@ -2322,6 +2327,27 @@ def _kpt(slug, htmls):
     return htmls
 
 
+LRN_POST = [("Öppna Inställningar i appen och tryck på ”Återställ köp”.", "Öppna ”Källor och inställningar” i appen och tryck på ”Återställ köp”."),
+            ("Inställningar › Skicka användningsstatistik.", "Källor och inställningar › Dela anonym statistik.")]
+
+
+LRN_POST_NBFI = [
+    ("Åpne Innstillinger i appen og trykk «Gjenopprett kjøp».", "Åpne «Kilder og innstillinger» i appen og trykk «Gjenopprett kjøp»."),
+    ("Innstillinger › Send bruksstatistikk.", "Kilder og innstillinger › Del anonym statistikk."),
+    ("Åbn Indstillinger i appen, og tryk på “Gendan køb”.", "Åbn “Källor och inställningar” i appen (svensk menu), og tryk på “Återställ köp”."),
+    ("Indstillinger › Send brugsstatistik.", "Källor och inställningar › Dela anonym statistik."),
+    ("Avaa sovelluksessa Asetukset ja napauta ”Palauta ostokset”.", "Avaa sovelluksessa ”Lähteet ja asetukset” ja napauta ”Palauta ostot”."),
+    ("Asetukset › Lähetä käyttötilastoja.", "Lähteet ja asetukset › Jaa anonyymiä tilastoa.")]
+
+
+def _lrn(slug, htmls):
+    if slug != "lungrontgen-nordic":
+        return htmls
+    for old, new in LRN_POST + LRN_POST_NBFI:
+        htmls = [h.replace(old, new) for h in htmls]
+    return htmls
+
+
 for slug, a in APPS.items():
     if slug == "haarschnitt-dach":  # Seiten von Hand gepflegt: Statistik nur per Opt-in (2026-12-26)
         continue
@@ -2376,6 +2402,7 @@ for slug, a in APPS.items():
     secs, sups = _bct(slug, secs), _bct(slug, sups)
     secs, sups = _ksu(slug, secs), _ksu(slug, sups)
     secs, sups = _kpt(slug, secs), _kpt(slug, sups)
+    secs, sups = _lrn(slug, secs), _lrn(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
