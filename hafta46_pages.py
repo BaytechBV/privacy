@@ -1967,6 +1967,12 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'hebraicum-dach': dict(name={'de': 'Wurzeltreu \u2013 Bibelhebr\u00e4isch'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Wurzeltreu fragt nur Zugriff auf Mitteilungen an (die optionale Erinnerung ans \u00dcben und an deinen Pr\u00fcfungstag); das ist freiwillig und wird erst abgefragt, wenn du in den Einstellungen eine Erinnerung ausw\u00e4hlst. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Dein Fortschritt, deine Fehlerliste, dein Pr\u00fcfungstag und deine Probe-Ergebnisse bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Formen, Wurzeln und Aufgaben sind in der App enthalten und funktionieren offline; nur der Kauf l\u00e4uft \u00fcber Apple. In den Einstellungen kannst du die Nutzungsstatistik jederzeit ausschalten; sie wird h\u00f6chstens 14 Monate gespeichert. Der hebr\u00e4ische Text stammt aus offenen Quellen (Lizenzen in den Einstellungen). Die App ist eine \u00dcbung, keine Pr\u00fcfung, und nicht mit einer Hochschule, Kirche oder einem Verband verbunden.', 'Aufgabe beantwortet (richtig/falsch), Probe beendet (Ergebnisbereich), Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Pr\u00fcfungstag oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben und an deinen Pr\u00fcfungstag; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
