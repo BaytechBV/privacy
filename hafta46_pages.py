@@ -2006,6 +2006,11 @@ APPS_NEW.update({
   'da': ('Filterflanke beder ikke om adgang til kamera, mikrofon, lokation, fotos, kontakter, notifikationer eller sundhedsdata. Dine svar, din fremgang og dine indstillinger bliver p\u00e5 din iPhone. Vi har ingen egen server og ingen konti. Alle lyde, opgaver og lektioner er en del af appen og virker uden net; lydene laver appen selv p\u00e5 din enhed. Kun k\u00f8bet g\u00e5r via Apple. Brugsdata (Firebase Analytics) kan du til enhver tid sl\u00e5 fra i Indstillinger; de gemmes h\u00f8jst 14 m\u00e5neder og kobles ikke til dig som person. Appen er en \u00f8velse i at h\u00f8re og indstille lydfiltre, ikke en erstatning for musikundervisning, og har ingen forbindelse til nogen synthesizerproducent.', 'opgave l\u00f8st (rigtig/forkert), k\u00f8bssk\u00e6rm vist, sk\u00e6rme vist', 'lydindstillinger, svar eller personoplysninger'),
   }),
 })
+APPS_NEW.update({
+ 'spritzguss-dach': dict(name={'de': 'Siegelpunkt: Spritzguss lernen'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Siegelpunkt fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, deine Pr\u00fcfungsergebnisse, dein Fortschritt, ein optional eingetragenes Pr\u00fcfungsdatum und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Teile, Fragen und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Das Widget \u201eTeil des Tages\u201c zeigt nur Inhalte aus der App und keine pers\u00f6nlichen Daten. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Kammer, Schule oder einem Verband verbunden.', 'Schuss ge\u00f6ffnet, Einstellung ge\u00e4ndert, Frage beantwortet (richtig/falsch), Probe abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Pr\u00fcfungsdatum oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
