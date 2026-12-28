@@ -1852,7 +1852,7 @@ APPS_NEW.update({
 })
 APPS_NEW.update({
  'palpation-dach': dict(name={'de': 'Fingerbeere – Palpation'}, langs=['de'], updated='2026-12-25', data={
-  'de': ('Fingerbeere fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Die Übungen, deine Abweichungen und dein Fortschritt bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Strukturen, Wege und Aufgaben sind in der App enthalten und funktionieren offline. Das Widget zeigt nur Daten, die auf deinem iPhone liegen. Die Sprachausgabe im Modus „Am Partner“ läuft auf dem Gerät. Die App ist ein unabhängiges Lernwerkzeug, kein Medizinprodukt und nicht mit einer Schule, einem Verband oder einem Verlag verbunden.', 'Übung gestartet, Struktur gefunden, Weg geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Abweichungen, Notizen oder persönliche Daten'),
+  'de': ('Fingerbeere fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Die Übungen, deine Abweichungen und dein Fortschritt bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Strukturen, Wege und Aufgaben sind in der App enthalten und funktionieren offline. Die Sprachausgabe im Modus „Am Partner“ läuft auf dem Gerät. Die App ist ein unabhängiges Lernwerkzeug, kein Medizinprodukt und nicht mit einer Schule, einem Verband oder einem Verlag verbunden.', 'Übung gestartet, Struktur gefunden, Weg geöffnet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Abweichungen, Notizen oder persönliche Daten'),
   }),
 })
 APPS_NEW.update({
