@@ -1961,6 +1961,12 @@ APPS_NEW.update({
   },
   notif={'da': 'Påmindelsen om dagens sæt er en lokal notifikation på din iPhone på det tidspunkt, du selv vælger; du kan slå den fra når som helst.', 'nb': 'Påminnelsen om dagens sett er et lokalt varsel på iPhonen din til tidspunktet du selv velger; du kan slå det av når som helst.', 'sv': 'Påminnelsen om dagens set är en lokal avisering på din iPhone vid den tid du själv väljer; du kan stänga av den när som helst.'}),
 })
+APPS_NEW.update({
+ 'meldekopf-dach': dict(name={'de': 'Meldekopf \u2013 Taktische Zeichen'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Meldekopf fragt nur Zugriff auf Mitteilungen an (die optionale Erinnerung ans \u00dcben); das ist freiwillig und wird erst abgefragt, wenn du in den Einstellungen eine Erinnerung ausw\u00e4hlst. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Zeichen, Lagen, dein Fortschritt und dein Lagetagebuch bleiben auf deinem iPhone und verlassen es nur, wenn du ein PDF selbst teilst. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Lagen, Meldungen und Zeichenaufgaben sind in der App enthalten und funktionieren offline. Die App ist eine \u00dcbung, keine Einsatzanweisung, und nicht mit einer Beh\u00f6rde oder einem Verband verbunden.', 'Zeichenaufgabe beantwortet (richtig/falsch), Lage ge\u00f6ffnet oder abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Lagedaten, Tagebucheintr\u00e4ge oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
