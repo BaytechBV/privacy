@@ -1786,6 +1786,11 @@ APPS_NEW.update({
   'sv': ('Raderar du en post i appen försvinner den; raderar du appen', 'Raderar du appen')}),
 })
 APPS_NEW.update({
+ 'scheitelblick-dach': dict(name={'de': 'Scheitelblick: Motorrad Kurven'}, langs=['de'], updated='2026-12-29', data={
+  'de': ('Scheitelblick braucht kein Konto und fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an und sendet keine Mitteilungen. Deine Versuche, Linien und dein Fortschritt werden auf deinem iPhone gespeichert; wir können sie nicht sehen. Die Kurven und Texte sind in der App enthalten und funktionieren ohne Internet. Zur Sicherheit liest die App den Bewegungssensor (Beschleunigung) deines Geräts, um bei Bewegung die Übung anzuhalten; die Werte werden nicht gespeichert und nicht gesendet. Standort und Geschwindigkeit werden nicht erfasst. Das Widget zeigt nur Daten, die auf deinem Gerät liegen. Das Übungsblatt (PDF) entsteht auf deinem Gerät. Die App ist ein unabhängiges Trainingsangebot, kein Fahrunterricht und nicht mit einer Behörde, einem Verband oder einem Verlag verbunden; üben nur auf freier Fläche und mit Erlaubnis.', 'Bildschirm geöffnet, Kurve geübt und beendet, Kaufangebot gesehen, Kauf abgeschlossen', 'deine Linien, Versuche, Ergebnisse oder persönliche Daten'),
+  }),
+})
+APPS_NEW.update({
  'satzbogen-dach': dict(name={'de': 'Satzbogen – Kommas üben'}, langs=['de'], updated='2026-12-25', data={
   'de': ('Deine Antworten, Fehlerliste, Merkliste, Fortschritt und Einstellungen werden auf deinem iPhone gespeichert und, wenn iCloud eingeschaltet ist, über deine eigene iCloud synchronisiert. Wir können sie nicht sehen. Alle Sätze, Texte und Regeln sind in der App enthalten und funktionieren ohne Internet. Die tägliche Erinnerung (Satz des Tages) ist freiwillig und wird erst am zweiten Tag angefragt; Kamera, Mikrofon, Standort und Kontakte werden nicht angefragt.', 'Bildschirm geöffnet, Übung gemacht und beendet, Kaufangebot gesehen', 'deine Sätze, Antworten, Fehlerliste, Merkliste oder Texte, die du eingibst'),
   }, icloud={
