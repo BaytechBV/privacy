@@ -468,6 +468,29 @@ APPS = {
     "voditelj-brodice-hr": dict(pkg="com.baytechbv.kormilo", backup=True, notif="reminder", extra=["share"],
         play={"hr": "Kormilo – voditelj brodice", "de": "Kormilo – Bootsführerschein HR", "en": "Kormilo: Croatian boat license"},
         ios={"*": "Kormilo – voditelj brodice"}),
+    # added 2026-12-28: plainhunt-en android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the practice-night reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true,
+    # peal book shared as text through the share sheet, Play subscriptions plainhunt.plus.yearly/.monthly, Play In-App Review.
+    "plainhunt-en": dict(pkg="com.baytechbv.plainhunt", backup=True, subs=True, notif="reminder", extra=["share"],
+        play={"en": "Plainhunt: Change Ringing"}, ios={"*": "Plainhunt"}),
+    # added 2026-12-28: seamcode-eu android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the daily
+    # reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=true, pocket-card PDF through the share sheet, one-time purchase
+    # seamcode.plus, Play In-App Review.
+    "seamcode-eu": dict(pkg="com.baytechbv.seamcode", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Seamcode – Schweißsymbole", "pl": "Seamcode – symbole spawalnicze", "cs": "Seamcode – svařovací značky",
+              "it": "Seamcode – simboli saldatura", "es": "Seamcode – símbolos soldadura", "nl": "Seamcode – lassymbolen",
+              "en": "Seamcode – Welding Symbols"},
+        ios={"*": "Seamcode"}),
+    # added 2026-12-28: strassenbau-dach android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the
+    # daily reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false (in-app JSON backup instead), mistakes PDF / backup /
+    # result through the share sheet, one-time purchase strassenbau.full, Play In-App Review.
+    "strassenbau-dach": dict(pkg="com.baytechbv.strassenbau", backup=False, notif="reminder", extra=["share"],
+        play={"de": "Straßenbau Lehre – Asphalt", "en": "Straßenbau Lehre – Asphalt"}, ios={"*": "Straßenbau"}),
+    # added 2026-12-28: hoerakustik-dach android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the
+    # daily "Fall des Tages" reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, mistakes PDF and exam result through
+    # the share sheet, one-time purchase hoerakustik.full, Play In-App Review.
+    "hoerakustik-dach": dict(pkg="com.baytechbv.hoerakustik", backup=False, notif="reminder", extra=["share"],
+        play={"de": "Hörakustik Azubi – Audiogramm", "en": "Hörakustik Azubi – Audiogramm"}, ios={"*": "Hörakustik Azubi"}),
 }
 
 
