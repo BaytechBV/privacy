@@ -1902,10 +1902,9 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'griffschrift-dach': dict(name={'de': 'Balgzug: Steirische Harmonika'}, langs=['de'], updated='2026-12-27', data={
-  'de': ('Balgzug fragt nur Zugriff auf Mitteilungen an (die Erinnerung an die Zeile des Tages zu der Uhrzeit, die du wählst); das ist freiwillig und wird erst beim Einschalten der Erinnerung in den Einstellungen angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Bluetooth oder Gesundheitsdaten an und hört dein Instrument nicht ab. Deine Antworten, dein Fortschritt, die Übersicht, was du verwechselst, und dein Instrument (Reihen und Stimmung) bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Leseübungen, Balgsätze, Bassmuster und Weisen sind in der App enthalten und funktionieren offline. Die Töne erzeugt die App selbst auf deinem Gerät. Das Widget zeigt nur das Zeichen des Tages aus den Daten auf deinem iPhone. Die App ist unabhängig und nicht mit einem Hersteller von Steirischen Harmonikas, einem Verlag oder einem Verband verbunden; sie ersetzt keinen Unterricht.', 'Übung beantwortet (richtig/falsch), Übungsrunde beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, dein Instrument oder persönliche Daten'),
-  },
-  notif={'de': 'Das betrifft die Erinnerung an die Zeile des Tages; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+ 'griffschrift-dach': dict(name={'de': 'Balgzug: Steirische Harmonika'}, langs=['de'], updated='2026-12-28', data={
+  'de': ('Balgzug verschickt keine Mitteilungen. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Bluetooth oder Gesundheitsdaten an und hört dein Instrument nicht ab. Deine Antworten, dein Fortschritt, die Übersicht, was du verwechselst, und dein Instrument (Reihen und Stimmung) bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und es gibt kein Konto. Die Leseübungen, Balgsätze, Bassmuster und Weisen sind in der App enthalten und funktionieren offline. Die Töne erzeugt die App selbst auf deinem Gerät. Das Widget zeigt nur das Zeichen des Tages aus den Daten auf deinem iPhone. Die App ist unabhängig und nicht mit einem Hersteller von Steirischen Harmonikas, einem Verlag oder einem Verband verbunden; sie ersetzt keinen Unterricht.', 'App-Start, Einführung abgeschlossen, Übung beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, dein Instrument oder persönliche Daten'),
+  },),
 })
 APPS_NEW.update({
  'vintervag-nordic': dict(name={'sv': 'Plogvarv – vinterväghållning', 'nb': 'Brøyterunden – vinterdrift'}, langs=['sv', 'nb'], updated='2026-12-27', data={
@@ -2047,6 +2046,23 @@ DROG_POST = [
     ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App den Laborschrank (Einstellungen) und tippe auf „Käufe wiederherstellen“."),
     ("Einstellungen › Nutzungsstatistik senden.", "Laborschrank › Nutzungsstatistik teilen."),
 ]  # drogist-ch Settings = Laborschrank (2026-12-16 E)
+
+
+BGZ_POST = [
+    ("Öffne in der App die Einstellungen und tippe auf „Käufe wiederherstellen“.", "Öffne in der App „Mein Instrument und Quellen“ (oben auf den Luftknopf tippen) und tippe auf „Kauf wiederherstellen“."),
+    ("Einstellungen › Nutzungsstatistik senden.", "Mein Instrument und Quellen › Nutzungsstatistik."),
+]  # Balgzug Settings = Mein Instrument und Quellen; keine Mitteilungen (2026-12-28 D2)
+
+
+def _bgz(slug, htmls):
+    if slug != "griffschrift-dach":
+        return htmls
+    out = []
+    for h in htmls:
+        for old, new in BGZ_POST:
+            h = h.replace(old, new)
+        out.append(h)
+    return out
 
 
 def _luft(slug, htmls):
@@ -2351,6 +2367,7 @@ for slug, a in APPS.items():
     secs, sups = _vadles(slug, secs), _vadles(slug, sups)
     secs, sups = _hrg(slug, secs), _hrg(slug, sups)
     secs, sups = _luft(slug, secs), _luft(slug, sups)
+    secs, sups = _bgz(slug, secs), _bgz(slug, sups)
     secs, sups = _avb(slug, _rle(slug, secs)), _avb(slug, _rle(slug, sups))
     secs, sups = _elt(slug, secs), _elt(slug, sups)
     secs, sups = _stf(slug, secs), _stf(slug, sups)
