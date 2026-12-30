@@ -2075,6 +2075,13 @@ APPS_NEW.update({
   'de': ('Siebenzug h\u00f6rt nicht zu: Es gibt kein Mikrofon und keine Aufnahme; der Ton der App wird auf deinem iPhone erzeugt. Gespeichert wird allein, welche Passagen du gezogen hast, dein Stand und deine eigenen Passagen (Deine Passage). Das bleibt auf deinem iPhone; wir k\u00f6nnen es nicht sehen. Das Widget zeigt die Passage des Tages und liest nur die App-eigenen Daten. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Passagen, Melodien und Leitern sind in der App enthalten und funktionieren offline.', 'Bildschirm ge\u00f6ffnet, Passage gezogen, Kaufangebot gesehen, Kauf abgeschlossen (in den Einstellungen unter \u201eNutzungsdaten senden\u201c abschaltbar)', 'deine Wege, deinen Stand oder pers\u00f6nliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'flechtseele-eu': dict(name={'de': 'Flechtseele – Paracord Armband', 'sv': 'Flechtseele – Paracordarmband'}, langs=['de', 'sv'], updated='2026-12-30', data={
+  'de': ('Dein Fortschritt (geübte Muster und Projekte, Proben mit deinen Maßen, Einstellungen, zuletzt geöffneter Zug) wird nur auf deinem iPhone oder iPad gespeichert; ein Konto gibt es nicht. Alle Muster, Projekte und Übungen sind in der App enthalten und funktionieren ohne Internet. Das Widget liest den gemerkten Zug aus einem gemeinsamen Speicher (App Group) auf deinem Gerät. Die Sprachansage im Flechtmodus nutzt die Sprachausgabe deines Geräts. Kamera, Mikrofon, Standort und Mitteilungen werden nicht angefragt.', 'Bildschirm geöffnet, erster Zug gelegt, Probe gespeichert, Kaufangebot gesehen, Kauf abgeschlossen', 'Muster, Maße, Schnurfarben, Probenwerte'),
+  'sv': ('Dina framsteg (övade mönster och projekt, prov med dina mått, inställningar, senast öppnade drag) sparas bara på din iPhone eller iPad; det finns inget konto. Alla mönster, projekt och övningar ingår i appen och fungerar utan internet. Widgeten läser det sparade draget från ett delat lager (App Group) på din enhet. Uppläsningen i flätläget använder enhetens egen talsyntes. Kamera, mikrofon, plats och aviseringar efterfrågas inte.', 'skärm öppnad, första draget lagt, prov sparat, köperbjudande visat, köp genomfört', 'mönster, mått, snörfärger, provvärden')},
+  stats_t={'de': T['de']['stats_t'].replace('Einstellungen › Nutzungsstatistik senden', 'Einstellungen › Quellen und Einstellungen › Anonyme Nutzungsstatistik'),
+           'sv': T['sv']['stats_t'].replace('Inställningar › Skicka användningsstatistik', 'Inställningar › Källor och inställningar › Anonym användningsstatistik')}),
+})
 APPS.update(APPS_NEW)
 
 
