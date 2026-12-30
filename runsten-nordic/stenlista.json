@@ -1,0 +1,4126 @@
+{
+ "namn": "Ormslingas stenlista",
+ "version": 1,
+ "licens": "Open Database License (ODbL) 1.0",
+ "licensUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "kalla": "Bygger på Samnordisk runtextdatabas, Uppsala universitet och Riksantikvarieämbetet (ODbL). Ändrad version; inte Samnordisk runtextdatabas.",
+ "stenar": [
+  {
+   "signum": "Sö 107",
+   "landskap": "Södermanland",
+   "plats": "Eskilstuna",
+   "ord": [
+    {
+     "translitteration": "rulifʀ",
+     "lasning": "Rolev"
+    },
+    {
+     "translitteration": "raisti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stein",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þnsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "skarf",
+     "lasning": "Skarv"
+    },
+    {
+     "translitteration": "ha[n]",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "uaʀ",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "farin",
+     "lasning": "ute på färd"
+    },
+    {
+     "translitteration": "miþ",
+     "lasning": "med"
+    },
+    {
+     "translitteration": "ikuari",
+     "lasning": "Ingvar"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 108",
+   "landskap": "Södermanland",
+   "plats": "Eskilstuna",
+   "ord": [
+    {
+     "translitteration": "kunulfʀ",
+     "lasning": "Gunnulv"
+    },
+    {
+     "translitteration": "raisti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stein",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ulf",
+     "lasning": "Ulv"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "han",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "uaʀ",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "faru",
+     "lasning": "färd"
+    },
+    {
+     "translitteration": "miþ",
+     "lasning": "med"
+    },
+    {
+     "translitteration": "ikuari",
+     "lasning": "Ingvar"
+    }
+   ]
+  },
+  {
+   "signum": "DR 41",
+   "landskap": "Danmark",
+   "plats": "Jelling kyrka, Jelling, Jylland",
+   "ord": [
+    {
+     "translitteration": "kurmʀ",
+     "lasning": "Gorm"
+    },
+    {
+     "translitteration": "kunukʀ",
+     "lasning": "kung"
+    },
+    {
+     "translitteration": "k(ar)þi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "kubl",
+     "lasning": "kumbel"
+    },
+    {
+     "translitteration": "þusi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "a(ft)",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þurui",
+     "lasning": "Torvi"
+    },
+    {
+     "translitteration": "kunu",
+     "lasning": "kona"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "tanmarkaʀ",
+     "lasning": "Danmarks"
+    },
+    {
+     "translitteration": "but",
+     "lasning": "bot"
+    }
+   ]
+  },
+  {
+   "signum": "G 181",
+   "landskap": "Gotland",
+   "plats": "Sanda kyrka, Sanda socken (nu Statens historiska museum)",
+   "ord": [
+    {
+     "translitteration": "roþuisl",
+     "lasning": "Rodvisl"
+    },
+    {
+     "translitteration": "aug",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "farborn",
+     "lasning": "Farbjörn"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "kunborn",
+     "lasning": "Gunnbjörn"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 179",
+   "landskap": "Södermanland",
+   "plats": "Gripsholm, Kärnbo socken",
+   "ord": [
+    {
+     "translitteration": "tula",
+     "lasning": "Tola"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "raisa",
+     "lasning": "resa"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þinsa",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "haralt",
+     "lasning": "Harald"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "inkuars",
+     "lasning": "Ingvars"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "furu",
+     "lasning": "foro"
+    },
+    {
+     "translitteration": "trikila",
+     "lasning": "manligen"
+    },
+    {
+     "translitteration": "fiari",
+     "lasning": "fjärran"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kuli",
+     "lasning": "guld"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "austarla",
+     "lasning": "österut"
+    },
+    {
+     "translitteration": "arni",
+     "lasning": "örnen"
+    },
+    {
+     "translitteration": "kafu",
+     "lasning": "gåvo"
+    },
+    {
+     "translitteration": "tuu",
+     "lasning": "dogo"
+    },
+    {
+     "translitteration": "sunarla",
+     "lasning": "söderut"
+    },
+    {
+     "translitteration": "a",
+     "lasning": "på"
+    },
+    {
+     "translitteration": "sirklanti",
+     "lasning": "Särkland"
+    }
+   ]
+  },
+  {
+   "signum": "U 43",
+   "landskap": "Uppland",
+   "plats": "Törnby, Skå socken",
+   "ord": [
+    {
+     "translitteration": "ofaikr",
+     "lasning": "Ofeg"
+    },
+    {
+     "translitteration": "ok",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "sikmar",
+     "lasning": "Sigmar"
+    },
+    {
+     "translitteration": "ok",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "fraibiarn",
+     "lasning": "Fröbjörn"
+    },
+    {
+     "translitteration": "þiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "iarut",
+     "lasning": "Jorund"
+    },
+    {
+     "translitteration": "faþr",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "bota",
+     "lasning": "bonde"
+    },
+    {
+     "translitteration": "gunum",
+     "lasning": "Gunnas"
+    },
+    {
+     "translitteration": "irnfastr",
+     "lasning": "Ärnfast"
+    },
+    {
+     "translitteration": "iuk",
+     "lasning": "högg"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "dessa"
+    }
+   ]
+  },
+  {
+   "signum": "DR 42",
+   "landskap": "Danmark",
+   "plats": "Jelling kyrka, Jelling, Jylland",
+   "ord": [
+    {
+     "translitteration": "haraltr",
+     "lasning": "Harald"
+    },
+    {
+     "translitteration": "kunukʀ",
+     "lasning": "kung"
+    },
+    {
+     "translitteration": "baþ",
+     "lasning": "bad"
+    },
+    {
+     "translitteration": "kaurua",
+     "lasning": "göra"
+    },
+    {
+     "translitteration": "kubl",
+     "lasning": "kumbel"
+    },
+    {
+     "translitteration": "þausi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kurm",
+     "lasning": "Gorm"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þąurui",
+     "lasning": "Torvi"
+    },
+    {
+     "translitteration": "muþur",
+     "lasning": "moder"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "sa",
+     "lasning": "den"
+    },
+    {
+     "translitteration": "haraltr",
+     "lasning": "Harald"
+    },
+    {
+     "translitteration": "ias",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "s(ą)ʀ",
+     "lasning": "sig"
+    },
+    {
+     "translitteration": "uan",
+     "lasning": "vann"
+    },
+    {
+     "translitteration": "tanmaurk",
+     "lasning": "Danmark"
+    },
+    {
+     "translitteration": "ala",
+     "lasning": "alla"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "nuruiak",
+     "lasning": "Norveg"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "t(a)ni",
+     "lasning": "daner"
+    },
+    {
+     "translitteration": "(karþi)",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "kristną",
+     "lasning": "kristna"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 64",
+   "landskap": "Östergötland",
+   "plats": "Bjälbo kyrka, Bjälbo socken",
+   "ord": [
+    {
+     "translitteration": "trikiaʀ",
+     "lasning": "drängar"
+    },
+    {
+     "translitteration": "risþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þisi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "krib",
+     "lasning": "Grep"
+    },
+    {
+     "translitteration": "kilta",
+     "lasning": "gille"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "lufi",
+     "lasning": "Love"
+    },
+    {
+     "translitteration": "rist",
+     "lasning": "ristade"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "þisʀ",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "iuta",
+     "lasning": "Jutes"
+    },
+    {
+     "translitteration": "sunu",
+     "lasning": "son"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 14",
+   "landskap": "Västergötland",
+   "plats": "Rogstorp, Lyrestads socken",
+   "ord": [
+    {
+     "translitteration": "(þ)(a)(i)r",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "hat(i)kr",
+     "lasning": "Hätting"
+    },
+    {
+     "translitteration": "(h)a(r)(u)arþr",
+     "lasning": "Härvard"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "i(f)t[ir]",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "[kunar]",
+     "lasning": "Gunnar"
+    },
+    {
+     "translitteration": "[fa]þ[ur]",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "[sin]",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 140",
+   "landskap": "Södermanland",
+   "plats": "Korpbron, Jursta, Ludgo socken",
+   "ord": [
+    {
+     "translitteration": "santar",
+     "lasning": "Sandar"
+    },
+    {
+     "translitteration": "raisþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "iuar",
+     "lasning": "Ivar/Joar"
+    },
+    {
+     "translitteration": "franta",
+     "lasning": "frände"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "inki",
+     "lasning": "ingen"
+    },
+    {
+     "translitteration": "fuþiʀ",
+     "lasning": "föder"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "snialiʀa",
+     "lasning": "snällare"
+    },
+    {
+     "translitteration": "siþi",
+     "lasning": "skydde (?)"
+    },
+    {
+     "translitteration": "þur",
+     "lasning": "Tor (?)"
+    }
+   ]
+  },
+  {
+   "signum": "Sm 31",
+   "landskap": "Småland",
+   "plats": "Toftaholm, Dörarps socken",
+   "ord": [
+    {
+     "translitteration": "…f",
+     "lasning": "…"
+    },
+    {
+     "translitteration": "sati",
+     "lasning": "satte"
+    },
+    {
+     "translitteration": "stan",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "aftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "faua",
+     "lasning": "Fave"
+    },
+    {
+     "translitteration": "k(u)(þ)",
+     "lasning": "Gud"
+    },
+    {
+     "translitteration": "habi",
+     "lasning": "hjälpe"
+    },
+    {
+     "translitteration": "a(u)t",
+     "lasning": "ande"
+    }
+   ]
+  },
+  {
+   "signum": "G 111",
+   "landskap": "Gotland",
+   "plats": "Ardre kyrka, Ardre socken (nu Statens historiska museum)",
+   "ord": [
+    {
+     "translitteration": "siba",
+     "lasning": "Sibba"
+    },
+    {
+     "translitteration": "raisti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "eftir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "roþiauþ",
+     "lasning": "Rodiaud"
+    },
+    {
+     "translitteration": "kunu",
+     "lasning": "kona"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "totur",
+     "lasning": "dotter"
+    },
+    {
+     "translitteration": "roþkais",
+     "lasning": "Rodgairs"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "ankum",
+     "lasning": "Anga"
+    },
+    {
+     "translitteration": "to",
+     "lasning": "dog"
+    },
+    {
+     "translitteration": "unk",
+     "lasning": "ung"
+    },
+    {
+     "translitteration": "fran",
+     "lasning": "från"
+    },
+    {
+     "translitteration": "ofurmakum",
+     "lasning": "övermagar"
+    }
+   ]
+  },
+  {
+   "signum": "N 68",
+   "landskap": "Norge",
+   "plats": "Dynna, Gran, Hadeland (nu i Kulturhistorisk museum, Oslo)",
+   "ord": [
+    {
+     "translitteration": "kunuur",
+     "lasning": "Gunnvor"
+    },
+    {
+     "translitteration": "kirþi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "bru",
+     "lasning": "bro"
+    },
+    {
+     "translitteration": "þririks",
+     "lasning": "Trydriks"
+    },
+    {
+     "translitteration": "tutir",
+     "lasning": "dotter"
+    },
+    {
+     "translitteration": "iftir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ąsriþi",
+     "lasning": "Astrid"
+    },
+    {
+     "translitteration": "tutur",
+     "lasning": "dotter"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "su",
+     "lasning": "hon"
+    },
+    {
+     "translitteration": "uas",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "mar",
+     "lasning": "mö"
+    },
+    {
+     "translitteration": "hanarst",
+     "lasning": "händigast"
+    },
+    {
+     "translitteration": "ą",
+     "lasning": "på"
+    },
+    {
+     "translitteration": "haþalanti",
+     "lasning": "Hadeland"
+    }
+   ]
+  },
+  {
+   "signum": "U 47",
+   "landskap": "Uppland",
+   "plats": "Lovö kyrka, Lovö socken",
+   "ord": [
+    {
+     "translitteration": "þorkisl",
+     "lasning": "Torgils"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "sikniutr",
+     "lasning": "Signjut"
+    },
+    {
+     "translitteration": "þiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "uik",
+     "lasning": "Vig"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 26",
+   "landskap": "Danmark",
+   "plats": "Læborg kyrkogård, Læborg, Jylland",
+   "ord": [
+    {
+     "translitteration": "rhafnukatufi",
+     "lasning": "Ravnunga-Tove"
+    },
+    {
+     "translitteration": "hiau",
+     "lasning": "högg"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þurui",
+     "lasning": "Torvi"
+    },
+    {
+     "translitteration": "trutnik",
+     "lasning": "drottning"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 103",
+   "landskap": "Östergötland",
+   "plats": "Kaga kyrka, Kaga socken",
+   "ord": [
+    {
+     "translitteration": "tufi",
+     "lasning": "Tove"
+    },
+    {
+     "translitteration": "raisti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þinsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "liþbufa",
+     "lasning": "Lid-Bove"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 40",
+   "landskap": "Västergötland",
+   "plats": "Råda kyrka, Råda socken",
+   "ord": [
+    {
+     "translitteration": "þurkil",
+     "lasning": "Torkel"
+    },
+    {
+     "translitteration": "sati",
+     "lasning": "satte"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "itiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kuna",
+     "lasning": "Gunne"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "iʀ",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "uarþ",
+     "lasning": "vart"
+    },
+    {
+     "translitteration": "tuþr",
+     "lasning": "död"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "uristu",
+     "lasning": "strid"
+    },
+    {
+     "translitteration": "iʀ",
+     "lasning": "när"
+    },
+    {
+     "translitteration": "bþiþus",
+     "lasning": "stred"
+    },
+    {
+     "translitteration": "kunukaʀ",
+     "lasning": "konungar"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 144",
+   "landskap": "Södermanland",
+   "plats": "Broby, Runtuna socken",
+   "ord": [
+    {
+     "translitteration": "otrukr",
+     "lasning": "Otrygg"
+    },
+    {
+     "translitteration": "ahmuntr",
+     "lasning": "Agmund"
+    },
+    {
+     "translitteration": "sihraifr",
+     "lasning": "Sigrev"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "litu",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "hakua",
+     "lasning": "hugga"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "bofa",
+     "lasning": "Bove"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "snialan",
+     "lasning": "snäll"
+    }
+   ]
+  },
+  {
+   "signum": "Sm 39",
+   "landskap": "Småland",
+   "plats": "Ryssby kyrka, Ryssby socken",
+   "ord": [
+    {
+     "translitteration": "kuni",
+     "lasning": "Gunne"
+    },
+    {
+     "translitteration": "sati",
+     "lasning": "satte"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þana",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "suna",
+     "lasning": "Sune"
+    },
+    {
+     "translitteration": "faþr",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "milan",
+     "lasning": "mild"
+    },
+    {
+     "translitteration": "u…",
+     "lasning": "ord"
+    },
+    {
+     "translitteration": "mataʀ",
+     "lasning": "mat"
+    },
+    {
+     "translitteration": "kuþa…",
+     "lasning": "god"
+    }
+   ]
+  },
+  {
+   "signum": "N 84",
+   "landskap": "Norge",
+   "plats": "Vang kyrka, Vang, Valdres",
+   "ord": [
+    {
+     "translitteration": "kąsa",
+     "lasning": "Gåses"
+    },
+    {
+     "translitteration": "sunir",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "ristu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "s(t)in",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þinsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "af(t)ir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kunar",
+     "lasning": "Gunnar"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broders"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    }
+   ]
+  },
+  {
+   "signum": "U 58",
+   "landskap": "Uppland",
+   "plats": "Riksby, Bromma",
+   "ord": [
+    {
+     "translitteration": "sihuiþr",
+     "lasning": "Sigvid"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "[sihrair]",
+     "lasning": "Sigrev"
+    },
+    {
+     "translitteration": "[liu]",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "ris(t)(a)",
+     "lasning": "rista"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "[þi(s)a]",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "eftʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "sinar",
+     "lasning": "Sinar"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 29",
+   "landskap": "Danmark",
+   "plats": "Bække kyrka, Bække, Jylland",
+   "ord": [
+    {
+     "translitteration": "rafnuka",
+     "lasning": "Ravnunga"
+    },
+    {
+     "translitteration": "tufi",
+     "lasning": "Tove"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "futin",
+     "lasning": "Funden"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "knubli",
+     "lasning": "Gnyple"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "þriʀ",
+     "lasning": "tre"
+    },
+    {
+     "translitteration": "kaþu",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "þuruiaʀ",
+     "lasning": "Torvis"
+    },
+    {
+     "translitteration": "hauk",
+     "lasning": "hög"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 104",
+   "landskap": "Östergötland",
+   "plats": "Gillberga, Kaga socken",
+   "ord": [
+    {
+     "translitteration": "ruþr",
+     "lasning": "Röd"
+    },
+    {
+     "translitteration": "risti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þinsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "[tuk]",
+     "lasning": "Toke"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "saʀ",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "uarþ",
+     "lasning": "vart"
+    },
+    {
+     "translitteration": "trbin",
+     "lasning": "dräpt"
+    },
+    {
+     "translitteration": "a",
+     "lasning": "på"
+    },
+    {
+     "translitteration": "ilati",
+     "lasning": "England"
+    },
+    {
+     "translitteration": "triʀ",
+     "lasning": "dräng"
+    },
+    {
+     "translitteration": "arþa",
+     "lasning": "hårt"
+    },
+    {
+     "translitteration": "kuþr",
+     "lasning": "god"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 55",
+   "landskap": "Västergötland",
+   "plats": "Källby ås, Källby socken",
+   "ord": [
+    {
+     "translitteration": "ulfʀ",
+     "lasning": "Ulv"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "þiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "ra(k)nar",
+     "lasning": "Ragnar"
+    },
+    {
+     "translitteration": "risþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "fara",
+     "lasning": "Fare"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "…ristin",
+     "lasning": "kristen"
+    },
+    {
+     "translitteration": "man",
+     "lasning": "man"
+    },
+    {
+     "translitteration": "saʀ",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "hafþi",
+     "lasning": "hade"
+    },
+    {
+     "translitteration": "kuþa",
+     "lasning": "god"
+    },
+    {
+     "translitteration": "tru",
+     "lasning": "tro"
+    },
+    {
+     "translitteration": "til",
+     "lasning": "till"
+    },
+    {
+     "translitteration": "kus",
+     "lasning": "Gud"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 148",
+   "landskap": "Södermanland",
+   "plats": "Innberga, Runtuna socken",
+   "ord": [
+    {
+     "translitteration": "þiuþulfʀ",
+     "lasning": "Tjudulv"
+    },
+    {
+     "translitteration": "bui",
+     "lasning": "Boe"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raisþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "farulf",
+     "lasning": "Farulv"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "han",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "uas",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "antaþ",
+     "lasning": "ändad"
+    },
+    {
+     "translitteration": "austr",
+     "lasning": "öster"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "kaþ(u)(m)",
+     "lasning": "Gårdarike"
+    }
+   ]
+  },
+  {
+   "signum": "Sm 42",
+   "landskap": "Småland",
+   "plats": "Tuna, Ryssby socken",
+   "ord": [
+    {
+     "translitteration": "tumi",
+     "lasning": "Tumme"
+    },
+    {
+     "translitteration": "risti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "asur",
+     "lasning": "Assur"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "þan",
+     "lasning": "den"
+    },
+    {
+     "translitteration": "aʀ",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "uaʀ",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "skibari",
+     "lasning": "skeppare"
+    },
+    {
+     "translitteration": "hrhls",
+     "lasning": "Haralds"
+    },
+    {
+     "translitteration": "kunuks",
+     "lasning": "konungs"
+    }
+   ]
+  },
+  {
+   "signum": "U 72",
+   "landskap": "Uppland",
+   "plats": "Hansta (Hägerstalund), Spånga socken; nu på Skansen",
+   "ord": [
+    {
+     "translitteration": "kiarþar",
+     "lasning": "Gärdar"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "ioruntr",
+     "lasning": "Jorund"
+    },
+    {
+     "translitteration": "lata",
+     "lasning": "låta"
+    },
+    {
+     "translitteration": "reisa",
+     "lasning": "resa"
+    },
+    {
+     "translitteration": "þisa",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "steina",
+     "lasning": "stenar"
+    },
+    {
+     "translitteration": "eftir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "systur",
+     "lasning": "systers"
+    },
+    {
+     "translitteration": "suni",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "irnmunt",
+     "lasning": "Ärnmund"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "ikiunt",
+     "lasning": "Ingemund"
+    }
+   ]
+  },
+  {
+   "signum": "DR 55",
+   "landskap": "Danmark",
+   "plats": "Sønder Vissing kyrka, Jylland",
+   "ord": [
+    {
+     "translitteration": "tufa",
+     "lasning": "Tova"
+    },
+    {
+     "translitteration": "lʀt",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "kaurua",
+     "lasning": "göra"
+    },
+    {
+     "translitteration": "kubl",
+     "lasning": "kumbel"
+    },
+    {
+     "translitteration": "mistiuis",
+     "lasning": "Mistives"
+    },
+    {
+     "translitteration": "tutiʀ",
+     "lasning": "dotter"
+    },
+    {
+     "translitteration": "uft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "muþur",
+     "lasning": "moder"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "kuna",
+     "lasning": "kona"
+    },
+    {
+     "translitteration": "harats",
+     "lasning": "Haralds"
+    },
+    {
+     "translitteration": "hins",
+     "lasning": "hins"
+    },
+    {
+     "translitteration": "kuþa",
+     "lasning": "gode"
+    },
+    {
+     "translitteration": "kurms",
+     "lasning": "Gorms"
+    },
+    {
+     "translitteration": "sunaʀ",
+     "lasning": "sons"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 162",
+   "landskap": "Östergötland",
+   "plats": "Kullerstads bro, Kullerstads socken",
+   "ord": [
+    {
+     "translitteration": "hakun",
+     "lasning": "Håkan"
+    },
+    {
+     "translitteration": "karþi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "bru",
+     "lasning": "bro"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "ian",
+     "lasning": "än"
+    },
+    {
+     "translitteration": "su",
+     "lasning": "hon"
+    },
+    {
+     "translitteration": "skal",
+     "lasning": "skall"
+    },
+    {
+     "translitteration": "haita",
+     "lasning": "heta"
+    },
+    {
+     "translitteration": "kunas",
+     "lasning": "Gunnars"
+    },
+    {
+     "translitteration": "bru",
+     "lasning": "bro"
+    },
+    {
+     "translitteration": "iai",
+     "lasning": "än"
+    },
+    {
+     "translitteration": "saʀ",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "uaʀ",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "sua",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "hakunaʀ",
+     "lasning": "Håkans"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 79",
+   "landskap": "Västergötland",
+   "plats": "Klosterträdgården, Varnhem",
+   "ord": [
+    {
+     "translitteration": "katil",
+     "lasning": "Kättil"
+    },
+    {
+     "translitteration": "karþi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "stan",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þinsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aftʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "katu",
+     "lasning": "Kata"
+    },
+    {
+     "translitteration": "kunu",
+     "lasning": "kona"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "sustur",
+     "lasning": "syster"
+    },
+    {
+     "translitteration": "þurils",
+     "lasning": "Torgils"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 154",
+   "landskap": "Södermanland",
+   "plats": "Skarpåker, Runtuna socken",
+   "ord": [
+    {
+     "translitteration": "kunar",
+     "lasning": "Gunnar"
+    },
+    {
+     "translitteration": "raisþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "lyþbiurn",
+     "lasning": "Lydbjörn"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "iarþ",
+     "lasning": "jord"
+    },
+    {
+     "translitteration": "sal",
+     "lasning": "skall"
+    },
+    {
+     "translitteration": "rifna",
+     "lasning": "rämna"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "ubhimin",
+     "lasning": "upphimmel"
+    }
+   ]
+  },
+  {
+   "signum": "U 79",
+   "landskap": "Uppland",
+   "plats": "Skesta, Spånga socken; nu vid Hässelby slott",
+   "ord": [
+    {
+     "translitteration": "ky",
+     "lasning": "Gye"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "suain",
+     "lasning": "Sven"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raitu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "birsu",
+     "lasning": "Birse"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "koþan",
+     "lasning": "goda"
+    },
+    {
+     "translitteration": "ernfastr",
+     "lasning": "Ärnfast"
+    },
+    {
+     "translitteration": "iuk",
+     "lasning": "högg"
+    },
+    {
+     "translitteration": "s(t)ain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "bersu",
+     "lasning": "Birse"
+    },
+    {
+     "translitteration": "botba",
+     "lasning": "bonde"
+    },
+    {
+     "translitteration": "uikerþaʀ",
+     "lasning": "Vigärds"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "þorkerþaʀ",
+     "lasning": "Torgärds"
+    },
+    {
+     "translitteration": "goþ",
+     "lasning": "god"
+    }
+   ]
+  },
+  {
+   "signum": "DR 77",
+   "landskap": "Danmark",
+   "plats": "Hjermind, Jylland",
+   "ord": [
+    {
+     "translitteration": "þulfʀ",
+     "lasning": "Tolv"
+    },
+    {
+     "translitteration": "risþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "raþa",
+     "lasning": "Rade"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sia",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "harþa",
+     "lasning": "hårda"
+    },
+    {
+     "translitteration": "kuþan",
+     "lasning": "god"
+    },
+    {
+     "translitteration": "trik",
+     "lasning": "dräng"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 165",
+   "landskap": "Östergötland",
+   "plats": "Vårfrukyrkan, Skänninge",
+   "ord": [
+    {
+     "translitteration": "þurun",
+     "lasning": "Torun"
+    },
+    {
+     "translitteration": "risti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "þiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "bruþr",
+     "lasning": "bröder"
+    },
+    {
+     "translitteration": "suniʀ",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "tusta",
+     "lasning": "Tostes"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "þurkil",
+     "lasning": "Torkel"
+    },
+    {
+     "translitteration": "k",
+     "lasning": "ek"
+    },
+    {
+     "translitteration": "rist",
+     "lasning": "ristade"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aufti",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "tusta",
+     "lasning": "Toste"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 123",
+   "landskap": "Västergötland",
+   "plats": "Västergården, Barne-Åsaka socken",
+   "ord": [
+    {
+     "translitteration": "riuiþr",
+     "lasning": "riuiþr"
+    },
+    {
+     "translitteration": "risiþ",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "sti",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "auftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kirm",
+     "lasning": "Grim"
+    },
+    {
+     "translitteration": "su",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "miuk",
+     "lasning": "mycket"
+    },
+    {
+     "translitteration": "kuþan",
+     "lasning": "god"
+    },
+    {
+     "translitteration": "trik",
+     "lasning": "dräng"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 164",
+   "landskap": "Södermanland",
+   "plats": "Spånga, Råby-Rönö socken",
+   "ord": [
+    {
+     "translitteration": "kuþbirn",
+     "lasning": "Gudbjörn"
+    },
+    {
+     "translitteration": "uti",
+     "lasning": "Udde"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "r(a)isþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stan",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kuþmar",
+     "lasning": "Gudmar"
+    },
+    {
+     "translitteration": "f(a)þur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "stuþ",
+     "lasning": "stod"
+    },
+    {
+     "translitteration": "trikil(a)",
+     "lasning": "manligen"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "stafn",
+     "lasning": "stäv"
+    },
+    {
+     "translitteration": "skibi",
+     "lasning": "skepp"
+    },
+    {
+     "translitteration": "likʀ",
+     "lasning": "ligger"
+    },
+    {
+     "translitteration": "uistarla",
+     "lasning": "västerut"
+    },
+    {
+     "translitteration": "uf",
+     "lasning": "(utfyllnadsord)"
+    },
+    {
+     "translitteration": "huln",
+     "lasning": "höljd (?)"
+    },
+    {
+     "translitteration": "sar",
+     "lasning": "den som (?)"
+    },
+    {
+     "translitteration": "tu",
+     "lasning": "dog (?)"
+    }
+   ]
+  },
+  {
+   "signum": "U 80",
+   "landskap": "Uppland",
+   "plats": "Sundby, Spånga socken",
+   "ord": [
+    {
+     "translitteration": "antuetr",
+     "lasning": "Andvätt"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "kerþar",
+     "lasning": "Gärdar"
+    },
+    {
+     "translitteration": "litu",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "rista",
+     "lasning": "rista"
+    },
+    {
+     "translitteration": "runar",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "þisa",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "suain",
+     "lasning": "Sven"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "katilui",
+     "lasning": "Kättilvi"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "buanta",
+     "lasning": "bonde"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 218",
+   "landskap": "Danmark",
+   "plats": "Tågerup kyrka, Tågerup, Lolland",
+   "ord": [
+    {
+     "translitteration": "austains",
+     "lasning": "Östens"
+    },
+    {
+     "translitteration": "suniʀ",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "raisþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "sbarlu",
+     "lasning": "Spärle"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "skibara",
+     "lasning": "skeppare"
+    },
+    {
+     "translitteration": "ąsbiarnaʀ",
+     "lasning": "Asbjörns"
+    },
+    {
+     "translitteration": "nafs",
+     "lasning": "Näfs"
+    }
+   ]
+  },
+  {
+   "signum": "Ög 172",
+   "landskap": "Östergötland",
+   "plats": "Skärkinds gamla kyrka, Skärkinds socken",
+   "ord": [
+    {
+     "translitteration": "kutr",
+     "lasning": "Göt"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "fastulfʀ",
+     "lasning": "Fastulv"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "burn",
+     "lasning": "Björn"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ock"
+    },
+    {
+     "translitteration": "rustin",
+     "lasning": "Rodsten"
+    },
+    {
+     "translitteration": "þiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "ristu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þina",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "[itʀ]",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "stibi",
+     "lasning": "Stybbe"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "kuþan",
+     "lasning": "god"
+    }
+   ]
+  },
+  {
+   "signum": "Vg 150",
+   "landskap": "Västergötland",
+   "plats": "Velanda, Väne-Åsaka socken",
+   "ord": [
+    {
+     "translitteration": "þurui",
+     "lasning": "Tyrvi"
+    },
+    {
+     "translitteration": "risþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ukmut",
+     "lasning": "Ogmund"
+    },
+    {
+     "translitteration": "buta",
+     "lasning": "bonde"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "miuk",
+     "lasning": "mycket"
+    },
+    {
+     "translitteration": "kuþan",
+     "lasning": "god"
+    },
+    {
+     "translitteration": "þikn",
+     "lasning": "tägn"
+    },
+    {
+     "translitteration": "þur",
+     "lasning": "Tor"
+    },
+    {
+     "translitteration": "uiki",
+     "lasning": "vige"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 206",
+   "landskap": "Södermanland",
+   "plats": "Överselö kyrka, Överselö socken",
+   "ord": [
+    {
+     "translitteration": "hir",
+     "lasning": "här"
+    },
+    {
+     "translitteration": "skal",
+     "lasning": "skall"
+    },
+    {
+     "translitteration": "stenta",
+     "lasning": "stånda"
+    },
+    {
+     "translitteration": "staena",
+     "lasning": "stenar"
+    },
+    {
+     "translitteration": "þisiʀ",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "runum",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "[runiʀ]",
+     "lasning": "rödfärgade"
+    },
+    {
+     "translitteration": "raisti",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "[kauk]",
+     "lasning": "Gudlög (?)"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "syni",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "hielmlauk",
+     "lasning": "Hjälmlög"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "bryþr",
+     "lasning": "bröder"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    }
+   ]
+  },
+  {
+   "signum": "U 86",
+   "landskap": "Uppland",
+   "plats": "Skylsta, Järfälla socken",
+   "ord": [
+    {
+     "translitteration": "suain",
+     "lasning": "Sven"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "rista",
+     "lasning": "rista"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þorbiarn",
+     "lasning": "Torbjörn"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 122",
+   "landskap": "Danmark",
+   "plats": "Glenstrup, Jylland (nu i Nationalmuseet, Köpenhamn)",
+   "ord": [
+    {
+     "translitteration": "þuriʀ",
+     "lasning": "Tore"
+    },
+    {
+     "translitteration": "risþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "kunar",
+     "lasning": "Gunnar"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 338",
+   "landskap": "Södermanland",
+   "plats": "Turinge kyrka, Turinge socken",
+   "ord": [
+    {
+     "translitteration": "ketil",
+     "lasning": "Kättil"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "biorn",
+     "lasning": "Björn"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þin[a]",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þourstain",
+     "lasning": "Torsten"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "anuntr",
+     "lasning": "Anund"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "hu[skar]laʀ",
+     "lasning": "huskarlar"
+    },
+    {
+     "translitteration": "hifiʀ",
+     "lasning": "efter (?)"
+    },
+    {
+     "translitteration": "iafna",
+     "lasning": "jämlike (?)"
+    },
+    {
+     "translitteration": "ketilau",
+     "lasning": "Kättilö"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "buanta",
+     "lasning": "bonde"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "bruþr",
+     "lasning": "bröder"
+    },
+    {
+     "translitteration": "uaʀu",
+     "lasning": "voro"
+    },
+    {
+     "translitteration": "þaʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "bistra",
+     "lasning": "bästa"
+    },
+    {
+     "translitteration": "mana",
+     "lasning": "män"
+    },
+    {
+     "translitteration": "a",
+     "lasning": "på"
+    },
+    {
+     "translitteration": "lanti",
+     "lasning": "land"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "liþi",
+     "lasning": "lid"
+    },
+    {
+     "translitteration": "uti",
+     "lasning": "ute"
+    },
+    {
+     "translitteration": "h(i)(l)(t)u",
+     "lasning": "höllo (?)"
+    },
+    {
+     "translitteration": "sini",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "huska(r)la",
+     "lasning": "huskarlar"
+    },
+    {
+     "translitteration": "[ui]",
+     "lasning": "väl (?)"
+    },
+    {
+     "translitteration": "han",
+     "lasning": "han"
+    },
+    {
+     "translitteration": "fial",
+     "lasning": "föll"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "urustu",
+     "lasning": "orrostad"
+    },
+    {
+     "translitteration": "austr",
+     "lasning": "öster"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "garþum",
+     "lasning": "Gårdarike"
+    },
+    {
+     "translitteration": "lis",
+     "lasning": "lids"
+    },
+    {
+     "translitteration": "furugi",
+     "lasning": "förunge"
+    },
+    {
+     "translitteration": "lanmana",
+     "lasning": "landsmäns"
+    },
+    {
+     "translitteration": "bestr",
+     "lasning": "bäst"
+    }
+   ]
+  },
+  {
+   "signum": "U 90",
+   "landskap": "Uppland",
+   "plats": "Säby, Järfälla socken",
+   "ord": [
+    {
+     "translitteration": "uifiriʀ",
+     "lasning": "Vifrid"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "hkua",
+     "lasning": "hugga"
+    },
+    {
+     "translitteration": "ili",
+     "lasning": "häll"
+    },
+    {
+     "translitteration": "þisa",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "brþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "þerf",
+     "lasning": "Tärv"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "munti",
+     "lasning": "Munde"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "mah",
+     "lasning": "måg"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 107",
+   "landskap": "Danmark",
+   "plats": "Egå, Jylland (nu i Nationalmuseet, Köpenhamn)",
+   "ord": [
+    {
+     "translitteration": "alfkil",
+     "lasning": "Alvkel"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "hns",
+     "lasning": "hans"
+    },
+    {
+     "translitteration": "suniʀ",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "risþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "ift",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "mana",
+     "lasning": "Manne"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "frinta",
+     "lasning": "frände"
+    },
+    {
+     "translitteration": "þans",
+     "lasning": "den som"
+    },
+    {
+     "translitteration": "uas",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "lantirþi",
+     "lasning": "landhirde"
+    },
+    {
+     "translitteration": "kitils",
+     "lasning": "Kettils"
+    },
+    {
+     "translitteration": "þis",
+     "lasning": "den"
+    },
+    {
+     "translitteration": "nuruna",
+     "lasning": "norröne"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 2",
+   "landskap": "Södermanland",
+   "plats": "Axala, Björnlunda socken",
+   "ord": [
+    {
+     "translitteration": "sloþi",
+     "lasning": "Slode"
+    },
+    {
+     "translitteration": "rahnfriþ",
+     "lasning": "Ragnfrid"
+    },
+    {
+     "translitteration": "þaun",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "litu",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "hakua",
+     "lasning": "hugga"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ihulbiarn",
+     "lasning": "Igulbjörn"
+    },
+    {
+     "translitteration": "sun",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "hialbi",
+     "lasning": "hjälpe"
+    },
+    {
+     "translitteration": "kristr",
+     "lasning": "Krist"
+    },
+    {
+     "translitteration": "ant",
+     "lasning": "ande"
+    },
+    {
+     "translitteration": "has",
+     "lasning": "hans"
+    }
+   ]
+  },
+  {
+   "signum": "U 92",
+   "landskap": "Uppland",
+   "plats": "Vible, Järfälla socken; nu i Jakobsberg",
+   "ord": [
+    {
+     "translitteration": "knutr",
+     "lasning": "Knut"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "uik",
+     "lasning": "Vik-"
+    },
+    {
+     "translitteration": "husum",
+     "lasning": "-hus"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "rita",
+     "lasning": "räta"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "bro",
+     "lasning": "bro"
+    },
+    {
+     "translitteration": "kira",
+     "lasning": "göra"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "moþor",
+     "lasning": "moder"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "bryþr",
+     "lasning": "bröder"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "uk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "sustur",
+     "lasning": "syster"
+    }
+   ]
+  },
+  {
+   "signum": "DR 131",
+   "landskap": "Danmark",
+   "plats": "Aars kyrka, Aars, Jylland",
+   "ord": [
+    {
+     "translitteration": "ąsur",
+     "lasning": "Assur"
+    },
+    {
+     "translitteration": "sati",
+     "lasning": "satte"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þąnsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ual",
+     "lasning": "Val-"
+    },
+    {
+     "translitteration": "tuka",
+     "lasning": "Toke"
+    },
+    {
+     "translitteration": "trutin",
+     "lasning": "drott"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "kuask",
+     "lasning": "kvädes"
+    },
+    {
+     "translitteration": "hirsi",
+     "lasning": "här"
+    },
+    {
+     "translitteration": "stąnta",
+     "lasning": "stånda"
+    },
+    {
+     "translitteration": "ląki",
+     "lasning": "länge"
+    },
+    {
+     "translitteration": "saʀ",
+     "lasning": "den"
+    },
+    {
+     "translitteration": "ual",
+     "lasning": "Val-"
+    },
+    {
+     "translitteration": "tuka",
+     "lasning": "Tokes"
+    },
+    {
+     "translitteration": "uarþa",
+     "lasning": "vård"
+    },
+    {
+     "translitteration": "nafni",
+     "lasning": "nämna"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 131",
+   "landskap": "Södermanland",
+   "plats": "Lundby, Lids socken",
+   "ord": [
+    {
+     "translitteration": "sbiuti",
+     "lasning": "Spjute"
+    },
+    {
+     "translitteration": "halftan",
+     "lasning": "Halvdan"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "raisþu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "skarþa",
+     "lasning": "Skarde"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "fur",
+     "lasning": "for"
+    },
+    {
+     "translitteration": "austr",
+     "lasning": "öster"
+    },
+    {
+     "translitteration": "hiþan",
+     "lasning": "hädan"
+    },
+    {
+     "translitteration": "miþ",
+     "lasning": "med"
+    },
+    {
+     "translitteration": "ikuari",
+     "lasning": "Ingvar"
+    },
+    {
+     "translitteration": "o",
+     "lasning": "på"
+    },
+    {
+     "translitteration": "sirklanti",
+     "lasning": "Särkland"
+    },
+    {
+     "translitteration": "likʀ",
+     "lasning": "ligger"
+    },
+    {
+     "translitteration": "sunʀ",
+     "lasning": "son"
+    },
+    {
+     "translitteration": "iuintaʀ",
+     "lasning": "Öjvinds"
+    }
+   ]
+  },
+  {
+   "signum": "U 99",
+   "landskap": "Uppland",
+   "plats": "Skillinge, Sollentuna socken",
+   "ord": [
+    {
+     "translitteration": "afari",
+     "lasning": "Atfare"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "þurkisl",
+     "lasning": "Torgils"
+    },
+    {
+     "translitteration": "litu",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "rista",
+     "lasning": "rista"
+    },
+    {
+     "translitteration": "runa",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "iftir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "aursa",
+     "lasning": "Horse"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "iftir",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "uifara",
+     "lasning": "Vidfare"
+    },
+    {
+     "translitteration": "bruþur",
+     "lasning": "broder"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "DR 238",
+   "landskap": "Danmark",
+   "plats": "Fjenneslev kyrkogård, Själland",
+   "ord": [
+    {
+     "translitteration": "sasur",
+     "lasning": "Sassur"
+    },
+    {
+     "translitteration": "risþi",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stin",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "an",
+     "lasning": "än"
+    },
+    {
+     "translitteration": "karþi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "bru",
+     "lasning": "bro"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 111",
+   "landskap": "Södermanland",
+   "plats": "Stenkvista kyrkogård, Stenkvista socken",
+   "ord": [
+    {
+     "translitteration": "helki",
+     "lasning": "Helge"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "fraykaiʀ",
+     "lasning": "Fröger"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "þorkautr",
+     "lasning": "Torgöt"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "merki",
+     "lasning": "märken"
+    },
+    {
+     "translitteration": "siʀun",
+     "lasning": "runprydda (?)"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "þiuþmunt",
+     "lasning": "Tjudmund"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    }
+   ]
+  },
+  {
+   "signum": "U 101",
+   "landskap": "Uppland",
+   "plats": "Södersätra, Sollentuna socken",
+   "ord": [
+    {
+     "translitteration": "henmikr",
+     "lasning": "Häming"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "iarlabaki",
+     "lasning": "Jarlabanke"
+    },
+    {
+     "translitteration": "þaiʀ",
+     "lasning": "de"
+    },
+    {
+     "translitteration": "litu",
+     "lasning": "läto"
+    },
+    {
+     "translitteration": "braut",
+     "lasning": "väg"
+    },
+    {
+     "translitteration": "ryþia",
+     "lasning": "röja"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "broaʀ",
+     "lasning": "broar"
+    },
+    {
+     "translitteration": "kiara",
+     "lasning": "göra"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "estriþ",
+     "lasning": "Estrid"
+    },
+    {
+     "translitteration": "eftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "suni",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sina"
+    },
+    {
+     "translitteration": "inkifast",
+     "lasning": "Ingefast"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "inkuar",
+     "lasning": "Ingvar"
+    },
+    {
+     "translitteration": "kuþ",
+     "lasning": "Gud"
+    },
+    {
+     "translitteration": "hialbi",
+     "lasning": "hjälpe"
+    },
+    {
+     "translitteration": "ant",
+     "lasning": "ande"
+    },
+    {
+     "translitteration": "þaiʀa",
+     "lasning": "deras"
+    }
+   ]
+  },
+  {
+   "signum": "DR 209",
+   "landskap": "Danmark",
+   "plats": "Glavendrup, Skamby socken, Fyn",
+   "ord": [
+    {
+     "translitteration": "raknhiltr",
+     "lasning": "Ragnhild"
+    },
+    {
+     "translitteration": "sati",
+     "lasning": "satte"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þąnsi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "auft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ala",
+     "lasning": "Alle"
+    },
+    {
+     "translitteration": "saulua",
+     "lasning": "sölva (?)"
+    },
+    {
+     "translitteration": "kuþa",
+     "lasning": "gode"
+    },
+    {
+     "translitteration": "uia",
+     "lasning": "vi"
+    },
+    {
+     "translitteration": "l(i)þs",
+     "lasning": "lids"
+    },
+    {
+     "translitteration": "haiþuiarþan",
+     "lasning": "hedervärd"
+    },
+    {
+     "translitteration": "þiakn",
+     "lasning": "tegn"
+    },
+    {
+     "translitteration": "ala",
+     "lasning": "Alles"
+    },
+    {
+     "translitteration": "suniʀ",
+     "lasning": "söner"
+    },
+    {
+     "translitteration": "karþu",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "kubl",
+     "lasning": "kumbel"
+    },
+    {
+     "translitteration": "þausi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "hąns",
+     "lasning": "hans"
+    },
+    {
+     "translitteration": "kuna",
+     "lasning": "kona"
+    },
+    {
+     "translitteration": "auft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "uar",
+     "lasning": "ver"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "in",
+     "lasning": "än"
+    },
+    {
+     "translitteration": "suti",
+     "lasning": "Sote"
+    },
+    {
+     "translitteration": "raist",
+     "lasning": "ristade"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "trutin",
+     "lasning": "drott"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "þur",
+     "lasning": "Tor"
+    },
+    {
+     "translitteration": "uiki",
+     "lasning": "vige"
+    },
+    {
+     "translitteration": "þasi",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "runaʀ",
+     "lasning": "runor"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "rita",
+     "lasning": "räte (?)"
+    },
+    {
+     "translitteration": "sa",
+     "lasning": "den"
+    },
+    {
+     "translitteration": "uarþi",
+     "lasning": "varde"
+    },
+    {
+     "translitteration": "is",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þansi",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "ailti",
+     "lasning": "älte (?)"
+    },
+    {
+     "translitteration": "iþa",
+     "lasning": "eller"
+    },
+    {
+     "translitteration": "aft",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ąnąn",
+     "lasning": "annan"
+    },
+    {
+     "translitteration": "traki",
+     "lasning": "drager"
+    }
+   ]
+  },
+  {
+   "signum": "Sö 217",
+   "landskap": "Södermanland",
+   "plats": "Berga, Sorunda socken",
+   "ord": [
+    {
+     "translitteration": "suertikr",
+     "lasning": "Svärting"
+    },
+    {
+     "translitteration": "nuk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "kari",
+     "lasning": "Kåre"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "kuþmutr",
+     "lasning": "Gudmund"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "skari",
+     "lasning": "Skåre"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "och"
+    },
+    {
+     "translitteration": "knutr",
+     "lasning": "Knut"
+    },
+    {
+     "translitteration": "raistu",
+     "lasning": "reste"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "sten"
+    },
+    {
+     "translitteration": "þena",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "aftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "utruk",
+     "lasning": "Otrygg"
+    },
+    {
+     "translitteration": "faþur",
+     "lasning": "fader"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "is",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "fel",
+     "lasning": "föll"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "liþi",
+     "lasning": "lid"
+    },
+    {
+     "translitteration": "kuþuis",
+     "lasning": "Gudves"
+    }
+   ]
+  },
+  {
+   "signum": "U 161",
+   "landskap": "Uppland",
+   "plats": "Risbyle, Täby socken",
+   "ord": [
+    {
+     "translitteration": "ulfʀ",
+     "lasning": "Ulv"
+    },
+    {
+     "translitteration": "iuk",
+     "lasning": "högg"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "barstam",
+     "lasning": "Borresta"
+    },
+    {
+     "translitteration": "iftiʀ",
+     "lasning": "efter"
+    },
+    {
+     "translitteration": "ulf",
+     "lasning": "Ulv"
+    },
+    {
+     "translitteration": "i",
+     "lasning": "i"
+    },
+    {
+     "translitteration": "skulobri",
+     "lasning": "Skålhamra"
+    },
+    {
+     "translitteration": "mak",
+     "lasning": "måg"
+    },
+    {
+     "translitteration": "sin",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "kuþan",
+     "lasning": "goda"
+    },
+    {
+     "translitteration": "ulfkil",
+     "lasning": "Ulvkel"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "akua",
+     "lasning": "hugga"
+    }
+   ]
+  },
+  {
+   "signum": "U 164",
+   "landskap": "Uppland",
+   "plats": "Täby tä, Täby socken (Jarlabankes bro)",
+   "ord": [
+    {
+     "translitteration": "iarlabaki",
+     "lasning": "Jarlabanke"
+    },
+    {
+     "translitteration": "lit",
+     "lasning": "lät"
+    },
+    {
+     "translitteration": "raisa",
+     "lasning": "resa"
+    },
+    {
+     "translitteration": "stain",
+     "lasning": "stenar"
+    },
+    {
+     "translitteration": "þisa",
+     "lasning": "dessa"
+    },
+    {
+     "translitteration": "at",
+     "lasning": "at"
+    },
+    {
+     "translitteration": "sik",
+     "lasning": "sig"
+    },
+    {
+     "translitteration": "kuikuan",
+     "lasning": "levande"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "bru",
+     "lasning": "bro"
+    },
+    {
+     "translitteration": "þisa",
+     "lasning": "denna"
+    },
+    {
+     "translitteration": "karþi",
+     "lasning": "gjorde"
+    },
+    {
+     "translitteration": "fur",
+     "lasning": "för"
+    },
+    {
+     "translitteration": "ont",
+     "lasning": "ande"
+    },
+    {
+     "translitteration": "sina",
+     "lasning": "sin"
+    },
+    {
+     "translitteration": "auk",
+     "lasning": "ok"
+    },
+    {
+     "translitteration": "ain",
+     "lasning": "ensam"
+    },
+    {
+     "translitteration": "ati",
+     "lasning": "ägde"
+    },
+    {
+     "translitteration": "alan",
+     "lasning": "hela"
+    },
+    {
+     "translitteration": "tabu",
+     "lasning": "Täby"
+    },
+    {
+     "translitteration": "kuþ",
+     "lasning": "Gud"
+    },
+    {
+     "translitteration": "hialbi",
+     "lasning": "hjälpe"
+    },
+    {
+     "translitteration": "ont",
+     "lasning": "ande"
+    },
+    {
+     "translitteration": "hans",
+     "lasning": "hans"
+    }
+   ]
+  },
+  {
+   "signum": "U 344",
+   "landskap": "Uppland",
+   "plats": "Yttergärde, Orkesta socken; nu vid Orkesta kyrka",
+   "ord": [
+    {
+     "translitteration": "in",
+     "lasning": "en"
+    },
+    {
+     "translitteration": "ulfr",
+     "lasning": "Ulv"
+    },
+    {
+     "translitteration": "hafiʀ",
+     "lasning": "haver"
+    },
+    {
+     "translitteration": "o",
+     "lasning": "å"
+    },
+    {
+     "translitteration": "onklati",
+     "lasning": "England"
+    },
+    {
+     "translitteration": "þru",
+     "lasning": "tre"
+    },
+    {
+     "translitteration": "kialt",
+     "lasning": "gäld"
+    },
+    {
+     "translitteration": "takat",
+     "lasning": "tagit"
+    },
+    {
+     "translitteration": "þit",
+     "lasning": "det"
+    },
+    {
+     "translitteration": "uas",
+     "lasning": "var"
+    },
+    {
+     "translitteration": "fursta",
+     "lasning": "första"
+    },
+    {
+     "translitteration": "þis",
+     "lasning": "som"
+    },
+    {
+     "translitteration": "tusti",
+     "lasning": "Toste"
+    },
+    {
+     "translitteration": "[kat]",
+     "lasning": "galt"
+    },
+    {
+     "translitteration": "þ(a)",
+     "lasning": "då"
+    },
+    {
+     "translitteration": "(þ)urktil",
+     "lasning": "Torkel"
+    },
+    {
+     "translitteration": "þa",
+     "lasning": "då"
+    },
+    {
+     "translitteration": "kalt",
+     "lasning": "galt"
+    },
+    {
+     "translitteration": "knutr",
+     "lasning": "Knut"
+    }
+   ]
+  }
+ ]
+}
