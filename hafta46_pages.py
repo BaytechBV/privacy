@@ -2065,6 +2065,11 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'quattrobanchi-it': dict(name={'it': 'Quattrobanchi \u2013 prove primaria'}, langs=['it'], updated='2026-12-30', stats=False, nostats={'it': ('Nessuna statistica', "L'app non raccoglie statistiche d'uso e non contiene strumenti di analisi, pubblicit\u00e0 n\u00e9 tracker. Non viene inviato nulla a noi o a terzi.")}, data={
+  'it': ("Quattrobanchi non richiede un account e non raccoglie nomi, indirizzi email o dati d'uso. L'app non chiede l'accesso a fotocamera, microfono, posizione, foto, contatti, notifiche o dati sulla salute. Risposte, progressi, inciampi e impostazioni restano sul tuo iPhone; non possiamo vederli. Il riepilogo in PDF viene creato sul tuo iPhone e lascia il dispositivo solo se lo condividi tu. Non gestiamo alcun server. Tutte le domande, i testi e gli ascolti sono inclusi nell'app e funzionano senza internet. L'acquisto passa da Apple. Quattrobanchi \u00e8 indipendente e non \u00e8 collegata a INVALSI, al Ministero dell'Istruzione e del Merito n\u00e9 ad alcuna scuola.", '', ''),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
