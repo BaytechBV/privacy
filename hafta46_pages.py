@@ -2070,6 +2070,11 @@ APPS_NEW.update({
   'it': ("Quattrobanchi non richiede un account e non raccoglie nomi, indirizzi email o dati d'uso. L'app non chiede l'accesso a fotocamera, microfono, posizione, foto, contatti, notifiche o dati sulla salute. Risposte, progressi, inciampi e impostazioni restano sul tuo iPhone; non possiamo vederli. Il riepilogo in PDF viene creato sul tuo iPhone e lascia il dispositivo solo se lo condividi tu. Non gestiamo alcun server. Tutte le domande, i testi e gli ascolti sono inclusi nell'app e funzionano senza internet. L'acquisto passa da Apple. Quattrobanchi \u00e8 indipendente e non \u00e8 collegata a INVALSI, al Ministero dell'Istruzione e del Merito n\u00e9 ad alcuna scuola.", '', ''),
   }),
 })
+APPS_NEW.update({
+ 'siebenzug-dach': dict(name={'de': 'Siebenzug \u2013 Posaune lernen'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Siebenzug h\u00f6rt nicht zu: Es gibt kein Mikrofon und keine Aufnahme; der Ton der App wird auf deinem iPhone erzeugt. Gespeichert wird allein, welche Passagen du gezogen hast, dein Stand und deine eigenen Passagen (Deine Passage). Das bleibt auf deinem iPhone; wir k\u00f6nnen es nicht sehen. Das Widget zeigt die Passage des Tages und liest nur die App-eigenen Daten. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Passagen, Melodien und Leitern sind in der App enthalten und funktionieren offline.', 'Bildschirm ge\u00f6ffnet, Passage gezogen, Kaufangebot gesehen, Kauf abgeschlossen (in den Einstellungen unter \u201eNutzungsdaten senden\u201c abschaltbar)', 'deine Wege, deinen Stand oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
