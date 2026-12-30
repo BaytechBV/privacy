@@ -2039,6 +2039,12 @@ APPS_NEW.update({
   'de': ('Deine Antworten, Stammb\u00e4ume, S\u00e4tze, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Aufgaben, Stammb\u00e4ume und Klausuren sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einem Verband oder einer Pr\u00fcfungsstelle verbunden; die Beispiele sind erfunden und ersetzen keine medizinische Beratung.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Klausur beendet, Kaufangebot gesehen', 'deine Antworten oder deinen Fortschritt'),
   }),
 })
+APPS_NEW.update({
+ 'ettblock-eu': dict(name={'sv': 'Ettblock \u2013 digitalteknik', 'da': 'Ettblock \u2013 digitalteknik'}, langs=['sv', 'da'], updated='2026-12-30', data={
+  'sv': ('Ettblock behöver inget konto och ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter, hälsodata eller aviseringar, och skickar inga aviseringar. Dina svar, framsteg, dina sparade sprickor, tentadatum (om du anger det) och inställningar sparas på din iPhone eller iPad. Vi kan inte se dem. Alla uppgifter, kartor och förklaringar ingår i appen och fungerar utan internet; nätet behövs bara för köp, pris och statistik. Appen är oberoende och inte kopplad till något universitet eller någon kursansvarig.', 'skärm öppnad, övning eller karta avslutad, kort klarat, kopplingsuppgift klarad, köperbjudande visat, köp och återställning', 'dina svar, dina sparade sprickor eller ditt tentadatum'),
+  'da': ('Ettblock kræver ingen konto og beder ikke om adgang til kamera, mikrofon, placering, fotos, kontakter, sundhedsdata eller notifikationer, og sender ingen notifikationer. Dine svar, din fremgang, dine gemte sprækker, eksamensdato (hvis du angiver den) og indstillinger gemmes på din iPhone eller iPad. Vi kan ikke se dem. Alle opgaver, kort og forklaringer er med i appen og virker uden internet; nettet bruges kun til køb, pris og statistik. Appen er uafhængig og ikke knyttet til noget universitet eller nogen kursusansvarlig.', 'skærm åbnet, øvelse eller kort afsluttet, kort klaret, koblingsopgave klaret, købstilbud vist, køb og gendannelse', 'dine svar, dine gemte sprækker eller din eksamensdato'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
