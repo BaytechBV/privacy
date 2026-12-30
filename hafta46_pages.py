@@ -2039,6 +2039,11 @@ APPS_NEW.update({
   'de': ('Deine Antworten, Stammb\u00e4ume, S\u00e4tze, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Aufgaben, Stammb\u00e4ume und Klausuren sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einem Verband oder einer Pr\u00fcfungsstelle verbunden; die Beispiele sind erfunden und ersetzen keine medizinische Beratung.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Klausur beendet, Kaufangebot gesehen', 'deine Antworten oder deinen Fortschritt'),
   }),
 })
+APPS_NEW.update({
+ 'paarendung-at': dict(name={'de': 'Paarendung: Slowenisch lernen'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Deine Auswahl, Fehler, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle S\u00e4tze, W\u00f6rter und Gespr\u00e4che sind in der App enthalten und funktionieren ohne Internet. Die slowenische Stimme ist die Sprachausgabe deines iPhones; daf\u00fcr wird nichts gesendet. \u201eFehler melden\u201c \u00f6ffnet dein Mail-Programm; du entscheidest, ob du die Nachricht abschickst. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einer Beh\u00f6rde oder einer Pr\u00fcfungsstelle verbunden.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Kaufangebot gesehen, Kauf abgeschlossen', 'deine Antworten oder deinen Fortschritt'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
