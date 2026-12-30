@@ -2029,6 +2029,11 @@ APPS_NEW.update({
   'de': ('L\u00f6schst du einen Eintrag in der App, ist er weg; l\u00f6schst du die App,', 'L\u00f6schst du die App,'),
   'sv': ('Raderar du en post i appen f\u00f6rsvinner den; raderar du appen', 'Raderar du appen')}),
 })
+APPS_NEW.update({
+ 'nasenschatten-eu': dict(name={'de': 'Nasenschatten \u2013 Portr\u00e4tlicht', 'sv': 'Nasenschatten \u2013 Portr\u00e4ttljus'}, langs=['de', 'sv'], updated='2026-12-30', data={
+  'de': ('Deine Tipps, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Portr\u00e4ts, Nachbauten und Karten sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Fotos, Kontakte und Mitteilungen werden nicht angefragt. Die App enth\u00e4lt keine Fotos echter Personen.', 'Bildschirm ge\u00f6ffnet, Portr\u00e4t ge\u00fcbt und beendet, Kaufangebot gesehen', 'deine Tipps oder deinen Fortschritt'),
+  'sv': ('Dina gissningar, framsteg och inst\u00e4llningar sparas p\u00e5 din iPhone. Vi kan inte se dem. Alla portr\u00e4tt, \u00e5terbyggen och kort ing\u00e5r i appen och fungerar utan internet. Kamera, mikrofon, plats, foton, kontakter och aviseringar efterfr\u00e5gas inte. Appen inneh\u00e5ller inga foton av riktiga personer.', 'sk\u00e4rm \u00f6ppnad, portr\u00e4tt tr\u00e4nat och avslutat, k\u00f6perbjudande visat', 'dina gissningar eller dina framsteg')}),
+})
 APPS.update(APPS_NEW)
 
 
