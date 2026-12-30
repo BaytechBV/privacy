@@ -2034,6 +2034,11 @@ APPS_NEW.update({
   'de': ('Deine Tipps, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Portr\u00e4ts, Nachbauten und Karten sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Fotos, Kontakte und Mitteilungen werden nicht angefragt. Die App enth\u00e4lt keine Fotos echter Personen.', 'Bildschirm ge\u00f6ffnet, Portr\u00e4t ge\u00fcbt und beendet, Kaufangebot gesehen', 'deine Tipps oder deinen Fortschritt'),
   'sv': ('Dina gissningar, framsteg och inst\u00e4llningar sparas p\u00e5 din iPhone. Vi kan inte se dem. Alla portr\u00e4tt, \u00e5terbyggen och kort ing\u00e5r i appen och fungerar utan internet. Kamera, mikrofon, plats, foton, kontakter och aviseringar efterfr\u00e5gas inte. Appen inneh\u00e5ller inga foton av riktiga personer.', 'sk\u00e4rm \u00f6ppnad, portr\u00e4tt tr\u00e4nat och avslutat, k\u00f6perbjudande visat', 'dina gissningar eller dina framsteg')}),
 })
+APPS_NEW.update({
+ 'erbsenquadrat-dach': dict(name={'de': 'Erbsenquadrat: Genetik \u00fcben'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Deine Antworten, Stammb\u00e4ume, S\u00e4tze, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Aufgaben, Stammb\u00e4ume und Klausuren sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einem Verband oder einer Pr\u00fcfungsstelle verbunden; die Beispiele sind erfunden und ersetzen keine medizinische Beratung.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Klausur beendet, Kaufangebot gesehen', 'deine Antworten oder deinen Fortschritt'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
