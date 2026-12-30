@@ -2021,6 +2021,14 @@ APPS_NEW.update({
   'de': ('Beygja fragt keinen Zugriff auf Mikrofon, Kamera, Standort, Fotos, Kontakte, Gesundheitsdaten oder Mitteilungen an. Die Sprachausgabe ist in der App enthalten und wird nur abgespielt, nichts wird aufgenommen. Dein Lernstand und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Ortsnamen, Schilder und \u00dcbungen sind in der App enthalten und funktionieren offline.', 'Namen ge\u00f6ffnet, Schild gedreht, \u00dcbung gestartet oder beendet, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Ton, Aufnahmen oder pers\u00f6nliche Daten'),
   }),
 })
+APPS_NEW.update({
+ 'fliegenfischen-eu': dict(name={'de': 'Rieselnaht \u2013 Fliegenfischen', 'sv': 'Rieselnaht \u2013 Flugfiske'}, langs=['de', 'sv'], updated='2026-12-30', data={
+  'de': ('Deine Antworten, Merkliste, Fortschritt und Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle Gew\u00e4sserstellen, Drifts, Karten und Fragen sind in der App enthalten und funktionieren ohne Internet. Kamera, Mikrofon, Standort, Kontakte und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einem Angel- oder Fischereiverband verbunden.', 'Bildschirm ge\u00f6ffnet, Stelle oder Drift ge\u00fcbt und beendet, Kaufangebot gesehen', 'deine Antworten, Merkliste oder Notizen'),
+  'sv': ('Dina svar, minneslista, framsteg och inst\u00e4llningar sparas p\u00e5 din iPhone. Vi kan inte se dem. Alla platser, drifter, kort och fr\u00e5gor ing\u00e5r i appen och fungerar utan internet. Kamera, mikrofon, plats, kontakter och aviseringar efterfr\u00e5gas inte. Appen \u00e4r oberoende och inte kopplad till n\u00e5got fiskef\u00f6rbund.', 'sk\u00e4rm \u00f6ppnad, plats eller drift tr\u00e4nad och avslutad, k\u00f6perbjudande visat', 'dina svar, minneslista eller anteckningar')},
+  rights_zin={
+  'de': ('L\u00f6schst du einen Eintrag in der App, ist er weg; l\u00f6schst du die App,', 'L\u00f6schst du die App,'),
+  'sv': ('Raderar du en post i appen f\u00f6rsvinner den; raderar du appen', 'Raderar du appen')}),
+})
 APPS.update(APPS_NEW)
 
 
