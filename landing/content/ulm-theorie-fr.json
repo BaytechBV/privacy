@@ -1,0 +1,57 @@
+{
+ "fr-FR": {
+  "slug": "examen-ulm-qcm",
+  "title": "Examen théorique ULM 2027 : QCM et examens blancs",
+  "description": "Révisez l'examen théorique de pilote ULM : 720 questions expliquées, 12 examens blancs de 60 QCM en 1 h 30 et 24 tours de piste. Achat unique.",
+  "h1": "Examen théorique ULM : QCM pilote",
+  "lead": "Préparez l'examen théorique de pilote ULM avec 720 questions expliquées et sourcées. Pendulaire, multiaxe, paramoteur, autogire, aérostat ou hélicoptère ULM.",
+  "benefits": [
+   {
+    "t": "720 questions en 8 rubriques",
+    "d": "De la réglementation à la météorologie, chaque réponse avec une explication et une source."
+   },
+   {
+    "t": "12 examens blancs",
+    "d": "60 questions en 1 h 30, seuil à 45 sur 60, temps restant toujours visible."
+   },
+   {
+    "t": "24 tours de piste",
+    "d": "Déplacez votre ULM sur un aérodrome fictif ; une mauvaise réponse redessine la branche et affiche la règle."
+   },
+   {
+    "t": "Fiches et navigation",
+    "d": "48 fiches de cours, 240 cartes mémo et 24 exercices de navigation."
+   },
+   {
+    "t": "Hors connexion, sans compte",
+    "d": "Sans publicité, avec mode sombre, texte agrandi et VoiceOver."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quels sont les contenus disponibles dans l'application ?",
+    "a": "L'app contient 720 questions, 12 examens blancs, 24 tours de piste, 48 fiches de cours, 240 cartes mémo et 24 exercices de navigation."
+   },
+   {
+    "q": "Comment fonctionnent les examens blancs ?",
+    "a": "60 questions en 1 h 30, avec un seuil à 45 bonnes réponses. Le résultat est une mesure d'entraînement, pas un résultat d'examen."
+   },
+   {
+    "q": "L'application fonctionne-t-elle sans internet ?",
+    "a": "Oui, hors connexion, sans compte et sans publicité."
+   },
+   {
+    "q": "Y a-t-il un abonnement ?",
+    "a": "Non. 60 questions, 1 examen blanc, 4 fiches et 2 tours de piste sont ouverts dès le premier lancement ; un achat unique débloque tout."
+   },
+   {
+    "q": "L'application est-elle officielle ?",
+    "a": "Non, elle est indépendante, n'est affiliée à aucune administration ni fédération, ne délivre aucun certificat et ne remplace pas la formation."
+   },
+   {
+    "q": "Les questions viennent-elles de la banque d'examen ?",
+    "a": "Non, les questions, explications et scénarios sont écrits par nos soins. Les valeurs des exemples sont fictives et ne servent pas en vol."
+   }
+  ]
+ }
+}

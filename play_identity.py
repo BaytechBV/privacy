@@ -257,6 +257,21 @@ APPS = {
               "hu": "Hlasko – hangalapú segéd", "ro": "Hlasko – asistent vocal", "el": "Hlasko – φωνητικός βοηθός",
               "en": "Hlasko – voice assistant"},
         ios={"*": "Hlasko"}),
+    # added 2026-12-27: fachweise-dach android has no google-services.json (Firebase inactive), AD_ID removed, CAMERA only
+    # while a compartment photo is taken (labels read with ML Kit on-device text recognition, model bundled) + system photo
+    # picker, ML Kit diagnostics to Google (declared in Data safety), allowBackup=false, no notifications, loading plan and
+    # defect PDF through the share sheet, one-time purchase fachweise.plus, no Play In-App Review library.
+    "fachweise-dach": dict(pkg="com.baytechbv.fachweise", backup=False, notif=None, extra=["mlkit_fachweise", "share"],
+        review=False,
+        play={"de": "Fachweise – Beladeplan", "nl": "Fachweise – bepakkingsplan", "pl": "Fachweise – sprzęt w skrytkach",
+              "cs": "Fachweise – vybavení vozidla", "en": "Fachweise – Loading Plan"},
+        ios={"*": "Fachweise"}),
+    # added 2026-12-27: musikabzeichen-at android has no google-services.json (Firebase inactive), AD_ID removed,
+    # POST_NOTIFICATIONS for the exam-day reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, tones are
+    # synthesised on the phone (no microphone), one-time purchase kapellklar.full, Play In-App Review (review-ktx).
+    "musikabzeichen-at": dict(pkg="com.baytechbv.kapellklar", backup=True, notif="reminder", extra=[],
+        play={"de": "Kapellklar – Musiktheorie"},
+        ios={"*": "Kapellklar"}),
     # added 2026-12-06: declino-eu android has no google-services.json, AD_ID removed, CAMERA only while the scanner is open
     # (ML Kit on-device text recognition, model bundled) + system photo picker, ML Kit Translate downloads its language model
     # from Google once and then translates on the phone, ML Kit diagnostics to Google (declared in Data safety),
@@ -389,7 +404,95 @@ APPS = {
               "pl": "Probatio – Testy fizjo", "it": "Probatio – Test fisioterapia", "es": "Probatio – Test fisioterapia",
               "en": "Probatio – Physio Tests"},
         ios={"*": "Probatio"}),
+    # added 2026-12-27: sourdough-eu android (Riseplan, PR #14) has no google-services.json (Firebase never starts), AD_ID
+    # removed, POST_NOTIFICATIONS for the starter-ready / fridge-feeding / bake-step reminders (+ RECEIVE_BOOT_COMPLETED to
+    # re-arm them), allowBackup=false, journal photos via the photo picker (no permission), bake card PNG through the share
+    # sheet (FileProvider), one-time purchase sourdough.fullaccess, Play In-App Review (review-ktx).
+    "sourdough-eu": dict(pkg="com.baytechbv.sourdough", backup=False, notif="reminder", extra=["media_riseplan"], review=True,
+        play={"de": "Riseplan: Sauerteig & Brot", "nl": "Riseplan: Zuurdesem & brood", "sv": "Riseplan: Surdeg & bröd",
+              "nb": "Riseplan: Surdeig & brød", "da": "Riseplan: Surdej & brød", "fi": "Riseplan: Juuri & leipä",
+              "en": "Riseplan: Sourdough Planner"},
+        ios={"*": "Riseplan"}),
+    # added 2026-12-27: expansio-eu android (feat/android) has no google-services.json and no Firebase SDK (nothing is sent),
+    # AD_ID removed, only INTERNET/ACCESS_NETWORK_STATE for Play Billing, allowBackup=true, no notifications, no camera or
+    # microphone, 1:1 template / drawing / notebook PDFs through the share sheet, the system "save as" picker or Android
+    # printing, one-time purchase expansio.full, no Play In-App Review library.
+    "expansio-eu": dict(pkg="com.baytechbv.expansio", backup=True, notif=None, extra=["share"], review=False,
+        play={"de": "Expansio: 2-Takt Auspuff", "it": "Expansio: marmitta 2 tempi", "pl": "Expansio: wydech 2T",
+              "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio: 2-Stroke Exhaust"},
+        ios={"de": "Expansio: 2-Takt Auspuff", "it": "Expansio: marmitta 2 tempi", "pl": "Expansio: wydech 2T",
+             "nl": "Expansio: 2-takt uitlaat", "fr": "Expansio : pot 2 temps", "en": "Expansio"}),
+    # added 2026-12-27: tfa-de android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the daily study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, questions
+    # read aloud by the on-device text-to-speech engine, Fehlerfilm PDF through the share sheet (FileProvider), one-time
+    # purchase tfa.full, Play In-App Review (review-ktx, after a result of 70 % or more).
+    "tfa-de": dict(pkg="com.baytechbv.tfa", backup=True, notif="reminder", extra=["share"],
+        play={"de": "TFA Abschluss – Tiermedizin", "en": "TFA Abschluss: Vet Nurse Exam"},
+        ios={"*": "TFA Abschluss – Tiermedizin"}),
+    # added 2026-12-27: hotelfach-dach android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the Mo–Fr study reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true, mistakes
+    # PDF / backup through the share sheet (FileProvider), one-time purchase hotelfach.full, Play In-App Review (review-ktx).
+    "hotelfach-dach": dict(pkg="com.baytechbv.hotelfach", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Hotelfach & Restaurant Prüfung", "en": "Hotelfach: Hospitality Exam"},
+        ios={"*": "Hotelfach & Restaurant Prüfung"}),
+    # added 2026-12-27: sorobi-eu android has no Firebase/analytics at all, AD_ID + adservices removed, VIBRATE for bead
+    # clicks, POST_NOTIFICATIONS for the optional daily reminder a parent turns on behind the parent gate
+    # (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, PDF progress report through the share sheet (FileProvider), one-time
+    # purchase sorobi.plus, no Play In-App Review library.
+    "sorobi-eu": dict(pkg="com.baytechbv.sorobi", backup=False, notif="reminder", extra=["share"], review=False,
+        play={"ro": "Sorobi – abac și calcul mental", "pl": "Sorobi – soroban dla dzieci", "it": "Sorobi – abaco per bambini",
+              "el": "Sorobi – άβακας για παιδιά", "cs": "Sorobi – počítadlo pro děti", "hu": "Sorobi – abakusz gyerekeknek",
+              "es": "Sorobi – ábaco para niños", "en": "Sorobi – abacus & mental math"},
+        ios={"ro": "Sorobi – abac și calcul mental", "pl": "Sorobi – soroban dla dzieci", "it": "Sorobi – abaco per bambini",
+             "el": "Sorobi – άβακας για παιδιά", "cs": "Sorobi – počítadlo pro děti", "hu": "Sorobi – abakusz gyerekeknek",
+             "es": "Sorobi – ábaco para niños", "en": "Sorobi"}),
+    # added 2026-12-27: dictilo-eu android has no google-services.json (Firebase inactive), AD_ID removed, no CAMERA
+    # permission: pages are photographed with the ML Kit document scanner in Play services or chosen in the system photo
+    # picker, handwriting read with ML Kit on-device text recognition (photo deleted after the check), words read aloud by
+    # the phone's text-to-speech engine, ML Kit diagnostics to Google (declared in Data safety), allowBackup=false,
+    # POST_NOTIFICATIONS for the Mon-Fri reminder (+ RECEIVE_BOOT_COMPLETED), list link through the share sheet, one-time
+    # purchase dictilo.plus, Play In-App Review (review-ktx).
+    "dictilo-eu": dict(pkg="com.baytechbv.dictilo", backup=False, notif="reminder", extra=["mlkit_dictilo", "share"],
+        play={"it": "Dictilo – dettato e ortografia", "es": "Dictilo – dictado y ortografía", "nl": "Dictilo – dictee oefenen",
+              "pl": "Dictilo – dyktando i pisownia", "fr": "Dictilo – dictée sur papier", "de": "Dictilo – Diktat üben",
+              "en": "Dictilo – Spelling Dictation"},
+        ios={"*": "Dictilo"}),
+    # added 2026-12-27: vadaszvizsga-hu, polovnik-sk and voditelj-brodice-hr android/ have no google-services.json
+    # (Firebase inactive), AD_ID removed, POST_NOTIFICATIONS for the opt-in daily reminder (+ RECEIVE_BOOT_COMPLETED),
+    # allowBackup=true, results shared as text through the share sheet, one-time purchases vadles.full / polovnik.full /
+    # kormilo.full, Play In-App Review (review-ktx).
+    "vadaszvizsga-hu": dict(pkg="com.baytechbv.vadles", backup=True, notif="reminder", extra=["share"],
+        play={"hu": "Vadászvizsga – Vadles", "en": "Vadászvizsga – Vadles"}, ios={"*": "Vadászvizsga – Vadles"}),
+    "polovnik-sk": dict(pkg="com.baytechbv.polovnik", backup=True, notif="reminder", extra=["share"],
+        play={"sk": "Poľovnícka skúška 2027", "en": "Poľovnícka skúška 2027"}, ios={"*": "Poľovnícka skúška 2027"}),
+    "voditelj-brodice-hr": dict(pkg="com.baytechbv.kormilo", backup=True, notif="reminder", extra=["share"],
+        play={"hr": "Kormilo – voditelj brodice", "de": "Kormilo – Bootsführerschein HR", "en": "Kormilo: Croatian boat license"},
+        ios={"*": "Kormilo – voditelj brodice"}),
+    # added 2026-12-28: plainhunt-en android has no google-services.json (Firebase never starts), AD_ID removed,
+    # POST_NOTIFICATIONS for the practice-night reminder (+ RECEIVE_BOOT_COMPLETED to re-arm it), allowBackup=true,
+    # peal book shared as text through the share sheet, Play subscriptions plainhunt.plus.yearly/.monthly, Play In-App Review.
+    "plainhunt-en": dict(pkg="com.baytechbv.plainhunt", backup=True, subs=True, notif="reminder", extra=["share"],
+        play={"en": "Plainhunt: Change Ringing"}, ios={"*": "Plainhunt"}),
+    # added 2026-12-28: seamcode-eu android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the daily
+    # reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=true, pocket-card PDF through the share sheet, one-time purchase
+    # seamcode.plus, Play In-App Review.
+    "seamcode-eu": dict(pkg="com.baytechbv.seamcode", backup=True, notif="reminder", extra=["share"],
+        play={"de": "Seamcode – Schweißsymbole", "pl": "Seamcode – symbole spawalnicze", "cs": "Seamcode – svařovací značky",
+              "it": "Seamcode – simboli saldatura", "es": "Seamcode – símbolos soldadura", "nl": "Seamcode – lassymbolen",
+              "en": "Seamcode – Welding Symbols"},
+        ios={"*": "Seamcode"}),
+    # added 2026-12-28: strassenbau-dach android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the
+    # daily reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false (in-app JSON backup instead), mistakes PDF / backup /
+    # result through the share sheet, one-time purchase strassenbau.full, Play In-App Review.
+    "strassenbau-dach": dict(pkg="com.baytechbv.strassenbau", backup=False, notif="reminder", extra=["share"],
+        play={"de": "Straßenbau Lehre – Asphalt", "en": "Straßenbau Lehre – Asphalt"}, ios={"*": "Straßenbau"}),
+    # added 2026-12-28: hoerakustik-dach android has no google-services.json, AD_ID removed, POST_NOTIFICATIONS for the
+    # daily "Fall des Tages" reminder (+ RECEIVE_BOOT_COMPLETED), allowBackup=false, mistakes PDF and exam result through
+    # the share sheet, one-time purchase hoerakustik.full, Play In-App Review.
+    "hoerakustik-dach": dict(pkg="com.baytechbv.hoerakustik", backup=False, notif="reminder", extra=["share"],
+        play={"de": "Hörakustik Azubi – Audiogramm", "en": "Hörakustik Azubi – Audiogramm"}, ios={"*": "Hörakustik Azubi"}),
 }
+
 
 # Texts. Shared Android sentences (backup, buy, subs, review, notif, biometric) come from android_privacy.T where present.
 L = {
@@ -616,6 +719,19 @@ for _l, _v in MEDIA_CASEINA.items():
 
 
 
+# Riseplan (2026-12-27): journal photos via the photo picker (no permission), bake card image via the share sheet.
+MEDIA_RISEPLAN = {
+    "de": "Fotos für dein Backtagebuch wählst du in der Fotoauswahl von Android; die App hat keine Kamera- oder Fotoberechtigung, und die Kopie wird nur in der App auf deinem Handy gespeichert. Eine Brotkarte (Bild) verlässt das Handy nur, wenn du sie selbst über das Teilen-Menü von Android teilst.",
+    "nl": "Foto's voor je bakdagboek kies je in de fotokiezer van Android; de app heeft geen toestemming voor camera of foto's, en de kopie wordt alleen in de app op je telefoon bewaard. Een broodkaart (afbeelding) verlaat de telefoon alleen als je hem zelf deelt via het deelmenu van Android.",
+    "sv": "Foton till din bakdagbok väljer du i Androids bildväljare; appen har ingen behörighet till kamera eller bilder, och kopian sparas bara i appen på telefonen. Ett brödkort (bild) lämnar telefonen bara om du själv delar det via Androids delningsmeny.",
+    "nb": "Bilder til bakedagboken velger du i Androids bildevelger; appen har ingen tillatelse til kamera eller bilder, og kopien lagres bare i appen på telefonen. Et brødkort (bilde) forlater telefonen bare hvis du selv deler det via Androids delingsmeny.",
+    "da": "Billeder til din bagedagbog vælger du i Androids billedvælger; appen har ingen tilladelse til kamera eller billeder, og kopien gemmes kun i appen på telefonen. Et brødkort (billede) forlader kun telefonen, hvis du selv deler det via Androids delingsmenu.",
+    "fi": "Leivontapäiväkirjan kuvat valitset Androidin kuvavalitsimella; sovelluksella ei ole kamera- tai kuvalupaa, ja kopio tallennetaan vain sovellukseen puhelimessa. Leipäkortti (kuva) lähtee puhelimesta vain, jos jaat sen itse Androidin jakovalikon kautta.",
+    "en": "Photos for your bake journal are chosen in Android's photo picker; the app has no camera or photo permission, and the copy is kept only inside the app on your phone. A bread card (image) leaves the phone only if you share it yourself through Android's share menu.",
+}
+for _l, _v in MEDIA_RISEPLAN.items():
+    L[_l]["media_riseplan"] = _v
+
 # Kodexo (2026-12-06): Czech backup sentence and the Slovak page section.
 L["cs"].setdefault("backup", "Pokud máš v nastavení telefonu zapnuté zálohování, může Android zahrnout data aplikace do zálohy do tvého účtu Google; tuto zálohu spravuje Google, ne my.")
 L["sk"] = dict(about="Aplikácia a vydavateľ", also="aj ako",
@@ -734,10 +850,38 @@ CAMERA_DACTYLA = {
     "nl": "De app gebruikt de voorcamera (na je toestemming) alleen terwijl je oefent. De handvorm wordt op je telefoon zelf herkend met MediaPipe van Google, waarvan het model in de app zit; de herkenning gebruikt geen internet. De camerabeelden worden in het geheugen verwerkt en nooit bewaard of verstuurd, niet naar ons en niet naar Google.",
     "en": "The app uses the front camera (after you allow it) only while you practise. Your handshape is recognised on the phone itself with Google's MediaPipe, whose model is included in the app; recognition does not use the internet. Camera images are analysed in memory and never saved or sent, neither to us nor to Google.",
 }
-for _k, _d in [("mlkit_declino", MLKIT_DECLINO), ("scan_jaktpass", SCAN_JAKTPASS), ("camera_dactyla", CAMERA_DACTYLA)]:
+MLKIT_FACHWEISE = {
+    "de": "Die App nutzt die Kamera nur, während du ein Fach fotografierst, oder ein Foto, das du in der Fotoauswahl des Systems wählst. Fachbeschriftungen werden mit Google ML Kit direkt auf deinem Handy gelesen (das Modell ist in der App enthalten); Fotos und Texte bleiben in der App und werden nicht an uns gesendet. ML Kit kann Google technische Diagnosedaten senden (Geräte- und App-Informationen, Leistungswerte, eine Installationskennung), damit die Erkennung funktioniert; diese Daten erreichen uns nicht.",
+    "nl": "De app gebruikt de camera alleen terwijl je een vak fotografeert, of een foto die je kiest in de fotokiezer van het systeem. Vaklabels worden met Google ML Kit op je telefoon zelf gelezen (het model zit in de app); foto's en teksten blijven in de app en worden niet naar ons gestuurd. ML Kit kan Google technische diagnosegegevens sturen (apparaat- en app-informatie, prestatiegegevens, een installatie-ID) zodat de herkenning werkt; die gegevens komen niet bij ons.",
+    "pl": "Aplikacja używa aparatu tylko wtedy, gdy fotografujesz skrytkę, albo zdjęcia, które wybierzesz w systemowym selektorze zdjęć. Oznaczenia skrytek są odczytywane przez Google ML Kit bezpośrednio w telefonie (model jest zawarty w aplikacji); zdjęcia i teksty zostają w aplikacji i nie są do nas wysyłane. ML Kit może wysyłać do Google techniczne dane diagnostyczne (informacje o urządzeniu i aplikacji, wydajność, identyfikator instalacji), aby rozpoznawanie działało; te dane nie trafiają do nas.",
+    "cs": "Aplikace používá fotoaparát jen ve chvíli, kdy fotíte schránku, nebo fotku, kterou vyberete v systémovém výběru fotek. Štítky schránek čte Google ML Kit přímo v telefonu (model je součástí aplikace); fotky a texty zůstávají v aplikaci a neposílají se nám. ML Kit může Googlu posílat technická diagnostická data (informace o zařízení a aplikaci, výkon, identifikátor instalace), aby rozpoznávání fungovalo; tato data se k nám nedostanou.",
+    "en": "The app uses the camera only while you photograph a compartment, or a photo you choose in the system photo picker. Compartment labels are read with Google ML Kit on your phone itself (the model is included in the app); photos and texts stay in the app and are not sent to us. ML Kit may send Google technical diagnostics (device and app information, performance data, an installation identifier) so that recognition works; this data does not reach us.",
+}
+MLKIT_DICTILO = {
+    "it": "Le parole vengono lette ad alta voce dalla sintesi vocale del telefono, direttamente sul dispositivo. Le pagine le fotografi con lo scanner di documenti dei servizi Google Play (l'app non ha il permesso della fotocamera) oppure le scegli nel selettore di foto del sistema. La scrittura viene letta con Google ML Kit direttamente sul telefono e la foto viene cancellata subito dopo il controllo; foto e testi non vengono inviati a noi. ML Kit può inviare a Google dati diagnostici tecnici (informazioni su dispositivo e app, prestazioni, un identificativo di installazione) per far funzionare il riconoscimento; questi dati non arrivano a noi.",
+    "es": "Las palabras las lee en voz alta la síntesis de voz del teléfono, en el propio dispositivo. Las páginas se fotografían con el escáner de documentos de los servicios de Google Play (la app no tiene permiso de cámara) o se eligen en el selector de fotos del sistema. La letra se lee con Google ML Kit en el propio teléfono y la foto se borra justo después de revisar; ni las fotos ni los textos se nos envían. ML Kit puede enviar a Google datos técnicos de diagnóstico (información del dispositivo y de la app, rendimiento, un identificador de instalación) para que el reconocimiento funcione; esos datos no nos llegan a nosotros.",
+    "nl": "De woorden worden voorgelezen door de spraakuitvoer van je telefoon, op het toestel zelf. Pagina's fotografeer je met de documentscanner van Google Play-services (de app heeft geen cameratoestemming) of kies je in de fotokiezer van het systeem. Het handschrift wordt met Google ML Kit op je telefoon zelf gelezen en de foto wordt direct na het nakijken gewist; foto's en teksten worden niet naar ons gestuurd. ML Kit kan Google technische diagnosegegevens sturen (apparaat- en app-informatie, prestatiegegevens, een installatie-ID) zodat de herkenning werkt; die gegevens komen niet bij ons.",
+    "pl": "Słowa czyta na głos syntezator mowy telefonu, bezpośrednio na urządzeniu. Strony fotografujesz skanerem dokumentów z usług Google Play (aplikacja nie ma uprawnienia do aparatu) albo wybierasz w systemowym selektorze zdjęć. Pismo jest odczytywane przez Google ML Kit bezpośrednio w telefonie, a zdjęcie jest usuwane zaraz po sprawdzeniu; zdjęcia i teksty nie są do nas wysyłane. ML Kit może wysyłać do Google techniczne dane diagnostyczne (informacje o urządzeniu i aplikacji, wydajność, identyfikator instalacji), aby rozpoznawanie działało; te dane nie trafiają do nas.",
+    "fr": "Les mots sont lus à voix haute par la synthèse vocale du téléphone, directement sur l’appareil. Les pages se photographient avec le scanner de documents des services Google Play (l’app n’a pas l’autorisation d’accès à l’appareil photo) ou se choisissent dans le sélecteur de photos du système. L’écriture est lue avec Google ML Kit directement sur le téléphone et la photo est supprimée juste après la correction ; photos et textes ne nous sont pas envoyés. ML Kit peut envoyer à Google des données techniques de diagnostic (informations sur l’appareil et l’app, performances, un identifiant d’installation) pour que la reconnaissance fonctionne ; ces données ne nous parviennent pas.",
+    "de": "Die Wörter liest die Sprachausgabe deines Handys direkt auf dem Gerät vor. Seiten fotografierst du mit dem Dokumentenscanner der Google-Play-Dienste (die App selbst hat keine Kameraberechtigung) oder wählst sie in der Fotoauswahl des Systems. Die Handschrift wird mit Google ML Kit direkt auf deinem Handy gelesen und das Foto gleich nach der Kontrolle gelöscht; Fotos und Texte werden nicht an uns gesendet. ML Kit kann Google technische Diagnosedaten senden (Geräte- und App-Informationen, Leistungswerte, eine Installationskennung), damit die Erkennung funktioniert; diese Daten erreichen uns nicht.",
+    "en": "Words are read aloud by your phone's text-to-speech engine on the device itself. You photograph pages with the document scanner in Google Play services (the app itself has no camera permission) or choose them in the system photo picker. Handwriting is read with Google ML Kit on your phone itself and the photo is deleted right after the check; photos and texts are not sent to us. ML Kit may send Google technical diagnostics (device and app information, performance data, an installation identifier) so that recognition works; this data does not reach us.",
+}
+for _k, _d in [("mlkit_dictilo", MLKIT_DICTILO), ("mlkit_fachweise", MLKIT_FACHWEISE), ("mlkit_declino", MLKIT_DECLINO), ("scan_jaktpass", SCAN_JAKTPASS), ("camera_dactyla", CAMERA_DACTYLA)]:
     for _l, _v in _d.items():
         L[_l][_k] = _v
 
+
+
+# Kormilo (2026-12-27): Croatian page section.
+L["hr"] = dict(about="Aplikacija i izdavač", also="također kao",
+    ident="Ova pravila o privatnosti vrijede za Android aplikaciju {play} na Google Playu (paket {pkg}) i za iPhone aplikaciju {ios} u App Storeu. Na Google Playu aplikaciju izdaje Baytech B.V., a u App Storeu Mustafa Utku Bayık. Kontakt: {mail}.",
+    intro="Android verzija s Google Playa ne sadrži nikakav SDK za analitiku ili oglašavanje i ne šalje statistiku korištenja: ono što uneseš ostaje na tvom uređaju i ništa se ne šalje nama. Dijelovi ovih pravila o statistici korištenja (Google Analytics for Firebase), kupnjama putem Applea i ocjenama putem Applea vrijede samo za iPhone verziju.",
+    backup="Ako je u postavkama telefona uključeno sigurnosno kopiranje, Android može uključiti podatke aplikacije u sigurnosnu kopiju na tvom Google računu; tom kopijom upravlja Google, a ne mi.",
+    nobackup="Na Androidu su podaci aplikacije isključeni iz sigurnosne kopije telefona na tvom Google računu.",
+    buy=f"Kupnje se obavljaju putem Google Play Billinga; ne primamo nikakve podatke o plaćanju. Primjenjuju se {gp('Googleova pravila o privatnosti')}.",
+    share="Izvozi i tekstovi napuštaju telefon samo kad ih sam pošalješ putem izbornika za dijeljenje na Androidu.",
+    review="Ocjenjivanje koristi Google Playev dijalog za ocjenu unutar aplikacije, kojim upravlja Google.",
+    notif="Podsjetnici su lokalne obavijesti na tvom uređaju; od Androida 13 aplikacija najprije traži dopuštenje za prikaz obavijesti.")
 
 def t(lang, key):
     v = L[lang].get(key) or AT.get(lang, {}).get(key)
@@ -908,7 +1052,7 @@ OLD_PLAY = {
     "indfodsretsprove-dk": {"da-DK": "Indfødsretsprøven 2026/2027", "en-GB": "Danish Citizenship Test Prep", "de-DE": "Dänischer Einbürgerungstest", "pl-PL": "Test na obywatelstwo Danii", "tr-TR": "Danimarka Vatandaşlık Testi", "ar": "اختبار الجنسية الدنماركية"},
     "jagdpruefung-at": {"de-DE": "Jagdprüfung Österreich 2027", "en-GB": "Jagdprüfung Österreich"},
     "karta-wedkarska-pl": {"pl-PL": "Karta Wędkarska Test", "en-GB": "Karta Wędkarska Test – Atlas"},
-    "korkortsteori-sprak-nordic": {"sv-SE": "Teoriklar – körkortsteori", "no-NO": "Teoriklar – teoriprøven", "da-DK": "Teoriklar – teoriprøven", "fi-FI": "Teoriklar – ajokorttiteoria", "en-GB": "Teoriklar – driving theory"},
+    "korkortsteori-sprak-nordic": {"sv-SE": "Rattvia – körkort teoriprov", "no-NO": "Rattvia: teoriprøven førerkort", "da-DK": "Rattvia: teoriprøven kørekort", "fi-FI": "Rattvia – ajokortti teoriakoe", "en-GB": "Rattvia – driving theory"},
     "lastbil-c-nordic": {"fi-FI": "Rekkaklar – C-luokan teoriakoe", "no-NO": "Lastebilklar – teoriprøve C", "da-DK": "Tungbilklar – teoriprøve C", "sv-SE": "Tungbilklar – C-teori", "en-US": "Rekkaklar – truck theory C"},
     "lesestart-nordic": {"no-NO": "Lesestart – lær å lese", "da-DK": "Læsestart – lær at læse", "en-GB": "Lesestart – knekk lesekoden"},
     "medborgarskapsprov-se": {"sv-SE": "Provklar – medborgarskapsprov", "en-GB": "Provklar – Citizenship Test"},

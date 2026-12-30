@@ -1,0 +1,57 @@
+{
+ "fr-FR": {
+  "slug": "cap-boulanger-revision",
+  "title": "CAP Boulanger : révision, QCM et calculs pour l’examen",
+  "description": "CAP Boulanger : 1 000 QCM expliqués, 60 fiches techniques, 120 calculs de boulanger et 40 sujets types chronométrés. Achat unique, sans abonnement.",
+  "h1": "CAP Boulanger : révision de l’examen en QCM et calculs",
+  "lead": "Révise le CAP Boulanger en candidat libre, en reconversion ou en apprentissage : 1 000 QCM expliqués et 40 sujets types chronométrés. Tout le programme y est, des matières premières à la gestion.",
+  "benefits": [
+   {
+    "t": "1 000 QCM expliqués",
+    "d": "Des questions rédigées par nos soins, réparties en 10 thèmes, chacune avec son explication."
+   },
+   {
+    "t": "60 fiches techniques",
+    "d": "Ingrédients en pourcentages boulanger, pesées, diagramme de panification et points critiques."
+   },
+   {
+    "t": "120 calculs de boulanger",
+    "d": "Température de base, hydratation, pesée, levure, coût matière et mise à l'échelle d'une commande."
+   },
+   {
+    "t": "40 sujets types",
+    "d": "L'écrit de l'EP1 en 2 heures et l'écrit de 30 minutes de l'EP2, chronométrés."
+   },
+   {
+    "t": "Hors ligne, sans compte",
+    "d": "Pas de publicité, et des explications à écouter avant ta nuit de fournil."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quels thèmes sont abordés dans l'application ?",
+    "a": "L'application couvre tout le programme : matières premières, pétrissage, fermentation, façonnage, cuisson, viennoiserie, sciences appliquées, gestion et prévention santé environnement."
+   },
+   {
+    "q": "Puis-je m'entraîner en conditions chronométrées ?",
+    "a": "Oui, avec 40 sujets types : l'écrit de l'EP1 en 2 heures et l'écrit de 30 minutes de l'EP2."
+   },
+   {
+    "q": "L'application fonctionne-t-elle sans connexion internet ?",
+    "a": "Oui, elle fonctionne hors ligne, sans compte et sans publicité."
+   },
+   {
+    "q": "Y a-t-il un abonnement ?",
+    "a": "Non, la version complète est un achat unique. Sans achat, tu as 80 questions, 5 fiches techniques, 10 calculs et 2 sujets."
+   },
+   {
+    "q": "L'application est-elle officielle ?",
+    "a": "Non, elle est indépendante et non affiliée à l'Éducation nationale. Le déroulement et la notation de l'examen sont fixés par les textes et le jury de ton académie."
+   },
+   {
+    "q": "Les valeurs des calculs sont-elles à appliquer telles quelles ?",
+    "a": "Non. Les valeurs de base, comme la température de base, sont des repères à ajuster selon ton matériel et ton formateur."
+   }
+  ]
+ }
+}

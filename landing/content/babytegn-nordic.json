@@ -1,8 +1,8 @@
 {
  "no": {
   "slug": "babytegn-app",
-  "title": "Babytegn app – 150 tegn for baby | Babyhender",
-  "description": "Lær babytegn med 150 tegn i 9 kategorier, ukeplan med fem tegn og dagbok for babyens første tegn. Engangskjøp, virker uten nett.",
+  "title": "Babytegn app – 160 tegn for baby | Babyhender",
+  "description": "Lær babytegn med 160 tegn, ukeplan med fem tegn og dagbok for babyens første tegn. Engangskjøp, virker uten nett.",
   "h1": "Babytegn – lær tegn til tale med babyen",
   "lead": "Babyhender hjelper deg å bruke enkle tegn sammen med babyen før ordene kommer, ett lite tegn om gangen i hverdagen. Hvert tegn har en egen tegning med tre enkle trinn.",
   "benefits": [
@@ -34,7 +34,7 @@
    },
    {
     "q": "Hvor mange tegn er det i appen?",
-    "a": "Det er 150 babytegn fordelt på 9 kategorier, blant annet mat, søvn, følelser og dyr."
+    "a": "Det er 160 tegn: 150 babytegn i 9 kategorier, blant annet mat, søvn, følelser og dyr, og 10 juletegn."
    },
    {
     "q": "Fra hvilken alder passer appen?",
@@ -50,7 +50,7 @@
    },
    {
     "q": "Er det abonnement?",
-    "a": "Nei. Fullversjonen er et engangskjøp som låser opp alle 150 tegn, nye ukeplaner, sanger, lek og fremgang."
+    "a": "Nei. Fullversjonen er et engangskjøp som låser opp alle tegn, nye ukeplaner, sanger, lek og fremgang."
    },
    {
     "q": "Virker appen uten nett?",

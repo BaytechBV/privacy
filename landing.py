@@ -31,7 +31,8 @@ RTL = {"ar", "he", "ur"}
 OWN = {"6816174717": ("tingir", "https://utque.github.io/tingir/privacy.html", "https://utque.github.io/tingir/"),
        "6804053550": ("sohbet", "https://sohbet-trainer.web.app/privacy.html", "https://sohbet-trainer.web.app/support.html")}
 KIDS = {"tingir", "lesestart-nordic"}  # Kids category: no script at all on the page
-COUNTRY = {"fischerpruefung-at": "at", "jagdpruefung-at": "at", "lkw-theorie-at": "at"}  # home store differs from locale
+COUNTRY = {"fischerpruefung-at": "at", "jagdpruefung-at": "at", "lkw-theorie-at": "at",
+           "basistheorie-ch": "ch", "kv-ch": "ch", "elektrosauga-lt": "lt", "relvaluba-baltic": "ee", "mednieku-eksamens-lv": "lv", "abonnement-nordic": "se"}  # home store differs from locale
 # Exam apps with a web practice test (quiztest.py): repo slug → path from site root.
 TESTS = {"indfodsretsprove-dk": "da/indfodsretsprove-gratis-test/", "statsborgerprove-no": "nb/statsborgerproven-gratis-test/",
          "klein-vaarbewijs-nl": "nl/vaarbewijs-oefenen-gratis/"}
@@ -130,9 +131,15 @@ def fetch(src, ids=None):
     sys.path.insert(0, f"{src}/tools")
     import asc_pub
     apps = json.load(open("landing/apps.json")) if ids else {}
-    for a in asc_pub.get("/apps?limit=200&fields[apps]=name,primaryLocale")["data"]:
-        if ids and a["id"] not in ids:
-            continue
+    # Given ids are asked one by one: the list stops at 200 of 340+ apps, and the key has 3600 calls an hour for everything.
+    if ids:
+        listed = (asc_pub.get(f"/apps/{i}?fields[apps]=name,primaryLocale")["data"] for i in sorted(ids))
+    else:
+        listed, u = [], "/apps?limit=200&fields[apps]=name,primaryLocale"
+        while u:
+            r = asc_pub.get(u)
+            listed, u = listed + r["data"], r.get("links", {}).get("next")
+    for a in listed:
         v = asc_pub.get(f"/apps/{a['id']}/appStoreVersions?filter[platform]=IOS&filter[appStoreState]=READY_FOR_SALE&limit=1")["data"]
         if not v:
             continue
@@ -161,7 +168,8 @@ def fetch(src, ids=None):
         country = COUNTRY.get(slug, LOC.get(pl, LOC["en-GB"])[2])
         r = json.loads(get(f"https://itunes.apple.com/lookup?id={a['id']}&country={country}"))["results"]
         r = r[0] if r else {}
-        apps[slug] = {"id": a["id"], "primary": pl, "country": country, "genre": r.get("primaryGenreName", ""),
+        apps[slug] = {"id": a["id"], "version": v[0]["attributes"]["versionString"],  # tools/web_sayfa.py: page is stale when the live one differs
+                      "primary": pl, "country": country, "genre": r.get("primaryGenreName", ""),
                       "price": r.get("price", 0), "currency": r.get("currency", ""), "icon": r.get("artworkUrl512", ""),
                       "rating": round(r.get("averageUserRating", 0), 2), "ratings": r.get("userRatingCount", 0), "locales": locs}
         if a["id"] in OWN:
@@ -194,8 +202,8 @@ def bullets(text):
     return [x[2:].strip() for x in text.split("\n") if x[:2] in ("- ", "• ", "– ")][:5]
 
 
-def save_img(url, path, w, h):
-    if not os.path.exists(path):
+def save_img(url, path, w, h, fresh=False):
+    if fresh or not os.path.exists(path):
         open(path, "wb").write(get(url.replace("{w}", str(w)).replace("{h}", str(h)).replace("{f}", "jpg")))
 
 
@@ -236,9 +244,9 @@ def build(only=None):
             play = android_privacy.play_url(rs) if rs in android_privacy.PLAY else None  # live on Google Play too
             shots = m["shots"] or a["locales"].get(a["primary"], {}).get("shots", [])
             for i, url in enumerate(shots, 1):
-                save_img(url, f"{out}{i}.jpg", 450, 978)
+                save_img(url, f"{out}{i}.jpg", 450, 978, only)  # one app = refresh: the store may have new screenshots
             if a["icon"]:
-                save_img(re.sub(r"/\d+x\d+bb\.\w+$", "/{w}x{h}bb.{f}", a["icon"]), f"{out}icon.jpg", 128, 128)
+                save_img(re.sub(r"/\d+x\d+bb\.\w+$", "/{w}x{h}bb.{f}", a["icon"]), f"{out}icon.jpg", 128, 128, only)
             h1 = c.get("h1") or m["name"]
             lead = c.get("lead") or " ".join(x if x[-1:] in ".!?" else x + "." for x in (m["subtitle"], m["promo"]) if x)
             title = c.get("title") or (f"{m['name']} – {m['subtitle']}" if m["subtitle"] else m["name"])

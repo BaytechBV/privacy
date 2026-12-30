@@ -1,0 +1,57 @@
+{
+ "fr-FR": {
+  "slug": "cap-maintenance-vehicules",
+  "title": "CAP Maintenance des véhicules : QCM et sujets blancs",
+  "description": "CAP Maintenance des véhicules (VL), session 2027 : 950 QCM expliqués, 100 gammes d'entretien, 80 diagnostics et 24 sujets blancs. Hors ligne.",
+  "h1": "CAP Maintenance des véhicules : QCM et sujets blancs",
+  "lead": "Révise ton CAP Maintenance des véhicules, option véhicules légers, thème par thème. Pour le candidat libre, l'apprenti ou le lycéen pro.",
+  "benefits": [
+   {
+    "t": "950 QCM expliqués",
+    "d": "Dix thèmes, du moteur au freinage en passant par les véhicules électriques et hybrides."
+   },
+   {
+    "t": "100 gammes d'entretien (EP1)",
+    "d": "Préparation, étapes, points de contrôle, valeurs usuelles et conseil au client."
+   },
+   {
+    "t": "80 cas de diagnostic (EP2)",
+    "d": "Place les pointes du multimètre sur le schéma, lis la tension et trouve la panne."
+   },
+   {
+    "t": "24 sujets blancs",
+    "d": "Pour l'EP1, l'EP2, la PSE et les maths-sciences."
+   },
+   {
+    "t": "Suivi jusqu'à l'épreuve",
+    "d": "Un voyant par thème : allumé, à revoir ; éteint, prêt. Avec rappel et décompte."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Que contient l'application ?",
+    "a": "Avec CAP MV Plus : 950 QCM, 100 gammes d'entretien, 80 diagnostics, 300 questions d'oral, 120 fiches, 120 exercices et 24 sujets blancs."
+   },
+   {
+    "q": "Y a-t-il des sujets blancs ?",
+    "a": "Oui, 24 sujets blancs pour l'EP1, l'EP2, la PSE et les maths-sciences. Le déroulement réel dépend des textes en vigueur et de ton jury."
+   },
+   {
+    "q": "L'application fonctionne-t-elle sans internet ?",
+    "a": "Oui, hors ligne et sans compte. Ta progression reste sur ton iPhone."
+   },
+   {
+    "q": "Comment fonctionne l'accès au contenu ?",
+    "a": "70 QCM, 8 gammes, 6 diagnostics et 2 sujets blancs sont inclus sans abonnement. CAP MV Plus, annuel ou mensuel, ouvre tout le reste."
+   },
+   {
+    "q": "L'application est-elle officielle ?",
+    "a": "Non, CAP MV est une application indépendante sans lien avec un organisme certificateur ; les contenus sont rédigés par nos soins."
+   },
+   {
+    "q": "Comment résilier l'abonnement ?",
+    "a": "Il se renouvelle automatiquement et se résilie à tout moment dans les réglages de ton compte App Store."
+   }
+  ]
+ }
+}

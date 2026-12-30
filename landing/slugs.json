@@ -53,6 +53,13 @@
   "nl": "babyhender-babygebaren",
   "sv": "babyhender-babytecken"
  },
+ "basistheorie-ch": {
+  "de": "basistheorie-lernen",
+  "fr": "theorie-permis-eleve-suisse",
+  "hr": "teorija-vozacki-ispit-svicarska",
+  "pt": "teoria-carta-conducao-suica",
+  "tr": "isvicre-ehliyet-teori-sinavi"
+ },
  "bhv-examen-nl": {
   "en": "bhv-klaar-herhaling-en-toets",
   "nl": "bhv-examen-oefenen"
@@ -76,6 +83,12 @@
   "en": "lorry-c-theory-test-estonia-lithuania-latvia",
   "ru": "teoriya-gruzovik-c-pribaltika-testy"
  },
+ "cap-boulanger-fr": {
+  "fr": "cap-boulanger-revision"
+ },
+ "cap-mv-fr": {
+  "fr": "cap-maintenance-vehicules"
+ },
  "cpz-kod95-cz": {
   "cs": "profesni-zpusobilost-ridicu-testy",
   "sk": "kvalifikacna-karta-vodica-testy"
@@ -96,6 +109,9 @@
   "da": "duelighedsbevis-teori",
   "de": "duelighedsbevis-bootsschein",
   "en": "duelighedsbevis-boat-licence"
+ },
+ "elektrosauga-lt": {
+  "en": "elektrosauga-test-lithuania"
  },
  "elsosegely-hu": {
   "hu": "elsosegely-vizsga-mentolap"
@@ -118,13 +134,18 @@
   "fi": "synnytysvalmis-supistukset",
   "nb": "rieteller-fodsel"
  },
+ "fonia-aeronautica-it": {
+  "it": "esame-fonia-aeronautica"
+ },
  "forarintyg-se": {
   "en": "baatkorkort-boat-licence-se",
   "sv": "forarintyg-fritidsbat-ovningsprov"
  },
  "glp1-companion-eu": {
+  "ar": "glp-1",
   "de": "glp-1-tagebuch-abnehmspritze",
   "en": "glp-1-injection-diary",
+  "es-mx": "diario-glp-1-inyecciones",
   "fr": "journal-glp-1-injections",
   "nl": "glp-1-dagboek-afvalprik",
   "sv": "glp-1-dagbok-viktspruta"
@@ -154,6 +175,9 @@
   "nb": "taale-histamin-fruktose",
   "sv": "histaminintolerans-livsmedelslista"
  },
+ "hotelfach-dach": {
+  "de": "hotelfach-restaurant-pruefung"
+ },
  "hygieniapassi-fi": {
   "en": "hygieniapassi-treeni",
   "fi": "hygieniapassitesti-harjoittelu",
@@ -175,6 +199,9 @@
   "en": "karta-wedkarska-test-atlas",
   "pl": "egzamin-na-karte-wedkarska-test"
  },
+ "kettingzaag-nl": {
+  "nl": "kettingzaag-examen-oefenen"
+ },
  "kirkeaar-nordic": {
   "da": "kirkeaaret-soendage-og-tekster",
   "en": "kirkeaaret-nordic-church-year",
@@ -194,15 +221,23 @@
   "ru": "ekzamen-na-grazhdanstvo-estoniya-latviya-litva"
  },
  "korkortsteori-sprak-nordic": {
-  "da": "teoriklar-teoriproeven",
-  "en": "teoriklar-driving-theory",
-  "fi": "teoriklar-ajokorttiteoria",
-  "nb": "teoriklar-teoriproeven",
+  "en": "rattvia-driving-theory",
+  "fi": "rattvia-ajokortti-teoriakoe",
+  "nb": "rattvia-teoriproven-forerkort",
   "sv": "korkortsteori-pa-ditt-sprak"
+ },
+ "kuafor-sinavi-tr": {
+  "tr": "kuaforluk-ustalik-sinavi"
+ },
+ "kv-ch": {
+  "de": "kv-lehre-qv-kauffrau-efz"
  },
  "labraopas-fi": {
   "en": "labraopas-laboratoriokokeet",
   "fi": "laboratoriokokeet-viitearvot"
+ },
+ "landwirt-dach": {
+  "de": "landwirt-pruefung"
  },
  "lastbil-c-nordic": {
   "da": "tungbilklar-teoriproeve-c",
@@ -234,12 +269,18 @@
  "lkw-theorie-at": {
   "de": "lkw-fuehrerschein-theorie"
  },
+ "lokfuehrer-dach": {
+  "de": "lokfuehrer-pruefung"
+ },
  "luftsicherheit-de": {
   "de": "luftsicherheit-kontrollspur"
  },
  "medborgarskapsprov-se": {
   "en": "provklar-citizenship-test",
   "sv": "medborgarskapsprovet-ova-fragor"
+ },
+ "mednieku-eksamens-lv": {
+  "en-us": "latvian-hunter-exam-prep"
  },
  "metsastajatutkinto-fi": {
   "en": "metsastajatutkinto-jagarexamen",
@@ -299,6 +340,9 @@
   "en": "zeglarz-sternik-motorowodny",
   "pl": "patent-zeglarza-jachtowego-testy"
  },
+ "polovnik-sk": {
+  "sk": "polovnicka-skuska-testy"
+ },
  "pressure-headache-eu": {
   "da": "lufttryk-hovedpine",
   "de": "luftdruck-kopfschmerz",
@@ -308,12 +352,24 @@
   "nl": "luchtdruk-hoofdpijn",
   "sv": "lufttryck-huvudvark"
  },
+ "probatio-eu": {
+  "de": "orthopaedische-tests-physiotherapie",
+  "es": "pruebas-ortopedicas-fisioterapia",
+  "fr": "tests-orthopediques-kine",
+  "it": "test-ortopedici-fisioterapia",
+  "nl": "orthopedische-tests-fysiotherapie",
+  "pl": "testy-ortopedyczne-fizjoterapia"
+ },
  "recipe-saver-nordic": {
   "da": "opskrifter-gem-madplan",
   "en": "recipe-saver-app",
   "fi": "reseptit-tallenna-kokkaa",
   "nb": "oppskrifter-lagre-fra-nett",
   "sv": "recept-spara-veckomeny"
+ },
+ "relvaluba-baltic": {
+  "en": "firearms-licence-test-baltics",
+  "ru": "ekzamen-na-oruzhie-pribaltika"
  },
  "saunagus-eu": {
   "da": "saunagus-dufte-gusplan",
@@ -327,6 +383,11 @@
   "fi": "smoerklar-suksen-voitelu",
   "nb": "skismoring-langrenn",
   "sv": "vallaklar-vallaguide-langd"
+ },
+ "snirkel-nordic": {
+  "da": "snirkel-laes-gotisk-skrift",
+  "nb": "snirkel-les-gotisk-skrift",
+  "sv": "snirkel-las-gammal-handstil"
  },
  "snoskoter-nordic": {
   "fi": "skoterklar-moottorikelkka",
@@ -430,6 +491,9 @@
  "tesisat-ustalik-tr": {
   "tr": "tesisat-ustalik-sinavi-2027"
  },
+ "tierpfleger-dach": {
+  "de": "tierpfleger-pruefung-ueben-artenkunde"
+ },
  "tieturva-nordic": {
   "en": "tieturva-treeni-road-work",
   "fi": "tieturva-1-harjoituskoe",
@@ -504,6 +568,9 @@
   "nb": "traktorforerkort-teori",
   "sv": "traktorklar-traktorkort"
  },
+ "turist-rehber-tr": {
+  "tr": "turist-rehberligi-sinavi"
+ },
  "tuzvedelmi-hu": {
   "hu": "tuzvedelmi-szakvizsga-langor"
  },
@@ -511,6 +578,9 @@
   "en": "tyoturva-ttk-ja-tulityo",
   "fi": "tyoturvallisuuskortti-koe",
   "sv": "heta-arbeten-ovningsprov"
+ },
+ "ulm-theorie-fr": {
+  "fr": "examen-ulm-qcm"
  },
  "vadaszvizsga-hu": {
   "hu": "vadaszvizsga-vadles"
@@ -529,12 +599,21 @@
   "nl": "verkeersexamen-groep-7-oefenen",
   "pl": "verkeersheld-karta-rowerowa"
  },
+ "vfa-de": {
+  "de": "verwaltungsfachangestellte-abschlusspruefung"
+ },
+ "vhf-marine-au": {
+  "en-au": "marine-radio-test-srocp"
+ },
  "vrachtwagen-theorie-nl": {
   "nl": "theorie-vrachtwagen-bus-oefenen"
  },
  "wapenwet-be": {
   "fr": "loi-armes-examen-theorique-qcm",
   "nl": "wapenwet-theorie-oefenen-examen"
+ },
+ "zahntechnik-dach": {
+  "de": "zahntechniker-gesellenpruefung"
  },
  "zoemwoord-nl": {
   "cs": "zoemwoord-slovni-party",

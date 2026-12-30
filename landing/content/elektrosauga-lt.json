@@ -1,0 +1,57 @@
+{
+ "en-GB": {
+  "slug": "elektrosauga-test-lithuania",
+  "title": "Elektrosauga test practice: Lithuanian electrical safety",
+  "description": "Practise for the Lithuanian electrical safety test (elektrosaugos atestavimas): 850+ questions in Lithuanian and 12 timed practice tests.",
+  "h1": "Elektrosauga: practice for the Lithuanian electrical safety test",
+  "lead": "Prepare for the elektrosaugos atestavimas with 850+ questions and 12 practice tests. Questions and in-app content are in Lithuanian; after every answer you see which rule item applies.",
+  "benefits": [
+   {
+    "t": "863 questions in 10 topics",
+    "d": "From the legal basis and protection categories to first aid, earthing and work above 1000 V."
+   },
+   {
+    "t": "12 timed practice tests",
+    "d": "With a result summary by topic after each one."
+   },
+   {
+    "t": "120 reference cards",
+    "d": "Plus safety posters and 20 situations where you find what is wrong in the photo."
+   },
+   {
+    "t": "Protective equipment checks",
+    "d": "12 checks, including dielectric gloves, boots, insulating stick and voltage indicator."
+   },
+   {
+    "t": "Works offline",
+    "d": "No accounts and no ads, with a mistake list that links to the rule items."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the app contain?",
+    "a": "863 questions, 12 practice tests, 120 reference cards, 20 photo situations and 12 equipment checks."
+   },
+   {
+    "q": "Is the practice test the same as the real exam?",
+    "a": "No. It is an exercise: the real exam format may differ and the result promises nothing."
+   },
+   {
+    "q": "Can I use the app without internet?",
+    "a": "Yes, it works offline and needs no account."
+   },
+   {
+    "q": "Is there a subscription?",
+    "a": "No. The app opens with 50 questions, 1 test, 6 cards, 2 situations and 1 check; the full edition is bought once."
+   },
+   {
+    "q": "Is the app official?",
+    "a": "No, Įtampa is an independent study app and is not affiliated with any government body or qualification authority."
+   },
+   {
+    "q": "Which language are the questions in?",
+    "a": "Lithuanian. You can filter them by protection category (AK, VK, PK) and by voltage, up to or above 1000 V."
+   }
+  ]
+ }
+}
