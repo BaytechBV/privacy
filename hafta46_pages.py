@@ -2055,6 +2055,12 @@ APPS_NEW.update({
   'de': ('Deine Auswahl, Fehler, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle S\u00e4tze, W\u00f6rter und Gespr\u00e4che sind in der App enthalten und funktionieren ohne Internet. Die slowenische Stimme ist die Sprachausgabe deines iPhones; daf\u00fcr wird nichts gesendet. \u201eFehler melden\u201c \u00f6ffnet dein Mail-Programm; du entscheidest, ob du die Nachricht abschickst. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einer Beh\u00f6rde oder einer Pr\u00fcfungsstelle verbunden.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Kaufangebot gesehen, Kauf abgeschlossen', 'deine Antworten oder deinen Fortschritt'),
   }),
 })
+APPS_NEW.update({
+ 'quintkamm-dach': dict(name={'de': 'Quintkamm \u2013 Zither lernen'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Quintkamm nutzt auf Wunsch das Mikrofon deines iPhones, um beim \u00dcben die Saiten deiner Zither zu h\u00f6ren. Der Ton wird nur auf dem Ger\u00e4t ausgewertet: Er wird nicht aufgenommen, nicht gespeichert und nicht \u00fcbertragen; ohne Mikrofon funktioniert jede \u00dcbung ebenfalls. Gespeichert wird allein, welche Griffe du ge\u00fcbt hast und wie sicher sie sitzen. Kamera, Standort, Fotos, Kontakte und Gesundheitsdaten werden nicht abgefragt. Deine \u00dcbungen, dein Fortschritt und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Griffe, Melodien und Lektionen sind in der App enthalten und funktionieren offline.', 'Griff ge\u00f6ffnet, \u00dcbung gestartet oder beendet, Kaufbildschirm angesehen, Kauf, Bildschirmaufrufe (in den Einstellungen abschaltbar)', 'Ton, Aufnahmen, \u00dcbungsdaten oder pers\u00f6nliche Daten'),
+  },
+  notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
+})
 APPS.update(APPS_NEW)
 
 
