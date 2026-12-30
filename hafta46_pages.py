@@ -2045,6 +2045,11 @@ APPS_NEW.update({
   'da': ('Ettblock kræver ingen konto og beder ikke om adgang til kamera, mikrofon, placering, fotos, kontakter, sundhedsdata eller notifikationer, og sender ingen notifikationer. Dine svar, din fremgang, dine gemte sprækker, eksamensdato (hvis du angiver den) og indstillinger gemmes på din iPhone eller iPad. Vi kan ikke se dem. Alle opgaver, kort og forklaringer er med i appen og virker uden internet; nettet bruges kun til køb, pris og statistik. Appen er uafhængig og ikke knyttet til noget universitet eller nogen kursusansvarlig.', 'skærm åbnet, øvelse eller kort afsluttet, kort klaret, koblingsopgave klaret, købstilbud vist, køb og gendannelse', 'dine svar, dine gemte sprækker eller din eksamensdato'),
   }),
 })
+APPS_NEW.update({
+ 'paarendung-at': dict(name={'de': 'Paarendung: Slowenisch lernen'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Deine Auswahl, Fehler, dein Fortschritt und deine Einstellungen werden auf deinem iPhone gespeichert. Wir k\u00f6nnen sie nicht sehen. Alle S\u00e4tze, W\u00f6rter und Gespr\u00e4che sind in der App enthalten und funktionieren ohne Internet. Die slowenische Stimme ist die Sprachausgabe deines iPhones; daf\u00fcr wird nichts gesendet. \u201eFehler melden\u201c \u00f6ffnet dein Mail-Programm; du entscheidest, ob du die Nachricht abschickst. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Die App ist unabh\u00e4ngig und nicht mit einer Schule, einer Beh\u00f6rde oder einer Pr\u00fcfungsstelle verbunden.', 'Bildschirm ge\u00f6ffnet, Aufgabe beantwortet (richtig/falsch), Kaufangebot gesehen, Kauf abgeschlossen', 'deine Antworten oder deinen Fortschritt'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
