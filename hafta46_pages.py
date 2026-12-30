@@ -2061,6 +2061,11 @@ APPS_NEW.update({
   },
   notif={'de': 'Das betrifft die optionale Erinnerung ans \u00dcben; es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
+APPS_NEW.update({
+ 'siebenzug-dach': dict(name={'de': 'Siebenzug \u2013 Posaune lernen'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Siebenzug h\u00f6rt nicht zu: Es gibt kein Mikrofon und keine Aufnahme; der Ton der App wird auf deinem iPhone erzeugt. Gespeichert wird allein, welche Passagen du gezogen hast, dein Stand und deine eigenen Passagen (Deine Passage). Das bleibt auf deinem iPhone; wir k\u00f6nnen es nicht sehen. Das Widget zeigt die Passage des Tages und liest nur die App-eigenen Daten. Kamera, Mikrofon, Standort, Fotos, Kontakte, Gesundheitsdaten und Mitteilungen werden nicht angefragt. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Passagen, Melodien und Leitern sind in der App enthalten und funktionieren offline.', 'Bildschirm ge\u00f6ffnet, Passage gezogen, Kaufangebot gesehen, Kauf abgeschlossen (in den Einstellungen unter \u201eNutzungsdaten senden\u201c abschaltbar)', 'deine Wege, deinen Stand oder pers\u00f6nliche Daten'),
+  }),
+})
 APPS.update(APPS_NEW)
 
 
