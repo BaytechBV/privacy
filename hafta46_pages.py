@@ -839,6 +839,10 @@ APPS_NEW.update({
   icloud={'de': 'Dein Fortschritt (gelöste Aufgaben, zuletzt geöffnete Platte) wird über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff. Ist iCloud aus, bleibt alles auf dem iPhone.'}),
 })
 APPS_NEW.update({
+ 'stammteiler-dach': dict(name={'de': 'Stammteiler – Rundholz'}, langs=['de'], updated='2026-12-30', data={
+  'de': ('Stammteiler fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte, Mitteilungen oder Gesundheitsdaten an. Die App braucht kein Konto und sammelt keine Namen oder E-Mail-Adressen. Dein Fortschritt (gelöste Stämme und Fragen) und deine Einstellungen liegen nur auf deinem iPhone (oder iPad). Wir betreiben keinen eigenen Server. Alle Stämme, Karten und Fragen sind in der App enthalten und funktionieren ohne Internet; nur der Kauf braucht eine Verbindung. Die App nutzt Firebase Analytics für anonyme Nutzungsstatistik nur dann, wenn du sie in den Einstellungen unter „Nutzungsdaten teilen“ einschaltest (standardmäßig aus; höchstens 14 Monate gespeichert, nicht mit dir verknüpft, kein Tracking über Apps hinweg). Käufe werden von Apple abgewickelt. Die App ist ein Lernmittel, kein amtliches Prüfungsformular und nicht mit einer Behörde, einem Verband oder einer Marke verbunden.', 'Bildschirmaufrufe, Tippen auf Schaltflächen, Kaufbildschirm angesehen, Kauf abgeschlossen oder wiederhergestellt', 'Namen, freie Texte oder Standort')}),
+})
+APPS_NEW.update({
  'blubbo-eu': dict(name='Blubbo', langs=['de', 'cs', 'pl', 'nl', 'en'], updated=U4, data={
   'de': ('Das Mikrofon hört nur zu, während du eine Charge überwachst, und zählt die Blasen im Gärröhrchen. Die Auswertung erfolgt auf deinem iPhone; der Ton wird nie aufgenommen, gespeichert oder gesendet. Die Kamera wird nur benutzt, wenn du eine Spindel- oder Refraktometer-Anzeige abliest; das Bild wird auf dem iPhone gelesen und nicht gespeichert. Chargen, Kurven und Messwerte bleiben auf deinem iPhone.', 'Zuhören gestartet, Messwert gespeichert, Charge abgeschlossen', 'Blasenraten, Dichtewerte oder Chargennamen'),
   'cs': ('Mikrofon poslouchá jen tehdy, když sleduješ várku, a počítá bubliny v kvasné zátce. Vyhodnocení probíhá v tvém iPhonu; zvuk se nikdy nenahrává, neukládá ani neodesílá. Fotoaparát se používá jen ke čtení hustoměru nebo refraktometru; obraz se přečte v iPhonu a neukládá se. Várky, křivky a měření zůstávají v tvém iPhonu.', 'poslech spuštěn, měření uloženo, várka dokončena', 'počty bublin, hodnoty hustoty ani názvy várek'),
@@ -2260,7 +2264,7 @@ STF_POST = [
 
 
 def _stf(slug, htmls):
-    if slug not in ("eignungstest-lehre-ch", "hegeruf-dach", "toleranzen-dach"):
+    if slug not in ("eignungstest-lehre-ch", "hegeruf-dach", "toleranzen-dach", "stammteiler-dach"):
         return htmls
     out = []
     for h in htmls:
