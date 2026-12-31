@@ -105,9 +105,35 @@ for l in LANGS:
     secs.append(f"<section id='{l}' lang='{l}'><h1>{h} – {NAME}</h1><p>{contact}</p><h2>{faq}</h2>"
                 + "".join(f"<p><b>{q}</b><br>{a}</p>" for q, a in qs) + f"<p><a href='../'>{priv}</a></p></section>")
 open(f"{SLUG}/support/index.html", "w").write(page(f"{NAME} – Support", "sv", nav, "<hr>".join(secs)))
+APPID = "6853831146"
+STORE = f"https://apps.apple.com/app/id{APPID}?pt=322891&ct=web&mt=8"
+BASE = f"https://apps.baytech.nl/{SLUG}/"
+L = {
+ "sv": ("sv", "Läs 59 runstenar själv", "Följ slingan med fingret, välj ljudet under varje runa och läs hela meningen på svenska. Stenar från Sverige, Danmark och Norge.",
+        ["Följ slingan: runorna landar på rad.", "Välj ljudet under runan och se ordet bli till.", "Ord du har läst lyser redan på nästa sten.", "Allt finns i appen och fungerar utan internet."], "Hämta i App Store", "Integritetspolicy", "Support"),
+ "da": ("da", "Læs 59 runesten selv", "Følg slyngen med fingeren, vælg lyden under hver rune og læs hele sætningen på dansk. Sten fra Danmark, Sverige og Norge.",
+        ["Følg slyngen: runerne lander på række.", "Vælg lyden under runen, og se ordet blive til.", "Ord, du har læst, lyser allerede på næste sten.", "Alt ligger i appen og virker uden internet."], "Hent i App Store", "Privatlivspolitik", "Support"),
+ "no": ("nb", "Les 59 runesteiner selv", "Følg slyngen med fingeren, velg lyden under hver rune og les hele setningen på norsk. Steiner fra Norge, Sverige og Danmark.",
+        ["Følg slyngen: runene lander på rad.", "Velg lyden under runen og se ordet bli til.", "Ord du har lest, lyser allerede på neste stein.", "Alt ligger i appen og fungerer uten internett."], "Last ned i App Store", "Personvernerklæring", "Support"),
+}
+STYLE = (":root{--bg:#171412;--fg:#f2eee8;--mu:#bdb4aa;--ac:#a6ffd2}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,sans-serif}"
+         "main{max-width:880px;margin:0 auto;padding:24px 16px}nav a{margin-right:14px}a{color:var(--ac)}h1{font-size:2em;line-height:1.2;margin:.6em 0 .3em}"
+         ".btn{display:inline-block;background:var(--ac);color:#1a1614;font-weight:700;padding:12px 22px;border-radius:12px;text-decoration:none}"
+         ".sh{display:flex;gap:12px;overflow-x:auto;margin:24px 0}.sh img{width:240px;height:auto;border-radius:14px}section{margin-bottom:48px}footer{color:var(--mu);font-size:.9em}")
+secs = []
+for key, (lang, h1, lead, points, cta, priv, sup) in L.items():
+    imgs = "".join(f"<img src='{key}-{n}.jpg' width='480' height='1043' alt='{NAME}: {h1}' loading='lazy'>" for n in ("01", "02", "03"))
+    secs.append(f"<section id='{lang}' lang='{lang}'>" + (f"<h1>{NAME} – {h1}</h1>" if key == "sv" else f"<h2>{NAME} – {h1}</h2>")
+                + f"<p>{lead}</p><p><a class='btn' href='{STORE}'>{cta}</a></p><div class='sh'>{imgs}</div><ul>" + "".join(f"<li>{p}</li>" for p in points)
+                + f"</ul><p><a href='../#{lang}'>{priv}</a> · <a href='../support/#{lang}'>{sup}</a></p></section>")
+title = f"{NAME} – läs runstenar själv"
+desc = L["sv"][2]
 open(f"{SLUG}/app/index.html", "w").write(
-    f"<!doctype html><html lang='sv'><head><meta charset='utf-8'><title>{NAME} – läs runstenar</title><link rel='canonical' href='https://apps.baytech.nl/{SLUG}/'>"
-    "<meta name='robots' content='noindex'><meta http-equiv='refresh' content='0;url=../'></head><body><a href='../'>" + f"{NAME} – läs runstenar</a></body></html>")
+    f"<!doctype html><html lang='sv'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{title}</title>"
+    f"<meta name='description' content='{desc}'><meta name='apple-itunes-app' content='app-id={APPID}'><link rel='canonical' href='{BASE}app/'>"
+    f"<meta property='og:type' content='website'><meta property='og:title' content='{title}'><meta property='og:description' content='{desc}'>"
+    f"<meta property='og:url' content='{BASE}app/'><meta property='og:image' content='{BASE}app/sv-01.jpg'><style>{STYLE}</style></head><body><main>"
+    "<nav><a href='#sv'>SV</a><a href='#da'>DA</a><a href='#nb'>NB</a></nav>" + "".join(secs) + f"<footer>{OWNER}</footer></main></body></html>")
 for f in (f"{SLUG}/index.html", f"{SLUG}/support/index.html"):
     s = open(f).read(); assert CONTACT in s and "Apple" in s and "CloudKit" not in s, f
 print("ok", SLUG)
