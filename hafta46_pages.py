@@ -1232,10 +1232,9 @@ T["tr"] = dict(h="Gizlilik Politikası", upd="Son güncelleme", sum="Kısaca",
      ("Kullanım istatistiklerini nasıl kapatırım?", "Ayarlar › Kullanım istatistiklerini gönder.")], priv="Gizlilik Politikası")
 LBL["tr"] = "TR"
 APPS_NEW.update({
- 'turist-rehber-tr': dict(name={'tr': 'Kokart – rehberlik sınavı'}, langs=['tr'], updated='2026-12-15', data={
-  'tr': ('Kokart kamera, mikrofon, konum, fotoğraf, kişiler ya da sağlık verilerine erişim istemez. Tek isteğe bağlı izin bildirimlerdir (seçtiğin saatte günlük tur hatırlatması ve sınav tarihi geri sayımı) ve yalnızca sen açarsan çalışır. Cevapların, deneme sınavı sonuçların, Hatalarım listen ve sınav tarihin iPhone’unda kalır. Sorular, konu kartları ve kronoloji uygulamayla birlikte gelir ve internet olmadan çalışır. Uygulama bağımsızdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir.', 'soru yanıtlandı, deneme sınavı başladı ve bitti (sonuç aralık olarak), satın alma ekranı görüntülendi, satın alma adımları', 'soru ya da cevap metinleri, sınav tarihi ya da sana ait veriler')},
-  icloud={'tr': 'Ayarlar’da iCloud anahtarını açarsan ilerlemen (cevaplar, hatalar, deneme sonuçları) Apple’ın iCloud’u (CloudKit, özel veritabanı) üzerinden kendi iCloud hesabına eşitlenir. Bizim buna erişimimiz yoktur. Anahtar kapalıyken her şey yalnızca iPhone’unda kalır ve uygulama ağ kullanmaz.'},
-  notif={'tr': 'Bu, seçtiğin saatteki günlük tur hatırlatması ve sınav tarihine geri sayımdır; uygulama bağımsızdır ve resmî değildir.'}),
+ 'turist-rehber-tr': dict(name={'tr': 'Kokart – rehberlik sınavı'}, langs=['tr'], updated='2026-12-31', data={
+  'tr': ('Kokart kamera, mikrofon, konum, fotoğraf, kişiler ya da sağlık verilerine erişim istemez. Tek isteğe bağlı izin bildirimlerdir (seçtiğin saatte günlük tur hatırlatması) ve yalnızca sen açarsan çalışır. Cevapların, deneme sınavı sonuçların, Hatalarım listen ve sınav tarihin iPhone’unda kalır. Sorular, konu kartları ve kronoloji uygulamayla birlikte gelir ve internet olmadan çalışır. Uygulama bağımsızdır; bir kamu kurumu tarafından yayımlanmamıştır ve resmî değildir.', 'ilk tanıtım tamamlandı, satın alma ekranı açıldı ve hangi kilitli içerikten açıldığı, kapatıldı, satın alma tamamlandı', 'soru ya da cevap metinleri, sınav tarihi ya da sana ait veriler')},
+  notif={'tr': 'Bu, seçtiğin saatteki günlük tur hatırlatmasıdır; uygulama bağımsızdır ve resmî değildir.'}),
 })
 APPS_NEW.update({
  'avcilik-tr': dict(name={'tr': 'Avbelge – Avcılık Sınavı'}, langs=['tr'], updated='2026-12-15', data={
