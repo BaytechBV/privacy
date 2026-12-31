@@ -1640,9 +1640,11 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'kladdgraf-se': dict(name={'sv': 'Kladdgraf \u2013 matte \u00e5k 6'}, langs=['sv'], updated='2026-12-24', stats=False, data={
+ 'kladdgraf-se': dict(name={'sv': 'Kladdgraf \u2013 matte \u00e5k 6'}, langs=['sv'], updated='2026-12-31', stats=False, data={
   'sv': ('Kladdgraf ber inte om åtkomst till kamera, mikrofon, plats, foton, kontakter eller hälsodata och har inget konto. Det enda valfria tillståndet är aviseringar (påminnelsen om att öva), och bara om du själv slår på den. Uppgifter och blad finns färdiga i appen. Barnets framsteg, svar, anteckningar och inställningar sparas bara på din iPhone eller iPad och lämnar inte enheten. Vi samlar inte in några personuppgifter, och appen innehåller ingen annonsering och inga spårare. Köp hanteras av Apple.', '', ''),
-  }, notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.'}),
+  }, sum_t={'sv': '{name} har inget konto och ingen server hos oss. Det du lägger in stannar på din iPhone. Appen samlar inte in någon användningsstatistik.'},
+  nostats={'sv': ('Ingen statistik', 'Appen samlar inte in någon användningsstatistik och innehåller ingen analys och ingen annonsering. Inget skickas till oss. Länkarna i appen (villkor, integritet, support, App Store) öppnas bara när du själv trycker på dem.')},
+  notif={'sv': 'Det gäller påminnelsen om att öva; den är en lokal avisering på din iPhone som du alltid kan stänga av i appens inställningar eller i iOS.'}),
 })
 APPS_NEW.update({
  'tueftolo-dach': dict(name={'de': 'Tüftolo – Mathe knobeln'}, langs=['de'], updated='2026-12-24', stats=False, data={
