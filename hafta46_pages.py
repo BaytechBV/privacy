@@ -2029,8 +2029,8 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'spritzguss-dach': dict(name={'de': 'Siegelpunkt: Spritzguss lernen'}, langs=['de'], updated='2026-12-28', data={
-  'de': ('Siegelpunkt fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, deine Pr\u00fcfungsergebnisse, dein Fortschritt, ein optional eingetragenes Pr\u00fcfungsdatum und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Teile, Fragen und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Kammer, Schule oder einem Verband verbunden.', 'Schuss ge\u00f6ffnet, Einstellung ge\u00e4ndert, Frage beantwortet (richtig/falsch), Probe abgeschlossen, Kaufbildschirm angesehen, Bildschirmaufrufe', 'Antwortinhalte, Pr\u00fcfungsdatum oder pers\u00f6nliche Daten'),
+ 'spritzguss-dach': dict(name={'de': 'Siegelpunkt: Spritzguss lernen'}, langs=['de'], updated='2026-12-31', data={
+  'de': ('Siegelpunkt fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Deine Antworten, deine Pr\u00fcfungsergebnisse, dein Fortschritt, ein optional eingetragenes Pr\u00fcfungsdatum und deine Einstellungen bleiben auf deinem iPhone. Wir betreiben keinen eigenen Server und haben keine Konten. Alle Teile, Fragen und Erkl\u00e4rungen sind in der App enthalten und funktionieren offline. Die App ist unabh\u00e4ngig, keine amtliche Pr\u00fcfung und nicht mit einer Kammer, Schule oder einem Verband verbunden.', 'Start und Nutzung der App, Bildschirmaufrufe, Wechsel \u00fcber den Anguss, Einstieg abgeschlossen mit gew\u00e4hltem Pr\u00fcfungsland DE oder AT, Kaufbildschirm angesehen oder geschlossen mit der Stelle, von der er ge\u00f6ffnet wurde, Kauf abgeschlossen, Kennzeichen f\u00fcr Testinstallationen', 'Antwortinhalte, Pr\u00fcfungsdatum oder pers\u00f6nliche Daten'),
   }),
 })
 APPS_NEW.update({
