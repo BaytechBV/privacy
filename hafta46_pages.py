@@ -1749,10 +1749,12 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
- 'schulabschluss-de': dict(name={'de': 'Reichtdas: Hauptschulabschluss'}, langs=['de'], updated='2026-12-30', data={
-  'de': ('Reichtdas fragt nur Zugriff auf Mitteilungen an (eine Lern-Erinnerung an den Wochentagen, die du wählst, höchstens einmal am Tag); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Reichtdas verlangt kein Konto und erfasst keine Namen oder E-Mail-Adressen. Deine Noten, dein Bundesland, deine Notizen, dein Fortschritt und dein Prüfungstermin bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Aufgaben und Lektionen sind in der App enthalten und funktionieren offline; die Vorlesefunktion nutzt die Sprachausgabe deines iPhones und nimmt keinen Ton auf. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen. Die Noten in der App sind Schätzungen, keine amtliche Entscheidung. Die App ist unabhängig und nicht mit einer Behörde oder Schule verbunden.', 'Aufgabe beantwortet (richtig/falsch), Probeprüfung beendet (Punktebereich), Lektion geöffnet, Bundesland gewählt, Kaufbildschirm angesehen, Bildschirmaufrufe', 'deine Noten, Notizen, dein Bundesland, deinen Prüfungstermin oder persönliche Daten'),
+ 'schulabschluss-de': dict(name={'de': 'Reichtdas: Hauptschulabschluss'}, langs=['de'], updated='2026-12-31', data={
+  'de': ('Reichtdas fragt nur Zugriff auf Mitteilungen an (eine Lern-Erinnerung an den Wochentagen, die du wählst, höchstens einmal am Tag); das ist freiwillig und wird erst beim Einrichten der Erinnerung angefragt. Die App fragt keinen Zugriff auf Kamera, Mikrofon, Spracherkennung, Standort, Fotos, Kontakte oder Gesundheitsdaten an. Reichtdas verlangt kein Konto und erfasst keine Namen oder E-Mail-Adressen. Deine Noten, deine Notizen, dein Fortschritt und dein Prüfungstermin bleiben auf deinem iPhone (oder in deinem eigenen iCloud). Wir betreiben keinen eigenen Server. Die Aufgaben und Lektionen sind in der App enthalten und funktionieren offline; die Vorlesefunktion nutzt die Sprachausgabe deines iPhones und nimmt keinen Ton auf. Die Widgets zeigen nur Daten, die auf deinem iPhone liegen. Die Noten in der App sind Schätzungen, keine amtliche Entscheidung. Die App ist unabhängig und nicht mit einer Behörde oder Schule verbunden.', 'Bildschirmaufrufe, Tippen auf einzelne Schaltflächen, Einstieg abgeschlossen (mit dem Kürzel des gewählten Bundeslandes, z. B. NW), Kaufbildschirm angesehen oder geschlossen, Kauf abgeschlossen', 'deine Noten, Notizen, Antworten, deinen Prüfungstermin oder persönliche Daten'),
   },
   icloud={'de': 'Wenn iCloud auf deinem iPhone eingeschaltet ist, wird dein Fortschritt (Noten, Notizen, Antworten, Fehlerliste, Prüfungsergebnisse) über Apples iCloud (CloudKit, private Datenbank) in deinem eigenen iCloud-Konto synchronisiert. Wir haben keinen Zugriff darauf. Ist iCloud aus, bleibt alles nur auf diesem Gerät.'},
+  never_zin={'de': ('Einstellungen › Nutzungsstatistik senden', 'Einstellungen › Anonyme Nutzung senden')},
+  sup_zin={'de': ('Nutzungsstatistik senden', 'Anonyme Nutzung senden')},
   notif={'de': 'Das betrifft die Lern-Erinnerung an den Wochentagen, die du wählst (höchstens einmal am Tag); es sind lokale Mitteilungen auf deinem iPhone, die du jederzeit in den Einstellungen der App oder in iOS ausschalten kannst.'}),
 })
 APPS_NEW.update({
@@ -2467,6 +2469,8 @@ for slug, a in APPS.items():
         p.append(f"<h2>{t['rights']}</h2><p>{rights}</p><p><a href='support/'>{t['sup']}</a></p></section>")
         secs.append("".join(p))
         qa = "".join(f"<h3>{q}</h3><p>{ans}</p>" for q, ans in (t["q"] if a.get("stats", True) else t["q"][:-1]))
+        if 'sup_zin' in a:  # per-app override of the toggle name in the support FAQ (schulabschluss-de 2026-12-31)
+            _o, _n = a['sup_zin'][l]; assert _o in qa, slug; qa = qa.replace(_o, _n)
         sups.append(f"<section id='{l}' lang='{l}'><h1>{t['sup']} – {html.escape(name)}</h1><p>{t['sup_t'].format(c=CONTACT)}</p>"
                     f"<h2>{t['faq']}</h2>{qa}<p><a href='../'>{t['priv']}</a></p></section>")
     secs, sups = _skal(slug, secs), _skal(slug, sups)
