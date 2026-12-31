@@ -1271,10 +1271,8 @@ APPS_NEW.update({
   notif={'hu': 'A napi felkészülési és a vizsga előtti emlékeztetőről van szó; mindkettő helyi értesítés az iPhone-odon, és a Beállításokban bármikor kikapcsolható.'}),
 })
 APPS_NEW.update({
- 'vrachtwagen-theorie-nl': dict(name={'nl': 'Asdruk \u2013 theorie C & D'}, langs=['nl'], updated='2026-12-13', data={
-  'nl': ('Asdruk vraagt geen toegang tot je camera, microfoon, locatie, foto\'s, contacten of gezondheidsgegevens. De enige optionele toestemming is meldingen (een dagelijkse herinnering om te oefenen), en alleen als je ze aanzet. Je antwoorden, proefexamens, foutenlijst en examendatum blijven op je iPhone en in je eigen priv\u00e9-iCloud. De app is onafhankelijk en geen officieel examen.', 'oefenronde afgerond, proefexamen afgerond, weegbrug geopend, aankoopstappen', 'je antwoorden, foutenlijst, examendatum of proefexamenresultaten')},
-  icloud={
-  'nl': 'Voortgang, fouten en resultaten van proefexamens synchroniseren via Apple iCloud (CloudKit, priv\u00e9database) naar je eigen iCloud-account. Wij hebben er geen toegang toe. Met iCloud uit blijft alles op je telefoon en werkt de app offline.'},
+ 'vrachtwagen-theorie-nl': dict(name={'nl': 'Asdruk \u2013 theorie C & D'}, langs=['nl'], updated='2026-12-31', never_zin={'nl': ('Gebeurtenissen bevatten nooit je antwoorden, foutenlijst, examendatum of proefexamenresultaten of andere tekst die je invoert.', 'Gebeurtenissen bevatten geen tekst die je invoert, geen foutenlijst en geen examendatum. Ze bevatten wel of een antwoord of opgave goed was en de score van een proefexamen (aantal goed, voldoende of niet), zonder koppeling aan jou.')}, data={
+  'nl': ('Asdruk vraagt geen toegang tot je camera, microfoon, locatie, foto\'s, contacten of gezondheidsgegevens. De enige optionele toestemming is meldingen (een dagelijkse herinnering om te oefenen), en alleen als je ze aanzet. Je antwoorden, proefexamens, foutenlijst en examendatum blijven op je iPhone. De app is onafhankelijk en geen officieel examen.', 'oefenronde afgerond, proefexamen afgerond, weegbrug geopend, aankoopstappen', 'je antwoorden, foutenlijst, examendatum of proefexamenresultaten')},
   notif={'nl': 'Het gaat om de dagelijkse herinnering om te oefenen; de app is onafhankelijk en geen officieel examen.'}),
 })
 APPS_NEW.update({
@@ -2410,6 +2408,18 @@ def _kpt(slug, htmls):
     return htmls
 
 
+ASD_POST = [("Instellingen › Gebruiksstatistieken versturen.", "Cabine › Anoniem gebruik delen."),
+            ("Open Instellingen in de app en tik op ‘Aankopen herstellen’.", "Open Cabine in de app en tik op ‘Aankoop herstellen’.")]  # Asdruk: instellingen = Cabine (2026-12-31)
+
+
+def _asd(slug, htmls):
+    if slug != "vrachtwagen-theorie-nl":
+        return htmls
+    for old, new in ASD_POST:
+        htmls = [h.replace(old, new) for h in htmls]
+    return htmls
+
+
 LRN_POST = [("Öppna Inställningar i appen och tryck på ”Återställ köp”.", "Öppna ”Källor och inställningar” i appen och tryck på ”Återställ köp”."),
             ("Inställningar › Skicka användningsstatistik.", "Källor och inställningar › Dela anonym statistik.")]
 
@@ -2490,6 +2500,7 @@ for slug, a in APPS.items():
     secs, sups = _ksu(slug, secs), _ksu(slug, sups)
     secs, sups = _kpt(slug, secs), _kpt(slug, sups)
     secs, sups = _lrn(slug, secs), _lrn(slug, sups)
+    secs, sups = _asd(slug, secs), _asd(slug, sups)
     nav = "".join(f"<a href='#{l}'>{LBL[l]}</a>" for l in langs)
     name = a["name"] if isinstance(a["name"], str) else a["name"][langs[0]]
     os.makedirs(f"{slug}/support", exist_ok=True)
