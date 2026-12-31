@@ -1800,6 +1800,12 @@ APPS_NEW.update({
   }),
 })
 APPS_NEW.update({
+ 'keimspur-eu': dict(name={'de': 'Keimspur: Wassermeister lernen', 'da': 'Keimspur: vandværk & hygiejne'}, langs=['de', 'da'], updated='2026-12-31', data={
+  'de': ('Keimspur hat kein Konto und fragt keinen Zugriff auf Kamera, Mikrofon, Standort, Fotos, Kontakte oder Gesundheitsdaten an und sendet keine Mitteilungen. Dein Fortschritt, deine Antworten, die Probeprüfungen, dein gewähltes Land und deine Einstellungen werden auf deinem iPhone oder iPad gespeichert. Wir können sie nicht sehen. Alle Fälle, Fragen, Bauteile und Grenzwerte sind in der App enthalten und funktionieren ohne Internet. Die App ist eine unabhängige Übung, kein amtliches Angebot und nicht mit einer Behörde, einem Verband oder einem Verlag verbunden.', 'Bildschirm geöffnet, Fall gelöst, Probeprüfung beendet, Kaufangebot gesehen, Kauf abgeschlossen', 'deine Antworten, deine Selbstbewertung, dein Land oder persönliche Daten'),
+  'da': ('Keimspur har ingen konto og beder ikke om adgang til kamera, mikrofon, placering, fotos, kontakter eller sundhedsdata og sender ingen notifikationer. Dine fremskridt, dine svar, dine ture gennem "Alle 17 emner", dit valgte land og dine indstillinger gemmes på din iPhone eller iPad. Vi kan ikke se dem. Alle sager, spørgsmål, dele og grænseværdier er i appen og virker uden internet. Appen er en uafhængig øvelse, intet officielt tilbud, og er ikke knyttet til en myndighed, en brancheforening eller et forlag.', 'skærm åbnet, sag løst, tur afsluttet, købstilbud vist, køb gennemført', 'dine svar, din egen vurdering, dit land eller personlige data')
+  }),
+})
+APPS_NEW.update({
  'satzbogen-dach': dict(name={'de': 'Satzbogen – Kommas üben'}, langs=['de'], updated='2026-12-25', data={
   'de': ('Deine Antworten, Fehlerliste, Merkliste, Fortschritt und Einstellungen werden auf deinem iPhone gespeichert und, wenn iCloud eingeschaltet ist, über deine eigene iCloud synchronisiert. Wir können sie nicht sehen. Alle Sätze, Texte und Regeln sind in der App enthalten und funktionieren ohne Internet. Die tägliche Erinnerung (Satz des Tages) ist freiwillig und wird erst am zweiten Tag angefragt; Kamera, Mikrofon, Standort und Kontakte werden nicht angefragt.', 'Bildschirm geöffnet, Übung gemacht und beendet, Kaufangebot gesehen', 'deine Sätze, Antworten, Fehlerliste, Merkliste oder Texte, die du eingibst'),
   }, icloud={
