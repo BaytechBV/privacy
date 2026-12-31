@@ -22,7 +22,6 @@ P = {
    "Dina mätvärden skickas aldrig. Data kopplas inte till din identitet, appen använder inte reklam-ID (IDFA) och spårar dig inte. "
    "Rättslig grund: vårt berättigade intresse av att förbättra appen (GDPR art. 6.1 f). Google kan behandla data i USA (EU-US Data Privacy Framework). "
    "Händelsedata raderas efter 14 månader. Du kan stänga av statistiken i Inställningar."),
-  ("Påminnelse", "Om du slår på påminnelser om övning skapas de lokalt i telefonen. Ingen server skickar något och ingen data lämnar enheten."),
   ("Köp", "Engångsköpet hanteras helt av Apple via App Store. Vi får inte dina betalningsuppgifter."),
   ("Radera dina data", "När du tar bort appen raderas appens data på enheten. Säkerhetskopior hanterar du i iOS Inställningar."),
   ("Dina rättigheter", "Har du frågor om policyn eller dina data (GDPR art. 15–21), kontakta oss på adressen ovan. Vi lagrar inga data om dig på egna servrar."),
@@ -38,7 +37,6 @@ P = {
    "Dine måleværdier sendes aldrig. Data kobles ikke til din identitet, appen bruger ikke reklame-id (IDFA) og sporer dig ikke. "
    "Retsgrundlag: vores legitime interesse i at forbedre appen (GDPR art. 6, stk. 1, litra f). Google kan behandle data i USA (EU-US Data Privacy Framework). "
    "Hændelsesdata slettes efter 14 måneder. Du kan slå statistikken fra i Indstillinger."),
-  ("Påmindelse", "Slår du påmindelser om øvelse til, oprettes de lokalt i telefonen. Ingen server sender noget, og ingen data forlader enheden."),
   ("Køb", "Engangskøbet håndteres helt af Apple via App Store. Vi får ikke dine betalingsoplysninger."),
   ("Slet dine data", "Når du sletter appen, slettes appens data på enheden. Sikkerhedskopier administrerer du i iOS Indstillinger."),
   ("Dine rettigheder", "Har du spørgsmål om politikken eller dine data (GDPR art. 15–21), så kontakt os på adressen ovenfor. Vi gemmer ingen data om dig på egne servere."),
@@ -54,7 +52,6 @@ P = {
    "Måleverdiene dine sendes aldri. Data kobles ikke til identiteten din, appen bruker ikke reklame-ID (IDFA) og sporer deg ikke. "
    "Rettslig grunnlag: vår berettigede interesse i å forbedre appen (GDPR art. 6 nr. 1 bokstav f). Google kan behandle data i USA (EU-US Data Privacy Framework). "
    "Hendelsesdata slettes etter 14 måneder. Du kan slå av statistikken i Innstillinger."),
-  ("Påminnelse", "Slår du på påminnelser om øving, opprettes de lokalt på telefonen. Ingen server sender noe, og ingen data forlater enheten."),
   ("Kjøp", "Engangskjøpet håndteres helt av Apple via App Store. Vi får ikke betalingsopplysningene dine."),
   ("Slette dataene dine", "Når du sletter appen, slettes appens data på enheten. Sikkerhetskopier administrerer du i iOS-innstillinger."),
   ("Dine rettigheter", "Har du spørsmål om erklæringen eller dataene dine (GDPR art. 15–21), kontakt oss på adressen ovenfor. Vi lagrer ingen data om deg på egne servere."),
